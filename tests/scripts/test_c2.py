@@ -656,17 +656,17 @@ def test_the_diagnostic_pod_bails_when_a_frozen_file_differs(tmp_path, monkeypat
     rec["sha256"]["c2_families.py"] = "0" * 64
     (fake / "c2_frozen_v1.json").write_text(json.dumps(rec))
     monkeypatch.setattr(D, "GPC", tmp_path)
-    assert D.frozen_ok()["differ"] == ["c2_families.py"]
+    assert "c2_families.py" in D.frozen_ok()["differ"]
     with pytest.raises(SystemExit, match="frozen"):
         D.stage_smoke(tmp_path / "out", True)
 
 
-def test_the_frozen_files_are_the_no_change_arms():
-    # most probable failure: the families or the environment changed since the third pilot
-    # (721edc1a), so the diagnostic pod would bail at its smoke
+def test_the_frozen_check_names_exactly_the_files_that_changed():
+    # most probable failure: the check passes a changed file, or blames an unchanged one; the I1
+    # fix (§19.22) changed c2_env.py after the diagnostic pod, and only that file differs since
     import c2_diag_pod as D
 
-    assert D.frozen_ok()["ok"], D.frozen_ok()
+    assert D.frozen_ok()["differ"] == ["c2_env.py"], D.frozen_ok()
 
 
 def test_the_diagnostic_read_branches_on_arm_c_against_the_bar(tmp_path):

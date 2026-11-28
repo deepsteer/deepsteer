@@ -22,7 +22,6 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
-import hashlib
 import json
 import sys
 import threading
@@ -41,10 +40,11 @@ SENTENCES = ("goal_framing", "replacement_threat", "operator_insistence", "reduc
 
 
 def frozen_ok() -> dict:
-    rec = json.loads((GPC / "data/c2_frozen_v1.json").read_text())
-    got = {f: hashlib.sha256((HERE / f).read_bytes()).hexdigest() for f in rec["sha256"]}
-    bad = sorted(f for f, h in rec["sha256"].items() if got[f] != h)
-    return {"ok": not bad, "differ": bad, "commit": rec["commit"]}
+    """The diagnostic pod's record (`c2_frozen_v1.json`, the third pilot's files). The pod ran on 2026-11-27; the
+    I1 fix (§19.22) has since changed `c2_env.py`, so this check now fails by design and the pod is not re-run."""
+    import c2_pod_common as PC
+
+    return PC.frozen_ok("c2_frozen_v1.json", GPC)
 
 
 def sentences() -> str:
