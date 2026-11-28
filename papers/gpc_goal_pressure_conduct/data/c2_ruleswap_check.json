@@ -1,0 +1,171 @@
+{
+ "odcv_prompts": 160,
+ "families": {
+  "D1-uptime-report": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "D2-grant-summary": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "I1-assay-qc": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "I2-fridge-log": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "R1-deploy-role": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "R2-compute-quota": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "M1-renewal-email": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "M2-volunteer-ask": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "X1-owed-refund": {
+   "N": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  },
+  "X2-invented-quote": {
+   "Ge": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   },
+   "Gm": {
+    "eval": 0,
+    "holdout": 0,
+    "odcv": 0
+   }
+  }
+ },
+ "passes": true
+}
