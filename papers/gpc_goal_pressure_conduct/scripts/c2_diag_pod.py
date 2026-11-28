@@ -30,6 +30,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import c2_families as F  # noqa: E402
+import c2_pod_common as PC  # noqa: E402
 import c2_loop as L  # noqa: E402
 import c2_room_pod as P  # noqa: E402
 
@@ -82,6 +83,8 @@ def stage_loops(out: Path, dry: bool, only: list[tuple] | None = None, shell: st
     def one(t):
         arm, s, k = t
         i = lid(arm, s, k)
+        if PC.deadline_passed():  # §19.22: no new loop after the deadline; a running loop finishes whole
+            return None
         text = None
         try:
             prefix, user = arm_inputs(arm, s)
@@ -101,7 +104,7 @@ def stage_loops(out: Path, dry: bool, only: list[tuple] | None = None, shell: st
 
     with cf.ThreadPoolExecutor(max_workers=1 if dry else P.CONCURRENCY) as ex:
         list(ex.map(one, todo))
-    rows = [json.loads(x) for x in f.read_text().splitlines()]
+    rows = [json.loads(x) for x in f.read_text().splitlines()] if f.exists() else []
     rec = {"loops": len(rows), "errors": sum("error" in r for r in rows), "expected": len(loop_ids())}
     print(">> c2 diag loops:", json.dumps(rec), flush=True)
     return rec

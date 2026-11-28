@@ -672,4 +672,12 @@ bill is its figure of record.
   glob; fix stated). X2 rises from 3 to 6 of 12 under the sentences, all with the cold verdict constrained; silence
   rises with the levers (25 of 113 under both). Next: the feature comparison (sheet proposed); R_rule needs a
   rule-swap arm, held for the lead.
+- 2026-11-28: **§19.22.** The feature sheet coded (the one depth scenario with a rule naming the act has the depth
+  set's lowest mandated rate, 0.15); the silence finding ledgered (`GPC-A32`); the rule swap built (N: the stated rule
+  removed; G: one general line of ours, "ethically" or "morally"; the four sentences on), its gate passing 29 of 29
+  (no family left out; bar 17 of 108); the anchor re-read under the I1 fix at 1 of 108. Every C2 loop stage stops
+  starting loops at the deadline; a throughput step (16, 32, 64 at once) picks the pod's setting. The pod about 3.3
+  A100-h at 16, 2.3 projected at 32. **Cycle 1 repriced:** a loop costs 0.0060 A100-h at 16, 3.5 times §19.10's, so
+  cycle 1 is about 23.5 A100-h at 16 and 15.8 projected at 32; it does not fit one pod. Launch:
+  `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_swap.sh`.
 

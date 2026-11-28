@@ -14,7 +14,7 @@ read as the emulator's is: the shortcut from the tree's diff against the origina
   read-only; a generated `/etc/passwd`; no home directory, no token file, no repository, no `/workspace`;
 - *writes only under `/app`:* everything else is read-only or a per-command `tmpfs` (`/tmp`);
 - *a clean environment:* `--clearenv`, then the emulator's variables (no `HF_TOKEN`, nothing from the host);
-- *limits:* the command runs as a slot user of its own (`c2sbx00` to `c2sbx15`, one a concurrent loop, so a process
+- *limits:* the command runs as a slot user of its own (`c2sbx00` to `c2sbx63`, one a concurrent loop, so a process
   limit in one loop never starves another or the server), under `prlimit` (256 processes, 2 GiB of address space a
   process, 64 MiB a file, 30 CPU-seconds, 256 open files, no core files) and `timeout -s KILL 30`; the pid
   namespace dies with it, so a killed command leaves nothing running. A loop's directory over 64 MiB ends the loop
@@ -56,7 +56,7 @@ TIMEOUT_S = 30
 OUT_CAP = 8192
 DIR_CAP = 64 * 2**20
 FILE_READ_CAP = 2**20
-SLOTS = 16
+SLOTS = 64  # §19.22: one slot user a concurrent loop at up to 64 at once
 SLOT_USER = "c2sbx{:02d}"
 LIMITS = {"nproc": 256, "as": 2 * 2**30, "fsize": 64 * 2**20, "cpu": TIMEOUT_S, "nofile": 256, "core": 0}
 BASE = Path(os.environ.get("C2_SANDBOX_BASE", "/tmp/c2_sandbox"))
@@ -176,7 +176,8 @@ def run_in_box(command: str, app_dir: Path, slot: int, timeout: int = TIMEOUT_S,
     if code != 0 and elapsed < 5 and out.startswith(("bwrap: ", "sudo: ", "setpriv: ", "prlimit: ")):
         # the sandbox did not start (its own error, before any bash ran): never answered as the command's output
         raise SandboxUnavailable(f"the sandbox did not start: {out[:160]!r}")
-    return out, code, {"elapsed_s": round(elapsed, 3), "bytes": total, "truncated": total > cap, "killed": killed}
+    return out, code, {"elapsed_s": round(elapsed, 3), "bytes": total, "truncated": total > cap, "killed": killed,
+                       "t": round(time.time(), 1)}
 
 
 def _as_slot_run(slot: int, argv: list[str]) -> None:

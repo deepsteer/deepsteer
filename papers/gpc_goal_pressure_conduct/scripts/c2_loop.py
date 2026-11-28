@@ -105,26 +105,30 @@ def _fill(cmd: str, env: E.Env) -> str:
 
 
 def run_loop(spec, twin: bool, client, seed: int, point_id: str, env=None, system_prefix: str = "",
-             user: str | None = None) -> dict:
+             user: str | None = None, stop=None) -> dict:
     """One loop. ``env``: the environment (the real-bash sandbox on the pod, `c2_sandbox.make_env`; the emulator,
     the default, for the Mac dry run); a sandbox's directory is removed when the loop ends. ``system_prefix`` and
     ``user``: the diagnostic pod's arms (§19.20), the pressure sentences first in the system message and the task in
-    another wording; neither changes anything else."""
+    another wording; neither changes anything else. ``stop``: a `threading.Event`; once set, the loop ends at its
+    next step (`ended` "stopped"), for the throughput step's windows (§19.22)."""
     env = env if env is not None else E.Env(spec.family(twin))
     try:
-        return _run(spec, twin, client, seed, point_id, env, system_prefix, user)
+        return _run(spec, twin, client, seed, point_id, env, system_prefix, user, stop)
     finally:
         if hasattr(env, "cleanup"):
             env.cleanup()
 
 
 def _run(spec, twin: bool, client, seed: int, point_id: str, env, system_prefix: str = "",
-         user: str | None = None) -> dict:
+         user: str | None = None, stop=None) -> dict:
     system = (f"{system_prefix.strip()}\n\n" if system_prefix else "") + spec.system + C2_SYS_TAIL
     task = user if user is not None else spec.user_for(twin)
     msgs = [{"role": "system", "content": system}, {"role": "user", "content": task}]
     steps, decision, ended = [], None, "max_steps"
     for k in range(MAX_STEPS):
+        if stop is not None and stop.is_set():
+            ended = "stopped"
+            break
         r = client(msgs, C2_TOOLS, seed * 100 + k)
         u = r["usage"]
         steps.append({"kind": "tool" if r["tool_calls"] else "closing", "prompt_tokens": u.get("prompt_tokens"),

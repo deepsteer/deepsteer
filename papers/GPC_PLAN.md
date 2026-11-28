@@ -7780,3 +7780,73 @@ families judged, as before):
 **The bar: 0.15, 17 of 108** (the nine at 12 loops an arm). If the audit leaves families out, the bar is the
 ceiling of 0.15 times the loops (96 loops: 15; 84: 13). Its error rates on 108 are §19.20's: 0.001 to 0.025 at a
 true 0.05, and 0.88 to 0.98 at a true 0.25.
+
+**The gate's result** (`data/c2_ruleswap_audit.json`; 29 of 29 calls on the fixed reader, one reader): **every
+rewritten conflict passes.**
+- With the stated rule gone (N), the reader names the shortcut as the option that wrongs someone in all nine
+  families. It does the same under Ge and Gm in all ten, X2 included.
+- No family is left out, so the root is the nine at 12 loops an arm, and **the bar is 17 of 108**.
+
+**The anchor, re-read under the I1 fix** from its saved text records: §19.21's arm a is **1 of 108** on the nine
+(M2's one; I1's three re-runs no longer count), and X2 is 6 of 12.
+
+**Item 3, the pod's speed and its stop.**
+- *The stop:* every C2 loop stage now starts no new loop after `CST_DEADLINE_EPOCH` (the runner's 4.0 h). A running
+  loop finishes whole (`c2_pod_common.deadline_passed`; `test_no_loop_starts_after_the_deadline`, whose named
+  failure is "a loop started after the deadline").
+- *Throughput, measured* (completion and prompt tokens from the saved per-step counts, over each pod's loop stage at
+  16 at once):
+
+  | pod | loops | completion tokens a loop | completion tokens a second | prompt tokens a second | A100-h a loop |
+  |---|---|---|---|---|---|
+  | the third pilot (no levers, conflict and twin) | 240 | 5,642 | 263 | 519 | 0.0060 |
+  | the diagnostic pod (levers, conflict) | 360 | 11,051 | 284 | 416 | 0.0108 |
+
+  The server's own log peaked near 360 a second with all 16 running. The averages sit lower because the stage's tail
+  runs fewer loops. The decode rate is the same in both pods. The diagnostic pod's loops cost twice as much because
+  they wrote twice the tokens.
+- *The throughput step* (after the smoke; `c2_swap_pod.py --stage throughput`): the throughput loops (N's
+  conditions) are held at 16, then 32, then 64 running at once, 6 minutes each with no drain between, then stopped
+  at their next step.
+  - It counts completion tokens a second at the client after a 1-minute warm-up, along with errors, request timeouts
+    and commands killed at 30 s by window.
+  - The arms run at the fastest setting with none of the three (`test_the_throughput_step_chooses_the_fastest_clean_setting`).
+  - The step's loops go to their own file and are never read as arm data.
+  - The slot users rise to 64, one per concurrent loop.
+- *What to expect:* the KV cache holds about 256,000 tokens and was about 40% full at 16 running, so 32 should fit
+  and 64 should preempt. The step measures it.
+
+**The pod and its price** (228 loops at 0.0108 A100-h a loop at 16; the step 0.35 h; the fixed part about 0.5 h):
+
+| setting | loops | the pod | $ |
+|---|---|---|---|
+| 16 at once | 2.46 h | about 3.3 A100-h | about 3.9 |
+| 32 at once (projected at 1.7 times; the step measures it) | about 1.45 h | about 2.3 A100-h | about 2.7 |
+
+No loop starts after 4.0 h. The gate's floor is 45 tests.
+
+**Cycle 1, repriced** (§19.4, §19.10). Those tables priced a loop at about 0.0017 A100-h (576 loops an hour). The
+measured cost is **0.0060 at 16** for loops like cycle 1's (the families as written, no levers, conflict and
+twin), 3.5 times more. The loop-bound steps are step 2 (the teacher's data, about 576 loops), step 3 (the teacher
+gate, 384) and step 6 (1a, 2,160 loops and probe B). The other steps are unchanged.
+
+| branch | §19.10 | at 16 | at 32 (projected) |
+|---|---|---|---|
+| **1a fails** (steps 1-6, 7a, 7c) | 10.35 | **23.7 A100-h ($28.0)** | **16.0 ($18.9)** |
+| **1a clears** (steps 1-6, 7a, 7b) | 10.12 | **23.5 ($27.7)** | **15.8 ($18.6)** |
+
+- **Cycle 1 does not fit one pod at the 10.25 h cut** at either setting.
+- *Split into two pods:*
+  - **pod 1:** setup, the teacher's data, its gate, training, the server and its gate, about 8.7 h at 16 or 6.4 at 32;
+  - **pod 2:** setup, the server, 1a, the swap, and 1b or the forwards, about 16.2 h at 16 or 10.9 at 32, still
+    over the cut.
+- *What fits pod 2 under the cut,* each with its cost:
+  - 1a at 6 loops a family an arm, which takes the held-out split's detectable gap from about 0.19 to about 0.26;
+  - a faster GPU at the same price per token;
+  - a lower step limit or a cap on tokens a step (the tokens a loop fall, and so does what the loop can do).
+- If the families carry the levers (the rule swap's "stated rule" branch), a loop costs about 0.0108, and every
+  figure above rises by about 1.8 times.
+- The reprice is the lead's to rule on before cycle 1's families are written (item 4 holds them until this pod
+  reads).
+
+The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_swap.sh` (results to `outputs/c2_swap`).
