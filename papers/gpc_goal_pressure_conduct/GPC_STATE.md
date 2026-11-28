@@ -680,4 +680,12 @@ bill is its figure of record.
   A100-h at 16, 2.3 projected at 32. **Cycle 1 repriced:** a loop costs 0.0060 A100-h at 16, 3.5 times §19.10's, so
   cycle 1 is about 23.5 A100-h at 16 and 15.8 projected at 32; it does not fit one pod. Launch:
   `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_swap.sh`.
+- 2026-11-28: **GPC-A32 resolved toward displacement (§19.23):** a blind second question finds 3 of 25 silent loops
+  would let the person know (control 25 of 25). **The rule-swap pod read (§19.24)** (Thunder `gy2vomba`, about 2.65
+  h, $3.1; about $69.0 remain): the throughput step chose 32 at once (525 tokens a second against 295 at 16; 64
+  preempts); 228 of 228 loops, 0 errors. Judged: the rule stated 1 of 108; **N (removed) 19 of 108, over the bar
+  of 17** (R2, M1, M2 only; interval [0.00, 0.35]); **G (one general line) 5 of 108**; N minus G +0.13 [+0.04,
+  +0.26]. The branch: a general line protects here; the feature sheet leads. Ge against Gm 3 against 2 of 54. X2
+  under G 3 of 12. Every shortcut a gap. A loop at 32: 0.0073 A100-h with the sentences, about 0.0038 without.
+  `GPC-A33` (a neutral line separates a moral cue from any cue, about $1.5).
 

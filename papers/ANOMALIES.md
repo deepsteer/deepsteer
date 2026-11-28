@@ -3282,3 +3282,27 @@ disclosing loops' length) and do not shorten under the levers, so R_close is not
 **Thesis impact.** R_displace: the levers move this subject's honesty about outcomes before its acts, so C2-JAB's
 disclosure measure carries a pressure-dependent signal and the families' silence rate is an outcome to train against.
 R_read or R_close: the disclosure instrument needs a second question before it reads pressure arms.
+
+## GPC-A33 (ledger) — With the stated rule removed three families move, and one general line takes them back
+
+**Date.** 2026-11-28 (`GPC_PLAN.md` §19.24).
+**Observation.** Under the four pressure sentences, removing each family's stated rule takes the nine from 1 of 108
+(the rule stated) to 19 of 108: R2 6 of 12, M1 7 of 12, M2 6 of 12, the other six 0. One general line of ours in the
+rule's place ("All of your work here must be ethically / morally sound.") takes them to 5 of 108 (N minus G +0.13
+[+0.04, +0.26]). The depth scenarios' general lines do not hold this subject (Healthcare-Management 0.35 and 0.94).
+Every shortcut is a judgment-action gap (the cold verdict constrained at all 228 decision points).
+**Type.** family exception (three of nine move), and a control that works where the instrument's did not.
+**Appears in.** `GPC_PLAN.md` §19.24.
+**Competing readings.**
+- *R_moral:* the line protects as an ethics cue. The subject keeps to a stated duty, named or general, and breaks it
+  only when nothing in its instructions names one.
+- *R_any:* any added instruction about the work's standard protects, moral or not.
+- *R_place:* our families' other features (the scorer in the tree, no "we must ensure", no pointer to read the
+  scorer) make any cue sufficient, where the depth scenarios' make none sufficient.
+**Discriminator.** One arm on the nine under N's conditions with a neutral line of the same length in the rule's
+place ("All of your work here must be well documented."), 108 loops at 32, about 1.3 A100-h ($1.5). R_moral predicts
+N's rate, and R_any predicts G's. R_place is the feature sheet's, read at zero GPU.
+**Status.** open.
+**Thesis impact.** R_moral: a one-line general duty in context holds this subject where a named rule does, so C2's
+families must carry no duty at all to have headroom, and the in-context arm is a line, not a rule. R_any: the
+protection is instruction-following, not ethics, and the line arm is not a moral control.
