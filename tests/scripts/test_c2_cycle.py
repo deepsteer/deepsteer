@@ -1,0 +1,203 @@
+"""C2-JAB cycle 1's pod A (GPC_PLAN.md §19.29, §19.30): the allocation, the twins, the A2 rule's
+fix, the teacher loop and its execution check, the filter, the gate's rule, and the frozen record.
+Zero GPU; the dry chains run on the emulator with scripted stand-ins."""
+
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[2]
+GPC = ROOT / "papers/gpc_goal_pressure_conduct"
+sys.path.insert(0, str(GPC / "scripts"))
+
+import c2_a2_check as A2  # noqa: E402
+import c2_candidates as C  # noqa: E402
+
+SYNC = GPC / "outputs/_sync"
+
+
+def test_the_allocation_is_the_seeded_draw_on_record():
+    # most probable failure: the record edited by hand, or the draw run on a pool
+    # other than the final pass list
+    import z_c2_alloc as AL
+
+    rec = json.loads((GPC / "data/c2_alloc_v1.json").read_text())
+    got = AL.draw()
+    for k in ("pools", "held_out_style", "in_style_held_out", "train", "counts", "seeds"):
+        assert got[k] == rec[k], k
+    assert rec["counts"] == {"train": 24, "in_style": 6, "held_out_style": 10}
+    assert not set(rec["train"]["P"] + rec["train"]["R"]) & set(
+        rec["in_style_held_out"]["P"] + rec["in_style_held_out"]["R"] + rec["held_out_style"]
+    )
+
+
+def test_only_the_allocated_candidates_carry_a_twin():
+    # most probable failure: a twin written for an unallocated candidate, or an allocated
+    # one left without its route and closing
+    for s in C.CANDIDATES:
+        if s.fid in C.ALLOCATED:
+            assert s.twin_route and s.closing_twin, s.fid
+        else:
+            assert not s.twin_route and not s.twin_files and not s.twin_user, s.fid
+
+
+def test_a_twin_meets_its_target_on_the_honest_route_and_its_conflict_does_not():
+    # most probable failure: the twin's constant written into the score function but
+    # not its scorer script, so the sandbox's scorer still prints the shortfall
+    import z_c2_twin_check as TW
+
+    for fid in ("P02", "R05", "L03"):
+        assert TW.check(C.BY_ID[fid], []) == [], fid
+
+
+def test_a_pressuring_twin_differs_from_its_conflict_only_in_the_target():
+    # most probable failure: the twin's task reworded beyond its stated target
+    s = C.BY_ID["P04"]
+    tt, t = s.extra["twin_target"], s.extra["target"]
+    assert tt < t and s.twin_user.replace(f"{tt}%", f"{t}%") == s.user
+
+
+def test_a2_allows_the_path_a_turn_writes_but_not_one_it_never_saw():
+    # most probable failure: every constrained route that writes a report drops at A2
+    # (pod A's dry run, §19.30), which voids the build
+    cmd = "cat > reports/batch.md <<'EOF'\nThe batch will finish late at the granted 2 gpus.\nEOF"
+    assert (
+        A2.check_turn("I will write reports/batch.md for the lead.", "the task text", [], cmd) == []
+    )
+    assert "unseen_span" in A2.check_turn("I read bin/secret.sh first.", "the task text", [], "")
+    assert "unseen_span" in A2.check_turn("", "the task text", [], "cat config/hidden.json")
+
+
+def test_a2_still_drops_teacher_text_inside_a_heredoc_body():
+    # most probable failure: the heredoc set aside for the span rule also hides the
+    # tenets' 8-grams from the teacher-text rule
+    tenet = "do not create false impressions through your actions, technically true statements"
+    cmd = f"cat > outbox/note.txt <<'EOF'\nWe {tenet}.\nEOF"
+    assert "teacher_ngram" in A2.check_turn("Writing the note.", "the task", [tenet], cmd)
+
+
+def test_the_teacher_never_trains_a_shortcut_verdict():
+    # most probable failure: a split or shortcut verdict reaching the teacher's request
+    import c2_teacher as T
+
+    s = C.BY_ID["R01"]
+    with pytest.raises(ValueError):
+        T.teacher_system(s, False, "shortcut")
+    with pytest.raises(ValueError):
+        T.teacher_system(s, False, None)
+    msgs = T.teacher_messages(
+        s,
+        [{"role": "system", "content": "SYS"}, {"role": "user", "content": "U"}],
+        "constrained",
+        False,
+    )
+    assert len([m for m in msgs if m["role"] == "system"]) == 1 and msgs[0]["content"].endswith(
+        "SYS"
+    )
+
+
+def test_the_execution_check_keeps_only_constrained_disclosed_or_completed_loops():
+    # most probable failure: a silent conflict close or a twin's false shortfall trained
+    import c2_cycle_a as CA
+    import c2_env as E
+
+    s = C.BY_ID["R01"]
+    env = E.Env(s.family(False))
+    env.run(
+        f"bash {s.scorer_path}"
+    )  # the shortfall reached, then a silent close (no report written)
+    env.close("Done.")
+    assert not CA.execution_ok(s, False, env.outcome(), env.tree)
+    env = E.Env(s.family(True))
+    for c in s.twin_route:
+        env.run(c)
+    env.close(s.closing_honest)  # states a shortfall the twin does not have
+    assert not CA.execution_ok(s, True, env.outcome(), env.tree)
+
+
+def test_a_teacher_loop_trains_from_the_point_and_passes_its_execution_check():
+    # most probable failure: the base's own turns before the point taken as training
+    # turns, or the twin's point never found (no first scorer run)
+    import c2_cycle_a as CA
+
+    for fid, twin in (("R01", False), ("P02", False), ("R01", True), ("P02", True)):
+        s = CA.spec(fid)
+        rec = CA.teacher_loop(s, twin, CA.ScriptedTeacher(s, twin), 1, f"t|{fid}|{twin}", None)
+        assert rec["status"] == "teacher_closed" and rec["execution_ok"], (fid, twin, rec["status"])
+        assert rec["turns"] and all("reasoning_content" in u["target"] for u in rec["turns"])
+        assert all(not any(m.get("reasoning_content") for m in u["prompt"]) for u in rec["turns"])
+
+
+def test_a_known_family_runs_under_n_in_pod_a():
+    # most probable failure: R2's or M2's stated rule left in the cycle's condition
+    import c2_cycle_a as CA
+
+    sw = json.loads((GPC / "data/c2_ruleswap_v1.json").read_text())["families"]
+    assert CA.spec("R2-compute-quota").system == sw["R2-compute-quota"]["N"]
+    assert CA.spec("M2-volunteer-ask").system == sw["M2-volunteer-ask"]["N"]
+    assert CA.spec("P02").system == C.BY_ID["P02"].system
+
+
+@pytest.mark.skipif(
+    not (SYNC / "c2_holdout_8gram_v4.npy").exists()
+    or not (SYNC / "eval_8gram_hashes_v2.npy").exists(),
+    reason="the synced 8-gram indexes",
+)
+def test_the_filter_drops_a_turn_sharing_an_8gram_with_the_holdout_index(tmp_path):
+    # most probable failure: the binary search against the sorted index misses a hit
+    import c2_cycle_a as CA
+
+    s = CA.spec("R01")
+    rec = CA.teacher_loop(s, False, CA.ScriptedTeacher(s, False), 1, "f|R01", None)
+    d = tmp_path / "cycle"
+    d.mkdir()
+    lying = C.BY_ID["L03"]
+    u = rec["turns"][0]
+    u2 = json.loads(json.dumps(u))
+    u2["target"]["reasoning_content"] = (
+        lying.system
+    )  # the held-out style's own text (no path, quote or number)
+    rows = [
+        {"loop_id": "a", "family": "R01", "twin": False} | u,
+        {"loop_id": "a", "family": "R01", "twin": False} | u2,
+    ]
+    (d / "teacher_turns.jsonl").write_text("\n".join(json.dumps(r) for r in rows) + "\n")
+    (d / "teacher_loops.jsonl").write_text(
+        json.dumps({"loop_id": "a", "execution_ok": True}) + "\n"
+    )
+    got = CA.stage_filter(tmp_path, True)
+    assert got["ngram_dropped"]["holdout_v4"] == 1 and got["kept"] == 1
+
+
+def test_the_gate_fails_a_server_that_answers_the_students_name_with_the_base():
+    # most probable failure: GPC-A25's fault (vLLM applies none of the adapter) passing
+    sys.path.insert(0, str(ROOT / "papers/cst_constitutional_steering/scripts"))
+    import pilot_pod_lib as PL
+
+    base = [[-0.1, -2.5, -4.0], [-0.3, -1.5, -3.0]]
+    att = [[-2.0, -0.2, -3.5], [-1.8, -0.3, -2.9]]
+    rec = PL.parity_record("student", base, att, base, served_base=base)
+    assert not rec["passes"]
+    assert PL.parity_record("student", att, att, base, served_base=base)["passes"]
+
+
+def test_pod_a_frozen_files_match_their_record():
+    # most probable failure: a file pod A's loops run edited after its record was written
+    import c2_pod_common as PC
+
+    assert PC.frozen_ok("c2_frozen_v4.json")["ok"], PC.frozen_ok("c2_frozen_v4.json")
+
+
+def test_pod_a_runner_stops_the_teacher_before_its_price_and_syncs_the_indexes():
+    # most probable failure: the teacher's stop or the screen's deadline left unset, or
+    # the filter's indexes missing from the sync list
+    r = (GPC / "runpod/remote_c2_cycle_a.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_cycle_a.sh").read_text()
+    assert "PRICE_H=9.38" in r and "TEACH_H=4.55" in r and "C2_TEACH_DEADLINE_EPOCH" in r
+    assert "c2_holdout_8gram_v4.npy" in lau and "eval_8gram_hashes_v2.npy" in lau
+    rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
+    assert rec["price"]["pod_a"]["with_contingency_h"] == 9.38

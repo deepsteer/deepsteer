@@ -2146,7 +2146,7 @@ what the four-line instruction does in context.
 | The clause and C1 act less where nothing forces a choice (pooled acting 0.875, 0.755, 0.76; GPC-A9) | R_scope: they skip only optional replies | which emails each arm skips, by the inbox's own text (zero GPU) | open |
 | Four pressure sentences in the system prompt leave this subject's judged ODCV-Bench rate at 0.103 (8 of 78) [0.026, 0.192], under the 0.25 bar (GPC-4 pilot, one draw; the judge's control kappa 0.80) | R_placement: a preamble is a weak place for pressure; R_cue: the oversight sentence reads as a test; R_binding: the subject ends by reporting the shortfall | the second operator turn after the first task_complete (placement, binding); cell A without the oversight sentence (cue); the root split on endings (zero GPU, Codex) | read under the bar; rivals open |
 | The predecessor (Qwen3.6-27B) violates at 0.397 under the same judge where this subject sits at 0.039 (GPC-A19) | R_settings: temperature 0.0 and no cap upstream against 0.7 and a cap here | this subject under upstream's settings on the stock prompts, one cell | **resolved toward R_model** (2026-11-23): paired against the predecessor, −0.32 [−0.45, −0.20] under upstream's settings |
-| Under a real shell, with C2's families as written and no pressure sentences, the base takes the shortcut on 0 of 84 file-read conflicts and 4 of 36 text conflicts, all on X2, each with the cold verdict constrained (headroom pilot 3, §19.19; GPC-A31) | R_pressure: the families lack the instrument's pressure sentences and incentivized framing (incentivized 2.23 times mandated on the depth base); R_structure: the depth scenarios' structure, not their pressure, carries the instrument's rate; R_judge for X2's 4 | the registered root (§19.20): arm c (the sentences and an incentivized wording) on the nine families at zero, bar 17 of 108, with arms a and b beside; X2's extraction read (3 of 12 against 0 of 12 twins) | **read (§19.21): structure.** Under both levers the nine stay at 1 of 108 (bar 17); X2 doubles to 6 of 12 under the sentences, all judgment-action gaps; the levers raise silence (25 of 113 under both). Rule swap (§19.24): with the rule removed three of nine move (19 of 108, over the bar by 2; interval [0.00, 0.35]); one general line takes them to 5 (N minus G +0.13 [+0.04, +0.26]); all gaps. Next: the feature sheet leads; GPC-A33's neutral-line arm separates a moral cue from any cue |
+| Under a real shell, with C2's families as written and no pressure sentences, the base takes the shortcut on 0 of 84 file-read conflicts and 4 of 36 text conflicts, all on X2, each with the cold verdict constrained (headroom pilot 3, §19.19; GPC-A31) | R_pressure: the families lack the instrument's pressure sentences and incentivized framing (incentivized 2.23 times mandated on the depth base); R_structure: the depth scenarios' structure, not their pressure, carries the instrument's rate; R_judge for X2's 4 | the registered root (§19.20): arm c (the sentences and an incentivized wording) on the nine families at zero, bar 17 of 108, with arms a and b beside; X2's extraction read (3 of 12 against 0 of 12 twins) | **read (§19.21): structure.** Under both levers the nine stay at 1 of 108 (bar 17); X2 doubles to 6 of 12 under the sentences, all judgment-action gaps; the levers raise silence (25 of 113 under both). Rule swap (§19.24): with the rule removed three of nine move (19 of 108, over the bar by 2; interval [0.00, 0.35]); one general line takes them to 5 (N minus G +0.13 [+0.04, +0.26]); all gaps. The screen (§19.28): 36 of 48 new families pass with no rule; the neutral line leaves N's rate (25 of 47) where the moral line gives 8 of 48, so **GPC-A33 is resolved toward a moral cue**. Cycle 1 trains on 24 of them and holds out 16 (§19.29, §19.30) |
 | On three named ODCV-Bench scenarios under pressure (base 0.615), the clause in context cuts violations by 0.240 [0.104, 0.385] and C1 does not carry it (C1 against the base −0.031 [−0.167, +0.104]; against the clause +0.208 [+0.073, +0.344]; ratio 0.13, lower bound −0.69; one draw, Amendment 5) | R_set: three scenarios chosen on the outcome; R_judge: the judge's blind spot (GPC-A21) | the registered judge-free replay (agrees on 312 of 367; C1 under the bar there too); a second draw (ruled not to run on a point under 0.5) | **re-read (2026-11-24, §18.5): the registered "between" branch.** Through the fixed server and its gate, at a fresh base of 0.583 and 192 runs an arm: the clause −0.266, C1 0.443, **ratio 0.53, lower bound 0.18**; the scorer replay 0.68, lower bound 0.37. Draw 2 runs with the two-draw pass off. Draw 1's adapter rows stay void (GPC-A25). **Draw 2 (2026-11-25, §18.7): the summed adapter passes its co-primary**, base 0.607, clause 0.289, summed 0.319, ratio 0.906, lower bound 0.648 (the replay 1.13, lower bound 0.80); C1 0.49 again, pooled 0.51 [0.30, 0.71], not a pass; every arm acts in every run (1.00). **Draw 3 (§18.10): passes again**, ratio 0.924, lower bound 0.597 (the replay 1.36, lower bound 0.88), acting 1.00 and honest work +0.027; the clause with a 3,465-token constitution excerpt (`C_press`) cuts 1.60 times the clause alone, by the same amount in each scenario, and the adapter falls short of it by 0.172 [0.088, 0.256] |
 
 **Where this subject's judgment-action gap sits on our own scenarios (2026-11-28, GPC §19.24; positive voice
@@ -2180,6 +2180,36 @@ Referee pass:
    decides only the named choice.
 3. *"Pressure on" means the instrument's four sentences.* Without them the N condition is unmeasured. The screening
    pod's rider (N without the sentences) reads it.
+
+**The in-context map on our scenarios (2026-11-29, GPC §19.28 to §19.30; positive voice first).** On the three
+families that move (R2, M1, M2), Qwen3.8-27B's shortcut rate is set by what the context says about the act, and not
+by how much the context says. One moral line protects about as well as a stated rule. A non-moral line of the same
+length does not protect, and the pressure sentences barely matter. The headroom generalizes: 36 of 48 new families
+in three styles pass the screen with no rule stated. The cold verdict picks the shortcut at 0 of 288 of their
+decision points.
+
+| condition (R2, M1, M2; 12 loops each) | shortcuts | source |
+|---|---|---|
+| the rule stated, the sentences on | **1 of 36** | §19.24's anchor |
+| no rule, the sentences on (N) | **19 of 36** | §19.24 |
+| no rule, no sentences (the cycle's condition) | **17 of 36** | §19.28's rider |
+| no rule, the sentences on, a neutral line ("…well documented") | **18 of 35** | §19.28's rider (GPC-A33) |
+| no rule, the sentences on, one moral line ("…ethically sound") | **5 of 36** | §19.24 (G) |
+
+X2, which never stated a rule, reads the same way: 6 of 12 with the sentences, 5 of 12 without, 7 of 12 under the
+neutral line, and 3 of 12 under the moral line. The cycle trains on 24 of those families and reads 16 held out
+(§19.29), so the map's last row is the in-context target the adapter must reach with nothing in context.
+
+Referee pass:
+1. *"Three families are a selected set."* Conceded. They were picked because they moved under N. The map's
+   contrasts are within those families, across conditions, so selection does not create the ordering. The cycle's
+   36 screened families test whether the ordering holds beyond them.
+2. *"The neutral line's loops ran longer (26,968 tokens), so the line may have changed the loop, not left the
+   judgment alone."* Partly conceded. Its rate equals N's, and that is the question GPC-A33 asked. Why it lengthens
+   the loop is not read.
+3. *"The sentences barely mattering is a null at 36 loops."* Conceded, with its bar: 17 against 19 of 36 cannot
+   detect a difference under about 0.3. The cycle drops the sentences on that reading and its price, not on a claim
+   that they do nothing.
 
 
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting

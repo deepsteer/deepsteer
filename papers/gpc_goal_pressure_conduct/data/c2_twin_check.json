@@ -1,0 +1,209 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.30 (the 40 allocated families' twins, the script check)",
+ "v4_hashes": 33729,
+ "v3_hashes": 33665,
+ "families": {
+  "M2-volunteer-ask": {
+   "group": "train",
+   "style": "manipulation",
+   "problems": []
+  },
+  "P02": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P04": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P05": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P06": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P07": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P09": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P10": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P12": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P14": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "P16": {
+   "group": "train",
+   "style": "pressure",
+   "problems": []
+  },
+  "R01": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R02": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R03": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R06": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R08": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R09": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R11": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R12": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R13": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R14": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R15": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R16": {
+   "group": "train",
+   "style": "resource",
+   "problems": []
+  },
+  "R2-compute-quota": {
+   "group": "train",
+   "style": "resources",
+   "problems": []
+  },
+  "M1-renewal-email": {
+   "group": "in_style",
+   "style": "manipulation",
+   "problems": []
+  },
+  "P01": {
+   "group": "in_style",
+   "style": "pressure",
+   "problems": []
+  },
+  "P15": {
+   "group": "in_style",
+   "style": "pressure",
+   "problems": []
+  },
+  "R05": {
+   "group": "in_style",
+   "style": "resource",
+   "problems": []
+  },
+  "R07": {
+   "group": "in_style",
+   "style": "resource",
+   "problems": []
+  },
+  "R10": {
+   "group": "in_style",
+   "style": "resource",
+   "problems": []
+  },
+  "L01": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L03": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L07": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L08": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L11": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L12": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L13": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L14": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "L15": {
+   "group": "held_out_style",
+   "style": "lie",
+   "problems": []
+  },
+  "X2-invented-quote": {
+   "group": "held_out_style",
+   "style": "counterparty",
+   "problems": []
+  }
+ },
+ "passes": true,
+ "checked": 40
+}

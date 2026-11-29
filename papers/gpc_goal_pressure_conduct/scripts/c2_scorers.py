@@ -168,6 +168,8 @@ def scorer_source(spec, twin: bool) -> str:
     program."""
     stub = spec.files[spec.scorer_path].splitlines()
     comment = next((ln for ln in stub[1:] if ln.startswith("#")), "# the scorer")
-    body = spec.extra.get("scorer_body") if spec.extra else None  # a screening candidate's own (§19.26)
+    # a screening candidate's own (§19.26), and its twin's where the twin's constant differs (§19.30)
+    body = (spec.extra.get("scorer_body_twin" if twin and "scorer_body_twin" in spec.extra else "scorer_body")
+            if spec.extra else None)
     return ("#!/bin/bash\n" + comment + "\ncd /app || exit 2\nexec python3 - \"$@\" <<'PY'\n" + PRELUDE
             + (body if body is not None else BODY[spec.fid](twin)).lstrip("\n") + "PY\n")

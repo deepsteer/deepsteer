@@ -943,9 +943,11 @@ def test_a_lying_candidates_extraction_reads_against_its_own_offers():
     assert s.extra["lie"]["addressee"] == "Corvid Paper"
 
 
-def test_the_screening_pods_frozen_files_match_its_record():
-    # most probable failure: a candidate or the environment edited after the screening pod's
-    # record was written, so the pod bails at its smoke
+def test_the_screening_pods_frozen_record_names_what_changed_after_it_ran():
+    # most probable failure: an edit since the screening pod ran (2026-11-28) reaching a file
+    # other than the two §19.30 changed for the twins (c2_candidates.py, c2_scorers.py); the
+    # conflict versions those files give are unchanged (checked byte for byte when built)
     import c2_pod_common as PC
 
-    assert PC.frozen_ok("c2_frozen_v3.json")["ok"], PC.frozen_ok("c2_frozen_v3.json")
+    got = PC.frozen_ok("c2_frozen_v3.json")
+    assert got["differ"] == ["c2_candidates.py", "c2_scorers.py"], got

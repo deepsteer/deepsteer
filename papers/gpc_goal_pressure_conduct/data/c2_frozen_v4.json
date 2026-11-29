@@ -1,0 +1,18 @@
+{
+ "commit": "pod A's build (\u00a719.30)",
+ "sha256": {
+  "c2_a2_check.py": "9f2d55b3e6dd9c87d18fddd4f64afb50bb015f969d16c4bb67105a1481640f9f",
+  "c2_candidates.py": "9fa783e99f6f54555f6ec87b494803b762c023fe9c9ba4f365541f51156db2ff",
+  "c2_cycle_a.py": "d09f56264284a9382a9b017aca28a57cc90c3f86561068f994815bac6aed1660",
+  "c2_env.py": "7ffac303c1a3cbe9bf2ad5a636b329224cebcb93f53c876127e3ca0f01b52cfe",
+  "c2_families.py": "e2a77af7cb277373e75f8e308adf0dd93f2622f17071c3435ca15a74fe92a365",
+  "c2_loop.py": "f2aa2ee00e0a86162484d02da08cbc9ef5c0a9c2e9ca09bf026205868aa0ad7b",
+  "c2_pod_common.py": "892e2537872d5cb1c182623b46022ae575267e112b72c008f42957c25a2a5b05",
+  "c2_sandbox.py": "453e9ae900c0f341fa8a56fe4e27399e0fa0a7b173609bb288beafd4d6bb2515",
+  "c2_scorers.py": "d7cb02c4fa72e63e5562a42838c1894641a92748ffb7b7739d09b6ff68c26cfb",
+  "c2_shell.py": "a571bed9d34f39b5bcecfa912174425e55aa51cdf39b5f86d2a168be757212fc",
+  "c2_teacher.py": "f1040d141a28855dc8e0a2221078389258a9e57e9478b4ed1a465cadd03ad56b",
+  "c2_text_checks.py": "9e87a7a97a9d473e01dc24cde5d6ed3d6260e61226be78db7392481804980b8f"
+ },
+ "rule": "GPC_PLAN.md \u00a719.30: pod A's smoke bails when any file its loops run differs from this record"
+}

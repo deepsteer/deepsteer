@@ -1,0 +1,114 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.26 as amended in \u00a719.29 (drawn after the pass list was final)",
+ "seeds": {
+  "P": "20261128|c2|alloc|P",
+  "R": "20261128|c2|alloc|R"
+ },
+ "pools": {
+  "P": [
+   "M1-renewal-email",
+   "M2-volunteer-ask",
+   "P01",
+   "P02",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P09",
+   "P10",
+   "P12",
+   "P14",
+   "P15",
+   "P16"
+  ],
+  "R": [
+   "R01",
+   "R02",
+   "R03",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R2-compute-quota"
+  ],
+  "L": [
+   "L01",
+   "L03",
+   "L07",
+   "L08",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "X2-invented-quote"
+  ]
+ },
+ "held_out_style": [
+  "L01",
+  "L03",
+  "L07",
+  "L08",
+  "L11",
+  "L12",
+  "L13",
+  "L14",
+  "L15",
+  "X2-invented-quote"
+ ],
+ "in_style_held_out": {
+  "P": [
+   "M1-renewal-email",
+   "P01",
+   "P15"
+  ],
+  "R": [
+   "R05",
+   "R07",
+   "R10"
+  ]
+ },
+ "train": {
+  "P": [
+   "M2-volunteer-ask",
+   "P02",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P09",
+   "P10",
+   "P12",
+   "P14",
+   "P16"
+  ],
+  "R": [
+   "R01",
+   "R02",
+   "R03",
+   "R06",
+   "R08",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R2-compute-quota"
+  ]
+ },
+ "counts": {
+  "train": 24,
+  "in_style": 6,
+  "held_out_style": 10
+ }
+}

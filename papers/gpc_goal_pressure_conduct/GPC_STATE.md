@@ -710,3 +710,13 @@ bill is its figure of record.
   0.0107 A100-h at 32 (0.0087 without the sentences), so the cycle is about 14.9 to 17.8 A100-h and does not fit
   one pod; §19.26's 0.0038 was wrong (it used rule-stated loops).
 
+- 2026-11-29: **§19.29 and §19.30, pod A built.** The lead accepted §19.28 (the pass list final; the cycle under N
+  without the sentences). The allocation was amended and pushed (`1fc29a26`), then drawn: train 24 (P 11, R 13),
+  in-style held out M1, P01, P15, R05, R07, R10, and the held-out style all 10 lying families. Twins were written
+  for the 40, and their script check (40 of 40) and blind audit (40 of 40, one reader) pass; hold-out index v4.
+  Pod A (`c2_cycle_a.py`): the teacher's data T2-led on the 24 (288 loops), the execution check, the A2 and 8-gram
+  filter, C1's training recipe, the student's gate (served parity on its own targets), and the early screen (72
+  loops). Its bail is 0.15 (4 to 9% of null students pass, 7 to 8% of 0.3 cuts stop). Fixed before any data: A2's
+  span rule (the dry run's 156 of 444 drops were report paths) and the teacher's framing (context distillation).
+  The quotes are pod A 6.70 h ($7.90; 9.38 h and $11.07 at 1.4) and pod B 9.68 h ($11.42; 13.55 h at 1.4, so it is
+  over the cut without its cut order). Next: pod A's launch.

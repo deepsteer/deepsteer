@@ -269,7 +269,12 @@ def served_modules(out: Path, dry: bool) -> dict[str, str]:
     directory without an error and applies none of it: the server then answers the adapter's name with the base."""
     import pilot_pod_lib as PL
 
-    return {t: PL.served_copy(out, t, adir, dry) for t, adir in adapters(out).items()}
+    mods = {t: PL.served_copy(out, t, adir, dry) for t, adir in adapters(out).items()}
+    # §19.30: C2's pod A serves its trained student beside the base (`C2_SERVE_STUDENT=1`, the trainer's record)
+    tr = out / "cycle" / "train.json"
+    if os.environ.get("C2_SERVE_STUDENT") and tr.exists() and json.loads(tr.read_text()).get("trained"):
+        mods["student"] = PL.served_copy(out, "student", json.loads(tr.read_text())["adapter"], dry)
+    return mods
 
 
 def gate_ok(out: Path, tag: str) -> bool:

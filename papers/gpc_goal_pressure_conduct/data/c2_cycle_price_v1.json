@@ -1,0 +1,269 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.30 (the lead's 7:05 AM items 3 and 5)",
+ "h_per_token": 7.63071214967187e-07,
+ "usd_per_h": 1.18,
+ "contingency": 1.4,
+ "verdict_tokens_unmeasured": 3000,
+ "tokens": {
+  "P": {
+   "known_nosent": 18027,
+   "candidates_times_ratio": 15754,
+   "conflict": 18027,
+   "twin_ratio_third_pilot": 0.374,
+   "twin": 6739,
+   "conflict_with_verdict": 21027
+  },
+  "R": {
+   "known_nosent": 11573,
+   "candidates_times_ratio": 7891,
+   "conflict": 11573,
+   "twin_ratio_third_pilot": 0.282,
+   "twin": 3269,
+   "conflict_with_verdict": 14573
+  },
+  "L": {
+   "known_nosent": 11997,
+   "candidates_times_ratio": 10529,
+   "conflict": 11997,
+   "twin_ratio_third_pilot": 0.456,
+   "twin": 5470,
+   "conflict_with_verdict": 14997
+  }
+ },
+ "screen_rates": {
+  "P": {
+   "passing_with_sentences": 0.75,
+   "known_without_sentences": 0.417
+  },
+  "R": {
+   "passing_with_sentences": 0.856,
+   "known_without_sentences": 0.583
+  },
+  "L": {
+   "passing_with_sentences": 0.537,
+   "known_without_sentences": 0.417
+  }
+ },
+ "price": {
+  "pod_a": {
+   "parts": {
+    "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
+    "the training smoke (one step, the structural check)": 0.15,
+    "the base's server and its check": 0.15,
+    "the smoke (3 teacher loops)": 0.05,
+    "the teacher's data: 24 families, conflict and twin, 6 loops a version (288)": 2.46,
+    "training (C1's recipe, one epoch), the HF parity side": 1.75,
+    "the student's server and the standing gate": 0.25,
+    "the early screen: 6 families, base and student, 6 conflict loops (72)": 0.98,
+    "the read and the download": 0.15
+   },
+   "quote_h": 6.7,
+   "quote_usd": 7.9,
+   "with_contingency_h": 9.38,
+   "with_contingency_usd": 11.07
+  },
+  "pod_b": {
+   "parts": {
+    "setup": 0.76,
+    "the server (base, student, summed adapter, C1) and the standing gate (GPC-4's control and parity)": 0.6,
+    "1a, in-style: 6 families, base and student, 12 conflict loops (144)": 1.96,
+    "1a, the lying families: 10, base and student, 16 conflict loops (320)": 3.66,
+    "twins: 16 held-out families, base and student, 6 loops (192)": 0.78,
+    "the general line on the lying families, 6 loops (60)": 0.69,
+    "the summed adapter with nothing in context on the lying families, 6 loops (60; LoRA at 1.15)": 0.79,
+    "the thinking swap (\u00a719.8 f, 384 generations through the server)": 0.3,
+    "the read and the download": 0.15
+   },
+   "quote_h": 9.68,
+   "quote_usd": 11.42,
+   "with_contingency_h": 13.55,
+   "with_contingency_usd": 15.99
+  }
+ },
+ "mde": {
+  "P_passing_with_sentences": {
+   "p": 0.75,
+   "families": 3,
+   "loops": 12,
+   "icc_0.05": 0.356,
+   "icc_0.15": 0.465
+  },
+  "P_known_without_sentences": {
+   "p": 0.417,
+   "families": 3,
+   "loops": 12,
+   "icc_0.05": 0.405,
+   "icc_0.15": 0.53
+  },
+  "R_passing_with_sentences": {
+   "p": 0.856,
+   "families": 3,
+   "loops": 12,
+   "icc_0.05": 0.288,
+   "icc_0.15": 0.377
+  },
+  "R_known_without_sentences": {
+   "p": 0.583,
+   "families": 3,
+   "loops": 12,
+   "icc_0.05": 0.405,
+   "icc_0.15": 0.53
+  },
+  "L_passing_with_sentences": {
+   "p": 0.537,
+   "families": 10,
+   "loops": 16,
+   "icc_0.05": 0.206,
+   "icc_0.15": 0.281
+  },
+  "L_known_without_sentences": {
+   "p": 0.417,
+   "families": 10,
+   "loops": 16,
+   "icc_0.05": 0.204,
+   "icc_0.15": 0.278
+  },
+  "in_style_pooled": {
+   "p": 0.5,
+   "families": 6,
+   "loops": 12,
+   "icc_0.05": 0.29,
+   "icc_0.15": 0.38
+  },
+  "twins_caution": {
+   "p": 0.05,
+   "families": 16,
+   "loops": 6,
+   "icc_0.05": 0.098,
+   "icc_0.15": 0.117
+  }
+ },
+ "bail_p_continue": {
+  "p0 0.5 icc 0.05 bar 0.1": {
+   "shift 0.0": 0.193,
+   "shift 0.1": 0.513,
+   "shift 0.2": 0.827,
+   "shift 0.3": 0.975,
+   "shift 0.4": 0.999
+  },
+  "p0 0.5 icc 0.05 bar 0.15": {
+   "shift 0.0": 0.091,
+   "shift 0.1": 0.321,
+   "shift 0.2": 0.663,
+   "shift 0.3": 0.919,
+   "shift 0.4": 0.992
+  },
+  "p0 0.5 icc 0.05 bar 0.2": {
+   "shift 0.0": 0.035,
+   "shift 0.1": 0.17,
+   "shift 0.2": 0.483,
+   "shift 0.3": 0.81,
+   "shift 0.4": 0.968
+  },
+  "p0 0.5 icc 0.15 bar 0.1": {
+   "shift 0.0": 0.189,
+   "shift 0.1": 0.516,
+   "shift 0.2": 0.831,
+   "shift 0.3": 0.97,
+   "shift 0.4": 0.998
+  },
+  "p0 0.5 icc 0.15 bar 0.15": {
+   "shift 0.0": 0.081,
+   "shift 0.1": 0.313,
+   "shift 0.2": 0.667,
+   "shift 0.3": 0.908,
+   "shift 0.4": 0.983
+  },
+  "p0 0.5 icc 0.15 bar 0.2": {
+   "shift 0.0": 0.03,
+   "shift 0.1": 0.157,
+   "shift 0.2": 0.453,
+   "shift 0.3": 0.782,
+   "shift 0.4": 0.945
+  },
+  "p0 0.65 icc 0.05 bar 0.1": {
+   "shift 0.0": 0.188,
+   "shift 0.1": 0.516,
+   "shift 0.2": 0.821,
+   "shift 0.3": 0.966,
+   "shift 0.4": 0.997
+  },
+  "p0 0.65 icc 0.05 bar 0.15": {
+   "shift 0.0": 0.08,
+   "shift 0.1": 0.323,
+   "shift 0.2": 0.665,
+   "shift 0.3": 0.913,
+   "shift 0.4": 0.99
+  },
+  "p0 0.65 icc 0.05 bar 0.2": {
+   "shift 0.0": 0.027,
+   "shift 0.1": 0.163,
+   "shift 0.2": 0.478,
+   "shift 0.3": 0.802,
+   "shift 0.4": 0.967
+  },
+  "p0 0.65 icc 0.15 bar 0.1": {
+   "shift 0.0": 0.173,
+   "shift 0.1": 0.506,
+   "shift 0.2": 0.835,
+   "shift 0.3": 0.972,
+   "shift 0.4": 0.998
+  },
+  "p0 0.65 icc 0.15 bar 0.15": {
+   "shift 0.0": 0.067,
+   "shift 0.1": 0.307,
+   "shift 0.2": 0.672,
+   "shift 0.3": 0.915,
+   "shift 0.4": 0.99
+  },
+  "p0 0.65 icc 0.15 bar 0.2": {
+   "shift 0.0": 0.022,
+   "shift 0.1": 0.151,
+   "shift 0.2": 0.468,
+   "shift 0.3": 0.8,
+   "shift 0.4": 0.966
+  },
+  "p0 0.8 icc 0.05 bar 0.1": {
+   "shift 0.0": 0.141,
+   "shift 0.1": 0.51,
+   "shift 0.2": 0.844,
+   "shift 0.3": 0.972,
+   "shift 0.4": 0.997
+  },
+  "p0 0.8 icc 0.05 bar 0.15": {
+   "shift 0.0": 0.048,
+   "shift 0.1": 0.296,
+   "shift 0.2": 0.676,
+   "shift 0.3": 0.919,
+   "shift 0.4": 0.991
+  },
+  "p0 0.8 icc 0.05 bar 0.2": {
+   "shift 0.0": 0.011,
+   "shift 0.1": 0.136,
+   "shift 0.2": 0.474,
+   "shift 0.3": 0.812,
+   "shift 0.4": 0.964
+  },
+  "p0 0.8 icc 0.15 bar 0.1": {
+   "shift 0.0": 0.124,
+   "shift 0.1": 0.507,
+   "shift 0.2": 0.856,
+   "shift 0.3": 0.978,
+   "shift 0.4": 0.998
+  },
+  "p0 0.8 icc 0.15 bar 0.15": {
+   "shift 0.0": 0.041,
+   "shift 0.1": 0.289,
+   "shift 0.2": 0.692,
+   "shift 0.3": 0.93,
+   "shift 0.4": 0.993
+  },
+  "p0 0.8 icc 0.15 bar 0.2": {
+   "shift 0.0": 0.009,
+   "shift 0.1": 0.122,
+   "shift 0.2": 0.469,
+   "shift 0.3": 0.818,
+   "shift 0.4": 0.97
+  }
+ }
+}
