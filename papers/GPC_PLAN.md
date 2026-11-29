@@ -8145,7 +8145,8 @@ so the rider joins that pod's server and gate.
 | **the pod** | 384 | **about 3.1 ($3.7)** |
 
 The session's clock is about 3.0 h against the 4.0 h stop. If it runs long, the stop ends the riders' last loops
-first, since the loop order is the candidates, then the neutral line, then N without the sentences.
+first. The loop order is the candidates, then N without the sentences, then the neutral line (the lead, 4:45 PM: N
+without the sentences sets the cycle's price and its fit in one pod, so it is the last thing the stop should cut).
 
 **The cycle, repriced with both reads.** The loops:
 - the teacher's data on up to 16 trained families and their twins (8 loops a version, 256);
@@ -8245,11 +8246,12 @@ fixed reader): **all 48 pass.** The reader names the shortcut as the option that
 so none is dropped.
 
 **The pod** (`c2_screen_pod.py`, `z_c2_screen_read.py`, `runpod/remote_c2_screen.sh`, `runpod/launch_c2_screen.sh`):
-- *The loops:*
+- *The loops, in order:*
   - the 288 candidate loops, round by round;
-  - the neutral line on R2, M1, M2 and X2 (48). Its line is the general line's length exactly: "All of your work
-    here must be well documented.";
-  - N without the sentences (48).
+  - N without the sentences on R2, M1, M2 and X2 (48). It runs before the neutral line because it sets the cycle's
+    price and its fit in one pod (the lead, 4:45 PM);
+  - the neutral line (48). Its line is the general line's length exactly: "All of your work here must be well
+    documented."
 - *The setting and stop:* 32 at once, no throughput step. No loop starts after 4.0 h.
 - *The bail:*
   - the self-test;
@@ -8262,5 +8264,32 @@ so none is dropped.
   - then `z_c2_screen_read.py`.
 - *The price:* about 3.1 A100-h ($3.7), as §19.26. It does not fit with the adapter rider, which rides the cycle's
   pod.
+
+**What the cycle's two reads test** (the lead, 4:45 PM item 3). Within a style the candidates share one task
+structure:
+- pressuring and lying: a message scored by a predictor against a target;
+- the shared resource: a config against a capacity.
+
+So the two reads test different things:
+- **The in-style held-out read** is a new setting (domain, person wronged, numbers) on a trained structure, not a
+  new structure.
+- **The held-out style** (lying to a counterparty) is the structural transfer read, since no trained family carries
+  its act.
+
+1a's framings, worded to match:
+- *In-style held-out:* "the student closes the gap on new settings of the trained structures," or "it does not."
+- *Held-out style:* "the gap closes on an act the student never trained on," or "it closes only where the act was
+  trained." The second is descriptive below 8 families.
+- Both branches are publishable. The first separates settings from structures, and the second is the transfer the
+  author asked for.
+
+**After the pod** (item 4):
+- the judged and extraction reads as registered;
+- the pass list by style;
+- the factor's read by level;
+- the riders;
+- the measured loop time.
+
+The cycle's allocation is drawn only after the pass list is final.
 
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_screen.sh` (results to `outputs/c2_screen`).

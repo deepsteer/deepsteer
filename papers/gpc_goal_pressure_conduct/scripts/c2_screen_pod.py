@@ -10,7 +10,8 @@ sandbox at 32 at once, with the cold verdict at each decision point.
 - **nosent:** R2, M1 and M2 with the rule removed (N), X2 as written; no sentences; 12 loops each.
 
 The loop order is the candidates (round by round, so a cut leaves every candidate within one loop of the rest),
-then the neutral line, then N without the sentences; no loop starts after the deadline. The files the loops run are
+then N without the sentences (it sets the cycle's price and its fit in one pod, so the stop cuts it last), then the
+neutral line; no loop starts after the deadline. The files the loops run are
 frozen by hash (`data/c2_frozen_v3.json`).
 
 Stages: `smoke` (the frozen check, then P01's, R01's and L01's first loops; §19.16's bail on all three), `loops`,
@@ -62,7 +63,7 @@ def arm_system(arm: str, fid: str) -> tuple[str, str]:
 
 def loop_ids() -> list[tuple]:
     out = [("cand", s.fid, k) for k in range(K_CAND) for s in C.CANDIDATES]
-    for arm in ("neutral", "nosent"):
+    for arm in ("nosent", "neutral"):  # §19.27: N without the sentences first; it sets the cycle's price and fit
         out += [(arm, f, k) for k in range(K_RIDER) for f in KNOWN]
     return out
 
