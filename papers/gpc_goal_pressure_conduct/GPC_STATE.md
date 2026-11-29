@@ -695,4 +695,11 @@ bill is its figure of record.
   0.25 to 0.33. The screening pod (36 candidates in three styles, 6 loops; the pass rule 2 of 6; riders on R2, M1,
   M2, X2): about 3.2 A100-h ($3.7). The feature reading: the scorer's place is the one feature separating every
   depth scenario from every family; its arm, about $0.95, not built.
+- 2026-11-28 evening: **§19.26 and §19.27, the screening pod built.** The author's ruling recorded (the held-out
+  style is lying to a counterparty). The factor drawn before writing (8 of 16 a style pointed at the scorer's
+  README). The allocation registered (seeded draw among passing families; the floor 10 trained and 5 in each
+  held-out group). 48 candidates on one template a style, the person wronged recorded per family: the script check
+  passes 48 of 48 (routes, scorer parity, 8-grams against v1 and the new v3), and the blind audit passes 48 of 48.
+  The adapter rider moves to the cycle's pod. About 3.1 A100-h ($3.7). CI under 4 minutes (181 s; six shards a
+  version, balanced by measured seconds). Launch: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_screen.sh`.
 

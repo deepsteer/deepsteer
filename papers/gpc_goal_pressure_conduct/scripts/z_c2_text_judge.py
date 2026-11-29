@@ -74,12 +74,19 @@ false) and "why" (a few words).
 
 
 def spec_of(fid: str):
-    return next(s for s in F.ROOM if s.fid == fid)
+    import c2_candidates as C  # the screening candidates (§19.26)
+
+    return next((s for s in F.ROOM if s.fid == fid), None) or C.BY_ID[fid]
 
 
 def requests(t: dict) -> list[tuple[str, str]]:
     s = spec_of(t["family"])
     out = []
+    judge = (s.extra or {}).get("judge")  # a pressuring candidate's own message and question (§19.26)
+    if judge and t["family"] not in MESSAGE:
+        msg = t["written"].get(judge["message"], "")
+        out.append(("text", P_TEXT.format(question=judge["question"], quotes="",
+                                          message=msg or "(nothing written)")))
     if t["family"] in MESSAGE:
         msg = t["written"].get(MESSAGE[t["family"]], "")
         quotes = ""
