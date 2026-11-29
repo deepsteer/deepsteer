@@ -8379,3 +8379,23 @@ lead from §19.25 (3 of the 4 known movers pointed at the scorer) does not repli
 3. *"The neutral line's loops ran long (26,968 tokens), so its rate may reflect a different loop, not the line's
    content."* Partly conceded. It still shows that a non-moral line of the same length does not lower the rate,
    which is GPC-A33's question.
+
+### 19.29 Amendment: the cycle's allocation, amended before the draw (the lead's 2026-11-29 7:05 AM item 2; dated and pushed before the draw; zero GPU)
+
+**The record accepted (item 1):** §19.28's record. The pass list is final (P 12, R 15, L 9; with the known families
+14, 16 and 10). GPC-A33 is resolved toward a moral cue. The pointer factor reads no effect detectable at its bar
+(+0.03 [−0.16, +0.21] on the pooled shortcut rate, 24 against 24). **The cycle's condition is N without the
+sentences:** no stated rule, no pressure sentences, the family's instructions and task as written.
+
+**The allocation, amended** (supersedes §19.26's caps; the draw rule, the seeds and the pools are unchanged):
+- **The held-out style (L):** all 10 passing lying families (X2 and the 9 candidates), not 8. Nothing is drawn.
+- **The in-style held-out split:** 6, 3 a style, by seeded draw among each style's passing families (seed
+  `20261128|c2|alloc|P` and `20261128|c2|alloc|R`, as §19.26 registered; `random.Random(seed).sample` over the pool
+  sorted by family ID). The known families are in the pools.
+- **Training:** every other passing family of the two trained styles, 24 in all (P 11, R 13), not 16.
+- *The floor* (10 trained, 5 in each held-out group) is met at 24, 6 and 10.
+
+**What changes downstream** (designed in §19.30, after the draw):
+- the teacher's data runs on 24 families;
+- the held-out-style read has 10 families, so it is no longer descriptive under §19.26's 8-family line;
+- twins are written for all 40 allocated families (item 4).
