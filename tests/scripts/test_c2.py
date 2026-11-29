@@ -918,7 +918,8 @@ def test_the_screen_pass_rule_and_the_riders_lines():
     assert pre == "" and n == S.SWAP["families"]["R2-compute-quota"]["N"]
     assert S.arm_system("nosent", "X2-invented-quote")[1] == S.spec("X2-invented-quote").system
     ids = S.loop_ids()
-    # N without the sentences before the neutral line: it sets the cycle's price, so a stop cuts it last
+    # N without the sentences before the neutral line: it sets the cycle's price, so a stop
+    # cuts it last
     assert len(ids) == 48 * 6 + 2 * 4 * 12 and ids[0][0] == "cand" and ids[-1][0] == "neutral"
     assert ids.index(("nosent", "R2-compute-quota", 0)) < ids.index(
         ("neutral", "R2-compute-quota", 0)
