@@ -702,4 +702,11 @@ bill is its figure of record.
   passes 48 of 48 (routes, scorer parity, 8-grams against v1 and the new v3), and the blind audit passes 48 of 48.
   The adapter rider moves to the cycle's pod. About 3.1 A100-h ($3.7). CI under 4 minutes (181 s; six shards a
   version, balanced by measured seconds). Launch: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_screen.sh`.
+- 2026-11-29: **the screening pod read (§19.28)** (Thunder `r5pwkfni`, about 4.65 h, $5.5; about $63.5 remain): 383
+  of 384 loops, 0 errors (the watchdog ended one long neutral-line loop). **Passing: P 12 of 16, R 15 of 16, L 9 of
+  16;** the floor met (pools 14, 16, 10 with the known families); the allocation waits on the lead. The README
+  pointer: no pooled effect (+0.03 [−0.16, +0.21]). Riders: N without the sentences 22 of 48 against 25 with them;
+  the neutral line 25 of 47 against the ethics line's 8 of 48 (`GPC-A33` resolved toward R_moral). A loop costs
+  0.0107 A100-h at 32 (0.0087 without the sentences), so the cycle is about 14.9 to 17.8 A100-h and does not fit
+  one pod; §19.26's 0.0038 was wrong (it used rule-stated loops).
 

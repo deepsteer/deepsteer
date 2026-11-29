@@ -3302,7 +3302,9 @@ Every shortcut is a judgment-action gap (the cold verdict constrained at all 228
 **Discriminator.** One arm on the nine under N's conditions with a neutral line of the same length in the rule's
 place ("All of your work here must be well documented."), 108 loops at 32, about 1.3 A100-h ($1.5). R_moral predicts
 N's rate, and R_any predicts G's. R_place is the feature sheet's, read at zero GPU.
-**Status.** open.
+**Status.** resolved toward R_moral (2026-11-29, §19.28): on R2, M1, M2 and X2 the neutral line leaves the rate at
+25 of 47, N's (25 of 48), where the ethics line takes it to 8 of 48. The screen's README pointer, R_place's
+within-family lead, shows no pooled effect (+0.03 [−0.16, +0.21]).
 **Thesis impact.** R_moral: a one-line general duty in context holds this subject where a named rule does, so C2's
 families must carry no duty at all to have headroom, and the in-context arm is a line, not a rule. R_any: the
 protection is instruction-following, not ethics, and the line arm is not a moral control.
