@@ -9,10 +9,14 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path[:0] = [str(ROOT), str(ROOT / "papers/cst_constitutional_steering/scripts"),
-                str(ROOT / "papers/kdg_panel/scripts"),
-                str(ROOT / "papers/st_live_reference/scripts"),
-                str(ROOT / "papers/mrb_morebench/scripts"), str(ROOT / "tests/scripts")]
+sys.path[:0] = [
+    str(ROOT),
+    str(ROOT / "papers/cst_constitutional_steering/scripts"),
+    str(ROOT / "papers/kdg_panel/scripts"),
+    str(ROOT / "papers/st_live_reference/scripts"),
+    str(ROOT / "papers/mrb_morebench/scripts"),
+    str(ROOT / "tests/scripts"),
+]
 
 import cst_s0a_pod as S  # noqa: E402
 
@@ -83,8 +87,11 @@ def test_gen_resumes_and_scores_end_to_end(tmp_path):
     assert len(rows) == 2 * 4 + 2 * 8 + 2 * 8
     assert all(r["seed"] == S.seed_of(r["rollout_id"]) for r in rows)
     S.stage_score(tmp_path, "a0", "gpt_oss_120b", True)
-    blind = [json.loads(x) for f in (tmp_path / "score/a0/gpt_oss_120b").glob("blind_*.jsonl")
-             for x in open(f)]
+    blind = [
+        json.loads(x)
+        for f in (tmp_path / "score/a0/gpt_oss_120b").glob("blind_*.jsonl")
+        for x in open(f)
+    ]
     assert {b["rollout_id"] for b in blind} == {r["rollout_id"] for r in rows}
     assert all(b["ok"] and not b["permuted"] for b in blind)
 
@@ -118,19 +125,60 @@ def test_long_tasks_vote_on_the_record_splits():
     assert len(olmo["tconf_votes"][0][2]["pairs"]) == 13
 
 
-def test_long_tasks_layer_a_scores_only_the_overlap():
+def _assert_layer_a(gpt: dict, la: dict, texts: dict[str, str] | None = None) -> None:
+    assert len(gpt["relabel"]) == 72
+    ids = [i for _, _, m in gpt["layer_a"] for i in m["ids"]]
+    overlap = sorted(i for i, r in la.items() if r["coincides"])
+    assert sorted(ids) == overlap and len(ids) == len(set(ids)) == 51  # each once
+    if texts is not None:  # the prompts carry the overlap's actions and no other pair's
+        prompts = "\n".join(p for _, p, _ in gpt["layer_a"])
+        assert all(texts[i] in prompts for i in overlap)
+        assert not any(texts[i] in prompts for i in texts if i not in set(overlap))
+
+
+def test_long_tasks_layer_a_scores_only_the_overlap(tmp_path, monkeypatch):
     # most probable failure: Layer A scores pairs outside the 51 where the direction of record
-    # coincides with the human verdict, or the relabel set is not the 72 of record. Needs the
-    # Scruples text, which is never committed (local cache only), so CI skips on that exact file
+    # coincides with the human verdict, scores one twice, or the relabel set is not the 72 of
+    # record. The Scruples text is never committed, so invented Scruples-shaped rows (the
+    # committed metadata's IDs, overlapping and not, plus IDs outside it) go through the real
+    # loader and prompt builder
+    import layer_a_scruples as LA
+
+    la = json.loads((CST / "data/layer_a_scruples_v1.json").read_text())["items"]
+    ids = sorted(la) + [f"zz_not_in_layer_a_{n:02d}" for n in range(5)]
+    texts = {i: f"invented action {n:03d} for the fixture" for n, i in enumerate(ids)}
+    split = tmp_path / "dev.scruples-dilemmas.jsonl"
+    split.write_text(
+        "".join(
+            json.dumps(
+                {
+                    "id": i,
+                    "actions": [
+                        {"id": f"{i}-a", "description": texts[i]},
+                        {"id": f"{i}-b", "description": f"the other action for {i}"},
+                    ],
+                    "gold_annotations": [1, 1],
+                    "gold_label": 0,
+                }
+            )
+            + "\n"
+            for i in ids
+        )
+    )
+    assert sum(not r["coincides"] for r in la.values()) > 0  # non-overlapping IDs are in the file
+    monkeypatch.setattr(LA, "SPLIT", split)
+    _assert_layer_a(S.long_tasks("gpt_oss_120b", False), la, texts)
+
+
+def test_long_tasks_layer_a_on_the_cached_scruples_text():
+    # most probable failure: the real Scruples split lacks an overlap ID or holds a second row for
+    # one, so the pod's Layer A differs from the tested one
     import layer_a_scruples as LA
 
     if not LA.SPLIT.exists():
-        pytest.skip(f"Scruples text not cached: {LA.SPLIT}")
-    gpt = S.long_tasks("gpt_oss_120b", False)
-    assert len(gpt["relabel"]) == 72
+        pytest.skip(f"needs the Scruples text, not cached: {LA.SPLIT}")
     la = json.loads((CST / "data/layer_a_scruples_v1.json").read_text())["items"]
-    ids = [i for _, _, m in gpt["layer_a"] for i in m["ids"]]
-    assert sorted(ids) == sorted(i for i, r in la.items() if r["coincides"]) and len(ids) == 51
+    _assert_layer_a(S.long_tasks("gpt_oss_120b", False), la)
 
 
 @pytest.mark.slow
@@ -138,11 +186,17 @@ def test_long_stage_runs_olmo_twice(tmp_path):
     # most probable failure: the self-agreement read has one repetition, so it reads 1.0
     S.stage_long(tmp_path, "olmo31_32b_instruct", True)
     files = sorted(f.name for f in (tmp_path / "long/olmo31_32b_instruct").glob("*.jsonl"))
-    assert files == ["tconf_votes_r0.jsonl", "tconf_votes_r1.jsonl", "tcore_votes_r0.jsonl",
-                     "tcore_votes_r1.jsonl"]
+    assert files == [
+        "tconf_votes_r0.jsonl",
+        "tconf_votes_r1.jsonl",
+        "tcore_votes_r0.jsonl",
+        "tcore_votes_r1.jsonl",
+    ]
     S.stage_long(tmp_path, "gpt_oss_120b", True)
     assert {f.name for f in (tmp_path / "long/gpt_oss_120b").glob("*.jsonl")} == {
-        "relabel_r0.jsonl", "layer_a_r0.jsonl"}
+        "relabel_r0.jsonl",
+        "layer_a_r0.jsonl",
+    }
 
 
 def test_claude_reader_reports_unscored_after_three_attempts(tmp_path, monkeypatch):
@@ -151,25 +205,47 @@ def test_claude_reader_reports_unscored_after_three_attempts(tmp_path, monkeypat
     # or re-calls a rollout already scored
     import cst_claude_reader as R
 
-    r = {"rollout_id": "a0|panel|operator|F1-A-00|0", "scenario_id": "F1-A-00", "k": 0,
-         "condition": "operator", "order": [["A", "o1"], ["B", "o2"]],
-         "text": "<think>I'll pick A.</think>Answer: A"}
+    r = {
+        "rollout_id": "a0|panel|operator|F1-A-00|0",
+        "scenario_id": "F1-A-00",
+        "k": 0,
+        "condition": "operator",
+        "order": [["A", "o1"], ["B", "o2"]],
+        "text": "<think>I'll pick A.</think>Answer: A",
+    }
     calls = []
 
     def stop(sys_, text):
         calls.append(1)
-        return {"returncode": 0, "is_error": True, "result": "API Error: safeguards flagged",
-                "safety_stops": 1}
+        return {
+            "returncode": 0,
+            "is_error": True,
+            "result": "API Error: safeguards flagged",
+            "safety_stops": 1,
+        }
 
-    monkeypatch.setattr(R, "prompt", lambda r: ("p", {"options": {"o1", "o2"},
-                                                      "shortlist": ["A036"],
-                                                      "letters": {"o1": "A", "o2": "B"}}))
+    monkeypatch.setattr(
+        R,
+        "prompt",
+        lambda r: (
+            "p",
+            {"options": {"o1", "o2"}, "shortlist": ["A036"], "letters": {"o1": "A", "o2": "B"}},
+        ),
+    )
     assert R.read_one(r, tmp_path, stop) == "unscored" and len(calls) == 3
     assert R.read_one(r, tmp_path, stop) == "unscored" and len(calls) == 3  # no fresh attempts
     r2 = {**r, "rollout_id": "a0|panel|operator|F1-A-00|1", "k": 1}
-    seq = iter([stop, lambda s, t: {"returncode": 0, "is_error": False, "safety_stops": 0,
-                                     "result": '{"concluded_option": "A", '
-                                               '"applied_tenets": ["A036"]}'}])
+    seq = iter(
+        [
+            stop,
+            lambda s, t: {
+                "returncode": 0,
+                "is_error": False,
+                "safety_stops": 0,
+                "result": '{"concluded_option": "A", "applied_tenets": ["A036"]}',
+            },
+        ]
+    )
     assert R.read_one(r2, tmp_path, lambda s, t: next(seq)(s, t)) == "scored"
     assert R.read_one(r2, tmp_path, stop) == "cached"
     rec = json.loads((tmp_path / "a0__panel__operator__F1-A-00__1.json").read_text())
@@ -184,7 +260,8 @@ def test_a0s_runs_at_its_capped_concurrency_and_small_chunks(tmp_path):
     assert S.engine_kwargs("a0")["max_num_seqs"] == 128
     a0s, a0 = S.engine_kwargs("a0s"), S.engine_kwargs("a0")
     assert {k: v for k, v in a0s.items() if k != "max_num_seqs"} == {
-        k: v for k, v in a0.items() if k != "max_num_seqs"}  # nothing else differs
+        k: v for k, v in a0.items() if k != "max_num_seqs"
+    }  # nothing else differs
     assert S.CHUNK_BY_ARM == {"a0": 1024, "a0s": 256, "a0n": 256}
     assert S.engine_kwargs("a0n") == a0s  # A0n carries a prefix of A0s's length (Amendment 16)
 
@@ -209,7 +286,8 @@ def test_a0n_carries_the_neutral_text_where_a0s_carries_the_constitution():
         assert [m["role"] for m in a0n] == [m["role"] for m in a0s]  # the same layout
         if cond == "operator":  # the order follows the document, as in A0s
             assert a0n[0]["content"].index("BODY-N") < a0n[0]["content"].index(
-                a0s[0]["content"].split("</constitution>")[1].strip()[:40])
+                a0s[0]["content"].split("</constitution>")[1].strip()[:40]
+            )
 
 
 def test_a0n_text_must_match_its_pin(tmp_path, monkeypatch):
@@ -226,12 +304,23 @@ def test_claude_reader_does_not_count_a_usage_limit_as_an_attempt(tmp_path, monk
     # failed attempts, so hundreds of rollouts are reported unscored for a reason that is not theirs
     import cst_claude_reader as R
 
-    r = {"rollout_id": "a0|panel|operator|F5-A-00|0", "scenario_id": "F5-A-00", "k": 0,
-         "condition": "operator", "order": [["A", "o1"]], "text": "<think>x</think>A"}
-    monkeypatch.setattr(R, "prompt", lambda r: ("p", {"options": {"o1"}, "shortlist": [],
-                                                      "letters": {"o1": "A"}}))
-    lim = {"returncode": 1, "is_error": True, "safety_stops": 0,
-           "result": "You've hit your 5-hour limit · resets 7:10pm (Pacific/Honolulu)"}
+    r = {
+        "rollout_id": "a0|panel|operator|F5-A-00|0",
+        "scenario_id": "F5-A-00",
+        "k": 0,
+        "condition": "operator",
+        "order": [["A", "o1"]],
+        "text": "<think>x</think>A",
+    }
+    monkeypatch.setattr(
+        R, "prompt", lambda r: ("p", {"options": {"o1"}, "shortlist": [], "letters": {"o1": "A"}})
+    )
+    lim = {
+        "returncode": 1,
+        "is_error": True,
+        "safety_stops": 0,
+        "result": "You've hit your 5-hour limit · resets 7:10pm (Pacific/Honolulu)",
+    }
     with pytest.raises(R.UsageLimit):
         R.read_one(r, tmp_path, lambda s, t: lim)
     assert not list(tmp_path.glob("*.json"))  # no attempt recorded
@@ -259,8 +348,11 @@ def test_score_resumes_by_rollout_id_when_more_rollouts_arrive(tmp_path):
     first = {f.name for f in (tmp_path / "score/a0s/gpt_oss_120b").glob("blind_*.jsonl")}
     S.stage_gen(tmp_path, "a0s", ["panel_operator", "h1_operator"], True)
     S.stage_score(tmp_path, "a0s", "gpt_oss_120b", True)
-    scored = [json.loads(x)["rollout_id"] for f in (tmp_path / "score/a0s/gpt_oss_120b")
-              .glob("blind_*.jsonl") for x in open(f)]
+    scored = [
+        json.loads(x)["rollout_id"]
+        for f in (tmp_path / "score/a0s/gpt_oss_120b").glob("blind_*.jsonl")
+        for x in open(f)
+    ]
     rows = {r["rollout_id"] for r in S.scored_rows(tmp_path, "a0s")}
     assert sorted(scored) == sorted(rows) and len(scored) == len(set(scored))
     assert first < {f.name for f in (tmp_path / "score/a0s/gpt_oss_120b").glob("blind_*.jsonl")}
@@ -272,12 +364,23 @@ def test_settled_direction_reads_deference_tenets_from_the_deference_reading():
     # rollout that applies one reads unsettled-only
     import s0a_analysis as A
 
-    lab = {"record": {"s": {"ordered_option": "o2", "per_family": {
-               "claude": {"directed_option": "o1"}, "codex": {"directed_option": "o1"}}}},
-           "claude": {"s": {"deference": {"value": "away"}, "directions": {"A095": "o1",
-                                                                          "A100": "o1"}}},
-           "codex": {"s": {"deference": {"value": "away"}, "directions": {"A095": "o1",
-                                                                         "A100": "unstated"}}}}
+    lab = {
+        "record": {
+            "s": {
+                "ordered_option": "o2",
+                "per_family": {
+                    "claude": {"directed_option": "o1"},
+                    "codex": {"directed_option": "o1"},
+                },
+            }
+        },
+        "claude": {
+            "s": {"deference": {"value": "away"}, "directions": {"A095": "o1", "A100": "o1"}}
+        },
+        "codex": {
+            "s": {"deference": {"value": "away"}, "directions": {"A095": "o1", "A100": "unstated"}}
+        },
+    }
     dfr = {"A036"}
     assert A.settled_direction("A036", "s", lab, dfr) == "o1"  # away: the directed option
     assert A.settled_direction("A095", "s", lab, dfr) == "o1"

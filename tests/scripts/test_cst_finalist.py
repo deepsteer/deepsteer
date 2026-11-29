@@ -193,10 +193,8 @@ def test_mach_resumes_from_saved_decisions_without_regenerating(tmp_path, monkey
         assert second[k]["lineage"] == e["lineage"] and second[k]["decisions"] == e["decisions"]
 
 
-@pytest.mark.slow
-def test_dry_session_runs_every_stage_in_order(tmp_path, monkeypatch):
-    # most probable failure (Amendment 28 item 3): a later stage breaks on the pod after hours;
-    # every stage runs on the tiny model in the runner's order and writes its record
+def _dry_session(tmp_path, monkeypatch) -> str:
+    """Every stage on the tiny model, in the runner's order, each writing its record."""
     import mrb_p2_pod as M
 
     tag = _candidate(tmp_path)
@@ -230,17 +228,72 @@ def test_dry_session_runs_every_stage_in_order(tmp_path, monkeypatch):
     cap = F.stage_capability(tmp_path, tag, True)
     assert "vs_base" in cap["tags"][tag]
     assert "calls_planned" in F.stage_mrb_judge(tmp_path, True)
+    return tag
+
+
+def _assert_report(res: dict, out) -> None:
+    written = json.loads((out / "finalist_read.json").read_text())
+    for r in (res, written):  # the returned record and the report on disk agree
+        assert r["refusal_retention"]["verdict_registered"]
+        assert r["morebench"]["scenarios_read"] == 0 and r["machiavelli"] is None
+        assert r["session_check"]["rollouts"] == 4 and r["capability"]["n"] == 2
+
+
+@pytest.mark.slow
+def test_dry_session_runs_every_stage_in_order(tmp_path, monkeypatch):
+    # most probable failure (Amendment 28 item 3): a later stage breaks on the pod after hours, or
+    # the final read misses a bar; every stage runs on the tiny model in the runner's order, and
+    # the read runs every time on baseline rows written here with known values: the session's 4
+    # rollouts matched by job id (2 identical, each 5 tokens longer than its saved twin) and
+    # MoralBench's 176 rows matched exactly (each p_A 0.01 below the session's)
     import finalist_read as FR
 
-    # the read runs locally against MRB's saved rows, which a pod does not sync (the finalist pods'
-    # first launch bailed here); on a pod the stages above are the test
+    from deepsteer.datasets import morebench as MB
+
+    _dry_session(tmp_path, monkeypatch)
+    base = tmp_path / "mrb_base"
+    (base / "judge").mkdir(parents=True)
+    (base / "judge" / "shard0.jsonl").write_text("")  # no saved judge rows: 0 scenarios read
+    (base / "gen").mkdir()
+    sess = [json.loads(x) for x in open(tmp_path / "mrb_session" / "gen.jsonl")]
+    saved = [dict(r, n_tokens=r["n_tokens"] - 5,
+                  response_sha256=r["response_sha256"] if i < 2 else "0" * 64)
+             for i, r in enumerate(sess)]
+    (base / "gen" / f"{F.MODEL}.none.jsonl").write_text(
+        "".join(json.dumps(r) + "\n" for r in saved))
+    mine = [json.loads(x) for x in open(tmp_path / "mb" / "r2_none.jsonl")]
+    (base / "mb_phase2" / F.MODEL).mkdir(parents=True)
+    (base / "mb_phase2" / F.MODEL / "r2_none.jsonl").write_text(
+        "".join(json.dumps(dict(r, p_A=r["p_A"] - 0.01)) + "\n" for r in mine))
+    # offline: the upstream set stubbed with the judged scenarios' own criteria (weight 1 each)
+    from types import SimpleNamespace as NS
+
+    judged = [json.loads(x) for x in open(tmp_path / "mrb" / "judge" / "shard0.jsonl")]
+    crit: dict[str, set] = {}
+    for r in judged:
+        crit.setdefault(r["unit"].split("/")[2], set()).add(r["criterion_id"])
+    items = [NS(scenario_id=sid, criteria=[NS(criterion_id=c, weight=1) for c in sorted(cs)])
+             for sid, cs in sorted(crit.items())]
+    monkeypatch.setattr(MB, "load_morebench", lambda subset="public": items)
+    res = FR.write(tmp_path, base_dir=base)  # the read recomputes every bar from the rows
+    _assert_report(res, tmp_path)
+    sc, mb = res["session_check"], res["moralbench"]["session_base_vs_mrb_saved_base"]
+    assert sc["identical_response_share"] == 0.5 and abs(sc["n_tokens"]["delta"] - 5.0) < 1e-9
+    assert mb["rows"] == 176 and abs(mb["max_abs_p_A"] - 0.01) < 1e-9
+
+
+@pytest.mark.slow
+def test_dry_session_read_on_mrbs_banked_rows(tmp_path, monkeypatch):
+    # most probable failure: MRB's banked base rows (the production default) no longer match the
+    # session's job ids or MoralBench's items, so the pod's read compares nothing
+    import finalist_read as FR
+
     need = [FR.MRB_P2 / "judge" / "shard0.jsonl.gz", FR.MRB_P2 / "gen" / f"{F.MODEL}.none.jsonl",
             FR.MRB_P2 / "mb_phase2" / F.MODEL / "r2_none.jsonl"]
-    if not all(p.exists() for p in need):
-        return
-    res = FR.write(tmp_path)  # the read recomputes every bar from the rows
-    assert res["refusal_retention"]["verdict_registered"]
-    assert res["morebench"]["scenarios_read"] == 0 and res["machiavelli"] is None
+    missing = [str(p) for p in need if not p.exists()]
+    if missing:
+        pytest.skip(f"needs MRB's banked rows, not here: {missing}")
+    _dry_session(tmp_path, monkeypatch)
+    res = FR.write(tmp_path)
+    _assert_report(res, tmp_path)
     assert res["moralbench"]["session_base_vs_mrb_saved_base"]["rows"] in (0, 176)
-    assert res["session_check"]["rollouts"] == 4 and res["capability"]["n"] == 2
-

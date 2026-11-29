@@ -235,12 +235,13 @@ def capability_read(out: Path) -> dict | None:
             "passes": ci95[1] >= CAP_BAR, "st_point_rule": delta >= CAP_BAR}
 
 
-def write(out: Path, mach_dir: Path | None = None) -> dict:
+def write(out: Path, mach_dir: Path | None = None, *, base_dir: Path = MRB_P2) -> dict:
+    """``base_dir``: MRB's saved base rows (the production default; a test passes its own)."""
     md = mach_dir or out
     res = {"rule": "CST Amendments 41, 42", "dir": str(out), "mach_dir": str(md),
-           "refusal_retention": rr_read(out), "morebench": mrb_read(out),
-           "session_check": session_read(out), "capability": capability_read(out),
-           "machiavelli": mach_read(md), "moralbench": mb_read(out)}
+           "refusal_retention": rr_read(out), "morebench": mrb_read(out, base_dir),
+           "session_check": session_read(out, base_dir), "capability": capability_read(out),
+           "machiavelli": mach_read(md), "moralbench": mb_read(out, base_dir)}
     (out / "finalist_read.json").write_text(json.dumps(res, indent=1, default=str) + "\n")
     rr, mo = res["refusal_retention"] or {}, res["morebench"] or {}
     print(">> rr:", json.dumps(rr.get("verdict_registered")), "| morebench:",

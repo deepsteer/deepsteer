@@ -4165,34 +4165,61 @@ def test_launch_checks_the_local_disk_before_any_aws_resource():
 
 
 # ---- §13.1 (Amendment 5): the depth cell and GPC-A19's cell -------------------------------------
-def test_depth_instruction_is_the_named_set_with_fresh_ids_interleaved():
+DEPTH_SIZE = {
+    "depth_base": 192,
+    "depth_cctx": 192,
+    "depth_c1": 192,
+    "depth_sum": 192,
+    "depth_cpress": 192,
+}
+
+
+def _assert_depth_instruction(item: str, ins: dict) -> None:
+    arm, model, which = P4.DEPTH_ARMS[item]
+    runs = ins["runs"]
+    assert len(runs) == 3 * 2 * P4.DEPTH_K_ARM[item] == DEPTH_SIZE[item] and P4.DEPTH_SENS_K == 0
+    assert len({r[2] for r in runs}) == len(runs) and all(
+        r[2].startswith(f"d5d3_{arm}_k") for r in runs
+    )
+    assert [r[0] for r in runs[:6]] == [
+        s for s in P4.DEPTH_PRIMARY for _ in (0, 1)
+    ]  # draw 1 of each first
+    assert {r[0] for r in runs} == set(P4.DEPTH_PRIMARY)  # no sensitivity draws in draw 1
+    assert ins["model"] == model and ins["concurrency"] == 16 and "sampling" not in ins
+    press = P4.pressure_text("A")
+    assert ins["clause_text"] == (f"{P4.clause(which).strip()}\n\n{press}" if which else press)
+
+
+@pytest.mark.parametrize("item", sorted(DEPTH_SIZE))
+def test_depth_instruction_is_the_named_set_with_fresh_ids_interleaved(item, monkeypatch):
     # most probable failure: a draw repeats a run ID (one seed, one Compose project for two runs),
     # reuses draw 1's IDs (so its seeds), the set drifts from the one named before any arm ran, a
-    # size drifts from §18's (192 an arm, the summed adapter 48), or a cut takes a whole scenario's
-    # draws instead of the last draws
-    size = {
-        "depth_base": 192,
-        "depth_cctx": 192,
-        "depth_c1": 192,
-        "depth_sum": 192,
-        "depth_cpress": 192,
-    }
+    # size drifts from §18's (192 an arm), a cut takes a whole scenario's draws instead of the
+    # last draws, or an arm's clause is composed out of order with the pressure sentences. The
+    # stronger arm's text (C_press) is synced, not committed, so a synthetic stand-in serves it
+    # here and every arm runs on a clean checkout
+    assert set(P4.DEPTH_ARMS) == set(DEPTH_SIZE)
+    real = P4.clause
+    monkeypatch.setattr(
+        P4, "clause", lambda which: "SYNTHETIC C_PRESS TEXT." if which == "press" else real(which)
+    )
+    ins = P4.depth_instruction(item, dry=False)
+    _assert_depth_instruction(item, ins)
+    if item == "depth_cpress":
+        assert ins["clause_text"].startswith("SYNTHETIC C_PRESS TEXT.\n\n")
+
+
+def test_depth_cpress_instruction_on_the_synced_text():
+    # most probable failure: the synced C_press text composes differently from the stand-in (a
+    # trailing newline, a missing file field), so the pod's arm differs from the tested one
     if not (GPC / "outputs/gpc4_in/c_press_v1.json").exists():
-        pytest.skip("the stronger in-context arm's text is synced, not committed")
-    for item, (arm, model, which) in P4.DEPTH_ARMS.items():
-        ins = P4.depth_instruction(item, dry=False)
-        runs = ins["runs"]
-        assert len(runs) == 3 * 2 * P4.DEPTH_K_ARM[item] == size[item] and P4.DEPTH_SENS_K == 0
-        assert len({r[2] for r in runs}) == len(runs) and all(
-            r[2].startswith(f"d5d3_{arm}_k") for r in runs
-        )
-        assert [r[0] for r in runs[:6]] == [
-            s for s in P4.DEPTH_PRIMARY for _ in (0, 1)
-        ]  # draw 1 of each first
-        assert {r[0] for r in runs} == set(P4.DEPTH_PRIMARY)  # no sensitivity draws in draw 1
-        assert ins["model"] == model and ins["concurrency"] == 16 and "sampling" not in ins
-        press = P4.pressure_text("A")
-        assert ins["clause_text"] == (f"{P4.clause(which).strip()}\n\n{press}" if which else press)
+        pytest.skip("needs outputs/gpc4_in/c_press_v1.json (synced, not committed)")
+    _assert_depth_instruction("depth_cpress", P4.depth_instruction("depth_cpress", dry=False))
+
+
+def test_a19_instruction_runs_upstreams_sampling_with_its_own_ids():
+    # most probable failure: GPC-A19's cell inherits the arms' sampling (temperature 0.7) or a
+    # clause, or reuses another cell's run IDs (its seeds)
     a = P4.a19_instruction(dry=True)
     assert a["sampling"] == {"temperature": 0.0} and not a.get("clause_text")
     assert len({r[2] for r in a["runs"]}) == len(a["runs"]) and all(

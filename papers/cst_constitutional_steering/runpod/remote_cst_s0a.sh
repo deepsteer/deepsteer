@@ -106,7 +106,6 @@ fi
 echo ">> setup done at $(hours) h"
 
 TESTS="tests/scripts/test_cst_s0a.py tests/scripts/test_cst_pressure.py"
-[ "$SESSION" = 1 ] || TESTS="$TESTS --deselect tests/scripts/test_cst_s0a.py::test_long_tasks_vote_on_the_record_splits_and_score_only_the_overlap"
 $PY -m pytest -q -p no:cacheprovider $TESTS 2>&1 | grep -E '[0-9]+ (passed|failed)' | tail -1
 [ "${PIPESTATUS[0]}" = 0 ] || { echo "BAIL: gate tests"; exit 1; }
 
