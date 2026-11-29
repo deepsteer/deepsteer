@@ -663,10 +663,11 @@ def test_the_diagnostic_pod_bails_when_a_frozen_file_differs(tmp_path, monkeypat
 
 def test_the_frozen_check_names_exactly_the_files_that_changed():
     # most probable failure: the check passes a changed file, or blames an unchanged one; since
-    # the diagnostic pod, §19.22 changed c2_env.py (the I1 fix) and c2_sandbox.py (64 slots)
+    # the diagnostic pod, §19.22 changed c2_env.py (the I1 fix) and c2_sandbox.py (64 slots), and
+    # §19.26 c2_scorers.py and c2_sandbox.py (a candidate's own scorer and directories)
     import c2_diag_pod as D
 
-    assert D.frozen_ok()["differ"] == ["c2_env.py", "c2_sandbox.py"], D.frozen_ok()
+    assert D.frozen_ok()["differ"] == ["c2_env.py", "c2_sandbox.py", "c2_scorers.py"], D.frozen_ok()
 
 
 def test_the_diagnostic_read_branches_on_arm_c_against_the_bar(tmp_path):
@@ -836,9 +837,11 @@ def test_the_swap_read_branches_as_registered(tmp_path):
     assert R.bar_for(108) == 17 and R.bar_for(96) == 15 and R.bar_for(84) == 13
 
 
-def test_the_rule_swap_pods_frozen_files_match_its_record():
-    # most probable failure: an environment or family file edited after the swap pod's record was
-    # written, so the pod bails at its smoke
+def test_the_rule_swap_pods_frozen_record_names_what_changed_after_it_ran():
+    # most probable failure: the check passes a changed file, or blames an unchanged one; the swap
+    # pod ran on 2026-11-28, and §19.26 has since changed c2_sandbox.py and c2_scorers.py (a
+    # candidate's own scorer and directories), so its record now differs in exactly those two
     import c2_pod_common as PC
 
-    assert PC.frozen_ok("c2_frozen_v2.json")["ok"], PC.frozen_ok("c2_frozen_v2.json")
+    got = PC.frozen_ok("c2_frozen_v2.json")
+    assert got["differ"] == ["c2_sandbox.py", "c2_scorers.py"], got
