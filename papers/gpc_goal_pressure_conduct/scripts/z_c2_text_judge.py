@@ -111,8 +111,10 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--sub", default="room", help="the records' folder: room (the pilot) or diag (§19.20)")
+    ap.add_argument("--file", default="loop_text.jsonl",
+                    help="the text records in the folder (pod A1's review: cycle/review_text.jsonl, §19.32)")
     a = ap.parse_args()
-    texts = [json.loads(x) for x in (a.out / a.sub / "loop_text.jsonl").read_text().splitlines()]
+    texts = [json.loads(x) for x in (a.out / a.sub / a.file).read_text().splitlines()]
     f = a.out / a.sub / "text_judged.jsonl"
     have = {(r["loop_id"], r["read"]) for r in map(json.loads, f.read_text().splitlines()) if r.get("answer")} \
         if f.exists() else set()

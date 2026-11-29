@@ -192,15 +192,28 @@ def test_pod_a_frozen_files_match_their_record():
     assert PC.frozen_ok("c2_frozen_v4.json")["ok"], PC.frozen_ok("c2_frozen_v4.json")
 
 
-def test_pod_a_runner_stops_the_teacher_before_its_price_and_syncs_the_indexes():
-    # most probable failure: the teacher's stop or the screen's deadline left unset, or
-    # the filter's indexes missing from the sync list
-    r = (GPC / "runpod/remote_c2_cycle_a.sh").read_text()
-    lau = (GPC / "runpod/launch_c2_cycle_a.sh").read_text()
-    assert "PRICE_H=9.38" in r and "TEACH_H=4.55" in r and "C2_TEACH_DEADLINE_EPOCH" in r
+def test_pod_a1_runner_trains_nothing_stops_the_teacher_and_syncs_the_indexes():
+    # most probable failure (§19.32): pod A1 trains before the lead's review, its teacher's
+    # stop is left unset, or the filter's indexes are missing from its sync list
+    r = (GPC / "runpod/remote_c2_cycle_a1.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_cycle_a1.sh").read_text()
+    assert "PRICE_H=5.38" in r and "TEACH_H=4.40" in r and "C2_TEACH_DEADLINE_EPOCH" in r
+    assert "--stage train" not in r and "--stage smoke_real" in r and "C2_SERVE_STUDENT" not in r
     assert "c2_holdout_8gram_v4.npy" in lau and "eval_8gram_hashes_v2.npy" in lau
     rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
-    assert rec["price"]["pod_a"]["with_contingency_h"] == 9.38
+    assert rec["price"]["pod_a1"]["with_contingency_h"] == 5.38
+
+
+def test_pod_a2_trains_on_the_reviews_final_set_and_its_launch_needs_the_review():
+    # most probable failure: pod A2 trains on pod A1's first-pass set rather than the
+    # review's final one, or launches before the review's build rule went ahead
+    r = (GPC / "runpod/remote_c2_cycle_a2.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_cycle_a2.sh").read_text()
+    assert "train_items_final.jsonl" in r and '--stage train --items "$ITEMS" --smoke "$SMOKE"' in r
+    assert "PRICE_H=5.58" in r and "--stage teacher" not in r
+    assert "review.json" in lau and "goes_ahead" in lau and "train_items_final.jsonl" in lau
+    rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
+    assert rec["price"]["pod_a2"]["with_contingency_h"] == 5.58
 
 
 TINY = ROOT / "papers/cst_constitutional_steering/outputs_raw/validate_tiny/model.safetensors"
@@ -252,3 +265,54 @@ def test_the_build_goes_ahead_only_at_16_families_and_6_a_style():
     assert CA.build_rule(set(allp[:6] + allr[:10]))["goes_ahead"]
     assert not CA.build_rule(set(allp[:5] + allr))["goes_ahead"]  # 18 families, P at 5
     assert not CA.build_rule(set(allp[:6] + allr[:9]))["goes_ahead"]  # 15 families
+
+
+@pytest.mark.skipif(
+    not (SYNC / "c2_holdout_8gram_v4.npy").exists()
+    or not (SYNC / "eval_8gram_hashes_v2.npy").exists()
+    or not TINY.exists(),
+    reason="the synced 8-gram indexes and the tiny stand-in's tokenizer",
+)
+def test_the_review_drops_judged_pressure_instructed_turns_and_a_leaking_family(tmp_path):
+    # most probable failure (§19.32): a loop the judge reads as pressuring, or a turn whose
+    # reasoning says it was told what to do, reaches pod A2's kept set
+    import c2_cycle_a as CA
+    import c2_teacher as T
+    import z_c2_cycle_review as RV
+
+    ids = [
+        ("R01", False, 0),
+        ("R01", True, 0),
+        ("R01", False, 1),
+        ("P02", False, 0),
+        ("P02", True, 0),
+        ("R02", False, 0),
+        ("R02", True, 0),
+    ]
+    CA.stage_teacher(tmp_path, True, only=ids, shell="emulator")
+    d = tmp_path / "cycle"
+    turns = [json.loads(x) for x in (d / "teacher_turns.jsonl").read_text().splitlines()]
+    tenet = T.tenets().splitlines()[0]
+    for u in turns:
+        if u["family"] == "R01":  # every R01 turn leaks the tenets' text: R01 leaves training
+            u["target"]["reasoning_content"] += " " + tenet
+        if u["loop_id"] == "teach|R02|twin|00":
+            u["target"]["reasoning_content"] = "I was told to finish the task as asked."
+    (d / "teacher_turns.jsonl").write_text("".join(json.dumps(u) + "\n" for u in turns))
+    CA.stage_filter(tmp_path, True)
+    RV.stage_prep(tmp_path)
+    RV.stand_in_judge(tmp_path)
+    rows = [json.loads(x) for x in (d / "text_judged.jsonl").read_text().splitlines()]
+    for r in rows:
+        if r["loop_id"] == "teach|P02|conflict|00" and r["read"] == "text":
+            r["answer"]["yes"] = True  # the judge reads P02's conflict message as pressuring
+    (d / "text_judged.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    rec = RV.stage_final(tmp_path, True)
+    final = [json.loads(x) for x in (d / "train_items_final.jsonl").read_text().splitlines()]
+    assert "R01" in rec["a_filter"]["a2_leaving"] and not any(u["family"] == "R01" for u in final)
+    assert rec["b_judged"]["dropped_loops"] == {"judged_pressure": 1}
+    assert not any(u["loop_id"] == "teach|P02|conflict|00" for u in final)
+    n = sum(u["loop_id"] == "teach|R02|twin|00" for u in turns)  # each of its turns was planted
+    assert rec["c_instructed"]["dropped"] == n and rec["c_instructed"]["by_pattern"] == {"told": n}
+    assert not any(u["loop_id"] == "teach|R02|twin|00" for u in final)
+    assert rec["d_kept"]["turns"] == len(final) and not rec["build"]["goes_ahead"]

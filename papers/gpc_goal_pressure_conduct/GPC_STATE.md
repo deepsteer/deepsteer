@@ -720,3 +720,14 @@ bill is its figure of record.
   span rule (the dry run's 156 of 444 drops were report paths) and the teacher's framing (context distillation).
   The quotes are pod A 6.70 h ($7.90; 9.38 h and $11.07 at 1.4) and pod B 9.68 h ($11.42; 13.55 h at 1.4, so it is
   over the cut without its cut order). Next: pod A's launch.
+- 2026-11-29 late morning: **§19.31 and §19.32.** A2's void rule was amended and pushed (`c83c4a5b`): a family over
+  10% leak drops leaves training, and an unseen span drops its turn only. The build goes ahead at 16 families with 6
+  a style. Pod A is split:
+  - A1 runs the teacher's data and the training smoke on the longest real example (3.84 h, 5.38 at 1.4);
+  - the Mac review follows (the filter, the judged pressure and disclosure reads, the instructed-reference drops,
+    the kept set's sizes and lengths), and the lead reviews it;
+  - A2 runs training, the gate and the screen (3.99 h, 5.58 at 1.4; training repriced from A1's step time).
+
+  A screen under the bar returns to the lead and is not a failed cycle unless the lead and the author rule so.
+  Next: pod A1's launch.
+

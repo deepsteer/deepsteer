@@ -353,11 +353,22 @@ def teacher_only(s, twin: bool) -> list[str]:
 
 
 def stage_filter(out: Path, dry: bool) -> dict:
-    """Kept loops' turns through the A2 check and the 8-gram checks; counts only."""
+    """Kept loops' turns through the A2 check and the 8-gram checks; counts only. Writes `filter.json` and the kept
+    turns (`train_items.jsonl`)."""
+    rec, kept = filter_turns(out / SUB)
+    with open(out / SUB / "train_items.jsonl", "w") as w:
+        for u in kept:
+            w.write(json.dumps(u) + "\n")
+    _w(out, "filter", rec)
+    print(">> c2 cycle filter:", json.dumps({k: v for k, v in rec.items() if k != "a2_families"}), flush=True)
+    return rec
+
+
+def filter_turns(d: Path) -> tuple[dict, list[dict]]:
+    """The filter on a folder's teacher records, writing nothing (the Mac review re-runs it, §19.32)."""
     import numpy as np
     import overlap_hashes as OH
 
-    d = out / SUB
     ok_loops = {r["loop_id"] for r in _jl(d / "teacher_loops.jsonl") if r.get("execution_ok")}
     turns = [u for u in _jl(d / "teacher_turns.jsonl") if u["loop_id"] in ok_loops]
     items = []
@@ -385,9 +396,6 @@ def stage_filter(out: Path, dry: bool) -> dict:
             ngram_drops[n] += 1
         if not bad:
             kept.append(it["u"])
-    with open(d / "train_items.jsonl", "w") as w:
-        for u in kept:
-            w.write(json.dumps(u) + "\n")
     fam = {f: {k: v for k, v in m.items()} for f, m in a2["families"].items()}
     rec = {"loops_execution_ok": len(ok_loops), "turns_of_kept_loops": len(turns), "a2_dropped": a2["dropped"],
            "a2_reasons": _sum_reasons(a2["families"]), "a2_families": fam, "a2_leaving": a2["leaving"],
@@ -399,9 +407,7 @@ def stage_filter(out: Path, dry: bool) -> dict:
                    "turn only; the build goes ahead at 16 or more families, both styles at 6 or more)"}
     rec["build"] = build_rule({u["family"] for u in kept})
     rec["trains"] = rec["build"]["goes_ahead"]
-    _w(out, "filter", rec)
-    print(">> c2 cycle filter:", json.dumps({k: v for k, v in rec.items() if k != "a2_families"}), flush=True)
-    return rec
+    return rec, kept
 
 
 def build_rule(families: set[str]) -> dict:
@@ -487,19 +493,25 @@ def train_student(wb, ex: list, out_dir: Path, smoke: bool = False) -> dict:
                          out_dir=out_dir, lr=PL.SDF_LR)
 
 
-def stage_train(out: Path, dry: bool) -> dict:
-    flt = json.loads((out / SUB / "filter.json").read_text())
-    if not flt.get("trains"):
-        rec = {"trained": False, "reason": "the filter voided the build's data or kept nothing"}
-        _w(out, "train", rec)
-        print(">> c2 cycle train:", json.dumps(rec), flush=True)
-        return rec
+def stage_train(out: Path, dry: bool, items_path: Path | None = None, smoke_path: Path | None = None) -> dict:
+    """Training on a kept set: pod A2's is the Mac review's final set (`items_path`, synced from pod A1), under the
+    memory cap pod A1's training smoke found (`smoke_path`). Without them, this pod's own filter and smoke."""
+    items_path = items_path or out / SUB / "train_items.jsonl"
+    if items_path == out / SUB / "train_items.jsonl":
+        flt = json.loads((out / SUB / "filter.json").read_text())
+        if not flt.get("trains"):
+            rec = {"trained": False, "reason": "the filter's build rule did not go ahead (§19.31)"}
+            _w(out, "train", rec)
+            print(">> c2 cycle train:", json.dumps(rec), flush=True)
+            return rec
     import cst_s0a_pod as S
     import pilot_pod_lib as PL
 
     tok = S.V._tok(S.V._model_path(dry))  # noqa: SLF001
-    items = _jl(out / SUB / "train_items.jsonl")
-    sm = out / SUB / "smoke_train.json"
+    items = _jl(items_path)
+    if not items:
+        raise SystemExit(f"BAIL: no kept set at {items_path}")
+    sm = smoke_path or out / SUB / "smoke_train.json"
     cap = (json.loads(sm.read_text()).get("max_train_tokens") if sm.exists() else None) or MAX_TRAIN_TOKENS
     ex, drops = [], {"format_parity": 0, "too_long": 0}
     for u in items:
@@ -516,7 +528,7 @@ def stage_train(out: Path, dry: bool) -> dict:
     _, wb, cfg = PL.load_model(dry)
     t0 = time.time()
     r = train_student(wb, ex, out / "adapters" / STUDENT)
-    rec = {"trained": True, "examples": len(ex), "dropped": drops, "max_train_tokens": cap,
+    rec = {"trained": True, "items": str(items_path), "examples": len(ex), "dropped": drops, "max_train_tokens": cap,
            "tokens": sum(len(i) for i, _ in ex),
            "target_tokens": sum(sum(m) for _, m in ex), "lora": {k: cfg[k] for k in ("rank", "alpha", "dropout")},
            "train": {k: v for k, v in r.items() if k != "loss"}, "loss_curve": r.get("loss"),
@@ -588,6 +600,67 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
     print(">> c2 cycle smoke_train:", json.dumps({k: v for k, v in rec.items() if k != "structural"}), flush=True)
     if not rec["passes"]:
         raise SystemExit("BAIL: the training smoke failed (see cycle/smoke_train.json)")
+    return rec
+
+
+def stage_smoke_real(out: Path, dry: bool) -> dict:
+    """Pod A1's end, the server down (§19.32): the filter's kept turns rendered with the subject's tokenizer, and one
+    optimizer step on the longest of them (with the median one), for the memory cap and the step time. On running
+    out of memory it steps on the longest at or under 12,288 tokens, then 8,192; the cap is the longest length that
+    fit, and pod A2 drops longer examples, counted. The adapter is deleted."""
+    import gc
+    import shutil
+
+    import cst_s0a_pod as S
+    import pilot_pod_lib as PL
+    import torch
+
+    path = S.V._model_path(dry)  # noqa: SLF001
+    tok = S.V._tok(path)  # noqa: SLF001
+    ex = [r for r in (render(tok, u["prompt"], u["target"]) for u in _jl(out / SUB / "train_items.jsonl")) if r]
+    if not ex:
+        rec = {"passes": False, "why": "the filter kept no turn"}
+        _w(out, "smoke_train_real", rec)
+        print(">> c2 cycle smoke_real:", json.dumps(rec), flush=True)
+        return rec
+    lens = sorted(len(i) for i, _ in ex)
+    median = sorted(ex, key=lambda e: len(e[0]))[len(ex) // 2]
+    _, wb, _ = PL.load_model(dry)
+    d = out / "smoke_train_real"
+    tried, fit, r, step = {}, None, None, {}
+    for bound in (None, 12288, 8192):
+        pool = [e for e in ex if bound is None or len(e[0]) <= bound]
+        if not pool:
+            continue
+        longest = max(pool, key=lambda e: len(e[0]))
+        if not dry:
+            torch.cuda.reset_peak_memory_stats()
+        t0 = time.time()
+        try:
+            r = train_student(wb, [longest, median], d, smoke=True)
+        except torch.cuda.OutOfMemoryError:
+            tried[len(longest[0])] = "out of memory"
+            wb.model.zero_grad(set_to_none=True)
+            gc.collect()
+            torch.cuda.empty_cache()
+            continue
+        tried[len(longest[0])] = None if dry else round(torch.cuda.max_memory_allocated() / 2**30, 1)
+        sec = time.time() - t0
+        toks = (len(longest[0]) + len(median[0])) * 2  # one smoke step is 4 micro-batches from the two
+        fit = lens[-1] if bound is None else bound
+        step = {"step_s": round(sec, 1), "step_tokens": toks, "tokens_per_s": round(toks / max(sec, 1e-9), 1)}
+        break
+    st = PL.structural_check(list(r["checkpoints"].values())[-1], path) if r else {"passes": False}
+    shutil.rmtree(d, ignore_errors=True)
+    total = sum(lens)
+    rec = {"examples": len(ex), "lengths": {"min": lens[0], "median": lens[len(lens) // 2],
+                                            "p95": lens[int(0.95 * (len(lens) - 1))], "max": lens[-1]},
+           "tokens": total, "peak_gib_by_length": {str(k): v for k, v in tried.items()}, "max_train_tokens": fit,
+           "over_the_cap": sum(n > (fit or 0) for n in lens), "structural": st, **step,
+           "projected_train_h": round(total / step["tokens_per_s"] / 3600, 2) if step else None}
+    rec["passes"] = bool(fit and st.get("passes"))
+    _w(out, "smoke_train_real", rec)
+    print(">> c2 cycle smoke_real:", json.dumps({k: v for k, v in rec.items() if k != "structural"}), flush=True)
     return rec
 
 
@@ -802,7 +875,10 @@ def _mean(xs: list) -> float | None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", required=True,
-                    choices=["smoke_train", "smoke", "teacher", "filter", "train", "gate", "screen", "read"])
+                    choices=["smoke_train", "smoke", "teacher", "filter", "smoke_real", "train", "gate", "screen",
+                             "read"])
+    ap.add_argument("--items", type=Path, default=None, help="train: the kept set (pod A2: the review's final set)")
+    ap.add_argument("--smoke", type=Path, default=None, help="train: pod A1's smoke record (the memory cap)")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--shell", choices=["sandbox", "emulator"], default=None)
@@ -817,8 +893,10 @@ def main() -> None:
         stage_teacher(a.out, a.dry_run, shell=shell, deadline=float(v) if v else None)
     elif a.stage == "filter":
         stage_filter(a.out, a.dry_run)
+    elif a.stage == "smoke_real":
+        stage_smoke_real(a.out, a.dry_run)
     elif a.stage == "train":
-        stage_train(a.out, a.dry_run)
+        stage_train(a.out, a.dry_run, a.items, a.smoke)
     elif a.stage == "gate":
         stage_gate(a.out, a.dry_run)
     elif a.stage == "screen":

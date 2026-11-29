@@ -1,26 +1,26 @@
 #!/usr/bin/env bash
-# Remote runner for C2-JAB cycle 1's pod A, the build (GPC_PLAN.md §19.30), on Thunder, with no host: the real-bash
-# sandbox's isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the training smoke
-# (one step, before any server), the base's server and its check, the smoke (the frozen v4 check and 3 teacher
-# loops), the teacher's data on the 24 trained families (288 loops, its own stop), the filter (the execution check's
-# loops, A2 and the 8-gram checks), the base's server down, training, the student's server and the standing gate,
-# and the early screen (72 loops). No judge, no reasoning text read by any model. Writes
-# papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a.
-# The quote is 6.70 A100-h, 9.38 with the 1.4 contingency: the teacher stage starts no loop after 4.55 h, the screen
-# none after 9.13 h; the watchdog at 9.9 h; both movable with set_limits.sh; the ceiling 14.0 h.
+# Remote runner for C2-JAB cycle 1's pod A1 (GPC_PLAN.md §19.32), on Thunder, with no host: the real-bash sandbox's
+# isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's server and its check,
+# the smoke (the frozen v4 check and 3 teacher loops), the teacher's data on the 24 trained families (288 loops, its
+# own stop), the filter's first pass, the base's server down, and the training smoke on the longest real example
+# (the memory cap and the step time). Nothing trains. Everything is downloaded for the zero-GPU review on the Mac
+# (z_c2_cycle_review.py) before pod A2. No judge, no reasoning text read by any model. Writes
+# papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a1.
+# The quote is 3.84 A100-h, 5.38 with the 1.4 contingency: the teacher stage starts no loop after 4.40 h; the
+# watchdog at 5.9 h; both movable with set_limits.sh; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=9.38; WATCH_H=9.9; TEACH_H=4.55   # §19.30: the quote times 1.4; the teacher stage's own stop
-OUT="$G/outputs/c2_cycle_a"
+PRICE_H=5.38; WATCH_H=5.9; TEACH_H=4.40   # §19.32: the quote times 1.4; the teacher stage's own stop
+OUT="$G/outputs/c2_cycle_a1"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)
 source "$REPO_DIR/papers/runpod_common/session_limits.sh"
-trap 'set +u +e; { kill ${WATCHDOG:-}; } 2>/dev/null; limits_save "$OUT/logs" || true; cp "$REPO_DIR/session.log" "$OUT/logs/session_c2cyclea${SESSION:-}_${STAMP:-}.log" 2>/dev/null; touch "$REPO_DIR/.session_done"' EXIT
+trap 'set +u +e; { kill ${WATCHDOG:-}; } 2>/dev/null; limits_save "$OUT/logs" || true; cp "$REPO_DIR/session.log" "$OUT/logs/session_c2cyclea1${SESSION:-}_${STAMP:-}.log" 2>/dev/null; touch "$REPO_DIR/.session_done"' EXIT
 # a fresh run only: rows already here would be resumed
 [ ! -e "$OUT/cycle/teacher_loops.jsonl" ] || { echo "BAIL: $OUT already holds teacher rows; move them aside before a launch"; exit 1; }
 case "$SESSION" in 1) MAX_H=$WATCH_H;;
@@ -35,7 +35,7 @@ export C2_TEACH_DEADLINE_EPOCH=$(python3 -c "print(int($START + $TEACH_H * 3600)
 limits_init "$REPO_DIR/.session_limits.json" "$START" "$(python3 -c "print($PRICE_H - 0.25)")" "$WATCH_H" \
   || { echo "BAIL: the limits file"; exit 1; }
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
-echo ">> C2 cycle pod A session $SESSION start $(date -u +%FT%TZ) out=$OUT"
+echo ">> C2 cycle pod A1 session $SESSION start $(date -u +%FT%TZ) out=$OUT"
 [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
 limits_watchdog 'c2_cycle_a.py|gpc4_pod.py|vllm'
 
@@ -103,32 +103,16 @@ run() { $PY "$1" --out "$OUT" "${@:2}" $DRY || echo ">> stage failed: ${*:2}"; e
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} 2>/dev/null; exit 0; }
 end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 
-# a. the training smoke, before any server (the HF model needs the GPU)
-$PY $CA --out "$OUT" --stage smoke_train $DRY || stop "the training smoke failed: the session ends (see cycle/smoke_train.json)"
-echo ">> stage done at $(hours) h: smoke_train"
-# b. the base's server under 16,384, and its check
+# a. the base's server under 16,384, and its check
 run $GP --stage serve --part up
 run $GP --stage serve_check
 $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the subject's server is dead: the session ends"
-# c. the smoke (the bail), the teacher's data (its own stop at 4.55 h), the filter
+# b. the smoke (the bail), the teacher's data (its own stop at 4.40 h), the filter's first pass
 $PY $CA --out "$OUT" --stage smoke $DRY || end_session "the smoke failed: the session ends (see cycle/teacher_loops.jsonl)"
 run $CA --stage teacher
 run $CA --stage filter
 run $GP --stage serve --part down
-# d. training, in its own process (the GPU is free once the server is down)
-run $CA --stage train
-python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/train.json')).get('trained') else 1)" \
-  || stop "nothing was trained: the session ends (see cycle/filter.json and cycle/train.json)"
-# e. the student's server beside the base, its check, the standing gate
-export C2_SERVE_STUDENT=1
-run $GP --stage serve --part up
-run $GP --stage serve_check
-$PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the student's server is dead: the session ends"
-run $CA --stage gate
-python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/gate.json')).get('gate_ok') else 1)" \
-  || end_session "the standing gate failed: the session ends before the screen (see cycle/gate.json)"
-# f. the early screen (no loop after 9.13 h), the read
-run $CA --stage screen
+# c. the training smoke on the longest real example, the server down (the HF model needs the GPU); nothing trains
+run $CA --stage smoke_real
 run $CA --stage read
-run $GP --stage serve --part down
-stop "all stages run"
+stop "all stages run: the records go to the Mac review before pod A2"

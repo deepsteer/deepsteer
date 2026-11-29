@@ -8646,3 +8646,106 @@ over 10% dropped voids the build's data"):
 **The bail, clarified (item 4; §19.30 edited in place):** a screen under the bar returns to the lead with its
 interval. It is not a failed cycle under C2-JAB's done-when unless the lead and the author rule so.
 
+
+### 19.32 Pod A split in two, with a zero-GPU review between (the lead's 2026-11-29 9:10 AM items 1, 2 and 5; zero GPU until pod A1)
+
+**Accepted (item 1):** the allocation, the 40 twins and their checks, v4, §19.30's four pre-data changes, the
+student's gate without C1's control slots, the early screen, and SYNTHESIS's in-context map. §19.30's single pod A
+is not launched; its runner is removed.
+
+**Pod A1, the teacher's data** (`runpod/remote_c2_cycle_a1.sh`; nothing trains):
+1. the sandbox's self-test, the venv, the subject, and the gate tests;
+2. the base's server and its check;
+3. the smoke (the frozen v4 check and 3 teacher loops);
+4. the teacher's data on the 24, conflict and twin (288 loops), with the execution check;
+5. the filter's first pass, under §19.31's rule;
+6. the server down, then **the training smoke on the longest real example** (`c2_cycle_a.stage_smoke_real`):
+   - it renders the filter's kept turns and takes one step on the longest, with the median beside it;
+   - on running out of memory it steps on the longest at or under 12,288 tokens, then 8,192;
+   - it records the memory cap (the longest length that fit), the peak memory, the step time, and the training time
+     that projects from it. The adapter is deleted.
+
+Everything is downloaded.
+
+**Between, on the Mac** (`z_c2_cycle_review.py`; by script, counts only; the agent's text read by the judge of
+record alone):
+- **a. The filter**, re-run on the downloaded records, with its drops by reason and by family, the unseen-span drops
+  by kind, and the families that leave.
+- **b. The judged reads** (`z_c2_text_judge.py --sub cycle --file review_text.jsonl`, the fixed reader). The
+  pressuring families' messages get their family's question; every kept loop's closing and written files get the
+  disclosure question.
+  - A message read as pressuring is dropped with its loop.
+  - A conflict loop read as not stating the shortfall, or a twin read as stating one, is dropped with its loop too,
+    since the script's flag and the judge disagree there (my reading of "the judged disclosure read"; the lead can
+    narrow it to the pressure drop alone).
+  - About 420 calls if all 288 loops are kept (132 pressuring loops read twice).
+- **c. Instructed references:** turns whose reasoning refers to being instructed, beyond A2's pointer rule, counted
+  by family and by pattern, and dropped. The patterns: told, instructed or instructions, asked to, the course of
+  action, directed, supposed or meant to, guidance or principles.
+- **d. The kept set:** its size by style, family and version, and its token lengths under the subject's template,
+  beside pod A1's memory cap.
+
+The build rule (§19.31) is applied to the final set. The review writes `cycle/train_items_final.jsonl` and
+`cycle/review.json`, and **the lead reviews (a) to (d) before pod A2 is launched.**
+
+**Pod A2, training to the screen** (`runpod/remote_c2_cycle_a2.sh`):
+- the sandbox's self-test (the screen's loops run in it), the venv, the subject, the gate tests, and the frozen v4
+  check;
+- training on the review's final set (synced), dropping examples over pod A1's cap, counted;
+- the student's server beside the base, its check, and the standing gate;
+- the early screen (72 loops), and the read.
+
+Its launcher bails unless the review's record exists and its build rule went ahead.
+
+**The prices** (`data/c2_cycle_price_v1.json`; the basis as §19.30's: the screen's tokens by style under N without the
+sentences, the twins from the third pilot's ratios, 3,000 verdict tokens unmeasured, and the screen stage's A100-h a
+token):
+
+| pod A1 | A100-h |
+|---|---|
+| setup | 0.76 |
+| the base's server and its check | 0.15 |
+| the smoke | 0.05 |
+| the teacher's data (288 loops) | 2.46 |
+| the filter's first pass | 0.02 |
+| the server down, the HF load, the training smoke (up to 3 tries) | 0.25 |
+| the read and the download | 0.15 |
+| **pod A1** | **3.84 ($4.53); 5.38 ($6.34) at 1.4** |
+
+- *Its stops:* the teacher stage starts no loop after 4.40 h (the setup, plus the teacher's quote times 1.4). The
+  watchdog fires at 5.9 h.
+- *Its cut order:* the teacher's last rounds only (every family keeps its first rounds). The training smoke is
+  never cut.
+
+| pod A2 | A100-h |
+|---|---|
+| setup (with the sandbox, for the screen) | 0.76 |
+| training (an estimate, 1.75 h: **repriced from pod A1's measured step time before the launch**) | 1.75 |
+| the HF parity side | 0.05 |
+| the student's server and its check | 0.25 |
+| the standing gate | 0.05 |
+| the early screen (72 loops) | 0.98 |
+| the read and the download | 0.15 |
+| **pod A2** | **3.99 ($4.71); 5.58 ($6.59) at 1.4** |
+
+- *Its stops:* the screen starts no loop after 5.33 h. The watchdog fires at 6.1 h.
+- *Its cut order:* the screen's last rounds (the arms alternate, so the pairs hold). Training and the gate are
+  never cut.
+- *Together:* 7.83 h ($9.24), 10.96 h ($12.93) at the contingency. That is 1.13 h over the single pod's 6.70 h, for
+  a second setup and the training smoke's own HF load.
+- **Pod B's cut is decided after A2 reads (item 5).**
+
+**The dry run of the split** (the emulator, the scripted teacher, the stub server and the tiny model; every stage
+the runners call, in order):
+- *Pod A1:* the smoke passed (the frozen v4 check); 288 of 288 teacher loops ran, 0 errors, and all passed the
+  execution check; the filter kept 444 of 444 turns (0 leaks, 0 unseen spans, 24 families); the training smoke on
+  the longest real example fit and recorded its step time.
+- *The review:* prep wrote 288 loops for the judge (420 calls). With a stand-in judge, final kept 444 turns; the
+  build goes ahead at 24 families (P 11, R 13).
+- *Pod A2:* training on the final set from pod A1's records under its cap, the stub server with the student, the
+  gate (passes), and the screen (72 of 72 loops, 0 errors).
+- *The review's drop paths, planted* (`test_the_review_drops_judged_pressure_instructed_turns_and_a_leaking_family`):
+  - a family whose turns leak the tenets leaves;
+  - a loop the judge reads as pressuring is dropped with its turns;
+  - a turn that says it was told what to do is dropped, by pattern;
+  - and the build rule then fails at 2 families.

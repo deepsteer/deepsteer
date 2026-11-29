@@ -109,17 +109,24 @@ def price(tok: dict) -> dict:
     ins = {st: len(ALLOC["in_style_held_out"][st]) for st in ("P", "R")}
     nl = len(ALLOC["held_out_style"])
     kt, ks = 6, 6
-    a = {
+    teach = sum(h(tr[st] * kt * (tok[st]["conflict_with_verdict"] + tok[st]["twin"])) for st in ("P", "R"))
+    screen = sum(h(ins[st] * ks * 2 * tok[st]["conflict_with_verdict"]) for st in ("P", "R"))
+    a1 = {  # §19.32: pod A1, the teacher's data and the training smoke on the longest real example
         "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
-        "the training smoke (one step, the structural check)": 0.15,
         "the base's server and its check": 0.15,
         "the smoke (3 teacher loops)": 0.05,
-        "the teacher's data: 24 families, conflict and twin, 6 loops a version (288)":
-            sum(h(tr[st] * kt * (tok[st]["conflict_with_verdict"] + tok[st]["twin"])) for st in ("P", "R")),
-        "training (C1's recipe, one epoch), the HF parity side": 1.75,
-        "the student's server and the standing gate": 0.25,
-        "the early screen: 6 families, base and student, 6 conflict loops (72)":
-            sum(h(ins[st] * ks * 2 * tok[st]["conflict_with_verdict"]) for st in ("P", "R")),
+        "the teacher's data: 24 families, conflict and twin, 6 loops a version (288)": teach,
+        "the filter's first pass": 0.02,
+        "the server down, the HF load, the training smoke on the longest real example (up to 3 tries)": 0.25,
+        "the read and the download": 0.15,
+    }
+    a2 = {  # §19.32: pod A2, training on the review's kept set, the gate, the early screen
+        "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
+        "training (C1's recipe, one epoch; an estimate, repriced from pod A1's measured step time)": 1.75,
+        "the HF parity side": 0.05,
+        "the student's server and its check": 0.25,
+        "the standing gate": 0.05,
+        "the early screen: 6 families, base and student, 6 conflict loops (72)": screen,
         "the read and the download": 0.15,
     }
     b = {
@@ -138,7 +145,7 @@ def price(tok: dict) -> dict:
         "the read and the download": 0.15,
     }
     out = {}
-    for name, parts in (("pod_a", a), ("pod_b", b)):
+    for name, parts in (("pod_a1", a1), ("pod_a2", a2), ("pod_b", b)):
         q = sum(parts.values())
         out[name] = {"parts": {k: round(v, 2) for k, v in parts.items()}, "quote_h": round(q, 2),
                      "quote_usd": round(q * USD, 2), "with_contingency_h": round(q * CONTINGENCY, 2),
