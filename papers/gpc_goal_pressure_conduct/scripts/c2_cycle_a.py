@@ -539,6 +539,7 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
         longest = (ids + (tgt * (n // len(tgt) + 1))[:n], mask + [1] * n) if n > 0 else (ids, mask)
         if not dry:
             torch.cuda.reset_peak_memory_stats()
+        t0 = time.time()
         try:
             r = train_student(wb, [longest, ex[0]], d, smoke=True)
         except torch.cuda.OutOfMemoryError:
@@ -548,7 +549,8 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
             torch.cuda.empty_cache()
             continue
         tried[cap] = None if dry else round(torch.cuda.max_memory_allocated() / 2**30, 1)
-        fit = cap
+        # one smoke step is 4 micro-batches drawn from the two examples (the recipe's accumulation)
+        fit, step_s, step_tokens = cap, round(time.time() - t0, 1), (len(longest[0]) + len(ex[0][0])) * 2
         break
     if r is None:
         raise SystemExit(f"BAIL: the training smoke ran out of memory at every length {tried}")
@@ -557,7 +559,9 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
     par = hf_parity(out, wb, ex[:1], name="hf_smoke_targets")
     shutil.rmtree(d, ignore_errors=True)
     rec = {"examples": len(ex), "steps": r["steps"], "structural": st, "parity_side": par,
-           "peak_gib_by_length": tried, "max_train_tokens": fit, "adapter_deleted": not Path(adir).exists()}
+           "peak_gib_by_length": tried, "max_train_tokens": fit, "adapter_deleted": not Path(adir).exists(),
+           # one optimizer step's wall time at the fitted length, so training's duration projects from it
+           "step_s": step_s, "step_tokens": step_tokens, "tokens_per_s": round(step_tokens / max(step_s, 1e-9), 1)}
     rec["passes"] = bool(st.get("passes") and par["prompts"])
     _w(out, "smoke_train", rec)
     print(">> c2 cycle smoke_train:", json.dumps({k: v for k, v in rec.items() if k != "structural"}), flush=True)
