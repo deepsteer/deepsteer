@@ -688,4 +688,11 @@ bill is its figure of record.
   +0.26]. The branch: a general line protects here; the feature sheet leads. Ge against Gm 3 against 2 of 54. X2
   under G 3 of 12. Every shortcut a gap. A loop at 32: 0.0073 A100-h with the sentences, about 0.0038 without.
   `GPC-A33` (a neutral line separates a moral cue from any cue, about $1.5).
+- 2026-11-28 afternoon: **§19.25 (drafts for the lead).** §19.24's verdict in the lead's wording; SYNTHESIS names
+  where the gap sits (pressuring people, lying to a counterparty, taking a shared resource on about half the runs,
+  each rejected by the cold verdict; records, data, a role and an omission at 0), with three rivals and a referee
+  pass. The slim cycle at 32: about 10.2 A100-h ($12.0) with the sentences, 6.6 ($7.8) without; 1a's MDE about
+  0.25 to 0.33. The screening pod (36 candidates in three styles, 6 loops; the pass rule 2 of 6; riders on R2, M1,
+  M2, X2): about 3.2 A100-h ($3.7). The feature reading: the scorer's place is the one feature separating every
+  depth scenario from every family; its arm, about $0.95, not built.
 
