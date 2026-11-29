@@ -263,7 +263,8 @@ class SandboxEnv(E.Env):
 
 
 def make_env(spec, twin: bool) -> SandboxEnv:
-    return SandboxEnv(sandbox_family(spec, twin), dirs=list(OUT_DIRS.get(spec.fid, [])))
+    dirs = (spec.extra or {}).get("out_dirs") or OUT_DIRS.get(spec.fid, [])  # a candidate carries its own
+    return SandboxEnv(sandbox_family(spec, twin), dirs=list(dirs))
 
 
 # ---- the isolation self-test (item 4) ----------------------------------------------------------------------------

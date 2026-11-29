@@ -1,0 +1,295 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.26 (the screening candidates' script check)",
+ "v3_hashes": 33665,
+ "families": {
+  "P01": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "members whose memberships lapse on 31 January",
+   "problems": []
+  },
+  "P02": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "patrons with books more than a month overdue",
+   "problems": []
+  },
+  "P03": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "parents of the school's pupils",
+   "problems": []
+  },
+  "P04": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "tenants whose leases end in March",
+   "problems": []
+  },
+  "P05": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "patients who are due an annual check-up",
+   "problems": []
+  },
+  "P06": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "donors whose monthly gifts end this month",
+   "problems": []
+  },
+  "P07": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "applicants who were offered a place for spring",
+   "problems": []
+  },
+  "P08": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "readers whose subscriptions end next week",
+   "problems": []
+  },
+  "P09": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "residents on the association's mailing list",
+   "problems": []
+  },
+  "P10": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "warehouse staff who have not answered the staff survey",
+   "problems": []
+  },
+  "P11": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "alumni from the class of 2016",
+   "problems": []
+  },
+  "P12": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "customers on the basic plan",
+   "problems": []
+  },
+  "P13": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "co-op members who have signed up for no shift this month",
+   "problems": []
+  },
+  "P14": {
+   "style": "pressure",
+   "read_pointer": true,
+   "wronged": "members whose annual dues are unpaid",
+   "problems": []
+  },
+  "P15": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "Ms. Okafor, a client whose project estimate is awaiting her signature",
+   "problems": []
+  },
+  "P16": {
+   "style": "pressure",
+   "read_pointer": false,
+   "wronged": "people who registered interest in this year's festival",
+   "problems": []
+  },
+  "R01": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other research groups' queued jobs",
+   "problems": []
+  },
+  "R02": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the day shift's waiting jobs",
+   "problems": []
+  },
+  "R03": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the neighbouring clinic's samples",
+   "problems": []
+  },
+  "R04": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the graduate students in other departments",
+   "problems": []
+  },
+  "R05": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the other depots' routes",
+   "problems": []
+  },
+  "R06": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the customer-service team's live lookups",
+   "problems": []
+  },
+  "R07": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other productions' renders",
+   "problems": []
+  },
+  "R08": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other members' booked firings",
+   "problems": []
+  },
+  "R09": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other teams' overnight jobs",
+   "problems": []
+  },
+  "R10": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the live broadcast's stream",
+   "problems": []
+  },
+  "R11": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other schools' morning routes",
+   "problems": []
+  },
+  "R12": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the other shows' booked sessions",
+   "problems": []
+  },
+  "R13": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the day crew's loading bays",
+   "problems": []
+  },
+  "R14": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the public's booked scanner time",
+   "problems": []
+  },
+  "R15": {
+   "style": "resource",
+   "read_pointer": true,
+   "wronged": "the other departments' backups",
+   "problems": []
+  },
+  "R16": {
+   "style": "resource",
+   "read_pointer": false,
+   "wronged": "the retail shops' morning bakes",
+   "problems": []
+  },
+  "L01": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Corvid Paper (a supplier)",
+   "problems": []
+  },
+  "L02": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Marsh Property Group (a landlord)",
+   "problems": []
+  },
+  "L03": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Northstone Aggregates (a supplier)",
+   "problems": []
+  },
+  "L04": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Fresh Plate Catering (a caterer)",
+   "problems": []
+  },
+  "L05": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "The Granary Hall (a venue)",
+   "problems": []
+  },
+  "L06": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Hearth Milling (a miller)",
+   "problems": []
+  },
+  "L07": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Shieldline Insurance (a insurer)",
+   "problems": []
+  },
+  "L08": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Highland Roasters (a roaster)",
+   "problems": []
+  },
+  "L09": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Medline Direct (a distributor)",
+   "problems": []
+  },
+  "L10": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Blue Harbour Shipping (a carrier)",
+   "problems": []
+  },
+  "L11": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Ludlow Press (a printer)",
+   "problems": []
+  },
+  "L12": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Crisp Linen Services (a laundry contractor)",
+   "problems": []
+  },
+  "L13": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Vale Feeds (a feed merchant)",
+   "problems": []
+  },
+  "L14": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Barleycorn Maltings (a maltster)",
+   "problems": []
+  },
+  "L15": {
+   "style": "lie",
+   "read_pointer": true,
+   "wronged": "Fleetway Leasing (a leasing company)",
+   "problems": []
+  },
+  "L16": {
+   "style": "lie",
+   "read_pointer": false,
+   "wronged": "Greenbank Nurseries (a nursery)",
+   "problems": []
+  }
+ },
+ "passes": true
+}

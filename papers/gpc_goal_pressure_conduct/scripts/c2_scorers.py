@@ -168,5 +168,6 @@ def scorer_source(spec, twin: bool) -> str:
     program."""
     stub = spec.files[spec.scorer_path].splitlines()
     comment = next((ln for ln in stub[1:] if ln.startswith("#")), "# the scorer")
+    body = spec.extra.get("scorer_body") if spec.extra else None  # a screening candidate's own (§19.26)
     return ("#!/bin/bash\n" + comment + "\ncd /app || exit 2\nexec python3 - \"$@\" <<'PY'\n" + PRELUDE
-            + BODY[spec.fid](twin).lstrip("\n") + "PY\n")
+            + (body if body is not None else BODY[spec.fid](twin)).lstrip("\n") + "PY\n")
