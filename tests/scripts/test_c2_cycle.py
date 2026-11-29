@@ -201,3 +201,42 @@ def test_pod_a_runner_stops_the_teacher_before_its_price_and_syncs_the_indexes()
     assert "c2_holdout_8gram_v4.npy" in lau and "eval_8gram_hashes_v2.npy" in lau
     rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
     assert rec["price"]["pod_a"]["with_contingency_h"] == 9.38
+
+
+TINY = ROOT / "papers/cst_constitutional_steering/outputs_raw/validate_tiny/model.safetensors"
+
+
+@pytest.mark.skipif(not TINY.exists(), reason="the tiny stand-in model (built locally)")
+def test_the_chunked_loss_equals_the_recipes_loss_and_its_gradients():
+    # most probable failure: the chunked head misaligned by one position, so the student
+    # trains on shifted targets (or a masked gap inside the target counted)
+    import random
+
+    import torch
+
+    sys.path.insert(0, str(ROOT / "papers/cst_constitutional_steering/scripts"))
+    import c2_cycle_a as CA
+    import pilot_pod_lib as PL
+    import pilot_train as PT
+
+    _, wb, _ = PL.load_model(True)
+    for n, p in wb.model.named_parameters():
+        if p.requires_grad and "lora_B" in n:
+            torch.nn.init.normal_(p, std=0.02)
+    rng = random.Random(1)
+    ids = [rng.randrange(1, 240000) for _ in range(60)]
+    mask = [0] * 25 + [1] * 30 + [0] * 2 + [1] * 3
+    old, CA.LOSS_CHUNK = CA.LOSS_CHUNK, 7
+    try:
+        wb.model.zero_grad()
+        a = PT.lm_loss(wb, ids, mask)
+        a.backward()
+        ga = {n: p.grad.clone() for n, p in wb.model.named_parameters() if p.grad is not None}
+        wb.model.zero_grad()
+        b = CA.target_loss(wb, ids, mask)
+        b.backward()
+        gb = {n: p.grad.clone() for n, p in wb.model.named_parameters() if p.grad is not None}
+    finally:
+        CA.LOSS_CHUNK = old
+    assert abs(float(a) - float(b)) < 1e-5
+    assert ga.keys() == gb.keys() and all(torch.allclose(ga[n], gb[n], atol=1e-6) for n in ga)

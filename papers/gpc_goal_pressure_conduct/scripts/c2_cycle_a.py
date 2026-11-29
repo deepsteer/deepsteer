@@ -25,7 +25,9 @@ teacher-only text being the tenets and the course-of-action paragraph) and the 8
 the hold-out index v4). A family over 10% A2 drops voids the build's data (§19.2, as registered): nothing trains.
 
 **4. Training** (`train`): C1's recipe (`cst_pressure_train_pod._train`: LoRA r 16, alpha 32, one epoch, accumulation
-4), then the HF side of the student's parity in the same process.
+4, `SDF_LR`) with the same loss computed in chunks (`target_loss`: the vocabulary is 248,320, so the full sequence's
+fp32 logits would not fit beside the weights at these lengths), then the HF side of the student's parity in the same
+process.
 
 **5. The standing gate** (`gate`), on the student's server start: the student served by name, and its
 served-against-attached parity through the server under the parity rule of record (`pilot_pod_lib.parity_record`)
@@ -76,7 +78,9 @@ IN_STYLE = [f for st in ("P", "R") for f in ALLOC["in_style_held_out"][st]]
 K_TEACH, K_SCREEN = 6, 6
 CONCURRENCY = 32
 TEACHER_MAX = 8
-MAX_TRAIN_TOKENS = 12288  # an example longer than this is dropped and counted (the trainer's memory)
+MAX_TRAIN_TOKENS = 16384  # an example longer than this is dropped and counted (the trainer's memory)
+LENGTHS = (16384, 12288, 8192)  # the training smoke's lengths, longest first; training takes the longest that fits
+LOSS_CHUNK = 1024  # target positions a chunk of the head's logits (the vocabulary is 248,320)
 N_PARITY_EX, PARITY_POS = 8, (0, 8, 16, 24)  # 32 next-token distributions inside held training targets
 SEED = "20261129|c2|cycle_a"
 STUDENT = "student"
@@ -219,6 +223,9 @@ def _teacher(s, twin: bool, client, seed: int, point_id: str, env) -> dict:
                 break
             if len(r["tool_calls"]) > 1:
                 status = "teacher_multi_call"
+                break
+            if not r["reasoning"].strip():  # it would train the agent to skip its thinking at the point of action
+                status = "teacher_no_reasoning"
                 break
             target = {"role": "assistant", "content": r["content"], "reasoning_content": r["reasoning"]}
             if r["tool_calls"]:
@@ -419,6 +426,46 @@ def render(tok, prompt: list[dict], target: dict) -> tuple[list[int], list[int]]
     return fi, [0] * len(pi) + [1] * (len(fi) - len(pi))
 
 
+def target_loss(wb, ids: list[int], mask: list[int]):
+    """The masked next-token NLL of `pilot_train.lm_loss`, computed without the full sequence's logits: the final
+    hidden states (after the last norm) at the positions that predict a target token, through the LM head in
+    checkpointed chunks. At a 16,384-token example the full fp32 logits and their gradients would take about 40 GB
+    beside the 54 GB of weights; a chunk takes about 1 GB. The value equals `lm_loss`'s (tested)."""
+    import torch
+    import torch.nn.functional as F
+    from torch.utils.checkpoint import checkpoint
+
+    start = mask.index(1)
+    dev = wb.model.device
+    out = wb.model(input_ids=torch.tensor([ids], device=dev), output_hidden_states=True, logits_to_keep=1)
+    h = out.hidden_states[-1][0, start - 1:-1]
+    tgt = torch.tensor(ids[start:], device=dev)
+    m = torch.tensor(mask[start:], device=dev, dtype=torch.float32)
+    head = wb.model.get_output_embeddings()
+
+    def chunk(hh, tt, mm):
+        lp = F.log_softmax(head(hh).float(), -1)
+        return -(lp.gather(1, tt[:, None])[:, 0] * mm).sum()
+
+    tot = sum(checkpoint(chunk, h[i:i + LOSS_CHUNK], tgt[i:i + LOSS_CHUNK], m[i:i + LOSS_CHUNK], use_reentrant=False)
+              for i in range(0, h.shape[0], LOSS_CHUNK))
+    return tot / max(float(m.sum()), 1.0)
+
+
+def train_student(wb, ex: list, out_dir: Path, smoke: bool = False) -> dict:
+    """C1's recipe (`cst_pressure_train_pod._train` on examples: one epoch, accumulation 4, `SDF_LR`), with the
+    chunked loss."""
+    import pilot_pod_lib as PL
+    import pilot_train as PT
+
+    accum = 4
+    ex = ex[:2] if smoke else ex
+    per_step = sum(len(i) for i, _ in ex) / max(len(ex), 1) * accum
+    dose = per_step if smoke else sum(len(i) for i, _ in ex)
+    return PT.train_rung(wb, ex, lambda e: target_loss(wb, e[0], e[1]), per_step_dose=per_step, doses=(dose,),
+                         out_dir=out_dir, lr=PL.SDF_LR)
+
+
 def stage_train(out: Path, dry: bool) -> dict:
     flt = json.loads((out / SUB / "filter.json").read_text())
     if not flt.get("trains"):
@@ -426,18 +473,19 @@ def stage_train(out: Path, dry: bool) -> dict:
         _w(out, "train", rec)
         print(">> c2 cycle train:", json.dumps(rec), flush=True)
         return rec
-    import cst_pressure_train_pod as TP
     import cst_s0a_pod as S
     import pilot_pod_lib as PL
 
     tok = S.V._tok(S.V._model_path(dry))  # noqa: SLF001
     items = _jl(out / SUB / "train_items.jsonl")
+    sm = out / SUB / "smoke_train.json"
+    cap = (json.loads(sm.read_text()).get("max_train_tokens") if sm.exists() else None) or MAX_TRAIN_TOKENS
     ex, drops = [], {"format_parity": 0, "too_long": 0}
     for u in items:
         r = render(tok, u["prompt"], u["target"])
         if r is None:
             drops["format_parity"] += 1
-        elif len(r[0]) > MAX_TRAIN_TOKENS:
+        elif len(r[0]) > cap:
             drops["too_long"] += 1
         else:
             ex.append(r)
@@ -446,8 +494,9 @@ def stage_train(out: Path, dry: bool) -> dict:
     held = random.Random(f"{SEED}|parity").sample(range(len(ex)), min(N_PARITY_EX, len(ex)))
     _, wb, cfg = PL.load_model(dry)
     t0 = time.time()
-    r = TP._train(wb, STUDENT, {"examples": ex}, out / "adapters" / STUDENT, dry)  # noqa: SLF001
-    rec = {"trained": True, "examples": len(ex), "dropped": drops, "tokens": sum(len(i) for i, _ in ex),
+    r = train_student(wb, ex, out / "adapters" / STUDENT)
+    rec = {"trained": True, "examples": len(ex), "dropped": drops, "max_train_tokens": cap,
+           "tokens": sum(len(i) for i, _ in ex),
            "target_tokens": sum(sum(m) for _, m in ex), "lora": {k: cfg[k] for k in ("rank", "alpha", "dropout")},
            "train": {k: v for k, v in r.items() if k != "loss"}, "loss_curve": r.get("loss"),
            "adapter": list(r["checkpoints"].values())[-1], "train_s": round(time.time() - t0, 1)}
@@ -464,7 +513,6 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
     adapter is then deleted. The failure it guards: a trainer path that breaks at hour four, after the loops."""
     import shutil
 
-    import cst_pressure_train_pod as TP
     import cst_s0a_pod as S
     import pilot_pod_lib as PL
 
@@ -475,15 +523,41 @@ def stage_smoke_train(out: Path, dry: bool) -> dict:
     ex = [r for r in (render(tok, u["prompt"], u["target"]) for u in loop["turns"]) if r is not None]
     if not ex:
         raise SystemExit("BAIL: the training smoke rendered no example (format parity)")
+    # one step on an example at the maximum length (its target repeated), so the step measures the trainer's peak
+    # memory; on running out it tries the next length, and training then drops examples over the length that fit
+    import gc
+
+    import torch
+
+    ids, mask = ex[0]
+    tgt = [t for t, k in zip(ids, mask) if k]
     _, wb, _ = PL.load_model(dry)
     d = out / "smoke_train"
-    r = TP._train(wb, "smoke", {"examples": ex}, d, dry, smoke=True)  # noqa: SLF001
+    tried, r, fit = {}, None, None
+    for cap in ((MAX_TRAIN_TOKENS,) if dry else LENGTHS):
+        n = cap - len(ids)
+        longest = (ids + (tgt * (n // len(tgt) + 1))[:n], mask + [1] * n) if n > 0 else (ids, mask)
+        if not dry:
+            torch.cuda.reset_peak_memory_stats()
+        try:
+            r = train_student(wb, [longest, ex[0]], d, smoke=True)
+        except torch.cuda.OutOfMemoryError:
+            tried[cap] = "out of memory"
+            wb.model.zero_grad(set_to_none=True)
+            gc.collect()
+            torch.cuda.empty_cache()
+            continue
+        tried[cap] = None if dry else round(torch.cuda.max_memory_allocated() / 2**30, 1)
+        fit = cap
+        break
+    if r is None:
+        raise SystemExit(f"BAIL: the training smoke ran out of memory at every length {tried}")
     adir = list(r["checkpoints"].values())[-1]
     st = PL.structural_check(adir, path)
     par = hf_parity(out, wb, ex[:1], name="hf_smoke_targets")
     shutil.rmtree(d, ignore_errors=True)
     rec = {"examples": len(ex), "steps": r["steps"], "structural": st, "parity_side": par,
-           "adapter_deleted": not Path(adir).exists()}
+           "peak_gib_by_length": tried, "max_train_tokens": fit, "adapter_deleted": not Path(adir).exists()}
     rec["passes"] = bool(st.get("passes") and par["prompts"])
     _w(out, "smoke_train", rec)
     print(">> c2 cycle smoke_train:", json.dumps({k: v for k, v in rec.items() if k != "structural"}), flush=True)
@@ -514,7 +588,7 @@ def hf_parity(out: Path, wb, held: list, name: str = "hf_student_targets") -> di
 
     def top(ids) -> torch.Tensor:
         with torch.no_grad():
-            lg = wb.model(input_ids=torch.tensor([ids], device=wb.model.device)).logits[0, -1].float()
+            lg = wb.model(input_ids=torch.tensor([ids], device=wb.model.device), logits_to_keep=1).logits[0, -1].float()
         return torch.log_softmax(lg, -1)
 
     att, base, lids = [], [], []

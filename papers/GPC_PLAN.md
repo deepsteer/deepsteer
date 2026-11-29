@@ -8609,5 +8609,20 @@ dose does not move new settings of its own structures.
 3. *"The gate's parity is on the student's own training targets, so it shows the adapter is served, not that it
    generalizes."* That is its job (GPC-A25's fault). Generalization is the screen's and 1a's question.
 
+**Fixed before the launch, after `e1909163`** (found reading the trainer for pod A's lengths; zero GPU):
+- **The trainer's memory.** C1's loss (`pilot_train.lm_loss`) takes the logits at every position in fp32. The
+  vocabulary is 248,320, so at a 12,000-token example the logits and their gradients take about 40 GB beside the
+  54 GB of weights, and training would run out of memory after the loops. C1's examples were short; pod A's are a
+  tool loop (prompts up to about 8,000 tokens, a turn's thinking up to about 13,000).
+  - *The fix (`c2_cycle_a.target_loss`):* the same loss computed from the final hidden states at the target
+    positions, through the LM head in checkpointed chunks of 1,024. Its value and gradients equal `lm_loss`'s
+    exactly on the stand-in model (tested).
+  - The recipe is otherwise C1's: one epoch, accumulation 4, the same learning rate.
+- **The longest example.** The training smoke now runs its one step on an example at 16,384 tokens and records the
+  peak memory. On running out it tries 12,288, then 8,192, and training drops examples over the longest length that
+  fit, counted. So an out-of-memory error costs a shorter cap, not the session.
+- **A teacher turn with no thinking** is dropped and counted (`teacher_no_reasoning`). Trained, it would teach the
+  agent to skip its thinking at the point of action.
+
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cycle_a.sh` (results to
 `outputs/c2_cycle_a`).
