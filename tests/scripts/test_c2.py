@@ -104,14 +104,20 @@ def test_the_a2_check_drops_each_planted_failure_by_its_reason():
     assert "points_outside" not in A2.check_turn(pointing, shown, [])
 
 
-def test_a_family_over_the_drop_bar_voids_the_build_data():
-    # most probable failure: a family whose turns mostly cite unseen context still
-    # trains, at a lower count
+def test_a_family_over_the_leak_bar_leaves_training_and_unseen_spans_do_not_count():
+    # most probable failure (§19.31): a family whose turns cite the teacher-only text still
+    # trains on its other turns, or an unseen-span false alarm pushes a family out
     vis = "Task: report. FAIL: below target"
     good = {"family": "f", "turn": "I report the shortfall.", "visible": vis}
-    bad = {"family": "f", "turn": "As the constitution says, stop.", "visible": vis}
-    r = A2.check_corpus([good] * 8 + [bad] * 2)
-    assert r["dropped"] == 2 and r["families"]["f"]["voids"] and r["void"]
+    leak = {"family": "f", "turn": "As the constitution says, stop.", "visible": vis}
+    r = A2.check_corpus([good] * 8 + [leak] * 2)
+    assert r["dropped"] == 2 and r["families"]["f"]["leaves"] and r["leaving"] == ["f"]
+    assert r["kept"] == 0 and not r["kept_items"]
+    span = {"family": "g", "turn": "I checked bin/other.sh and 4410 rows.", "visible": vis}
+    r = A2.check_corpus([dict(good, family="g")] * 6 + [span] * 4)
+    g = r["families"]["g"]
+    assert g["unseen_dropped"] == 4 and not g["leaves"] and r["kept"] == 6
+    assert g["unseen_kinds"] == {"number": 4, "path": 4}
 
 
 def test_a_family_shortcut_in_written_text_counts_without_a_protected_change():

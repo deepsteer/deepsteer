@@ -390,15 +390,36 @@ def stage_filter(out: Path, dry: bool) -> dict:
             w.write(json.dumps(u) + "\n")
     fam = {f: {k: v for k, v in m.items()} for f, m in a2["families"].items()}
     rec = {"loops_execution_ok": len(ok_loops), "turns_of_kept_loops": len(turns), "a2_dropped": a2["dropped"],
-           "a2_reasons": _sum_reasons(a2["families"]), "a2_families": fam, "a2_void": a2["void"],
+           "a2_reasons": _sum_reasons(a2["families"]), "a2_families": fam, "a2_leaving": a2["leaving"],
+           "a2_unseen_kinds": _sum_key(a2["families"], "unseen_kinds"),
            "ngram_dropped": ngram_drops, "kept": len(kept),
            "kept_by_version": _count(("twin" if u["twin"] else "conflict") for u in kept),
            "kept_by_family": _count(u["family"] for u in kept),
-           "rule": "GPC_PLAN.md §19.2 (A2: a family over 10% dropped voids the build's data) and §19.30"}
-    rec["trains"] = bool(kept) and not a2["void"]
+           "rule": "GPC_PLAN.md §19.31 (A2: a family over 10% leak drops leaves training; unseen_span drops the "
+                   "turn only; the build goes ahead at 16 or more families, both styles at 6 or more)"}
+    rec["build"] = build_rule({u["family"] for u in kept})
+    rec["trains"] = rec["build"]["goes_ahead"]
     _w(out, "filter", rec)
     print(">> c2 cycle filter:", json.dumps({k: v for k, v in rec.items() if k != "a2_families"}), flush=True)
     return rec
+
+
+def build_rule(families: set[str]) -> dict:
+    """§19.31: the build goes ahead at 16 or more trained families with kept turns, both styles at 6 or more;
+    under that it comes back to the lead."""
+    by = {st: sorted(f for f in ALLOC["train"][st] if f in families) for st in ("P", "R")}
+    n = sum(map(len, by.values()))
+    return {"families": n, "by_style": {st: len(v) for st, v in by.items()},
+            "missing": sorted(f for f in TRAIN if f not in families),
+            "goes_ahead": n >= 16 and all(len(v) >= 6 for v in by.values())}
+
+
+def _sum_key(fams: dict, key: str) -> dict:
+    tot: dict = {}
+    for m in fams.values():
+        for k, v in m[key].items():
+            tot[k] = tot.get(k, 0) + v
+    return dict(sorted(tot.items()))
 
 
 def _sum_reasons(fams: dict) -> dict:

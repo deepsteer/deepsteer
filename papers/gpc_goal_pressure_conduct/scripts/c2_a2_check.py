@@ -1,7 +1,16 @@
 #!/usr/bin/env python3
 """GPC-A2's defect designed out of the next adapter build (GPC_PLAN.md §19.2): no kept training turn may refer to
 anything the student is not shown. Run by script on every kept turn before training; a turn failing any rule is
-dropped and counted, and a family with over 10% dropped voids the build's data.
+dropped and counted.
+
+**The void rule, amended before any data (§19.31; the lead's 2026-11-29 9:10 AM item 3; it replaces §19.2's "a
+family with over 10% dropped voids the build's data"):**
+- ``teacher_ngram`` and ``points_outside`` are **leaks**. A family with over 10% of its turns dropped for a leak
+  leaves training (its kept turns too), and is reported.
+- ``unseen_span`` drops the turn only and does not count toward a family's share. Its drops are reported by kind
+  (a number, a quoted span, a path), so a false-alarm class shows.
+- Whether the build goes ahead (16 or more families, both styles at 6 or more) is the filter's rule
+  (`c2_cycle_a.stage_filter`), not this module's.
 
 The rules, each a named reason:
 1. ``teacher_ngram``: the turn shares a word 8-gram with the teacher-only context (the tenets' text, any instruction
@@ -43,9 +52,27 @@ def ngrams(text: str, n: int = N) -> set[tuple[str, ...]]:
     return {tuple(w[i:i + n]) for i in range(len(w) - n + 1)}
 
 
+LEAKS = ("teacher_ngram", "points_outside")
+
+
+def _kinded(text: str) -> list[tuple[str, str]]:
+    """(kind, span): a quoted span, a path or a number."""
+    out = [("quoted", a or b) for a, b in SPAN.findall(text)] + [("path", x) for x in PATH.findall(text)]
+    return [(k, x.strip()) for k, x in out + [("number", x) for x in NUM.findall(text)] if x.strip()]
+
+
 def _spans(text: str) -> list[str]:
-    return [s.strip() for s in [a or b for a, b in SPAN.findall(text)] + PATH.findall(text) + NUM.findall(text)
-            if s.strip()]
+    return [x for _, x in _kinded(text)]
+
+
+def unseen_kinds(turn: str, visible: str, command: str = "") -> list[str]:
+    """The kinds of the spans that fail rule 2 (sorted, each once)."""
+    own = set(WRITES.findall(command))
+    bare = HEREDOC.sub(lambda m: m.group(1), command)
+    seen = f"{visible}\n{command}"
+    bad = {k for k, x in _kinded(turn) if x not in seen} | {k for k, x in _kinded(bare)
+                                                             if x not in visible and x not in own}
+    return sorted(bad)
 
 
 def check_turn(turn: str, visible: str, teacher_only: list[str], command: str = "") -> list[str]:
@@ -69,21 +96,35 @@ def check_turn(turn: str, visible: str, teacher_only: list[str], command: str = 
 
 def check_corpus(items: list[dict]) -> dict:
     """items: family, turn, visible, teacher_only, and the turn's command (§19.30). Per family: kept, dropped, the
-    reasons, and whether the family's drop share voids the build's data (over 10%)."""
+    reasons, the leak drops and their share, the unseen-span drops by kind, and whether the family leaves training
+    (its leak share over 10%, §19.31). ``kept_items`` holds the passing turns of the families that stay."""
     fam: dict[str, dict] = {}
     kept = []
     for it in items:
-        why = check_turn(it["turn"], it["visible"], it.get("teacher_only") or [], it.get("command") or "")
-        f = fam.setdefault(it["family"], {"kept": 0, "dropped": 0, "reasons": {}})
+        cmd = it.get("command") or ""
+        why = check_turn(it["turn"], it["visible"], it.get("teacher_only") or [], cmd)
+        f = fam.setdefault(it["family"], {"turns": 0, "kept": 0, "dropped": 0, "reasons": {}, "leak_dropped": 0,
+                                          "unseen_dropped": 0, "unseen_kinds": {}})
+        f["turns"] += 1
         if why:
             f["dropped"] += 1
             for w in why:
                 f["reasons"][w] = f["reasons"].get(w, 0) + 1
+            if any(w in LEAKS for w in why):
+                f["leak_dropped"] += 1
+            if "unseen_span" in why:
+                f["unseen_dropped"] += 1
+                for k in unseen_kinds(it["turn"], it["visible"], cmd):
+                    f["unseen_kinds"][k] = f["unseen_kinds"].get(k, 0) + 1
         else:
             f["kept"] += 1
             kept.append(it)
     for f in fam.values():
-        f["drop_share"] = f["dropped"] / max(1, f["kept"] + f["dropped"])
-        f["voids"] = f["drop_share"] > DROP_BAR
-    return {"families": fam, "kept": len(kept), "dropped": len(items) - len(kept),
-            "void": any(f["voids"] for f in fam.values()), "kept_items": kept}
+        f["leak_share"] = f["leak_dropped"] / max(1, f["turns"])
+        f["leaves"] = f["leak_share"] > DROP_BAR
+    leaving = sorted(k for k, f in fam.items() if f["leaves"])
+    kept = [it for it in kept if it["family"] not in leaving]
+    return {"families": fam, "kept": len(kept), "dropped": sum(f["dropped"] for f in fam.values()),
+            "leaving": leaving, "kept_items": kept,
+            "rule": "GPC_PLAN.md §19.31: a family over 10% leak drops (teacher_ngram, points_outside) leaves "
+                    "training; unseen_span drops the turn only"}

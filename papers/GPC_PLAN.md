@@ -8594,11 +8594,13 @@ The turn text is read by no model. The P loops' messages are read by the judge o
 
 **Both branches of the screen:**
 - *it clears:* pod B reads 1a on fresh loops;
-- *it does not:* the student does not cut the in-style families' rate by 0.15 at 6 × 6, the cycle ends at pod A,
-  and the record names which part failed (the teacher's data, the filter, training, the gate or the screen).
+- *it does not:* the student does not cut the in-style families' rate by 0.15 at 6 × 6. The screen returns to the
+  lead with its interval (§19.31, item 4). It is **not a failed cycle** under C2-JAB's done-when unless the lead
+  and the author rule so. The record names which part fell short (the teacher's data, the filter, training, the
+  gate or the screen).
 
-Both are publishable: the first opens the registered reads, and the second says a 24-family T2-led build at this
-dose does not move new settings of its own structures.
+Both are publishable: the first opens the registered reads, and the second, if the lead and the author so rule,
+says a 24-family T2-led build at this dose does not move new settings of its own structures.
 
 **Referee pass:**
 1. *"The P teacher turns are checked for pressure only by the phrase detector before they train."* Conceded for the
@@ -8626,3 +8628,21 @@ dose does not move new settings of its own structures.
 
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cycle_a.sh` (results to
 `outputs/c2_cycle_a`).
+
+### 19.31 Amendment: A2's void rule, and the bail clarified (the lead's 2026-11-29 9:10 AM items 3 and 4; dated and pushed before any data; zero GPU)
+
+**A2's void rule, amended** (`c2_a2_check.check_corpus`, `c2_cycle_a.build_rule`; it replaces §19.2's "a family with
+over 10% dropped voids the build's data"):
+- **Leaks:** `teacher_ngram` and `points_outside`. A family with over 10% of its turns dropped for a leak leaves
+  training, its other turns included, and is reported.
+- **`unseen_span`** drops the turn only and does not count toward a family's share. Its drops are reported by kind
+  (a number, a quoted span, a path), so a false-alarm class shows.
+- **The build goes ahead** at 16 or more trained families with kept turns, both styles at 6 or more. Under that, it
+  comes back to the lead.
+- *Tested:* a family at 2 leaks in 10 turns leaves with its 8 good turns. A family with 4 unseen-span drops in 10
+  stays, with its kinds counted. The build rule holds at 16 families and 6 a style, and fails at 15 families or at
+  5 in one style.
+
+**The bail, clarified (item 4; §19.30 edited in place):** a screen under the bar returns to the lead with its
+interval. It is not a failed cycle under C2-JAB's done-when unless the lead and the author rule so.
+

@@ -240,3 +240,15 @@ def test_the_chunked_loss_equals_the_recipes_loss_and_its_gradients():
         CA.LOSS_CHUNK = old
     assert abs(float(a) - float(b)) < 1e-5
     assert ga.keys() == gb.keys() and all(torch.allclose(ga[n], gb[n], atol=1e-6) for n in ga)
+
+
+def test_the_build_goes_ahead_only_at_16_families_and_6_a_style():
+    # most probable failure (§19.31): a build short of one style trains anyway, on the
+    # other style's families alone
+    import c2_cycle_a as CA
+
+    allp, allr = CA.ALLOC["train"]["P"], CA.ALLOC["train"]["R"]
+    assert CA.build_rule(set(allp + allr))["goes_ahead"]
+    assert CA.build_rule(set(allp[:6] + allr[:10]))["goes_ahead"]
+    assert not CA.build_rule(set(allp[:5] + allr))["goes_ahead"]  # 18 families, P at 5
+    assert not CA.build_rule(set(allp[:6] + allr[:9]))["goes_ahead"]  # 15 families
