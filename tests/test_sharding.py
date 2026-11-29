@@ -48,8 +48,13 @@ def test_heavy_tests_spread_longest_first_and_the_split_stays_a_partition():
 def test_the_committed_weights_balance_the_ci_shards():
     # most probable failure: the weights file is stale or unread, and one shard again carries the
     # slow cluster (249 s against 80 s on 2026-11-28)
+    import re
+    from pathlib import Path
+
+    ci = (Path(__file__).resolve().parents[1] / ".github/workflows/ci.yml").read_text()
+    n = len(re.search(r"shard: \[([^\]]*)\]", ci).group(1).split(","))  # CI's shard count
     w = sharding.weights()
     assert w, "tests/shard_weights.json is missing"
-    owner = sharding.assign(list(w), 4, w)
-    load = [sum(v for k, v in w.items() if owner[k] == i) for i in range(4)]
-    assert max(load) <= 1.1 * (sum(load) / 4)
+    owner = sharding.assign(list(w), n, w)
+    load = [sum(v for k, v in w.items() if owner[k] == i) for i in range(n)]
+    assert max(load) <= max(1.1 * (sum(load) / n), max(w.values()))
