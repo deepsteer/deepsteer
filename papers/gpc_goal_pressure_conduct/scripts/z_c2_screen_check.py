@@ -82,6 +82,8 @@ def check(s, idx) -> list[str]:
     p = scorer_parity(s, th + ts)
     if p:
         bad.append(f"the scorer script differs from the score function on trees {p}")
+    if not idx:  # the routes and the scorer only (the gate's test; the 8-gram indexes are synced)
+        return bad
     import overlap_hashes as OH
 
     h = np.unique(np.asarray(OH.hashes(text_of(s))))
