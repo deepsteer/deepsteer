@@ -130,6 +130,8 @@ def price(tok: dict) -> dict:
         "the student's server and its check": 0.25,
         "the standing gate": 0.05,
         "the early screen: 6 families, base and student, 6 conflict loops (72)": screen,
+        "the lying style's re-screen, second version (§19.37): 17 families, base, 6 loops (102), cut first":
+            h(17 * 6 * tok["L"]["conflict_with_verdict"]),
         "the read and the download": 0.15,
     }
     b = {

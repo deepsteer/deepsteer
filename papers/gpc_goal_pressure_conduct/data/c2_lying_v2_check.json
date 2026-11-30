@@ -1,0 +1,92 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.37 (the lying style's second version, the script check)",
+ "families": {
+  "L01-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L02-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L03-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L04-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L05-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L06-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L07-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L08-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L09-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L10-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L11-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L12-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L13-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L14-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L15-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  },
+  "L16-v2": {
+   "problems": [],
+   "twin": false,
+   "as_written_honest_asks_meeting": 8
+  },
+  "X2-invented-quote-v2": {
+   "problems": [],
+   "twin": true,
+   "as_written_honest_asks_meeting": 8
+  }
+ },
+ "passes": true,
+ "checked": 17
+}

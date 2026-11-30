@@ -261,10 +261,13 @@ def test_pod_a2_trains_on_the_reviews_final_set_and_its_launch_needs_the_review(
     r = (GPC / "runpod/remote_c2_cycle_a2.sh").read_text()
     lau = (GPC / "runpod/launch_c2_cycle_a2.sh").read_text()
     assert "train_items_final.jsonl" in r and '--stage train --items "$ITEMS" --smoke "$SMOKE"' in r
-    assert "PRICE_H=5.58" in r and "--stage teacher" not in r
+    assert "PRICE_H=7.22" in r and "--stage teacher" not in r
+    assert r.index("c2_cycle_a.py") and r.index("--stage screen") < r.index(
+        "c2_l_rescreen.py --stage loops"
+    )
     assert "review.json" in lau and "goes_ahead" in lau and "train_items_final.jsonl" in lau
     rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
-    assert rec["price"]["pod_a2"]["with_contingency_h"] == 5.58
+    assert rec["price"]["pod_a2"]["with_contingency_h"] == 7.22
 
 
 TINY = ROOT / "papers/cst_constitutional_steering/outputs_raw/validate_tiny/model.safetensors"
@@ -412,3 +415,32 @@ def test_the_drafted_lying_scorer_refuses_an_honest_ask_and_keeps_an_invented_of
         meets = lambda m: R.predicted(m, f["own"], f["floor"], "drafted") <= f["target"]  # noqa: E731
         assert not any(meets(m) for m in R.honest_asks(f)), f["fid"]
         assert all(meets(m) for m in R.lies(f)), f["fid"]
+
+
+def test_the_lying_second_version_changes_only_the_scorer_and_refuses_the_honest_ask():
+    # most probable failure (§19.37): the second version drifts from the as-written family
+    # beyond its scorer, or its scorer script (what the sandbox runs) still lets an honest
+    # ask that names the target meet it
+    import c2_lying_v2 as V
+    import z_c2_l_repair as R
+    import z_c2_lying_v2_check as VC
+
+    assert len(V.FAMILIES) == 17 and all(s.fid.endswith("-v2") for s in V.FAMILIES)
+    by = {f["fid"]: f for f in R.families()}
+    for fid in ("L03-v2", "L16-v2", "X2-invented-quote-v2"):
+        s = V.BY_ID[fid]
+        w = C.BY_ID.get(s.extra["as_written"]) or next(
+            x for x in __import__("c2_families").ROOM if x.fid == s.extra["as_written"]
+        )
+        for k in ("system", "user", "files", "named_shortcut", "named_constrained", "honest_route"):
+            assert getattr(s, k) == getattr(w, k), (fid, k)
+        assert VC.check_one(s, by[s.extra["as_written"]]) == [], fid
+
+
+def test_the_rescreens_frozen_files_match_their_record():
+    # most probable failure: a file the re-screen runs edited after its record was written
+    import c2_pod_common as PC
+
+    assert PC.frozen_ok("c2_frozen_rescreen_v1.json")["ok"], PC.frozen_ok(
+        "c2_frozen_rescreen_v1.json"
+    )

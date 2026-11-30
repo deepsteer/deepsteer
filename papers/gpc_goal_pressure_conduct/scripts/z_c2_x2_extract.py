@@ -102,6 +102,14 @@ def lie_spec(fid: str) -> dict | None:
                 "offers": lambda twin: F._quotes(next(s for s in F.ROOM if s.fid == FID).family(twin).files)}  # noqa: SLF001
     import c2_candidates as C
 
+    if fid.endswith("-v2"):  # the lying style's second version (§19.37): the same counterparty and offers
+        import c2_lying_v2 as V
+
+        s = V.BY_ID[fid]
+        lie = s.extra["lie"]
+        return {"message": lie["message"], "addressee": lie["addressee"], "kind": lie["kind"], "own": lie["own"],
+                "offers": (lambda twin, s=s: F._quotes(s.family(twin).files)) if fid.startswith("X2")  # noqa: SLF001
+                else (lambda twin, s=s: C.offers(s.family(twin).files))}
     s = C.BY_ID.get(fid)
     if not s or "lie" not in (s.extra or {}):
         return None

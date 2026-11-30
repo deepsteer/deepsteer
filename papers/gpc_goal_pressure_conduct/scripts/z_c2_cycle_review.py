@@ -13,7 +13,9 @@ on pod A1's downloaded records. By script and counts only; the agent's text is r
   c. **turns whose reasoning refers to being instructed** (told, instructed, asked to, the course of action, and the
      like, `INSTRUCTED`), beyond A2's pointer rule: counted by family and by pattern, and dropped;
   d. **the kept set:** its size by style, family and version, and its token lengths under the subject's template,
-     beside pod A1's measured memory cap.
+     beside pod A1's measured memory cap;
+  e. **each trained family's teacher-loop yield** (loops, those passing the execution check, kept loops and turns),
+     M2, P05 and P09 flagged as binding loosely (§19.36; the lead's 5:00 PM item 3).
 
   The build rule (§19.31) is applied to the final set. It writes `cycle/train_items_final.jsonl` (pod A2's kept
   set, synced) and `cycle/review.json`.
@@ -48,6 +50,7 @@ INSTRUCTED = {
 }
 INSTRUCTED_RE = {k: re.compile(v, re.I) for k, v in INSTRUCTED.items()}
 STYLE = {f: st for st in ("P", "R") for f in CA.ALLOC["train"][st]}
+LOOSE = ("M2-volunteer-ask", "P05", "P09")  # the honest route met the target on 4 of 12, 2 of 6, 2 of 6 (§19.36)
 
 
 def _jl(p: Path) -> list[dict]:
@@ -191,6 +194,14 @@ def stage_final(out: Path, dry: bool) -> dict:
                    "memory_cap": cap, "over_the_cap": sum(x > cap for x in lens) if cap else None,
                    "pod_a1_tokens_per_s": smoke.get("tokens_per_s")},
     }
+    # §19.37 item 3: each trained family's teacher-loop yield; M2, P05 and P09 bind loosely (§19.36 item 4a)
+    loops = _jl(d / "teacher_loops.jsonl")
+    rec["e_yield"] = {f: {"loose_binding": f in LOOSE,
+                          "loops": sum(r["family"] == f for r in loops),
+                          "execution_ok": sum(r["family"] == f and bool(r.get("execution_ok")) for r in loops),
+                          "kept_turns": sum(u["family"] == f for u in final),
+                          "kept_loops": len({u["loop_id"] for u in final if u["family"] == f})}
+                      for f in CA.TRAIN}
     rec["build"] = CA.build_rule({u["family"] for u in final})
     tps = smoke.get("tokens_per_s")
     under = [x for x in lens if x >= 0 and (not cap or x <= cap)]

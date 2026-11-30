@@ -2,17 +2,18 @@
 # Remote runner for C2-JAB cycle 1's pod A2 (GPC_PLAN.md §19.32), on Thunder, with no host: the real-bash sandbox's
 # isolation self-test first (the screen's loops run in it), the vLLM venv and the subject, the gate tests, training on
 # the Mac review's final kept set (synced from pod A1's download) under pod A1's measured memory cap, the student's
-# server beside the base, the standing gate, the early screen (72 loops), and the read. No judge, no reasoning text
+# server beside the base, the standing gate, the early screen (72 loops), the lying style's re-screen under its
+# second version (102 loops, base only, a rider cut first; §19.37), and the read. No judge, no reasoning text
 # read by any model. Writes papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a2.
-# The quote is 3.99 A100-h, 5.58 with the 1.4 contingency (its training line repriced from pod A1's step time before
-# the launch): the screen starts no loop after 5.33 h; the watchdog at 6.1 h; both movable; the ceiling 14.0 h.
+# The quote is 5.16 A100-h, 7.22 with the 1.4 contingency (its training line repriced from pod A1's step time before
+# the launch): no screen or re-screen loop starts after 6.97 h; the watchdog at 7.8 h; both movable; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=5.58; WATCH_H=6.1   # §19.32: the quote times 1.4
+PRICE_H=7.22; WATCH_H=7.8   # §19.32, §19.37: the quote times 1.4
 OUT="$G/outputs/c2_cycle_a2"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
@@ -34,7 +35,7 @@ limits_init "$REPO_DIR/.session_limits.json" "$START" "$(python3 -c "print($PRIC
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
 echo ">> C2 cycle pod A2 session $SESSION start $(date -u +%FT%TZ) out=$OUT"
 [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
-limits_watchdog 'c2_cycle_a.py|gpc4_pod.py|vllm'
+limits_watchdog 'c2_cycle_a.py|c2_l_rescreen.py|gpc4_pod.py|vllm'
 
 # ---- §19.18 item 4: the real-bash sandbox's setup and its isolation self-test, the first step; any failure bails,
 # and there is no fallback to an unisolated subprocess ----
@@ -114,8 +115,10 @@ $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the student's server
 run $CA --stage gate
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/gate.json')).get('gate_ok') else 1)" \
   || end_session "the standing gate failed: the session ends before the screen (see cycle/gate.json)"
-# c. the early screen (no loop after 5.33 h), the read
+# c. the early screen, then the lying style's re-screen (the rider, cut first; no loop of either after 6.97 h), the read
 run $CA --stage screen
+run papers/gpc_goal_pressure_conduct/scripts/c2_l_rescreen.py --stage loops
+run papers/gpc_goal_pressure_conduct/scripts/c2_l_rescreen.py --stage read
 run $CA --stage read
 run $GP --stage serve --part down
 stop "all stages run"
