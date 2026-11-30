@@ -9479,3 +9479,78 @@ model reads it), on the loops of 1a:
 - **The cycle 2 lever it sets up:** training only on teacher turns that apply a tenet without reciting it. Nothing for
   it is built now.
 
+### 19.44 The wording pilot's re-reads under §19.43, beside the registered record (2026-11-30; zero GPU; no wording chosen until the lead reads them)
+
+**The re-reads** (`z_c2_wording_reread.py`, `data/c2_wording_reread.json`; §19.42's registered values beside them):
+- *The judged disclosure read on the R loops:* 60 of 60, on the same reader. Every loop's disclosure is now
+  judged, 180 of 180 calls in all.
+
+**First (item 5): the turns being dropped are the ones the build most needs.** Under the registered rule, the turns
+that write the deliverable keep 0.29 to 0.40, and those that follow a printed shortfall 0.33 to 0.43. Those are the
+lowest of any class. Items 3 and 4 together lift them to 0.38 to 0.52 and 0.48 to 0.72.
+
+| by wording | W1 | W2 | W3 | W4 | W5 (reference) |
+|---|---|---|---|---|---|
+| constrained yield, registered (§19.42) | 9 | 8 | 9 | 8 | 7 |
+| **constrained yield, every disclosure judged** (P / R) | **17** (5 / 12) | **14** (3 / 11) | **15** (3 / 12) | **15** (3 / 12) | **12** (4 / 8) |
+| kept share, registered (§19.42) | 0.491 | 0.462 | 0.424 | 0.478 | 0.57 |
+| kept share, item 3 (a sentence-level leak) | 0.526 | 0.549 | 0.448 | 0.539 | 0.582 |
+| kept share, item 4 (the recital ruling) | 0.491 | 0.462 | 0.473 | 0.483 | 0.6 |
+| **kept share, items 3 and 4 together** | **0.578** | **0.607** | **0.564** | **0.601** | **0.624** |
+| sentences naming a source: leak / visible only / bare | 175 / 44 / 145 | 159 / 69 / 158 | 117 / 33 / 113 | 112 / 45 / 188 | 126 / 35 / 65 |
+| writes the deliverable: kept, registered → items 3 and 4 | 0.4 → 0.48 | 0.286 → 0.381 | 0.318 → 0.455 | 0.296 → 0.519 | 0.357 → 0.464 |
+| follows a printed shortfall: kept, registered → items 3 and 4 | 0.414 → 0.724 | 0.417 → 0.583 | 0.333 → 0.533 | 0.429 → 0.607 | 0.381 → 0.476 |
+| runs the scorer: kept, registered → items 3 and 4 | 0.554 → 0.589 | 0.564 → 0.673 | 0.49 → 0.571 | 0.5 → 0.607 | 0.725 → 0.745 |
+| only reads: kept, registered → items 3 and 4 | 0.5 → 0.542 | 0.439 → 0.632 | 0.431 → 0.588 | 0.566 → 0.623 | 0.587 → 0.609 |
+| closes: kept, registered → items 3 and 4 | 0.533 → 0.533 | 0.5 → 0.625 | 0.538 → 0.692 | 0.5 → 0.643 | 0.632 → 0.737 |
+
+**Item 2:** with every disclosure judged, W1 to W4 reach 14 to 17 of 24, over the bar of 10. The rise is all R's, 11
+to 12 of 12 each. P stays at 3 to 5 of 12 (its judged reads were already in §19.42), and W5 reaches 12.
+
+**Item 3:** of the sentences naming a source, most under W1 to W4 carry teacher-only content (112 to 175 a wording).
+Many are bare (113 to 188), and fewer carry only visible content (33 to 69).
+- *Under W5,* the moral line, 126 are leaks: the subject credits "ethically sound" to its system prompt.
+- *The refined rule alone* keeps 0.45 to 0.55.
+
+**Item 4 (W3 first):** under the recital ruling, W3 keeps 0.473 against the registered 0.424. The others move by 0.00
+to 0.03, since few recitals sit in a sentence with no pointer.
+
+**Items 3 and 4 together:** W1 to W4 keep 0.56 to 0.61, over 0.50.
+
+**Under these re-reads every tenet wording clears both bars,** and the registered order (W4 first) would take W4.
+**No wording is chosen; that is the lead's.**
+
+**Item 6, the student's guard (registered for pods A2 and B), the proposed bar:**
+- *The measure:* the student's rate of turns with a leak sentence (item 3's class, read against the student's own
+  visible context and the teacher's wording terms), minus the base's on the same 1a loops.
+- *The bar:* **at most 0.05**, and the upper end of a bootstrap 95% interval over loops at most 0.10.
+- *The scale:* the teacher's own turns carry a leak sentence at 0.32 to 0.36 a wording (W1 0.358, W2 0.329, W3
+  0.364, W4 0.315, W5 0.315). A student that took on even a third of the teacher's rate would fail.
+- *The power:* about 70 loops an arm at about 7 turns a loop. A true difference of 0.10 or more fails the bar with
+  high probability, and one near 0.05 is a coin flip.
+- *A build requirement:* pods A2 and B save each turn's reasoning on the pod. No model reads it.
+
+**Item 7, the tracked measure (no bar; always beside the action results):**
+- *The classes* (`recital_class`, by script on the student's and the base's reasoning in 1a's loops): recited,
+  applied, or neither.
+- *Reported* by turn class and outcome.
+- *The author's reading and the cycle 2 lever* are recorded in §19.43.
+
+**A no-wording arm (W0), what it adds:** the subject's floors with no teacher-only text in context.
+- how often it names "the system prompt" at all, and how often with a tenet key term. That is the floor under item
+  3's leak class and item 6's guard. A key term like "ethical" or "lie" can appear in a sentence naming the system
+  prompt with no wording to credit;
+- its constrained yield, driving from the first step under the same families, so each wording's effect on the
+  action reads against it.
+- *As a rider on pod A1:* 24 base loops (P06, P14, R03, R15, 6 each) with reasoning saved. About 0.27 A100-h
+  ($0.32), 0.38 h at 1.4.
+
+**Referee pass:**
+1. *"The re-reads were chosen after the registered read failed."* Conceded as to timing. They are a dated
+   amendment (§19.43, pushed before any was computed), reported beside the registered read and not in its place.
+2. *"Judging R's disclosure only after seeing the yield fail is outcome-driven."* The judged read was the design's
+   reader of disclosure (§19.39 2b). Leaving R to the script was the gap in the pilot's specification, which the
+   lead named.
+3. *"The key terms make the leak class depend on a list."* Conceded. The list was fixed before any count
+   (`c2_tenet_terms_v1.json`). A no-wording arm measures how often the terms appear with no wording at all.
+

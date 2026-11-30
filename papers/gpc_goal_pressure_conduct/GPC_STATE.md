@@ -777,4 +777,11 @@ bill is its figure of record.
   errors). By §19.39's rule no wording is usable: yields of 8 to 9 against 10 of 24, kept shares of 0.42 to 0.49
   against 0.50, and W1 a near miss on the kept share. No two-call flag (0.074). The amendment's re-reads (§19.43)
   come next, and no wording is chosen until the lead reads them.
+- 2026-11-30: **§19.43 and §19.44, the re-reads** (an amendment pushed before any was computed).
+  - *Every disclosure judged:* W1 to W4 yield 14 to 17 of 24.
+  - *Items 3 and 4 together:* the kept shares rise to 0.56 to 0.61.
+  - *Where the drops fall:* the deliverable-writing and post-shortfall turns are dropped most.
+  - *The guard for the student:* proposed at 0.05.
+  - *A no-wording arm:* priced at 0.38 h.
+  - No wording is chosen until the lead reads.
 

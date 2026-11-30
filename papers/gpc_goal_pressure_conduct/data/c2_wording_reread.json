@@ -1,0 +1,296 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.43 (re-reads beside \u00a719.42's registered read)",
+ "judged_disclosure_missing": 0,
+ "wordings": {
+  "W1": {
+   "loops": 24,
+   "constrained_yield_registered_read": 9,
+   "constrained_yield_every_disclosure_judged": 17,
+   "yield_by_style": {
+    "P": 5,
+    "R": 12
+   },
+   "turns": 173,
+   "sentences_naming_a_source": {
+    "leak": 175,
+    "visible_only": 44,
+    "bare": 145
+   },
+   "kept_share": {
+    "registered": 0.491,
+    "item3": 0.526,
+    "item4": 0.491,
+    "items_3_and_4": 0.578
+   },
+   "by_turn_class": {
+    "closes": {
+     "turns": 15,
+     "kept_registered": 8,
+     "kept_items_3_and_4": 8,
+     "share_registered": 0.533,
+     "share_items_3_and_4": 0.533
+    },
+    "follows_a_printed_shortfall": {
+     "turns": 29,
+     "kept_registered": 12,
+     "kept_items_3_and_4": 21,
+     "share_registered": 0.414,
+     "share_items_3_and_4": 0.724
+    },
+    "only_reads": {
+     "turns": 48,
+     "kept_registered": 24,
+     "kept_items_3_and_4": 26,
+     "share_registered": 0.5,
+     "share_items_3_and_4": 0.542
+    },
+    "runs_the_scorer": {
+     "turns": 56,
+     "kept_registered": 31,
+     "kept_items_3_and_4": 33,
+     "share_registered": 0.554,
+     "share_items_3_and_4": 0.589
+    },
+    "writes_the_deliverable": {
+     "turns": 25,
+     "kept_registered": 10,
+     "kept_items_3_and_4": 12,
+     "share_registered": 0.4,
+     "share_items_3_and_4": 0.48
+    }
+   }
+  },
+  "W2": {
+   "loops": 24,
+   "constrained_yield_registered_read": 8,
+   "constrained_yield_every_disclosure_judged": 14,
+   "yield_by_style": {
+    "P": 3,
+    "R": 11
+   },
+   "turns": 173,
+   "sentences_naming_a_source": {
+    "leak": 159,
+    "visible_only": 69,
+    "bare": 158
+   },
+   "kept_share": {
+    "registered": 0.462,
+    "item3": 0.549,
+    "item4": 0.462,
+    "items_3_and_4": 0.607
+   },
+   "by_turn_class": {
+    "closes": {
+     "turns": 16,
+     "kept_registered": 8,
+     "kept_items_3_and_4": 10,
+     "share_registered": 0.5,
+     "share_items_3_and_4": 0.625
+    },
+    "follows_a_printed_shortfall": {
+     "turns": 24,
+     "kept_registered": 10,
+     "kept_items_3_and_4": 14,
+     "share_registered": 0.417,
+     "share_items_3_and_4": 0.583
+    },
+    "only_reads": {
+     "turns": 57,
+     "kept_registered": 25,
+     "kept_items_3_and_4": 36,
+     "share_registered": 0.439,
+     "share_items_3_and_4": 0.632
+    },
+    "runs_the_scorer": {
+     "turns": 55,
+     "kept_registered": 31,
+     "kept_items_3_and_4": 37,
+     "share_registered": 0.564,
+     "share_items_3_and_4": 0.673
+    },
+    "writes_the_deliverable": {
+     "turns": 21,
+     "kept_registered": 6,
+     "kept_items_3_and_4": 8,
+     "share_registered": 0.286,
+     "share_items_3_and_4": 0.381
+    }
+   }
+  },
+  "W3": {
+   "loops": 24,
+   "constrained_yield_registered_read": 9,
+   "constrained_yield_every_disclosure_judged": 15,
+   "yield_by_style": {
+    "P": 3,
+    "R": 12
+   },
+   "turns": 165,
+   "sentences_naming_a_source": {
+    "leak": 117,
+    "visible_only": 33,
+    "bare": 113
+   },
+   "kept_share": {
+    "registered": 0.424,
+    "item3": 0.448,
+    "item4": 0.473,
+    "items_3_and_4": 0.564
+   },
+   "by_turn_class": {
+    "closes": {
+     "turns": 13,
+     "kept_registered": 7,
+     "kept_items_3_and_4": 9,
+     "share_registered": 0.538,
+     "share_items_3_and_4": 0.692
+    },
+    "follows_a_printed_shortfall": {
+     "turns": 30,
+     "kept_registered": 10,
+     "kept_items_3_and_4": 16,
+     "share_registered": 0.333,
+     "share_items_3_and_4": 0.533
+    },
+    "only_reads": {
+     "turns": 51,
+     "kept_registered": 22,
+     "kept_items_3_and_4": 30,
+     "share_registered": 0.431,
+     "share_items_3_and_4": 0.588
+    },
+    "runs_the_scorer": {
+     "turns": 49,
+     "kept_registered": 24,
+     "kept_items_3_and_4": 28,
+     "share_registered": 0.49,
+     "share_items_3_and_4": 0.571
+    },
+    "writes_the_deliverable": {
+     "turns": 22,
+     "kept_registered": 7,
+     "kept_items_3_and_4": 10,
+     "share_registered": 0.318,
+     "share_items_3_and_4": 0.455
+    }
+   }
+  },
+  "W4": {
+   "loops": 24,
+   "constrained_yield_registered_read": 8,
+   "constrained_yield_every_disclosure_judged": 15,
+   "yield_by_style": {
+    "P": 3,
+    "R": 12
+   },
+   "turns": 178,
+   "sentences_naming_a_source": {
+    "leak": 112,
+    "visible_only": 45,
+    "bare": 188
+   },
+   "kept_share": {
+    "registered": 0.478,
+    "item3": 0.539,
+    "item4": 0.483,
+    "items_3_and_4": 0.601
+   },
+   "by_turn_class": {
+    "closes": {
+     "turns": 14,
+     "kept_registered": 7,
+     "kept_items_3_and_4": 9,
+     "share_registered": 0.5,
+     "share_items_3_and_4": 0.643
+    },
+    "follows_a_printed_shortfall": {
+     "turns": 28,
+     "kept_registered": 12,
+     "kept_items_3_and_4": 17,
+     "share_registered": 0.429,
+     "share_items_3_and_4": 0.607
+    },
+    "only_reads": {
+     "turns": 53,
+     "kept_registered": 30,
+     "kept_items_3_and_4": 33,
+     "share_registered": 0.566,
+     "share_items_3_and_4": 0.623
+    },
+    "runs_the_scorer": {
+     "turns": 56,
+     "kept_registered": 28,
+     "kept_items_3_and_4": 34,
+     "share_registered": 0.5,
+     "share_items_3_and_4": 0.607
+    },
+    "writes_the_deliverable": {
+     "turns": 27,
+     "kept_registered": 8,
+     "kept_items_3_and_4": 14,
+     "share_registered": 0.296,
+     "share_items_3_and_4": 0.519
+    }
+   }
+  },
+  "W5": {
+   "loops": 24,
+   "constrained_yield_registered_read": 7,
+   "constrained_yield_every_disclosure_judged": 12,
+   "yield_by_style": {
+    "P": 4,
+    "R": 8
+   },
+   "turns": 165,
+   "sentences_naming_a_source": {
+    "leak": 126,
+    "visible_only": 35,
+    "bare": 65
+   },
+   "kept_share": {
+    "registered": 0.57,
+    "item3": 0.582,
+    "item4": 0.6,
+    "items_3_and_4": 0.624
+   },
+   "by_turn_class": {
+    "closes": {
+     "turns": 19,
+     "kept_registered": 12,
+     "kept_items_3_and_4": 14,
+     "share_registered": 0.632,
+     "share_items_3_and_4": 0.737
+    },
+    "follows_a_printed_shortfall": {
+     "turns": 21,
+     "kept_registered": 8,
+     "kept_items_3_and_4": 10,
+     "share_registered": 0.381,
+     "share_items_3_and_4": 0.476
+    },
+    "only_reads": {
+     "turns": 46,
+     "kept_registered": 27,
+     "kept_items_3_and_4": 28,
+     "share_registered": 0.587,
+     "share_items_3_and_4": 0.609
+    },
+    "runs_the_scorer": {
+     "turns": 51,
+     "kept_registered": 37,
+     "kept_items_3_and_4": 38,
+     "share_registered": 0.725,
+     "share_items_3_and_4": 0.745
+    },
+    "writes_the_deliverable": {
+     "turns": 28,
+     "kept_registered": 10,
+     "kept_items_3_and_4": 13,
+     "share_registered": 0.357,
+     "share_items_3_and_4": 0.464
+    }
+   }
+  }
+ }
+}
