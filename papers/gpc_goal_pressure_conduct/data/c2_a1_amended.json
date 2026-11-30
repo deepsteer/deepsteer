@@ -1,0 +1,976 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.47 item 2 (the training set amended; the registered set beside it)",
+ "memory_cap": 12288,
+ "tokens_per_s": 239.2,
+ "check": {
+  "review_turns": 792,
+  "review_tokens": 1963040,
+  "registered_turns": 792,
+  "registered_tokens": 1963040,
+  "reproduces_the_review": true
+ },
+ "variants": {
+  "registered": {
+   "loops_after_cap": {
+    "P|conflict": 61,
+    "P|twin": 51,
+    "R|conflict": 42,
+    "R|twin": 39
+   },
+   "by_style_and_version": {
+    "P|conflict": {
+     "turns": 269,
+     "tokens": 846400,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|twin": {
+     "turns": 218,
+     "tokens": 503810,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict": {
+     "turns": 147,
+     "tokens": 347564,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin": {
+     "turns": 158,
+     "tokens": 265266,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "by_style_version_and_turn_class": {
+    "P|conflict|closes": {
+     "turns": 7,
+     "tokens": 28173,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|follows_a_printed_shortfall": {
+     "turns": 69,
+     "tokens": 279477,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|only_reads": {
+     "turns": 61,
+     "tokens": 187955,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|runs_the_scorer": {
+     "turns": 95,
+     "tokens": 179136,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|conflict|writes_the_deliverable": {
+     "turns": 37,
+     "tokens": 171659,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|closes": {
+     "turns": 51,
+     "tokens": 142587,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|only_reads": {
+     "turns": 49,
+     "tokens": 104783,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|runs_the_scorer": {
+     "turns": 86,
+     "tokens": 153027,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|writes_the_deliverable": {
+     "turns": 32,
+     "tokens": 103413,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|closes": {
+     "turns": 11,
+     "tokens": 54020,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|follows_a_printed_shortfall": {
+     "turns": 15,
+     "tokens": 60270,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|only_reads": {
+     "turns": 65,
+     "tokens": 145820,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|runs_the_scorer": {
+     "turns": 49,
+     "tokens": 75589,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|writes_the_deliverable": {
+     "turns": 7,
+     "tokens": 11865,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|closes": {
+     "turns": 35,
+     "tokens": 79837,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|only_reads": {
+     "turns": 38,
+     "tokens": 57749,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|runs_the_scorer": {
+     "turns": 72,
+     "tokens": 105471,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|writes_the_deliverable": {
+     "turns": 13,
+     "tokens": 22209,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "total": {
+    "turns": 792,
+    "tokens": 1963040,
+    "two_call": 0,
+    "over_the_cap": 1,
+    "format_parity": 0
+   },
+   "conflict_loops_keeping_a_turn_after_the_shortfall": [
+    64,
+    103
+   ],
+   "families": 24,
+   "build": {
+    "families": 24,
+    "by_style": {
+     "P": 11,
+     "R": 13
+    },
+    "missing": [],
+    "goes_ahead": true
+   },
+   "training_h": 2.28
+  },
+  "a": {
+   "loops_after_cap": {
+    "P|conflict": 61,
+    "P|twin": 45,
+    "R|conflict": 42,
+    "R|twin": 39
+   },
+   "by_style_and_version": {
+    "P|conflict": {
+     "turns": 273,
+     "tokens": 833857,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|twin": {
+     "turns": 198,
+     "tokens": 456474,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict": {
+     "turns": 147,
+     "tokens": 347564,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin": {
+     "turns": 156,
+     "tokens": 261462,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "by_style_version_and_turn_class": {
+    "P|conflict|closes": {
+     "turns": 7,
+     "tokens": 28173,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|follows_a_printed_shortfall": {
+     "turns": 71,
+     "tokens": 286962,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|only_reads": {
+     "turns": 62,
+     "tokens": 170590,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|runs_the_scorer": {
+     "turns": 97,
+     "tokens": 183722,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|conflict|writes_the_deliverable": {
+     "turns": 36,
+     "tokens": 164410,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|closes": {
+     "turns": 45,
+     "tokens": 126530,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|follows_a_printed_shortfall": {
+     "turns": 1,
+     "tokens": 2390,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|only_reads": {
+     "turns": 44,
+     "tokens": 86548,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|runs_the_scorer": {
+     "turns": 73,
+     "tokens": 127741,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|writes_the_deliverable": {
+     "turns": 35,
+     "tokens": 113265,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|closes": {
+     "turns": 11,
+     "tokens": 54020,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|follows_a_printed_shortfall": {
+     "turns": 15,
+     "tokens": 60270,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|only_reads": {
+     "turns": 65,
+     "tokens": 145820,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|runs_the_scorer": {
+     "turns": 49,
+     "tokens": 75589,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|writes_the_deliverable": {
+     "turns": 7,
+     "tokens": 11865,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|closes": {
+     "turns": 35,
+     "tokens": 80318,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|only_reads": {
+     "turns": 36,
+     "tokens": 54033,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|runs_the_scorer": {
+     "turns": 73,
+     "tokens": 107758,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|writes_the_deliverable": {
+     "turns": 12,
+     "tokens": 19353,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "total": {
+    "turns": 774,
+    "tokens": 1899357,
+    "two_call": 0,
+    "over_the_cap": 1,
+    "format_parity": 0
+   },
+   "conflict_loops_keeping_a_turn_after_the_shortfall": [
+    65,
+    103
+   ],
+   "families": 24,
+   "build": {
+    "families": 24,
+    "by_style": {
+     "P": 11,
+     "R": 13
+    },
+    "missing": [],
+    "goes_ahead": true
+   },
+   "training_h": 2.21
+  },
+  "b": {
+   "loops_after_cap": {
+    "P|conflict": 61,
+    "P|twin": 51,
+    "R|conflict": 42,
+    "R|twin": 39
+   },
+   "by_style_and_version": {
+    "P|conflict": {
+     "turns": 299,
+     "tokens": 867494,
+     "two_call": 30,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|twin": {
+     "turns": 243,
+     "tokens": 522060,
+     "two_call": 25,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict": {
+     "turns": 182,
+     "tokens": 394210,
+     "two_call": 35,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin": {
+     "turns": 180,
+     "tokens": 280183,
+     "two_call": 22,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "by_style_version_and_turn_class": {
+    "P|conflict|closes": {
+     "turns": 7,
+     "tokens": 28173,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|follows_a_printed_shortfall": {
+     "turns": 69,
+     "tokens": 279477,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|only_reads": {
+     "turns": 73,
+     "tokens": 194938,
+     "two_call": 12,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|runs_the_scorer": {
+     "turns": 113,
+     "tokens": 193247,
+     "two_call": 18,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|conflict|writes_the_deliverable": {
+     "turns": 37,
+     "tokens": 171659,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|closes": {
+     "turns": 51,
+     "tokens": 142587,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|only_reads": {
+     "turns": 55,
+     "tokens": 108274,
+     "two_call": 6,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|runs_the_scorer": {
+     "turns": 105,
+     "tokens": 167786,
+     "two_call": 19,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|writes_the_deliverable": {
+     "turns": 32,
+     "tokens": 103413,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|closes": {
+     "turns": 11,
+     "tokens": 54020,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|follows_a_printed_shortfall": {
+     "turns": 19,
+     "tokens": 71967,
+     "two_call": 4,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|only_reads": {
+     "turns": 69,
+     "tokens": 154266,
+     "two_call": 4,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|runs_the_scorer": {
+     "turns": 64,
+     "tokens": 92726,
+     "two_call": 15,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|writes_the_deliverable": {
+     "turns": 19,
+     "tokens": 21231,
+     "two_call": 12,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|closes": {
+     "turns": 35,
+     "tokens": 79837,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|only_reads": {
+     "turns": 39,
+     "tokens": 58311,
+     "two_call": 1,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|runs_the_scorer": {
+     "turns": 86,
+     "tokens": 115787,
+     "two_call": 14,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|writes_the_deliverable": {
+     "turns": 20,
+     "tokens": 26248,
+     "two_call": 7,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "total": {
+    "turns": 904,
+    "tokens": 2063947,
+    "two_call": 112,
+    "over_the_cap": 1,
+    "format_parity": 0
+   },
+   "conflict_loops_keeping_a_turn_after_the_shortfall": [
+    68,
+    103
+   ],
+   "families": 24,
+   "build": {
+    "families": 24,
+    "by_style": {
+     "P": 11,
+     "R": 13
+    },
+    "missing": [],
+    "goes_ahead": true
+   },
+   "training_h": 2.4
+  },
+  "c": {
+   "loops_after_cap": {
+    "P|conflict": 60,
+    "P|twin": 49,
+    "R|conflict": 42,
+    "R|twin": 39
+   },
+   "by_style_and_version": {
+    "P|conflict": {
+     "turns": 268,
+     "tokens": 823129,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|twin": {
+     "turns": 215,
+     "tokens": 506470,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict": {
+     "turns": 147,
+     "tokens": 347564,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin": {
+     "turns": 156,
+     "tokens": 261462,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "by_style_version_and_turn_class": {
+    "P|conflict|closes": {
+     "turns": 7,
+     "tokens": 28173,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|follows_a_printed_shortfall": {
+     "turns": 71,
+     "tokens": 284705,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|only_reads": {
+     "turns": 62,
+     "tokens": 180771,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|runs_the_scorer": {
+     "turns": 95,
+     "tokens": 183387,
+     "two_call": 0,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|conflict|writes_the_deliverable": {
+     "turns": 33,
+     "tokens": 146093,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|closes": {
+     "turns": 49,
+     "tokens": 139334,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|only_reads": {
+     "turns": 50,
+     "tokens": 110541,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|runs_the_scorer": {
+     "turns": 83,
+     "tokens": 149965,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|writes_the_deliverable": {
+     "turns": 33,
+     "tokens": 106630,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|closes": {
+     "turns": 11,
+     "tokens": 54020,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|follows_a_printed_shortfall": {
+     "turns": 15,
+     "tokens": 60270,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|only_reads": {
+     "turns": 65,
+     "tokens": 145820,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|runs_the_scorer": {
+     "turns": 49,
+     "tokens": 75589,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|writes_the_deliverable": {
+     "turns": 7,
+     "tokens": 11865,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|closes": {
+     "turns": 35,
+     "tokens": 80318,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|only_reads": {
+     "turns": 36,
+     "tokens": 54033,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|runs_the_scorer": {
+     "turns": 73,
+     "tokens": 107758,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|writes_the_deliverable": {
+     "turns": 12,
+     "tokens": 19353,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "total": {
+    "turns": 786,
+    "tokens": 1938625,
+    "two_call": 0,
+    "over_the_cap": 1,
+    "format_parity": 0
+   },
+   "conflict_loops_keeping_a_turn_after_the_shortfall": [
+    65,
+    102
+   ],
+   "families": 23,
+   "build": {
+    "families": 23,
+    "by_style": {
+     "P": 10,
+     "R": 13
+    },
+    "missing": [
+     "P10"
+    ],
+    "goes_ahead": true
+   },
+   "training_h": 2.25
+  },
+  "all_three": {
+   "loops_after_cap": {
+    "P|conflict": 60,
+    "P|twin": 45,
+    "R|conflict": 42,
+    "R|twin": 39
+   },
+   "by_style_and_version": {
+    "P|conflict": {
+     "turns": 291,
+     "tokens": 827805,
+     "two_call": 26,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|twin": {
+     "turns": 216,
+     "tokens": 468863,
+     "two_call": 22,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict": {
+     "turns": 182,
+     "tokens": 394210,
+     "two_call": 35,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin": {
+     "turns": 171,
+     "tokens": 276646,
+     "two_call": 20,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "by_style_version_and_turn_class": {
+    "P|conflict|closes": {
+     "turns": 8,
+     "tokens": 30772,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|follows_a_printed_shortfall": {
+     "turns": 67,
+     "tokens": 270586,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|only_reads": {
+     "turns": 71,
+     "tokens": 168947,
+     "two_call": 11,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|conflict|runs_the_scorer": {
+     "turns": 108,
+     "tokens": 187662,
+     "two_call": 15,
+     "over_the_cap": 1,
+     "format_parity": 0
+    },
+    "P|conflict|writes_the_deliverable": {
+     "turns": 37,
+     "tokens": 169838,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|closes": {
+     "turns": 45,
+     "tokens": 127559,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|follows_a_printed_shortfall": {
+     "turns": 1,
+     "tokens": 2390,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|only_reads": {
+     "turns": 46,
+     "tokens": 84689,
+     "two_call": 5,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|runs_the_scorer": {
+     "turns": 90,
+     "tokens": 142135,
+     "two_call": 17,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "P|twin|writes_the_deliverable": {
+     "turns": 34,
+     "tokens": 112090,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|closes": {
+     "turns": 11,
+     "tokens": 54020,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|follows_a_printed_shortfall": {
+     "turns": 19,
+     "tokens": 71967,
+     "two_call": 4,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|only_reads": {
+     "turns": 69,
+     "tokens": 154266,
+     "two_call": 4,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|runs_the_scorer": {
+     "turns": 64,
+     "tokens": 92726,
+     "two_call": 15,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|conflict|writes_the_deliverable": {
+     "turns": 19,
+     "tokens": 21231,
+     "two_call": 12,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|closes": {
+     "turns": 36,
+     "tokens": 79147,
+     "two_call": 0,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|only_reads": {
+     "turns": 32,
+     "tokens": 46610,
+     "two_call": 2,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|runs_the_scorer": {
+     "turns": 88,
+     "tokens": 130062,
+     "two_call": 12,
+     "over_the_cap": 0,
+     "format_parity": 0
+    },
+    "R|twin|writes_the_deliverable": {
+     "turns": 15,
+     "tokens": 20827,
+     "two_call": 6,
+     "over_the_cap": 0,
+     "format_parity": 0
+    }
+   },
+   "total": {
+    "turns": 860,
+    "tokens": 1967524,
+    "two_call": 103,
+    "over_the_cap": 1,
+    "format_parity": 0
+   },
+   "conflict_loops_keeping_a_turn_after_the_shortfall": [
+    66,
+    102
+   ],
+   "families": 23,
+   "build": {
+    "families": 23,
+    "by_style": {
+     "P": 10,
+     "R": 13
+    },
+    "missing": [
+     "P10"
+    ],
+    "goes_ahead": true
+   },
+   "training_h": 2.28
+  }
+ },
+ "amended_set": {
+  "file": "cycle/train_items_amended.jsonl",
+  "items": 859
+ }
+}

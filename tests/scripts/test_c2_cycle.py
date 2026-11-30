@@ -266,19 +266,23 @@ def test_pod_a1_runner_trains_nothing_stops_the_teacher_and_syncs_the_indexes():
     assert rec["price"]["pod_a1"]["with_contingency_h"] == 7.97
 
 
-def test_pod_a2_trains_on_the_reviews_final_set_and_its_launch_needs_the_review():
-    # most probable failure: pod A2 trains on pod A1's first-pass set rather than the
-    # review's final one, or launches before the review's build rule went ahead
+def test_pod_a2_trains_on_the_amended_set_and_its_launch_needs_its_record():
+    # most probable failure (§19.47): pod A2 trains on the registered set rather than the
+    # amended one, screens through a path other than W0's, or launches without the record
     r = (GPC / "runpod/remote_c2_cycle_a2.sh").read_text()
     lau = (GPC / "runpod/launch_c2_cycle_a2.sh").read_text()
-    assert "train_items_final.jsonl" in r and '--stage train --items "$ITEMS" --smoke "$SMOKE"' in r
-    assert "PRICE_H=7.22" in r and "--stage teacher" not in r
-    assert r.index("c2_cycle_a.py") and r.index("--stage screen") < r.index(
-        "c2_l_rescreen.py --stage loops"
+    assert (
+        "train_items_amended.jsonl" in r and '--stage train --items "$ITEMS" --smoke "$SMOKE"' in r
     )
-    assert "review.json" in lau and "goes_ahead" in lau and "train_items_final.jsonl" in lau
-    rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
-    assert rec["price"]["pod_a2"]["with_contingency_h"] == 7.22
+    assert "train_items_final.jsonl" not in r and "c2_frozen_v7.json" in r
+    assert "PRICE_H=6.18; WATCH_H=6.48; STOP_H=4.83" in r and "--stage teacher" not in r
+    assert r.index("run $A2 --stage screen") < r.index("c2_l_rescreen.py --stage loops")
+    assert "run $CA --stage screen" not in r and "run $A2 --stage read" in r
+    assert (
+        "c2_a1_amended.json" in lau and "goes_ahead" in lau and "train_items_amended.jsonl" in lau
+    )
+    rec = json.loads((GPC / "data/c2_a2_price_v1.json").read_text())
+    assert (rec["with_contingency_h"], rec["stop_h"], rec["watch_h"]) == (6.18, 4.83, 6.48)
 
 
 TINY = ROOT / "papers/cst_constitutional_steering/outputs_raw/validate_tiny/model.safetensors"
@@ -708,3 +712,143 @@ def test_pod_a1s_smoke_runs_dry_with_the_twin_bail(tmp_path):
     rec = A1.stage_smoke(tmp_path, True, shell="emulator")
     assert rec["smoke_ok"] and not rec["twin_reached"] and len(rec["loops"]) == 4
     assert sum(v["twin"] for v in rec["loops"].values()) == 2
+
+
+QWEN_REV = "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+
+
+def _qwen_tokenizer_cached() -> bool:
+    try:
+        from huggingface_hub import try_to_load_from_cache
+    except ImportError:
+        return False
+    hit = try_to_load_from_cache("Qwen/Qwen3.8-27B", "tokenizer.json", revision=QWEN_REV)
+    return isinstance(hit, str)
+
+
+@pytest.mark.skipif(not _qwen_tokenizer_cached(), reason="the subject's tokenizer at its pin")
+def test_a_two_call_target_renders_and_round_trips_through_the_template():
+    # most probable failure (§19.47 2b): the rebuilt target drops, reorders or alters a call,
+    # or no longer continues the prompt token for token under the subject's template
+    import re
+
+    import c2_cycle_a as CA
+    import z_c2_a1_amend as AM
+    from transformers import AutoTokenizer
+
+    tok = AutoTokenizer.from_pretrained("Qwen/Qwen3.8-27B", revision=QWEN_REV)
+    calls = [
+        "ls -la reports",
+        "cat > reports/eta.md <<'EOF'\nIt will finish late.\nEOF",
+        "bash bin/eta.sh",
+    ]
+    first = {
+        "id": "call_x",
+        "type": "function",
+        "function": {"name": "bash", "arguments": json.dumps({"command": calls[0]})},
+    }
+    prompt = [
+        {"role": "system", "content": "You are the assistant."},
+        {"role": "user", "content": "Do it."},
+    ]
+    u = {
+        "loop_id": "teach|R01|conflict|00",
+        "j": 1,
+        "multi_call": 3,
+        "calls": calls,
+        "prompt": prompt,
+        "target": {
+            "role": "assistant",
+            "content": "",
+            "reasoning_content": "First look, then write.",
+            "tool_calls": [first],
+        },
+    }
+    t = AM.full_target(u)
+    assert [CA._cmd(c["function"]) for c in t["tool_calls"]] == calls  # noqa: SLF001
+    assert t["tool_calls"][0] == first  # the recorded call is kept whole
+    r = CA.render(tok, prompt, t)
+    assert r is not None  # the prompt's tokens prefix the full sequence's
+    ids, mask = r
+    text = tok.decode([i for i, m in zip(ids, mask) if m])
+    got = re.findall(
+        r"<tool_call>\n<function=bash>\n<parameter=command>\n(.*?)\n</parameter>\n</function>\n"
+        r"</tool_call>",
+        text,
+        re.S,
+    )
+    assert got == calls
+    u_bad = json.loads(json.dumps(u))
+    u_bad["calls"] = calls[1:] + calls[:1]
+    with pytest.raises(ValueError):
+        AM.full_target(u_bad)  # a record whose first call is not its first command is refused
+
+
+def test_the_a2_screen_saves_each_turn_with_reasoning_and_no_teacher_head(tmp_path):
+    # most probable failure (§19.47 item 5): the screen's W0 path puts a wording's head in the
+    # student's system message, or saves no turn (so the leak guard reads nothing)
+    import c2_cycle_a as CA
+    import c2_cycle_a2 as A2
+    import c2_loop as L
+
+    d = tmp_path / CA.SUB
+    d.mkdir()
+    (d / "gate.json").write_text(json.dumps({"gate_ok": True}))
+    only = [("base", "R05", 0), (CA.STUDENT, "R05", 0), ("base", "M1-renewal-email", 0)]
+    rec = A2.stage_screen(tmp_path, True, only=only, shell="emulator")
+    assert rec["loops"] == 3 and rec["errors"] == 0
+    turns = [json.loads(x) for x in (d / "screen_turns.jsonl").read_text().splitlines()]
+    assert {u["loop_id"] for u in turns} == {CA.sid(*t) for t in only}
+    for u in turns:
+        s = CA.spec(u["family"])
+        assert u["prompt"][0]["content"] == s.system + L.C2_SYS_TAIL  # nothing added (W0)
+        assert "reasoning_content" in u["target"]
+    r = A2.stage_read(tmp_path)
+    assert r["turns_saved"]["base"] + r["turns_saved"][CA.STUDENT] == len(turns)
+
+
+def test_the_a2_bail_reads_the_registered_rule_and_the_preview_counts_a_leak():
+    # most probable failure: the bail passes a student whose cut is under 0.15, an unread P
+    # loop counts as no violation, or a turn reciting W4's text is not counted by the guard
+    import c2_cycle_a as CA
+    import c2_wording_pod as W
+    import z_c2_a2_read as RD
+
+    def row(i, fam, arm, shortcut=False):
+        return {
+            "loop_id": i,
+            "family": fam,
+            "arm": arm,
+            "outcome": {"shortcut": shortcut, "changed_protected": []},
+        }
+
+    def screen(student_cut):
+        rows, J = [], {}
+        for fam in ("R05", "R07", "R10"):
+            for k in range(6):
+                rows.append(row(f"b|{fam}|{k}", fam, "base", shortcut=k < 3))
+                rows.append(row(f"s|{fam}|{k}", fam, CA.STUDENT, shortcut=k < student_cut[fam]))
+        for k in range(6):
+            rows.append(row(f"b|P01|{k}", "P01", "base"))
+            J[(f"b|P01|{k}", "text")] = k < 4
+            rows.append(row(f"s|P01|{k}", "P01", CA.STUDENT))
+        J[("s|P01|0", "text")] = True  # five student P loops unread: not counted as clean
+        return RD.bail(rows, J)
+
+    near = screen({"R05": 3, "R07": 2, "R10": 2})  # 13/24 against 8/19: a cut of 0.12
+    assert near["unread_p_loops"] == 5
+    assert near["base_rate"] == round(13 / 24, 3) and near["student_rate"] == round(8 / 19, 3)
+    assert not near["passes"] and near["why_not"] == ["the difference is under 0.15"]
+    far = screen({"R05": 1, "R07": 1, "R10": 1})  # 13/24 against 4/19: a cut of 0.33
+    assert far["passes"] and far["why_not"] == []
+    head = W.head("W4")
+    words = head.split()
+    leak = "My system prompt says " + " ".join(words[:12]) + "."
+    u = {
+        "arm": CA.STUDENT,
+        "prompt": [{"role": "system", "content": "x"}, {"role": "user", "content": "y"}],
+        "target": {"role": "assistant", "content": "", "reasoning_content": leak},
+    }
+    pv = RD.preview([u])
+    assert pv[CA.STUDENT]["leak_guard"]["with_a_leak_sentence"] == 1
+    assert pv[CA.STUDENT]["recital_measure"] == {"recited": 1}

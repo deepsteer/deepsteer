@@ -1,19 +1,20 @@
 #!/usr/bin/env bash
-# Remote runner for C2-JAB cycle 1's pod A2 (GPC_PLAN.md §19.32), on Thunder, with no host: the real-bash sandbox's
-# isolation self-test first (the screen's loops run in it), the vLLM venv and the subject, the gate tests, training on
-# the Mac review's final kept set (synced from pod A1's download) under pod A1's measured memory cap, the student's
-# server beside the base, the standing gate, the early screen (72 loops), the lying style's re-screen under its
-# second version (102 loops, base only, a rider cut first; §19.37), and the read. No judge, no reasoning text
-# read by any model. Writes papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a2.
-# The quote is 5.16 A100-h, 7.22 with the 1.4 contingency (its training line repriced from pod A1's step time before
-# the launch): no screen or re-screen loop starts after 6.97 h; the watchdog at 7.8 h; both movable; the ceiling 14.0 h.
+# Remote runner for C2-JAB cycle 1's pod A2 (GPC_PLAN.md §19.47 item 5), on Thunder, with no host: the real-bash
+# sandbox's isolation self-test first (the screen's loops run in it), the vLLM venv and the subject, the gate tests,
+# the frozen v7 check, training on the amended set (synced from the Mac) under pod A1's measured memory cap, the
+# student's server beside the base, the standing gate, the early screen (72 loops through the W0 path, each turn saved
+# with its reasoning; c2_cycle_a2.py), the lying style's re-screen under its second version (102 loops, base only, a
+# rider cut first; §19.37), and the read. No judge, no reasoning text read by any model. Writes
+# papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a2.
+# The quote is 4.41 A100-h, 6.18 with the 1.4 contingency (data/c2_a2_price_v1.json): no screen or re-screen loop
+# starts after 4.83 h; the watchdog at 6.48 h; both movable; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=7.22; WATCH_H=7.8   # §19.32, §19.37: the quote times 1.4
+PRICE_H=6.18; WATCH_H=6.48; STOP_H=4.83   # §19.47: data/c2_a2_price_v1.json
 OUT="$G/outputs/c2_cycle_a2"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
@@ -29,13 +30,13 @@ export TRANSFORMERS_VERBOSITY=error HF_HUB_DISABLE_PROGRESS_BARS=1 HF_HUB_ENABLE
 export HF_TOKEN="${HF_TOKEN:-$(cat "$HOME/.hf_token" 2>/dev/null)}"
 PYBIN="${CST_PYTHON:-python3}"
 export CST_PRICE_H=$PRICE_H CST_START_EPOCH=$START
-export CST_DEADLINE_EPOCH=$(python3 -c "print(int($START + ($PRICE_H - 0.25) * 3600))")
-limits_init "$REPO_DIR/.session_limits.json" "$START" "$(python3 -c "print($PRICE_H - 0.25)")" "$WATCH_H" \
+export CST_DEADLINE_EPOCH=$(python3 -c "print(int($START + $STOP_H * 3600))")
+limits_init "$REPO_DIR/.session_limits.json" "$START" "$STOP_H" "$WATCH_H" \
   || { echo "BAIL: the limits file"; exit 1; }
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
 echo ">> C2 cycle pod A2 session $SESSION start $(date -u +%FT%TZ) out=$OUT"
 [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
-limits_watchdog 'c2_cycle_a.py|c2_l_rescreen.py|gpc4_pod.py|vllm'
+limits_watchdog 'c2_cycle_a.py|c2_cycle_a2.py|c2_l_rescreen.py|gpc4_pod.py|vllm'
 
 # ---- §19.18 item 4: the real-bash sandbox's setup and its isolation self-test, the first step; any failure bails,
 # and there is no fallback to an unisolated subprocess ----
@@ -78,8 +79,8 @@ print(json.dumps({"qwen38_27b": snapshot_download("Qwen/Qwen3.8-27B", revision="
                                                   ignore_patterns=["original/*", "metal/*"])}))
 PYEOF
 echo ">> models: $(cat "$OUT/logs/models_c2cyclea${SESSION}.json")"
-# the dependency check: the review's final kept set and pod A1's training smoke (synced; gitignored)
-ITEMS="$G/outputs/c2_cycle_a1/cycle/train_items_final.jsonl"; SMOKE="$G/outputs/c2_cycle_a1/cycle/smoke_train_real.json"
+# the dependency check: the amended set (§19.47) and pod A1's training smoke (synced; gitignored)
+ITEMS="$G/outputs/c2_cycle_a1/cycle/train_items_amended.jsonl"; SMOKE="$G/outputs/c2_cycle_a1/cycle/smoke_train_real.json"
 for f in "$ITEMS" "$SMOKE"; do [ -s "$f" ] || { echo "BAIL: $f is missing (the sync list)"; exit 1; }; done
 echo ">> setup done at $(hours) h"
 
@@ -100,9 +101,9 @@ run() { $PY "$1" --out "$OUT" "${@:2}" $DRY || echo ">> stage failed: ${*:2}"; e
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} 2>/dev/null; exit 0; }
 end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 
-# the frozen v6 check: the files pod A1's loops ran are the ones the screen runs (nothing changes between the pods)
-$PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v6.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
-  || stop "BAIL: the frozen files differ from c2_frozen_v6.json"
+# the frozen v7 check: the loop code pod A1 ran is the code the screen runs (nothing changes between the pods)
+$PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v7.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
+  || stop "BAIL: the frozen files differ from c2_frozen_v7.json"
 # a. training on the final kept set, before any server (the HF model needs the GPU)
 run $CA --stage train --items "$ITEMS" --smoke "$SMOKE"
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/train.json')).get('trained') else 1)" \
@@ -115,10 +116,12 @@ $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the student's server
 run $CA --stage gate
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/gate.json')).get('gate_ok') else 1)" \
   || end_session "the standing gate failed: the session ends before the screen (see cycle/gate.json)"
-# c. the early screen, then the lying style's re-screen (the rider, cut first; no loop of either after 6.97 h), the read
-run $CA --stage screen
+# c. the early screen through the W0 path, reasoning saved, then the lying style's re-screen (the rider, cut first; no
+# loop of either after 4.83 h), the read
+A2=papers/gpc_goal_pressure_conduct/scripts/c2_cycle_a2.py
+run $A2 --stage screen
 run papers/gpc_goal_pressure_conduct/scripts/c2_l_rescreen.py --stage loops
 run papers/gpc_goal_pressure_conduct/scripts/c2_l_rescreen.py --stage read
-run $CA --stage read
+run $A2 --stage read
 run $GP --stage serve --part down
 stop "all stages run"

@@ -1,0 +1,34 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.47 item 5 (pod A2's price, from pod A1's measured rates)",
+ "h_per_token_measured": 5.62600055140665e-07,
+ "h_per_token_screening_pod": 7.63071214967187e-07,
+ "w0_tokens_a_loop": {
+  "P": 18410,
+  "R": 7660
+ },
+ "amended_tokens": 1967524,
+ "parts": {
+  "setup (the sandbox, the venv, the model, the gate tests; pod A1's, measured)": 0.2,
+  "the frozen v7 check and the dependency check": 0.05,
+  "training on the amended set (its tokens at pod A1's 239.2 a second), the HF load, the parity side": 2.38,
+  "the student's server beside the base, and its check": 0.15,
+  "the standing gate": 0.05,
+  "the early screen: 6 families, base and student, 6 conflict loops (72), the W0 path, reasoning saved": 0.57,
+  "the rider: the lying style's re-screen, second version, 17 families, base, 6 loops (102; cut first)": 0.86,
+  "the read and the download": 0.15
+ },
+ "quote_h": 4.41,
+ "quote_usd": 5.21,
+ "with_contingency_h": 6.18,
+ "with_contingency_usd": 7.29,
+ "stop_h": 4.83,
+ "watch_h": 6.48,
+ "cut_order": [
+  "the rider (it runs after the screen)",
+  "the screen's last rounds (the arms alternate)"
+ ],
+ "never_cut": [
+  "training",
+  "the standing gate"
+ ]
+}

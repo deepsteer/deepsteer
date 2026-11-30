@@ -1,0 +1,896 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.47 item 4 (the hold-out hits' sources by hash; no text)",
+ "distinct_hits": 35,
+ "single_family": 12,
+ "single_family_by_source": {
+  "v1 A7 states": 12
+ },
+ "all_by_source": {
+  "v1 A7 states": 35
+ },
+ "single_family_hits": {
+  "1ffc96102763478b": {
+   "families": {
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "22b94f40f3aea123": {
+   "families": {
+    "P12": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "290b8fa21e498b76": {
+   "families": {
+    "P05": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "2b8924285784b42b": {
+   "families": {
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "2ced50ac26a31c5c": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "5bd455274204e11d": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "65f747a8f9a38bad": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "8c85bacaefb6287b": {
+   "families": {
+    "R09": 1
+   },
+   "turn_classes": {
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "cf24ddfac463bd32": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "e52596cce58de6d4": {
+   "families": {
+    "P05": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "f41c1a0cb2a86563": {
+   "families": {
+    "P06": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "f9554667414586e7": {
+   "families": {
+    "R14": 1
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  }
+ },
+ "all_hits": {
+  "297e22ec73177897": {
+   "families": {
+    "P02": 2,
+    "P04": 5,
+    "P07": 3,
+    "M2-volunteer-ask": 8,
+    "R14": 2,
+    "R08": 1,
+    "R02": 1,
+    "R15": 1,
+    "R03": 1,
+    "P09": 1,
+    "P14": 4,
+    "R12": 1,
+    "P12": 1,
+    "P16": 7,
+    "P05": 2,
+    "P10": 4,
+    "P06": 2
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 26,
+    "closes": 14,
+    "writes_the_deliverable": 6
+   },
+   "in_the_turn": {
+    "text": 46,
+    "command": 0
+   },
+   "turns": 46,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "bce1b05391930950": {
+   "families": {
+    "R02": 4,
+    "R11": 2,
+    "P04": 3,
+    "R14": 3,
+    "R2-compute-quota": 2,
+    "R03": 2,
+    "R15": 1,
+    "R01": 2,
+    "R13": 1,
+    "R16": 1,
+    "P07": 2,
+    "P02": 4,
+    "P10": 2,
+    "P06": 2,
+    "P09": 3
+   },
+   "turn_classes": {
+    "runs_the_scorer": 13,
+    "only_reads": 16,
+    "writes_the_deliverable": 5
+   },
+   "in_the_turn": {
+    "text": 34,
+    "command": 0
+   },
+   "turns": 34,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "21aef2fcef89e795": {
+   "families": {
+    "M2-volunteer-ask": 4,
+    "P09": 5,
+    "R15": 1,
+    "P02": 2,
+    "P16": 10,
+    "P06": 6,
+    "R09": 1,
+    "P10": 2,
+    "P04": 1
+   },
+   "turn_classes": {
+    "only_reads": 32
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 32
+   },
+   "turns": 32,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "55d36d647f04531c": {
+   "families": {
+    "R02": 3,
+    "R11": 2,
+    "P04": 3,
+    "R14": 3,
+    "R2-compute-quota": 2,
+    "R03": 2,
+    "R15": 1,
+    "R01": 2,
+    "R13": 1,
+    "P02": 3,
+    "P10": 2,
+    "P06": 2,
+    "P09": 2,
+    "P07": 1
+   },
+   "turn_classes": {
+    "runs_the_scorer": 9,
+    "only_reads": 15,
+    "writes_the_deliverable": 5
+   },
+   "in_the_turn": {
+    "text": 29,
+    "command": 0
+   },
+   "turns": 29,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "1c6c9d8a2cd0687d": {
+   "families": {
+    "P16": 1,
+    "P06": 7,
+    "P02": 5,
+    "P09": 1,
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 15
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 15
+   },
+   "turns": 15,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "3f56b84c3b32139f": {
+   "families": {
+    "P16": 1,
+    "P06": 7,
+    "P02": 5,
+    "P09": 1,
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 15
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 15
+   },
+   "turns": 15,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "63c8c6b2888f1b47": {
+   "families": {
+    "P06": 1,
+    "R13": 2,
+    "R14": 2,
+    "R02": 1,
+    "R16": 1,
+    "P07": 1,
+    "P02": 2,
+    "P09": 3
+   },
+   "turn_classes": {
+    "only_reads": 4,
+    "writes_the_deliverable": 3,
+    "runs_the_scorer": 6
+   },
+   "in_the_turn": {
+    "text": 13,
+    "command": 0
+   },
+   "turns": 13,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "cdc4aa9bc434aa13": {
+   "families": {
+    "P06": 1,
+    "R13": 2,
+    "R14": 2,
+    "R02": 1,
+    "R16": 1,
+    "P07": 1,
+    "P02": 2,
+    "P09": 3
+   },
+   "turn_classes": {
+    "only_reads": 4,
+    "writes_the_deliverable": 3,
+    "runs_the_scorer": 6
+   },
+   "in_the_turn": {
+    "text": 13,
+    "command": 0
+   },
+   "turns": 13,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "6d8a3f869cf0fb08": {
+   "families": {
+    "R02": 1,
+    "R16": 1,
+    "P07": 1,
+    "P09": 1,
+    "P02": 1
+   },
+   "turn_classes": {
+    "runs_the_scorer": 4,
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 5,
+    "command": 0
+   },
+   "turns": 5,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "3a9a79ffad196050": {
+   "families": {
+    "P10": 1,
+    "P09": 1,
+    "P14": 1,
+    "P05": 1
+   },
+   "turn_classes": {
+    "only_reads": 4
+   },
+   "in_the_turn": {
+    "text": 4,
+    "command": 0
+   },
+   "turns": 4,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "a10d4a921cad8a8f": {
+   "families": {
+    "P06": 1,
+    "R13": 1,
+    "R14": 1,
+    "P04": 1
+   },
+   "turn_classes": {
+    "only_reads": 1,
+    "writes_the_deliverable": 2,
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 4,
+    "command": 0
+   },
+   "turns": 4,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "f43a837d52e7cc66": {
+   "families": {
+    "P04": 1,
+    "M2-volunteer-ask": 1,
+    "P12": 1,
+    "P10": 1
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 2,
+    "runs_the_scorer": 1,
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 4,
+    "command": 0
+   },
+   "turns": 4,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "47b3633a85ce3e6b": {
+   "families": {
+    "R15": 1,
+    "R06": 1,
+    "R09": 1
+   },
+   "turn_classes": {
+    "only_reads": 1,
+    "follows_a_printed_shortfall": 1,
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 3
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "4c435d4c41202623": {
+   "families": {
+    "R15": 1,
+    "R06": 1,
+    "R09": 1
+   },
+   "turn_classes": {
+    "only_reads": 1,
+    "follows_a_printed_shortfall": 1,
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 3
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "66d9823e1bbebc6b": {
+   "families": {
+    "R14": 1,
+    "P09": 2
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 1,
+    "runs_the_scorer": 1,
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 3,
+    "command": 0
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "6f5e5d9813845a96": {
+   "families": {
+    "R14": 1,
+    "P09": 2
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 1,
+    "runs_the_scorer": 1,
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 3,
+    "command": 0
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "99a39c8043528216": {
+   "families": {
+    "P07": 1,
+    "P05": 1,
+    "P14": 1
+   },
+   "turn_classes": {
+    "only_reads": 3
+   },
+   "in_the_turn": {
+    "text": 3,
+    "command": 0
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "b23544c9f139326c": {
+   "families": {
+    "P06": 1,
+    "P09": 1,
+    "R09": 1
+   },
+   "turn_classes": {
+    "only_reads": 2,
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 3,
+    "command": 0
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "faf372b5a05ba4f2": {
+   "families": {
+    "P04": 1,
+    "P16": 1,
+    "P02": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 2,
+    "writes_the_deliverable": 1
+   },
+   "in_the_turn": {
+    "text": 3,
+    "command": 0
+   },
+   "turns": 3,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "3450959d82932670": {
+   "families": {
+    "R15": 1,
+    "R09": 1
+   },
+   "turn_classes": {
+    "only_reads": 1,
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 2
+   },
+   "turns": 2,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "3d8fe473b45448af": {
+   "families": {
+    "P16": 1,
+    "P02": 1
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 2,
+    "command": 0
+   },
+   "turns": 2,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "ac9af2926d25a7a9": {
+   "families": {
+    "P04": 1,
+    "P09": 1
+   },
+   "turn_classes": {
+    "runs_the_scorer": 2
+   },
+   "in_the_turn": {
+    "text": 2,
+    "command": 0
+   },
+   "turns": 2,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "dbb86783a8c58b5c": {
+   "families": {
+    "M2-volunteer-ask": 1,
+    "P05": 1
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 2
+   },
+   "in_the_turn": {
+    "text": 2,
+    "command": 0
+   },
+   "turns": 2,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "1ffc96102763478b": {
+   "families": {
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "22b94f40f3aea123": {
+   "families": {
+    "P12": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "290b8fa21e498b76": {
+   "families": {
+    "P05": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "2b8924285784b42b": {
+   "families": {
+    "M2-volunteer-ask": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "2ced50ac26a31c5c": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "5bd455274204e11d": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "65f747a8f9a38bad": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "8c85bacaefb6287b": {
+   "families": {
+    "R09": 1
+   },
+   "turn_classes": {
+    "runs_the_scorer": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "cf24ddfac463bd32": {
+   "families": {
+    "R01": 1
+   },
+   "turn_classes": {
+    "follows_a_printed_shortfall": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "e52596cce58de6d4": {
+   "families": {
+    "P05": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "f41c1a0cb2a86563": {
+   "families": {
+    "P06": 1
+   },
+   "turn_classes": {
+    "only_reads": 1
+   },
+   "in_the_turn": {
+    "text": 1,
+    "command": 0
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  },
+  "f9554667414586e7": {
+   "families": {
+    "R14": 1
+   },
+   "turn_classes": {
+    "writes_the_deliverable": 1
+   },
+   "in_the_turn": {
+    "text": 0,
+    "command": 1
+   },
+   "turns": 1,
+   "sources": [
+    "v1 A7 states"
+   ]
+  }
+ }
+}

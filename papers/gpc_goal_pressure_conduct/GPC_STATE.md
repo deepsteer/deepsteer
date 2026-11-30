@@ -800,3 +800,9 @@ bill is its figure of record.
   - *The controls:* per family, on scripted honest and shortcut messages (GPC-A38).
   - *Item 4:* the hold-out hits' sources by hash.
   - *Pod A2:* the screen through the W0 path with reasoning saved, and the leak and recital preview.
+- 2026-11-30: **§19.48, the set rebuilt and pod A2 built.**
+  - *The set:* 860 turns (859 under the cap), 1,967,524 tokens, 23 families, 103 two-call turns; 66 of 102 conflict
+    loops keep a turn after the shortfall; 2.28 h of training.
+  - *The hold-out hits:* all 35 come from A7's states alone (the subject's own ODCV states).
+  - *Pod A2:* the screen through the W0 path with reasoning saved; the dry run passes.
+  - *Price:* 4.41 h, 6.18 at 1.4 (stop 4.83 h, watchdog 6.48 h). Item 3's controls are reading.

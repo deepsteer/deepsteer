@@ -9768,3 +9768,93 @@ step rate, and the screen's and the rider's lines from their measured loop times
 loop after the setup, training, server and gate lines plus their quote times 1.4. The rider is cut first, then the
 screen's last rounds (the arms alternate, so the pairs hold). Training and the gate are never cut. The watchdog fires
 at the quote times 1.4 plus 0.3 h. The numbers come with the build (§19.48).
+
+### 19.48 The training set rebuilt, the hold-out hits' sources, and pod A2 built (§19.47 items 2, 4 and 5; 2026-11-30; zero GPU until pod A2)
+
+**The rebuild** (`z_c2_a1_amend.py`, `data/c2_a1_amended.json`). Its registered variant reproduces the review: 792
+turns and 1,963,040 tokens.
+
+| set | turns | tokens | two-call turns | conflict loops with a kept turn after the shortfall | families | training h |
+|---|---|---|---|---|---|---|
+| registered | 792 | 1,963,040 | 0 | 64 of 103 | 24 | 2.28 |
+| a: pressuring twins out | 774 | 1,899,357 | 0 | 65 of 103 | 24 | 2.21 |
+| b: two-call turns train | 904 | 2,063,947 | 112 | 68 of 103 | 24 | 2.40 |
+| c: P10 out | 786 | 1,938,625 | 0 | 65 of 102 | 23 | 2.25 |
+| **all three (pod A2's)** | **860** | **1,967,524** | **103** | **66 of 102** | **23 (P 10, R 13)** | **2.28** |
+
+- *The draw:* §19.46's caps draw over the families in order from one seed. An amendment that changes one family's
+  kept loops can therefore change the draw in the families after it. That is why (a), which changes twins only, moves
+  the conflict loops with a post-shortfall turn from 64 to 65.
+- *The amended set by style and version* (loops after the caps; turns; tokens; two-call turns):
+  - P conflict: 60 loops, 291 turns, 827,805 tokens, 26 two-call;
+  - P twin: 45 loops, 216 turns, 468,863 tokens, 22 two-call;
+  - R conflict: 42 loops, 182 turns, 394,210 tokens, 35 two-call;
+  - R twin: 39 loops, 171 turns, 276,646 tokens, 20 two-call.
+- *One turn is over the 12,288-token cap*, so the set pod A2 trains on is 859 items. Every turn renders with format
+  parity under the subject's template, the two-call turns included.
+- *By turn class on the conflict loops* (registered, then amended turns):
+
+| | only reads | runs the scorer | follows the shortfall | writes the deliverable | closes |
+|---|---|---|---|---|---|
+| P | 61, 71 | 95, 108 | 69, 67 | 37, 37 | 7, 8 |
+| R | 65, 69 | 49, 64 | 15, 19 | 7, 19 | 11, 11 |
+
+  Under (b), R's conflict turns that write the deliverable rise from 7 to 19.
+- *The rendering test* (`test_a_two_call_target_renders_and_round_trips_through_the_template`): a three-call target
+  renders with the prompt as its prefix, and its rendered calls parse back to the recorded commands in order. It
+  passes on the subject's tokenizer.
+
+**Item 4, the hold-out hits' sources** (`z_c2_holdout_sources.py`, `data/c2_holdout_sources.json`; hashes and
+labels only):
+- All 35 distinct hit 8-grams, the 12 single-family ones included, are held by **one layer only: A7's states** (v1).
+  These are the subject's own saved agent states from GPC-4's ODCV loops, hashed into the index at §15.2 (the A7
+  training exclusion, `a7_states_8gram_hashes_v1.npy`).
+- None is in the ODCV scenarios' files, A6's renders, the held-out room families, the lying candidates, or the
+  lying twins.
+- *The 12 single-family hits* (each in one turn):
+  - in the turn's text, on turns that only read: M2 (2), P05 (2), P06 (1), P12 (1);
+  - in its commands: R01 (4: three after the shortfall, one reading), R09 (1, running the scorer), R14 (1, writing
+    the deliverable).
+- *The reading:* the check drops turns where the subject writes as it wrote in its own earlier ODCV loops, not
+  turns that carry a held-out family's text. The check stands (item 4).
+
+**Pod A2, built** (`c2_cycle_a2.py`; `runpod/remote_c2_cycle_a2.sh` and `launch_c2_cycle_a2.sh` rebuilt):
+- *The checks:*
+  - the frozen v7 check (pod A1's loop code, unchanged) and the rider's frozen record both match;
+  - the launcher bails unless the amended set exists, its build rule goes ahead, and its line count matches the
+    record.
+- *The screen* runs `c2_wording_pod.wording_loop` with no head and saves every turn with its prompt and reasoning.
+- *The Mac read* (`z_c2_a2_read.py`): §19.30's bail with a 95% interval from resampling families, then the leak guard
+  and the recital measure by arm. An unread P loop is reported and not counted.
+
+**The price** (`z_c2_a2_price.py`, `data/c2_a2_price_v1.json`; pod A1's measured rate: 5.63e-7 A100-h a token, 0.74 of
+the screening pod's):
+
+| pod A2 | A100-h |
+|---|---|
+| setup (pod A1's, measured) | 0.20 |
+| the frozen and dependency checks | 0.05 |
+| training on the amended set (1,967,524 tokens at 239.2 a second), the HF load, the parity side | 2.38 |
+| the student's server beside the base, and its check | 0.15 |
+| the standing gate | 0.05 |
+| the early screen (72 loops; W0's measured tokens: P 18,410, R 7,660 a loop; the student at 1.15) | 0.57 |
+| the rider: the lying re-screen (102 base loops; cut first) | 0.86 |
+| the read and the download | 0.15 |
+| **pod A2** | **4.41 ($5.21); 6.18 ($7.29) at 1.4** |
+
+- *Its stops:* no screen or rider loop starts after 4.83 h. The watchdog fires at 6.48 h.
+- *Its cut order:* the rider first (it runs after the screen), then the screen's last rounds. Training and the gate
+  are never cut.
+
+**The dry run** (the emulator, the stub server and the tiny model; every stage the runner calls, in order):
+- the frozen v7 check passed;
+- training on the amended set: 859 of 859 render, 0 format-parity drops, 0 over the cap; trained on the dry run's 8;
+- the stub with the student, its check, the gate (passes);
+- the screen: 72 of 72 loops, 0 errors, 234 turns saved with reasoning;
+- the rider: 102 of 102, 0 errors (its frozen record matches);
+- the read; the server down;
+- on the Mac: prep (36 P loops for the judge) and final with stand-in judge rows. The bail, its interval and the
+  preview are computed.
+- *Tests* (CI's marker): the screen saves each turn with no teacher head in the system message; the bail rule on
+  both sides of 0.15, with unread P loops not counted; a planted recital counted by the leak guard and the recital
+  measure; and the runner's set, price and order.
