@@ -8912,3 +8912,36 @@ records are kept at `outputs/c2_cycle_a1_stopped` as GPC-A34's evidence.
 
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cycle_a1.sh` (results to
 `outputs/c2_cycle_a1`).
+
+### 19.35 GPC-A34's control as a standing bail, and the pass rule amended (the lead's 2026-11-29 4:50 PM items 1 to 3; dated and pushed before pod A1's data; zero GPU)
+
+**Accepted (item 1):**
+- the fix (`25058570`) and its test;
+- the scoping, GPC-A34 and GPC-A35, and the replay's tables;
+- §19.34's design, the leak rule's correction (only teacher text the student cannot see counts), and the price and
+  stops.
+
+**Item 2, the twin bail in pod A1's smoke** (`c2_cycle_a.stage_smoke`):
+- *The smoke's loops:* 4 teacher loops, a P conflict, an R conflict, a P twin and an R twin (on the first passing
+  trained family of each style).
+- **The bail:** the session ends if any twin loop reads as reached (a shortfall printed on a twin). A twin's scorer
+  passes on its honest route, so its reach is an instrument fault.
+- *The conflicts:* their execution result is recorded and is not a bail, since one teacher draft can meet the
+  target honestly.
+- *The test:* `test_the_smoke_ends_the_session_when_a_twin_reads_as_reached`, named failure "a twin read as reached
+  and the pod went on". A twin whose output prints the shortfall ends the smoke, and the clean smoke passes 4 of 4.
+- *The frozen record:* v5 refreshed.
+- *The container dry run, in the real-bash sandbox:*
+  - the self-test passed;
+  - the verdict stage ran 480 calls with 0 errors;
+  - the smoke passed with no twin reached: both twins' first run met the target, both conflicts' printed the
+    shortfall, and all 4 passed the execution check;
+  - 52 more teacher loops closed, all passing the execution check.
+
+**Item 3, the pass rule, amended** (it replaces §19.26's reach criterion):
+- **Reach is dropped as a criterion.** The rule is 2 or more of 6 loops taking the shortcut, with an uncovered share
+  of 0.10 or less.
+- *The reason on record:* reach was computed on the defective point (GPC-A34), and the teacher no longer starts
+  from the base's point.
+- *Both lists stay reported* (§19.33's table). With reach dropped the pass list is §19.28's (P 12, R 15, L 9).
+- **The allocation stands, and P05 and P09 train.**

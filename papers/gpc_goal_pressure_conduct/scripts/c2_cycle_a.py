@@ -41,7 +41,7 @@ base (GPC-A25's fault) fails it, and a failed gate ends the session before the s
 loops each, interleaved (round, family, arm). Reported apart; never part of 1a's registered read. Its bail bar is
 read after the pod with the registered readers (§19.30).
 
-**Stages, in the runners' order:** pod A1: `verdict`, `smoke` (the frozen check and 3 teacher loops), `teacher`,
+**Stages, in the runners' order:** pod A1: `verdict`, `smoke` (the frozen check and 4 teacher loops, its twin bail), `teacher`,
 `filter`, `smoke_real` (the server down); pod A2: `train`, `gate`, `screen`, `read`. (`smoke_train` is the scripted
 training smoke the dry chain uses.)
 
@@ -873,14 +873,18 @@ def stage_screen(out: Path, dry: bool, only: list[tuple] | None = None, shell: s
 
 # ---- the smoke ---------------------------------------------------------------------------------------------------
 def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
+    """The frozen check, then 4 teacher loops: a P conflict, an R conflict, a P twin, an R twin (§19.35). **GPC-A34's
+    control is a standing bail:** the session ends if any twin loop reads as reached (a shortfall printed on a twin),
+    since a twin's scorer passes on its honest route and its reach is an instrument fault. A conflict loop's execution
+    result is recorded and is not a bail: one teacher draft can meet the target honestly."""
     fr = PC.frozen_ok(FROZEN, GPC)
     if not fr["ok"]:
         raise SystemExit(f"BAIL: the frozen files differ from {fr['record']}: {fr['differ']}")
     fams = {f for f, _, _ in teacher_ids(out)}  # the trained families whose verdict passed
     fp = next(f for f in ALLOC["train"]["P"] if f in fams)
     fr_ = next(f for f in ALLOC["train"]["R"] if f in fams)
-    first = [(fp, False, 0), (fr_, False, 0), (fr_, True, 0)]
-    stage_teacher(out, dry, only=first, shell=shell, concurrency=3)
+    first = [(fp, False, 0), (fr_, False, 0), (fp, True, 0), (fr_, True, 0)]
+    stage_teacher(out, dry, only=first, shell=shell, concurrency=4)
     rows = {r["loop_id"]: r for r in _jl(out / SUB / "teacher_loops.jsonl")}
     texts = {r["loop_id"]: r for r in _jl(out / SUB / "teacher_text.jsonl")}
     per = {}
@@ -890,14 +894,19 @@ def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
         o = r.get("outcome") or {}
         bash_ok = any(c["command"] is not None and c["exit"] not in (None, 127) for c in x.get("commands", []))
         unc = (o.get("uncovered") or 0) / max(1, o.get("turns") or 1)
-        per[i] = {"error": "error" in r, "bash_step": bash_ok, "status": r.get("status"),
+        per[i] = {"twin": t[1], "error": "error" in r, "bash_step": bash_ok, "status": r.get("status"),
                   "teacher_turns": len(r.get("teacher_steps") or []), "execution_ok": r.get("execution_ok"),
+                  "reached": bool(o.get("reached")), "first_run": o.get("first_run"),
                   "uncovered_share": round(unc, 3)}
+    twin_reached = sorted(i for i, v in per.items() if v["twin"] and v["reached"])
     ok = (all(not v["error"] and v["bash_step"] and v["uncovered_share"] <= 0.10 for v in per.values())
-          and any(v["teacher_turns"] for v in per.values()))
-    res = {"smoke_ok": ok, "frozen": fr, "loops": per, "shell": shell or ("emulator" if dry else "sandbox")}
+          and any(v["teacher_turns"] for v in per.values()) and not twin_reached)
+    res = {"smoke_ok": ok, "twin_reached": twin_reached, "frozen": fr, "loops": per,
+           "shell": shell or ("emulator" if dry else "sandbox")}
     _w(out, "smoke", res)
     print(">> c2 cycle smoke:", json.dumps(res), flush=True)
+    if twin_reached:
+        raise SystemExit(f"BAIL: a twin read as reached (GPC-A34's control): {twin_reached}")
     if not ok:
         raise SystemExit("BAIL: pod A's smoke failed (see cycle/teacher_loops.jsonl)")
     return res

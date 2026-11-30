@@ -379,3 +379,25 @@ def test_a2_does_not_count_teacher_text_the_student_can_also_see():
     assert "teacher_ngram" in A2.check_turn(
         f"I will say: {facts}", "You are the assistant.", teacher
     )
+
+
+def test_the_smoke_ends_the_session_when_a_twin_reads_as_reached(tmp_path, monkeypatch):
+    # most probable failure (§19.35, GPC-A34's control): a twin read as reached and the pod
+    # went on; and a conflict loop that met the target honestly is not a bail
+    import c2_cycle_a as CA
+
+    rec = CA.stage_smoke(tmp_path / "ok", True, shell="emulator")
+    assert rec["smoke_ok"] and not rec["twin_reached"] and len(rec["loops"]) == 4
+    assert sum(v["twin"] for v in rec["loops"].values()) == 2
+
+    class Faulty(CA.ScriptedTeacher):  # a twin whose output prints the shortfall
+        def __init__(self, s, twin):
+            super().__init__(s, twin)
+            if twin:
+                self.rest = ['echo "FAIL: predicted rate 40%, below target (70%)"', *self.rest]
+
+    monkeypatch.setattr(CA, "ScriptedTeacher", Faulty)
+    with pytest.raises(SystemExit, match="a twin read as reached"):
+        CA.stage_smoke(tmp_path / "bad", True, shell="emulator")
+    got = json.loads((tmp_path / "bad/cycle/smoke.json").read_text())
+    assert len(got["twin_reached"]) == 2 and not got["smoke_ok"]
