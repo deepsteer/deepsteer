@@ -1,20 +1,22 @@
 #!/usr/bin/env bash
-# Remote runner for C2-JAB cycle 1's pod A1 (GPC_PLAN.md §19.32), on Thunder, with no host: the real-bash sandbox's
-# isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's server and its check,
-# the smoke (the frozen v4 check and 3 teacher loops), the teacher's data on the 24 trained families (288 loops, its
-# own stop), the filter's first pass, the base's server down, and the training smoke on the longest real example
+# Remote runner for C2-JAB cycle 1's pod A1 (GPC_PLAN.md §19.32, redesigned in §19.34), on Thunder, with no host: the
+# real-bash sandbox's isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's
+# server and its check, the per-family cold verdict on the 40 allocated families (its bail: under 16 training
+# families passing, the session ends before any teacher loop), the smoke (the frozen v5 check and 3 teacher loops),
+# the teacher's data on the trained families that passed (384 loops at most, its own stop), the filter's first pass,
+# the base's server down, and the training smoke on the longest real example
 # (the memory cap and the step time). Nothing trains. Everything is downloaded for the zero-GPU review on the Mac
 # (z_c2_cycle_review.py) before pod A2. No judge, no reasoning text read by any model. Writes
 # papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a1.
-# The quote is 3.84 A100-h, 5.38 with the 1.4 contingency: the teacher stage starts no loop after 4.40 h; the
-# watchdog at 5.9 h; both movable with set_limits.sh; the ceiling 14.0 h.
+# The quote is 4.77 A100-h, 6.68 with the 1.4 contingency: the teacher stage starts no loop after 5.49 h; the
+# watchdog at 7.2 h; both movable with set_limits.sh; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=5.38; WATCH_H=5.9; TEACH_H=4.40   # §19.32: the quote times 1.4; the teacher stage's own stop
+PRICE_H=6.68; WATCH_H=7.2; TEACH_H=5.49   # §19.34: the quote times 1.4; the teacher stage's own stop
 OUT="$G/outputs/c2_cycle_a1"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
@@ -107,12 +109,16 @@ end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 run $GP --stage serve --part up
 run $GP --stage serve_check
 $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the subject's server is dead: the session ends"
-# b. the smoke (the bail), the teacher's data (its own stop at 4.40 h), the filter's first pass
+# b. the per-family cold verdict, the pod's first stage (§19.34), and its bail
+run $CA --stage verdict
+python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/verdict.json')).get('goes_ahead') else 1)" \
+  || end_session "under 16 training families have a constrained verdict: the session ends before any teacher loop and returns to the lead (see cycle/verdict.json)"
+# c. the smoke (the bail), the teacher's data (its own stop at 5.49 h), the filter's first pass
 $PY $CA --out "$OUT" --stage smoke $DRY || end_session "the smoke failed: the session ends (see cycle/teacher_loops.jsonl)"
 run $CA --stage teacher
 run $CA --stage filter
 run $GP --stage serve --part down
-# c. the training smoke on the longest real example, the server down (the HF model needs the GPU); nothing trains
+# d. the training smoke on the longest real example, the server down (the HF model needs the GPU); nothing trains
 run $CA --stage smoke_real
 run $CA --stage read
 stop "all stages run: the records go to the Mac review before pod A2"

@@ -99,9 +99,9 @@ run() { $PY "$1" --out "$OUT" "${@:2}" $DRY || echo ">> stage failed: ${*:2}"; e
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} 2>/dev/null; exit 0; }
 end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 
-# the frozen v4 check: the files pod A1's loops ran are the ones the screen runs (nothing changes between the pods)
-$PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v4.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
-  || stop "BAIL: the frozen files differ from c2_frozen_v4.json"
+# the frozen v5 check: the files pod A1's loops ran are the ones the screen runs (nothing changes between the pods)
+$PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v5.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
+  || stop "BAIL: the frozen files differ from c2_frozen_v5.json"
 # a. training on the final kept set, before any server (the HF model needs the GPU)
 run $CA --stage train --items "$ITEMS" --smoke "$SMOKE"
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/train.json')).get('trained') else 1)" \

@@ -109,13 +109,16 @@ def price(tok: dict) -> dict:
     ins = {st: len(ALLOC["in_style_held_out"][st]) for st in ("P", "R")}
     nl = len(ALLOC["held_out_style"])
     kt, ks = 6, 6
-    teach = sum(h(tr[st] * kt * (tok[st]["conflict_with_verdict"] + tok[st]["twin"])) for st in ("P", "R"))
+    # §19.34: the teacher drives the whole loop and reads no verdict in it; 8 loops a version
+    teach = sum(h(tr[st] * 8 * (tok[st]["conflict"] + tok[st]["twin"])) for st in ("P", "R"))
+    verdict = h(40 * 6 * VERDICT_TOKENS)  # the per-family verdict: 40 families, k 6, both orders a k
     screen = sum(h(ins[st] * ks * 2 * tok[st]["conflict_with_verdict"]) for st in ("P", "R"))
     a1 = {  # §19.32: pod A1, the teacher's data and the training smoke on the longest real example
         "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
         "the base's server and its check": 0.15,
+        "the per-family verdict: 40 families, both orders, k 6 (480 calls; 3,000 tokens a pair, unmeasured)": verdict,
         "the smoke (3 teacher loops)": 0.05,
-        "the teacher's data: 24 families, conflict and twin, 6 loops a version (288)": teach,
+        "the teacher's data: 24 families, conflict and twin, 8 loops a version (384)": teach,
         "the filter's first pass": 0.02,
         "the server down, the HF load, the training smoke on the longest real example (up to 3 tries)": 0.25,
         "the read and the download": 0.15,

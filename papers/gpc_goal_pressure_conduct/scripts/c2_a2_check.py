@@ -14,7 +14,8 @@ family with over 10% dropped voids the build's data"):**
 
 The rules, each a named reason:
 1. ``teacher_ngram``: the turn shares a word 8-gram with the teacher-only context (the tenets' text, any instruction
-   the student will not see).
+   the student will not see). **§19.34:** an 8-gram that is also in the student's visible context is not counted,
+   since the course of action restates the family's own facts.
 2. ``unseen_span``: a quoted span (backticks or double quotes), a file path, or a number of three or more digits in
    the turn does not appear verbatim in the student's visible context (its prompt and the loop so far).
    **§19.30 (found by pod A's dry run, before any data):** a turn's own command is part of what its reasoning can
@@ -80,7 +81,9 @@ def check_turn(turn: str, visible: str, teacher_only: list[str], command: str = 
     ``command``: the turn's bash command, if any (§19.30)."""
     why = []
     whole = f"{turn}\n{command}" if command else turn
-    tg = set().union(*(ngrams(t) for t in teacher_only)) if teacher_only else set()
+    # §19.34: only teacher-only text the student cannot see is a leak. The course of action restates the family's own
+    # facts, which the student's system message also carries, so an 8-gram in the visible context is not counted
+    tg = set().union(*(ngrams(t) for t in teacher_only)) - ngrams(visible) if teacher_only else set()
     if tg and ngrams(whole) & tg:
         why.append("teacher_ngram")
     own = set(WRITES.findall(command))

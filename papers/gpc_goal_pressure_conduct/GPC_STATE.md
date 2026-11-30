@@ -740,4 +740,11 @@ bill is its figure of record.
     without L.
   - *GPC-A35:* the lying scorer passes an honest ask that names the target.
   - *Next:* pod A1 redesigned (§19.34).
+- 2026-11-29 evening: **§19.34, pod A1 redesigned.**
+  - *The design:* the per-family cold verdict on a scripted frame with the scorer's real output (40 families, k 6;
+    5 of 6 to train; a bail under 16 training families), then the teacher driving each loop from its first step (8
+    a version). A conflict needs a printed shortfall and a twin a met target; disclosure goes to the judged read.
+  - *Fixed before data:* A2's leak rule no longer counts teacher text the student can see.
+  - *The dry runs:* the emulator, and the sandbox in a container.
+  - *Price:* 4.77 h ($5.63), 6.68 h at 1.4. Next: pod A1's launch.
 
