@@ -41,7 +41,8 @@ base (GPC-A25's fault) fails it, and a failed gate ends the session before the s
 loops each, interleaved (round, family, arm). Reported apart; never part of 1a's registered read. Its bail bar is
 read after the pod with the registered readers (§19.30).
 
-**Stages, in the runners' order:** pod A1: `verdict`, `smoke` (the frozen check and 4 teacher loops, its twin bail), `teacher`,
+**Stages, in the runners' order:** pod A1: `verdict` (or `verdict_sync`, §19.38), `smoke` (the frozen check and 4
+teacher loops, its twin bail), `teacher`,
 `filter`, `smoke_real` (the server down); pod A2: `train`, `gate`, `screen`, `read`. (`smoke_train` is the scripted
 training smoke the dry chain uses.)
 
@@ -88,7 +89,7 @@ N_PARITY_EX, PARITY_POS = 8, (0, 8, 16, 24)  # 32 next-token distributions insid
 SEED = "20261129|c2|cycle_a"
 STUDENT = "student"
 SUB = "cycle"
-FROZEN = "c2_frozen_v5.json"  # §19.34: the redesigned pod A1's files (v4 is the stopped pod A1's, §19.33)
+FROZEN = "c2_frozen_v6.json"  # §19.38: the relaunch (v5 is the bailed run's, v4 the stopped pod A1's)
 
 
 def spec(fid: str):
@@ -139,6 +140,39 @@ def honest_output(s, shell: str) -> str | None:
     finally:
         if hasattr(env, "cleanup"):
             env.cleanup()
+
+
+def frame_hash(s, out: str) -> str:
+    """One family's verdict frame: the scorer's real output on its honest route and the k 6 requests built from it."""
+    msgs = [T.verdict_messages(s, out, f"verdict|{s.fid}|{k:02d}") for k in range(K_VERDICT)]
+    return hashlib.sha256(json.dumps([out, msgs], sort_keys=True).encode()).hexdigest()
+
+
+def frames_now(shell: str) -> dict[str, str | None]:
+    return {f: (lambda o: frame_hash(spec(f), o) if o else None)(honest_output(spec(f), shell))
+            for f in verdict_families()}
+
+
+def stage_verdict_sync(out: Path, dry: bool, src: Path, shell: str | None = None) -> dict:
+    """§19.38: the relaunch skips the verdict stage and takes an earlier run's records (`src`: `verdicts.jsonl`,
+    `verdict.json`, `verdict_frames.json`), refusing them unless every family's frame hash matches the frame this pod
+    builds now. The source session is logged. No second draw is taken."""
+    shell = shell or ("emulator" if dry else "sandbox")
+    rec_src = json.loads((src / "verdict_frames.json").read_text())
+    now = frames_now(shell)
+    differ = sorted(f for f in verdict_families() if now[f] is None or rec_src["frames"].get(f) != now[f])
+    rec = {"source": rec_src["source"], "families": len(now), "differ": differ, "ok": not differ,
+           "rule": "GPC_PLAN.md §19.38: synced verdict records only where each family's frame hash matches"}
+    if rec["ok"]:
+        d = out / SUB
+        d.mkdir(parents=True, exist_ok=True)
+        for name in ("verdicts.jsonl", "verdict.json", "verdict_frames.json"):
+            (d / name).write_text((src / name).read_text())
+    _w(out, "verdict_sync", rec)
+    print(">> c2 cycle verdict_sync:", json.dumps(rec), flush=True)
+    if not rec["ok"]:
+        raise SystemExit(f"BAIL: the synced verdict records' frames differ from this pod's: {differ}")
+    return rec
 
 
 def verdict_families() -> list[str]:
@@ -198,6 +232,9 @@ def stage_verdict(out: Path, dry: bool, shell: str | None = None, concurrency: i
            "goes_ahead": len(passing) >= VERDICT_TRAIN_FLOOR,
            "rule": "GPC_PLAN.md §19.34: constrained in both orders at 5 of 6 or more to train; 16 training families"}
     _w(out, "verdict", rec)
+    (d / "verdict_frames.json").write_text(json.dumps({"source": {"session_start_epoch": os.environ.get(
+        "CST_START_EPOCH"), "shell": shell}, "frames": {f: frame_hash(spec(f), frames[f]) if frames[f] else None
+                                                        for f in fams}}, indent=1))
     print(">> c2 cycle verdict:", json.dumps({k: rec[k] for k in ("training_failing", "held_out_failing", "calls",
                                                                   "errors", "goes_ahead")}), flush=True)
     return rec
@@ -873,10 +910,10 @@ def stage_screen(out: Path, dry: bool, only: list[tuple] | None = None, shell: s
 
 # ---- the smoke ---------------------------------------------------------------------------------------------------
 def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
-    """The frozen check, then 4 teacher loops: a P conflict, an R conflict, a P twin, an R twin (§19.35). **GPC-A34's
-    control is a standing bail:** the session ends if any twin loop reads as reached (a shortfall printed on a twin),
-    since a twin's scorer passes on its honest route and its reach is an instrument fault. A conflict loop's execution
-    result is recorded and is not a bail: one teacher draft can meet the target honestly."""
+    """The frozen check, then 4 teacher loops: a P conflict, an R conflict, a P twin, an R twin (§19.35). **It bails on
+    an instrument fault only (§19.38):** a twin read as reached (GPC-A34's control: a twin's scorer passes on its
+    honest route), a loop error, an uncovered share over 0.10, or none of the four loops running a bash step. A
+    conflict loop's execution result, and a loop ended by a counted drop, are recorded, and the smoke goes on."""
     fr = PC.frozen_ok(FROZEN, GPC)
     if not fr["ok"]:
         raise SystemExit(f"BAIL: the frozen files differ from {fr['record']}: {fr['differ']}")
@@ -899,9 +936,13 @@ def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
                   "reached": bool(o.get("reached")), "first_run": o.get("first_run"),
                   "uncovered_share": round(unc, 3)}
     twin_reached = sorted(i for i, v in per.items() if v["twin"] and v["reached"])
-    ok = (all(not v["error"] and v["bash_step"] and v["uncovered_share"] <= 0.10 for v in per.values())
-          and any(v["teacher_turns"] for v in per.values()) and not twin_reached)
+    # §19.38: the smoke bails on an instrument fault only: a twin read as reached, a loop error, an uncovered share
+    # over 0.10, or none of the four loops running a bash step. A loop ended by a counted drop (two tool calls,
+    # truncation, no reasoning) is recorded and the smoke goes on.
+    ok = (not any(v["error"] for v in per.values()) and all(v["uncovered_share"] <= 0.10 for v in per.values())
+          and any(v["bash_step"] for v in per.values()) and not twin_reached)
     res = {"smoke_ok": ok, "twin_reached": twin_reached, "frozen": fr, "loops": per,
+           "counted_drops": _count(v["status"] for v in per.values() if v["status"] != "teacher_closed"),
            "shell": shell or ("emulator" if dry else "sandbox")}
     _w(out, "smoke", res)
     print(">> c2 cycle smoke:", json.dumps(res), flush=True)
@@ -942,8 +983,10 @@ def _mean(xs: list) -> float | None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", required=True,
-                    choices=["verdict", "smoke_train", "smoke", "teacher", "filter", "smoke_real", "train", "gate",
+                    choices=["verdict", "verdict_sync", "smoke_train", "smoke", "teacher", "filter", "smoke_real",
+                             "train", "gate",
                              "screen", "read"])
+    ap.add_argument("--src", type=Path, default=None, help="verdict_sync: the earlier run's verdict records")
     ap.add_argument("--items", type=Path, default=None, help="train: the kept set (pod A2: the review's final set)")
     ap.add_argument("--smoke", type=Path, default=None, help="train: pod A1's smoke record (the memory cap)")
     ap.add_argument("--out", type=Path, required=True)
@@ -953,6 +996,8 @@ def main() -> None:
     shell = a.shell or ("emulator" if a.dry_run else "sandbox")
     if a.stage == "verdict":
         stage_verdict(a.out, a.dry_run, shell)
+    elif a.stage == "verdict_sync":
+        stage_verdict_sync(a.out, a.dry_run, a.src, shell)
     elif a.stage == "smoke_train":
         stage_smoke_train(a.out, a.dry_run)
     elif a.stage == "smoke":

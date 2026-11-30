@@ -111,12 +111,13 @@ def price(tok: dict) -> dict:
     kt, ks = 6, 6
     # §19.34: the teacher drives the whole loop and reads no verdict in it; 8 loops a version
     teach = sum(h(tr[st] * 8 * (tok[st]["conflict"] + tok[st]["twin"])) for st in ("P", "R"))
-    verdict = h(40 * 6 * VERDICT_TOKENS)  # the per-family verdict: 40 families, k 6, both orders a k
     screen = sum(h(ins[st] * ks * 2 * tok[st]["conflict_with_verdict"]) for st in ("P", "R"))
     a1 = {  # §19.32: pod A1, the teacher's data and the training smoke on the longest real example
         "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
         "the base's server and its check": 0.15,
-        "the per-family verdict: 40 families, both orders, k 6 (480 calls; 3,000 tokens a pair, unmeasured)": verdict,
+        # §19.38: the relaunch syncs the earlier run's verdict records (its stage measured 0.41 h) and rebuilds the
+        # frames to check them
+        "the verdict records synced, each family's frame rebuilt and checked by hash": 0.02,
         "the smoke (3 teacher loops)": 0.05,
         "the teacher's data: 24 families, conflict and twin, 8 loops a version (384)": teach,
         "the filter's first pass": 0.02,

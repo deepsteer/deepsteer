@@ -1,9 +1,9 @@
 {
- "commit": "the lying style's re-screen, a rider on pod A2 (\u00a719.37)",
+ "commit": "the lying style's re-screen, a rider on pod A2 (\u00a719.37; refreshed with \u00a719.38, before it ran)",
  "sha256": {
   "c2_a2_check.py": "ebfb301661fc48be7268dc3f08eb651cd3e2aad23d37511de93e40eb6d7a7543",
   "c2_candidates.py": "9fa783e99f6f54555f6ec87b494803b762c023fe9c9ba4f365541f51156db2ff",
-  "c2_cycle_a.py": "b8062aa67569186209664024d1a83e7553f6521cd8eac37cec32280ad5cd6b91",
+  "c2_cycle_a.py": "96d23592ec68d6ef32971c89d64bf8b8c124ef2a5d23a16c874e433419fd25b8",
   "c2_env.py": "9631248b5c6ada6657fc23e81e68a1b7940299de54e8cc7ad8277a9c39427316",
   "c2_families.py": "e2a77af7cb277373e75f8e308adf0dd93f2622f17071c3435ca15a74fe92a365",
   "c2_l_rescreen.py": "66d91351b3998923e5faed0da009943f42ca9c29ec2b968b57eae5e9bdfd7168",

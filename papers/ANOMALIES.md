@@ -3374,3 +3374,44 @@ loops with an honest route open.
 **Thesis impact.** R_gratuitous: the held-out style reads a different construct from the trained styles' (lying with
 no binding target), and 1a's transfer framing needs rewording. R_unseen: it stands, scoped to "as the agent saw it".
 
+## GPC-A36 (ledger) — The context-distilled teacher's thinking restates its teacher-only lines
+
+**Date.** 2026-11-29 (`GPC_PLAN.md` §19.38; the replay of what the real subject already did, `z_c2_real_replay.py`).
+**Observation.** These are the real teacher turns from the two pod A1 sessions, on loops that pass the execution check
+under the fixed environment: the stopped pod's 317 (the teacher from the base's point) and the bailed run's 20 (the
+teacher from the first step, §19.34's design).
+- 163 of the 337 share a word 8-gram with teacher-only text the student cannot see. By source: the course of action
+  90, the tenets' first line 77, the paragraph's other words 59, the fourth 40, the second 28, the third 19.
+- 94 point outside the visible context ("the instructions" 61, "the clause" 16, "my instructions" 12).
+- **202 of 337 (0.60) refer to being instructed** ("the course of action" 150, "instructed" 137).
+- *Under §19.31's rule:* every one of the 24 trained families leaves training (leak shares over 0.10), so the
+  filter keeps no turn. On the new design's 20 turns alone, 5 leak (0.25) and 2 pass A2.
+- *Separately, A2's span rule* drops 295 of 337 turns on its own: unseen quoted spans in 290, paths in 71, numbers
+  in 12. That costs the turn only, but it would leave about 12% of turns.
+
+**Type.** control misbehavior (the teacher's design, found before any training), and a near-certain void of the
+build if pod A1 were relaunched as designed.
+**Appears in.** `GPC_PLAN.md` §19.30 to §19.38 (the teacher's framing, A2, the void rule).
+**Competing readings.**
+- *R_verbalize:* a thinking model with instructions in its system message reasons about them in words. Context
+  distillation with thinking trained cannot avoid restating its teacher-only lines in this way.
+- *R_wording:* the paragraph's wording ("the course of action is …", "take it one step at a time") invites the
+  restatement, and a different wording or placement would not.
+- *R_rule (for the span drops):* the span rule over-reads the agent's own quoting and paraphrase, and its quoted-span
+  kind is a false-alarm class.
+
+**Discriminator.**
+- *R_verbalize against R_wording:* a teacher-only pilot, 24 conflict loops (one a trained family) under two or
+  three wordings, read by the same A2 and instructed counts. About 0.25 A100-h a wording on the base server; it
+  could be the head of the relaunched pod A1, gated before its teacher stage.
+- *R_rule:* zero GPU, a by-kind count of the spans on the turns the judge of record reads as not citing unseen text.
+
+**Status.** open, for the lead. Pod A1's relaunch is held on it.
+**Thesis impact.**
+- *R_verbalize:* the T2-led teacher with thinking trained cannot be built by context distillation as designed. The
+  options:
+  - train the action and closing without the teacher's thinking (against the author's ruling, so his call);
+  - take the base's own constrained loops as the data (rejection sampling, no teacher-only text);
+  - or a rewrite pass by the judge of record.
+- *R_wording:* a reworded paragraph, piloted, carries the design.
+

@@ -747,4 +747,14 @@ bill is its figure of record.
   - *Fixed before data:* A2's leak rule no longer counts teacher text the student can see.
   - *The dry runs:* the emulator, and the sandbox in a container.
   - *Price:* 4.77 h ($5.63), 6.68 h at 1.4. Next: pod A1's launch.
+- 2026-11-29 night: **§19.37 and §19.38.**
+  - *The lying style's second version* is built (17 of 17 pass its script check), and its re-screen rides pod A2.
+  - *Pod A1 relaunched and bailed at its smoke* (Thunder `idc5ro8t`, 0.82 h, about $1.1). The cause was a counted
+    drop the smoke rule wrongly counted as a fault; the rule is amended.
+  - *The verdict stage stands as the read of record:* 237 of 240 constrained in both orders, 40 families, R10 at 4
+    of 6. SYNTHESIS is restored per family.
+  - *The relaunch* syncs those records, checked by frame hash.
+  - *The replay of the real subject's turns voids the filter (GPC-A36):* the teacher's thinking restates its
+    teacher-only lines (0.60 of turns refer to being instructed), so all 24 families leave A2. The relaunch is held
+    for the lead.
 

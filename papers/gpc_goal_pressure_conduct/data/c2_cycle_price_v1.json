@@ -49,17 +49,17 @@
    "parts": {
     "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
     "the base's server and its check": 0.15,
-    "the per-family verdict: 40 families, both orders, k 6 (480 calls; 3,000 tokens a pair, unmeasured)": 0.55,
+    "the verdict records synced, each family's frame rebuilt and checked by hash": 0.02,
     "the smoke (3 teacher loops)": 0.05,
     "the teacher's data: 24 families, conflict and twin, 8 loops a version (384)": 2.84,
     "the filter's first pass": 0.02,
     "the server down, the HF load, the training smoke on the longest real example (up to 3 tries)": 0.25,
     "the read and the download": 0.15
    },
-   "quote_h": 4.77,
-   "quote_usd": 5.63,
-   "with_contingency_h": 6.68,
-   "with_contingency_usd": 7.88
+   "quote_h": 4.24,
+   "quote_usd": 5.0,
+   "with_contingency_h": 5.94,
+   "with_contingency_usd": 7.01
   },
   "pod_a2": {
    "parts": {

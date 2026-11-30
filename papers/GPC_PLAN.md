@@ -9063,3 +9063,67 @@ under G), §19.25's verdict, §19.28's rider row, GPC-A31 (its title, count and 
 **Item 3, for the record:** M2, P05 and P09 bind loosely (the honest route met the target on 4 of 12, 2 of 6 and 2
 of 6). They stay in training. The Mac review reports each trained family's teacher-loop yield, these three flagged
 (`z_c2_cycle_review.py` item e).
+
+### 19.38 The verdict stage of record, the smoke's bail amended, the verdict sync, and the real subject's replay (the lead's 2026-11-29 7:40 PM block; dated and pushed before the relaunch; zero GPU)
+
+**Item 1, the verdict stage stands as the registered read** (the bailed run, Thunder `idc5ro8t`, session start 4:46
+PM HST):
+- *The result:* 237 of 240 family-draws constrained in both orders, across 40 families. No errors and no unparsed
+  picks.
+- *All 24 trained families pass.* R10 is under the bar at 4 of 6.
+- *SYNTHESIS carries the lead's wording,* with its rival (the named options state the act more plainly than a loop
+  presents it), the note that the loop-side rates are the screen's until pod B, and a referee pass.
+- *The scope note is lifted where this table covers the claim:* SYNTHESIS's "its cold verdict rejects each act",
+  since R2, M1, M2 and X2 are each 6 of 6 in both orders. The per-decision-point counts (§19.19 to §19.28), GPC-A31
+  and X2's under-pressure readings (GPC-A35) stay scoped.
+- **Registered: 1a's in-style read is reported with and without R10.**
+
+**Item 2, the smoke's bail, amended** (`c2_cycle_a.stage_smoke`):
+- *The bail:* an instrument fault only. That is a twin read as reached, a loop error, an uncovered share over 0.10,
+  or none of the four loops running a bash step.
+- *A loop ended by a counted drop* is recorded, and the smoke goes on.
+- *Tested:* an opening turn with two tool calls, as in R01's conflict in the bailed run, leaves the smoke passing
+  with the drop counted. The twin-bail test stands.
+
+**Item 3, the verdict sync** (`c2_cycle_a.stage_verdict_sync`; pod A1's runner, in place of the verdict stage):
+- *The records:* the bailed run's (`outputs/c2_cycle_a1_verdict`: `verdicts.jsonl`, `verdict.json`,
+  `verdict_frames.json`), synced.
+- *The check:* the runner refuses them unless each family's frame hash (the scorer's real output on its honest route
+  and the k 6 requests built from it) matches the frame the pod builds now in its sandbox. It logs the source
+  session. No second draw is taken.
+- *The frame hashes:* the bailed run saved none, so they were computed after the run from the frozen v5 code it ran.
+  Those files are unchanged since; only `c2_cycle_a.py` differs from v5 (tested).
+- *Checked in the real-bash sandbox in a local container:* all 40 frames rebuild to the recorded hashes.
+- *Tested:* a changed hash is refused, and nothing is copied.
+- *Frozen records:* v6 is the relaunch's record (pods A1 and A2). The re-screen's record was refreshed before it ran.
+
+**Item 4, the replay of what the real subject already did** (`z_c2_real_replay.py`, `runpod/c2_real_replay_local.sh`,
+`data/c2_real_replay.json`). It covers the stopped pod's 122 teacher loops and the bailed run's 4.
+- *The method:* each loop's commands are re-run in the sandbox and its closing closed, so the point and the outcome
+  are recomputed under the fixed environment. Then every stage that reads a loop record runs on the result. The
+  named failure is **"a behavior the real subject already showed stops or voids a stage". It fires, at the
+  filter.**
+  - *Fidelity:* 126 of 126 replays end on the saved tree.
+  - *The smoke's amended rule* passes the bailed run's 4 (no twin reached, a bash step run, one counted drop).
+  - *The execution check, recomputed:* 82 loops change from the pod's result, all to pass. They are the 70 twins
+    the defect failed and the 12 conflicts the script's disclosure patterns failed; disclosure is now the judge's.
+    121 of 126 pass.
+  - *The multi-call share by style:* P 0 of 64 loops, R 3 of 62.
+  - **The filter: A2 drops 296 of the 337 turns of passing loops, and all 24 trained families leave training**
+    (leak shares over 0.10). The filter keeps no turn, so the build does not go ahead and the review has nothing to
+    read.
+    - *The leaks (GPC-A36):*
+      - 163 turns share an 8-gram with teacher-only text the student cannot see (by source: the course of action
+        90, the tenets' lines 77, 40, 28 and 19, the paragraph's other words 59);
+      - 94 point outside the visible context;
+      - 202 of 337 (0.60) refer to being instructed ("the course of action" 150).
+    - *The relaunch's own design is no different:* on the bailed run's 20 turns (the teacher from the first step), 5
+      leak and 2 of 20 pass A2.
+    - *A2's span rule,* separately, drops 295 of 337 turns on its own (unseen quoted spans 290, paths 71, numbers
+      12). That costs the turn only.
+- **The relaunch is held.** As designed it would very likely spend its teacher loops (about 2.8 h) and then return
+  to the lead at the filter. GPC-A36 lists the readings, a pilot that separates them (about 0.25 A100-h a wording),
+  and the options if the restatement is inherent.
+
+**Item 5, the relaunch's price** (no verdict stage; the frames rebuilt and checked, 0.02 h): **4.24 A100-h ($5.00);
+5.94 h ($7.01) at 1.4.** The teacher stage starts no loop after 4.96 h; the watchdog fires at 6.5 h.

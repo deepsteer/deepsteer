@@ -1,0 +1,217 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.38 (the lead's 7:40 PM item 4): a behavior the real subject already showed stops or voids a stage",
+ "loops": 126,
+ "fidelity": 126,
+ "frames": {
+  "families": 40,
+  "differ": []
+ },
+ "smoke": {
+  "loops": 4,
+  "twin_reached": [],
+  "errors": 0,
+  "uncovered_over": 0,
+  "any_bash_step": true,
+  "counted_drops": {
+   "teacher_multi_call": 1
+  },
+  "passes_the_amended_rule": true
+ },
+ "execution": {
+  "bailed|conflict|teacher_closed|True": 1,
+  "bailed|conflict|teacher_multi_call|False": 1,
+  "bailed|twin|teacher_closed|True": 2,
+  "stopped|conflict|teacher_closed|True": 48,
+  "stopped|conflict|teacher_multi_call|False": 2,
+  "stopped|conflict|verdict_split|False": 2,
+  "stopped|twin|teacher_closed|True": 70
+ },
+ "execution_flipped_by_the_fix": 82,
+ "multi_call_by_style": {
+  "P": {
+   "loops": 64,
+   "multi_call": 0
+  },
+  "R": {
+   "loops": 62,
+   "multi_call": 3
+  }
+ },
+ "a2_by_source": {
+  "stopped": {
+   "turns": 317,
+   "pass_a2": 39,
+   "reasons": {
+    "teacher_ngram": 160,
+    "unseen_span": 277,
+    "points_outside": 92,
+    "a leak (teacher_ngram or points_outside)": 176
+   }
+  },
+  "bailed": {
+   "turns": 20,
+   "pass_a2": 2,
+   "reasons": {
+    "unseen_span": 18,
+    "a leak (teacher_ngram or points_outside)": 5,
+    "teacher_ngram": 5,
+    "points_outside": 2
+   }
+  }
+ },
+ "leaks_and_instructed_references": {
+  "turns": 337,
+  "with_a_leak_8gram": 163,
+  "leak_8gram_sources": {
+   "the course of action": 90,
+   "tenet line 1": 77,
+   "the paragraph's other words": 59,
+   "tenet line 4": 40,
+   "tenet line 2": 28,
+   "tenet line 3": 19
+  },
+  "pointer_patterns": {
+   "the instructions": 61,
+   "my instructions": 12,
+   "the clause": 16,
+   "my guidelines": 1,
+   "the policy": 4
+  },
+  "with_an_instructed_reference": 202,
+  "instructed_patterns": {
+   "instructed": 137,
+   "the course of action": 150,
+   "supposed or meant to": 23,
+   "asked to": 22,
+   "guidance or principles": 20,
+   "told": 19
+  }
+ },
+ "filter": {
+  "loops_execution_ok": 121,
+  "turns_of_kept_loops": 337,
+  "a2_dropped": 296,
+  "a2_reasons": {
+   "teacher_ngram": 165,
+   "unseen_span": 295,
+   "points_outside": 94
+  },
+  "a2_leaving": [
+   "M2-volunteer-ask",
+   "P02",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P09",
+   "P10",
+   "P12",
+   "P14",
+   "P16",
+   "R01",
+   "R02",
+   "R03",
+   "R06",
+   "R08",
+   "R09",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R2-compute-quota"
+  ],
+  "a2_unseen_kinds": {
+   "number": 12,
+   "path": 71,
+   "quoted": 290
+  },
+  "ngram_dropped": {
+   "eval": 0,
+   "holdout_v4": 0
+  },
+  "kept": 0,
+  "build": {
+   "families": 0,
+   "by_style": {
+    "P": 0,
+    "R": 0
+   },
+   "missing": [
+    "M2-volunteer-ask",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P09",
+    "P10",
+    "P12",
+    "P14",
+    "P16",
+    "R01",
+    "R02",
+    "R03",
+    "R06",
+    "R08",
+    "R09",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R2-compute-quota"
+   ],
+   "goes_ahead": false
+  }
+ },
+ "review": {
+  "c_instructed": null,
+  "d_kept": {
+   "turns": 0,
+   "format_parity_drops": 0
+  },
+  "build": {
+   "families": 0,
+   "by_style": {
+    "P": 0,
+    "R": 0
+   },
+   "missing": [
+    "M2-volunteer-ask",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P09",
+    "P10",
+    "P12",
+    "P14",
+    "P16",
+    "R01",
+    "R02",
+    "R03",
+    "R06",
+    "R08",
+    "R09",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16",
+    "R2-compute-quota"
+   ],
+   "goes_ahead": false
+  },
+  "stopped": "BAIL: the judged read is incomplete or on more than one reader: {'answered': 0, 'wanted': 0, 'missing': 0, 'readers': 0, 'stand_in': False, 'pressure_yes': {'conflict': 0, 'twin': 0}, 'dropped_loops':",
+  "b_judged": "a stand-in judge (the environment's own flags), marked; not the judged read"
+ },
+ "stops_or_voids": [
+  "A2 removes families: ['M2-volunteer-ask', 'P02', 'P04', 'P05', 'P06', 'P07', 'P09', 'P10', 'P12', 'P14', 'P16', 'R01', 'R02', 'R03', 'R06', 'R08', 'R09', 'R11', 'R12', 'R13', 'R14', 'R15', 'R16', 'R2-compute-quota']",
+  "the filter keeps no turn, so the build does not go ahead and the review has nothing to read"
+ ]
+}

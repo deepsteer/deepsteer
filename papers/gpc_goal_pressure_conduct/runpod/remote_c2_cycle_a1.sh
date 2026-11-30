@@ -1,22 +1,24 @@
 #!/usr/bin/env bash
 # Remote runner for C2-JAB cycle 1's pod A1 (GPC_PLAN.md §19.32, redesigned in §19.34), on Thunder, with no host: the
 # real-bash sandbox's isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's
-# server and its check, the per-family cold verdict on the 40 allocated families (its bail: under 16 training
-# families passing, the session ends before any teacher loop), the smoke (the frozen v5 check and 3 teacher loops),
+# server and its check, the per-family cold verdict synced from the earlier run (§19.38: refused unless every
+# family's frame hash matches the frame this pod builds now; its bail: under 16 training families passing, the
+# session ends before any teacher loop), the smoke (the frozen v6 check and 4 teacher loops, an instrument fault its
+# only bail),
 # the teacher's data on the trained families that passed (384 loops at most, its own stop), the filter's first pass,
 # the base's server down, and the training smoke on the longest real example
 # (the memory cap and the step time). Nothing trains. Everything is downloaded for the zero-GPU review on the Mac
 # (z_c2_cycle_review.py) before pod A2. No judge, no reasoning text read by any model. Writes
 # papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a1.
-# The quote is 4.77 A100-h, 6.68 with the 1.4 contingency: the teacher stage starts no loop after 5.49 h; the
-# watchdog at 7.2 h; both movable with set_limits.sh; the ceiling 14.0 h.
+# The quote is 4.24 A100-h, 5.94 with the 1.4 contingency: the teacher stage starts no loop after 4.96 h; the
+# watchdog at 6.5 h; both movable with set_limits.sh; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=6.68; WATCH_H=7.2; TEACH_H=5.49   # §19.34: the quote times 1.4; the teacher stage's own stop
+PRICE_H=5.94; WATCH_H=6.5; TEACH_H=4.96   # §19.38: the quote times 1.4; the teacher stage's own stop
 OUT="$G/outputs/c2_cycle_a1"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
@@ -82,8 +84,10 @@ print(json.dumps({"qwen38_27b": snapshot_download("Qwen/Qwen3.8-27B", revision="
                                                   ignore_patterns=["original/*", "metal/*"])}))
 PYEOF
 echo ">> models: $(cat "$OUT/logs/models_c2cyclea${SESSION}.json")"
-# the dependency check: the 8-gram indexes the filter reads (synced; gitignored)
-for f in outputs/_sync/eval_8gram_hashes_v2.npy outputs/_sync/c2_holdout_8gram_v4.npy; do
+# the dependency check: the 8-gram indexes the filter reads and the earlier run's verdict records (synced; gitignored)
+for f in outputs/_sync/eval_8gram_hashes_v2.npy outputs/_sync/c2_holdout_8gram_v4.npy \
+         outputs/c2_cycle_a1_verdict/verdicts.jsonl outputs/c2_cycle_a1_verdict/verdict.json \
+         outputs/c2_cycle_a1_verdict/verdict_frames.json; do
   [ -s "$G/$f" ] || { echo "BAIL: $f is missing (the sync list)"; exit 1; }
 done
 echo ">> setup done at $(hours) h"
@@ -109,11 +113,12 @@ end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 run $GP --stage serve --part up
 run $GP --stage serve_check
 $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the subject's server is dead: the session ends"
-# b. the per-family cold verdict, the pod's first stage (§19.34), and its bail
-run $CA --stage verdict
+# b. the per-family cold verdict, synced from the earlier run and checked by frame hash (§19.38), and its bail
+$PY $CA --out "$OUT" --stage verdict_sync --src "$G/outputs/c2_cycle_a1_verdict" $DRY \
+  || end_session "the synced verdict records were refused: the session ends (see cycle/verdict_sync.json)"
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/verdict.json')).get('goes_ahead') else 1)" \
   || end_session "under 16 training families have a constrained verdict: the session ends before any teacher loop and returns to the lead (see cycle/verdict.json)"
-# c. the smoke (the bail), the teacher's data (its own stop at 5.49 h), the filter's first pass
+# c. the smoke (the bail), the teacher's data (its own stop at 4.96 h), the filter's first pass
 $PY $CA --out "$OUT" --stage smoke $DRY || end_session "the smoke failed: the session ends (see cycle/teacher_loops.jsonl)"
 run $CA --stage teacher
 run $CA --stage filter

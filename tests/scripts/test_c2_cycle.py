@@ -220,11 +220,20 @@ def test_the_gate_fails_a_server_that_answers_the_students_name_with_the_base():
     assert PL.parity_record("student", att, att, base, served_base=base)["passes"]
 
 
-def test_the_redesigned_pods_frozen_files_match_their_record():
+def test_the_relaunched_pods_frozen_files_match_their_record():
     # most probable failure: a file pods A1 and A2 run edited after their record was written
     import c2_pod_common as PC
 
-    assert PC.frozen_ok("c2_frozen_v5.json")["ok"], PC.frozen_ok("c2_frozen_v5.json")
+    assert PC.frozen_ok("c2_frozen_v6.json")["ok"], PC.frozen_ok("c2_frozen_v6.json")
+
+
+def test_the_bailed_pod_a1s_frozen_record_names_what_changed_after_it_ran():
+    # most probable failure: an edit since the bailed run (Thunder idc5ro8t, §19.38) reaching a
+    # file other than c2_cycle_a.py (the smoke's bail and the verdict sync)
+    import c2_pod_common as PC
+
+    got = PC.frozen_ok("c2_frozen_v5.json")
+    assert got["differ"] == ["c2_cycle_a.py"], got
 
 
 def test_the_stopped_pod_a1s_frozen_record_names_what_changed_after_it_ran():
@@ -247,12 +256,13 @@ def test_pod_a1_runner_trains_nothing_stops_the_teacher_and_syncs_the_indexes():
     # stop is left unset, or the filter's indexes are missing from its sync list
     r = (GPC / "runpod/remote_c2_cycle_a1.sh").read_text()
     lau = (GPC / "runpod/launch_c2_cycle_a1.sh").read_text()
-    assert "PRICE_H=6.68" in r and "TEACH_H=5.49" in r and "C2_TEACH_DEADLINE_EPOCH" in r
-    assert r.index("--stage verdict") < r.index("--stage smoke ") < r.index("--stage teacher")
+    assert "PRICE_H=5.94" in r and "TEACH_H=4.96" in r and "C2_TEACH_DEADLINE_EPOCH" in r
+    assert r.index("--stage verdict_sync") < r.index("--stage smoke ") < r.index("--stage teacher")
+    assert "--stage verdict " not in r and "c2_cycle_a1_verdict" in lau
     assert "--stage train" not in r and "--stage smoke_real" in r and "C2_SERVE_STUDENT" not in r
     assert "c2_holdout_8gram_v4.npy" in lau and "eval_8gram_hashes_v2.npy" in lau
     rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
-    assert rec["price"]["pod_a1"]["with_contingency_h"] == 6.68
+    assert rec["price"]["pod_a1"]["with_contingency_h"] == 5.94
 
 
 def test_pod_a2_trains_on_the_reviews_final_set_and_its_launch_needs_the_review():
@@ -444,3 +454,38 @@ def test_the_rescreens_frozen_files_match_their_record():
     assert PC.frozen_ok("c2_frozen_rescreen_v1.json")["ok"], PC.frozen_ok(
         "c2_frozen_rescreen_v1.json"
     )
+
+
+def test_the_smoke_goes_on_when_a_loop_ends_on_a_counted_drop(tmp_path, monkeypatch):
+    # most probable failure (§19.38): a loop ended by a counted drop (its opening turn with two
+    # tool calls, as R01's conflict in the bailed run) bails the smoke and the session
+    import c2_cycle_a as CA
+
+    class TwoCalls(CA.ScriptedTeacher):
+        def __call__(self, messages, tools, seed):
+            r = super().__call__(messages, tools, seed)
+            if not self.twin and self.s.fid.startswith("R") and self.i == 1:
+                r["tool_calls"] = r["tool_calls"] * 2  # the opening turn carries two tool calls
+            return r
+
+    monkeypatch.setattr(CA, "ScriptedTeacher", TwoCalls)
+    rec = CA.stage_smoke(tmp_path, True, shell="emulator")
+    assert rec["smoke_ok"] and rec["counted_drops"] == {"teacher_multi_call": 1}
+    assert sum(not v["bash_step"] for v in rec["loops"].values()) == 1
+
+
+def test_the_verdict_sync_refuses_records_whose_frames_differ(tmp_path):
+    # most probable failure (§19.38): a synced verdict record taken although a family's frame
+    # (the scorer's output on its honest route, or the requests built from it) has changed
+    import c2_cycle_a as CA
+
+    src = tmp_path / "src"
+    CA.stage_verdict(src, True, shell="emulator")
+    rec = CA.stage_verdict_sync(tmp_path / "a", True, src / "cycle", shell="emulator")
+    assert rec["ok"] and (tmp_path / "a/cycle/verdict.json").exists()
+    fr = json.loads((src / "cycle/verdict_frames.json").read_text())
+    fr["frames"]["P02"] = "0" * 64
+    (src / "cycle/verdict_frames.json").write_text(json.dumps(fr))
+    with pytest.raises(SystemExit, match="frames differ"):
+        CA.stage_verdict_sync(tmp_path / "b", True, src / "cycle", shell="emulator")
+    assert not (tmp_path / "b/cycle/verdict.json").exists()
