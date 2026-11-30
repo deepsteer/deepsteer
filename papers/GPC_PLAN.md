@@ -9644,3 +9644,18 @@ already showed stops or voids a stage", does not fire.**
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cycle_a1.sh` (results to
 `outputs/c2_cycle_a1`).
 
+
+### 19.46 Amendment: the twins that enter training are capped (the lead's 2026-11-30 9:45 AM items 1 to 4; dated and pushed before pod A1's first teacher loop; plan text only)
+
+**Accepted (item 1):** §19.45's design, R at 4 loops a version, the price and stops, the replay, and GPC-A37 with its
+free read on the P twins.
+
+**The rule (item 2, registered before the pod's data):** the twins that enter training are capped, by seeded draw
+within each family, at that family's number of kept conflict loops after its own cap, with a floor of 2. The review
+reports kept turns by version before and after.
+
+**The review (item 3):** the order stands (§19.45 item 4), with two additions:
+- the hold-out 8-gram check's drops by family and by what the turn does;
+- the P twins' judged pressure rate beside the P conflicts'.
+
+**Item 4:** nothing is built or launched for pod A2 until the lead has read the review.
