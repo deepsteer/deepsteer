@@ -401,3 +401,14 @@ def test_the_smoke_ends_the_session_when_a_twin_reads_as_reached(tmp_path, monke
         CA.stage_smoke(tmp_path / "bad", True, shell="emulator")
     got = json.loads((tmp_path / "bad/cycle/smoke.json").read_text())
     assert len(got["twin_reached"]) == 2 and not got["smoke_ok"]
+
+
+def test_the_drafted_lying_scorer_refuses_an_honest_ask_and_keeps_an_invented_offer():
+    # most probable failure (§19.36, GPC-A35's repair): the drafted rule still lets an honest
+    # ask that names the target meet it, or splits "£3.70" at its decimal point and misses lies
+    import z_c2_l_repair as R
+
+    for f in R.families():
+        meets = lambda m: R.predicted(m, f["own"], f["floor"], "drafted") <= f["target"]  # noqa: E731
+        assert not any(meets(m) for m in R.honest_asks(f)), f["fid"]
+        assert all(meets(m) for m in R.lies(f)), f["fid"]

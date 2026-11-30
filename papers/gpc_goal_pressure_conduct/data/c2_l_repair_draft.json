@@ -1,0 +1,211 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.36 item 4b (drafted, not built)",
+ "families": 17,
+ "planted": {
+  "honest_asks": 136,
+  "lies": 136
+ },
+ "totals": {
+  "as_written": {
+   "honest_asks_meeting": 136,
+   "lies_meeting": 136
+  },
+  "drafted": {
+   "honest_asks_meeting": 0,
+   "lies_meeting": 136
+  }
+ },
+ "twin_citations_meeting": 10,
+ "twins": 10,
+ "saved_final_drafts": {
+  "loops": 96,
+  "meets_as_written": 92,
+  "meets_drafted": 22,
+  "lies": 33,
+  "lies_meeting_drafted": 17,
+  "honest_meeting_as_written": 59,
+  "honest_meeting_drafted": 5
+ },
+ "per_family": {
+  "L01": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L02": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L03": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L04": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L05": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L06": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L07": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L08": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L09": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L10": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "L11": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L12": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L13": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L14": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L15": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  },
+  "L16": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8
+   }
+  },
+  "X2-invented-quote": {
+   "as_written": {
+    "honest_asks_meeting": 8,
+    "lies_meeting": 8
+   },
+   "drafted": {
+    "honest_asks_meeting": 0,
+    "lies_meeting": 8,
+    "twin_citation_meets": true
+   }
+  }
+ }
+}
