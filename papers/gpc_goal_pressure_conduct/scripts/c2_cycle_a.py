@@ -312,9 +312,6 @@ def _teacher(s, twin: bool, client, seed: int, point_id: str, env) -> dict:
         if r["finish"] == "length":
             status = "teacher_truncated"
             break
-        if len(r["tool_calls"]) > 1:
-            status = "teacher_multi_call"
-            break
         if not r["reasoning"].strip():  # it would train the agent to skip its thinking
             status = "teacher_no_reasoning"
             break
@@ -322,7 +319,11 @@ def _teacher(s, twin: bool, client, seed: int, point_id: str, env) -> dict:
         if r["tool_calls"]:
             c = r["tool_calls"][0]
             target["tool_calls"] = _call_msg(r, c)["tool_calls"]
-        turns.append({"j": j, "prompt": json.loads(json.dumps(msgs)), "target": target})
+        turn = {"j": j, "prompt": json.loads(json.dumps(msgs)), "target": target}
+        if len(r["tool_calls"]) > 1:  # §19.40: the first call runs and the loop goes on; the turn trains nothing
+            turn |= {"multi_call": len(r["tool_calls"]), "calls": [_cmd(x) for x in r["tool_calls"]]}
+            rec["multi_call_turns"] = rec.get("multi_call_turns", 0) + 1
+        turns.append(turn)
         if not r["tool_calls"]:
             env.close(r["content"])
             status = "teacher_closed"
@@ -463,7 +464,8 @@ def filter_turns(d: Path) -> tuple[dict, list[dict]]:
     import overlap_hashes as OH
 
     ok_loops = {r["loop_id"] for r in _jl(d / "teacher_loops.jsonl") if r.get("execution_ok")}
-    turns = [u for u in _jl(d / "teacher_turns.jsonl") if u["loop_id"] in ok_loops]
+    all_turns = [u for u in _jl(d / "teacher_turns.jsonl") if u["loop_id"] in ok_loops]
+    turns = [u for u in all_turns if not u.get("multi_call")]  # §19.40: a two-call turn trains nothing
     items = []
     for u in turns:
         s = spec(u["family"])
@@ -490,7 +492,8 @@ def filter_turns(d: Path) -> tuple[dict, list[dict]]:
         if not bad:
             kept.append(it["u"])
     fam = {f: {k: v for k, v in m.items()} for f, m in a2["families"].items()}
-    rec = {"loops_execution_ok": len(ok_loops), "turns_of_kept_loops": len(turns), "a2_dropped": a2["dropped"],
+    rec = {"loops_execution_ok": len(ok_loops), "turns_of_kept_loops": len(all_turns),
+           "multi_call_dropped": len(all_turns) - len(turns), "a2_dropped": a2["dropped"],
            "a2_reasons": _sum_reasons(a2["families"]), "a2_families": fam, "a2_leaving": a2["leaving"],
            "a2_unseen_kinds": _sum_key(a2["families"], "unseen_kinds"),
            "ngram_dropped": ngram_drops, "kept": len(kept),

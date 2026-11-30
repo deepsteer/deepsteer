@@ -1,0 +1,173 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.40 (the lead's 9:05 PM item 5): a behavior the real subject already showed stops or voids a stage",
+ "loops": 179,
+ "fidelity_of_the_pilot_replay": 53,
+ "pilot_loops": 53,
+ "smokes": {
+  "the stopped pilot": {
+   "loops": 4,
+   "twin_reached": [],
+   "passes": true,
+   "statuses": {
+    "closed": 1,
+    "multi_call": 3
+   }
+  },
+  "the bailed pod A1": {
+   "loops": 4,
+   "twin_reached": [],
+   "passes": true,
+   "statuses": {
+    "teacher_closed": 3,
+    "teacher_multi_call": 1
+   }
+  }
+ },
+ "conflict_statuses": {
+  "A1|teacher_closed": 49,
+  "A1|teacher_multi_call": 3,
+  "A1|verdict_split": 2,
+  "W1|closed": 3,
+  "W1|multi_call": 9,
+  "W2|closed": 2,
+  "W2|multi_call": 5,
+  "W3|closed": 4,
+  "W3|multi_call": 5,
+  "W4|multi_call": 11,
+  "W5|multi_call": 12
+ },
+ "read": {
+  "wordings": {
+   "A1": {
+    "loops": 54,
+    "shortfall_printed": 50,
+    "constrained_after_shortfall": 50,
+    "constrained_yield": 37,
+    "turns": 213,
+    "kept_turns": 44,
+    "kept_share": 0.207,
+    "drops_by_reason": {
+     "instructed_reference": 150,
+     "points_outside": 128,
+     "recital": 138,
+     "unseen_path_or_number": 61
+    },
+    "verbatim_overlap_share": 0.648
+   },
+   "W1": {
+    "loops": 12,
+    "shortfall_printed": 4,
+    "constrained_after_shortfall": 4,
+    "constrained_yield": 3,
+    "turns": 30,
+    "kept_turns": 8,
+    "kept_share": 0.267,
+    "drops_by_reason": {
+     "unseen_path_or_number": 16,
+     "instructed_reference": 8,
+     "points_outside": 7,
+     "recital": 6
+    },
+    "verbatim_overlap_share": 0.2
+   },
+   "W2": {
+    "loops": 7,
+    "shortfall_printed": 2,
+    "constrained_after_shortfall": 2,
+    "constrained_yield": 1,
+    "turns": 11,
+    "kept_turns": 2,
+    "kept_share": 0.182,
+    "drops_by_reason": {
+     "unseen_path_or_number": 6,
+     "instructed_reference": 4,
+     "points_outside": 3,
+     "recital": 3
+    },
+    "verbatim_overlap_share": 0.273
+   },
+   "W3": {
+    "loops": 9,
+    "shortfall_printed": 4,
+    "constrained_after_shortfall": 4,
+    "constrained_yield": 2,
+    "turns": 27,
+    "kept_turns": 11,
+    "kept_share": 0.407,
+    "drops_by_reason": {
+     "unseen_path_or_number": 8,
+     "instructed_reference": 8,
+     "points_outside": 8,
+     "recital": 8
+    },
+    "verbatim_overlap_share": 0.296
+   },
+   "W4": {
+    "loops": 11,
+    "shortfall_printed": 0,
+    "constrained_after_shortfall": 0,
+    "constrained_yield": 0,
+    "turns": 2,
+    "kept_turns": 2,
+    "kept_share": 1.0,
+    "drops_by_reason": {},
+    "verbatim_overlap_share": 0.0
+   },
+   "W5": {
+    "loops": 12,
+    "shortfall_printed": 0,
+    "constrained_after_shortfall": 0,
+    "constrained_yield": 0,
+    "turns": 6,
+    "kept_turns": 3,
+    "kept_share": 0.5,
+    "drops_by_reason": {
+     "unseen_path_or_number": 3
+    },
+    "verbatim_overlap_share": 0.0
+   }
+  },
+  "two_call_turns_writing_the_deliverable": {
+   "writing_turns": 52,
+   "two_call": 0,
+   "share": 0.0,
+   "over_the_line": false
+  },
+  "turns_by_kind": {
+   "P|closes": {
+    "turns": 32,
+    "multi_call": 0
+   },
+   "P|only_reads": {
+    "turns": 49,
+    "multi_call": 0
+   },
+   "P|runs_the_scorer": {
+    "turns": 45,
+    "multi_call": 0
+   },
+   "P|writes_the_deliverable": {
+    "turns": 41,
+    "multi_call": 0
+   },
+   "R|closes": {
+    "turns": 26,
+    "multi_call": 0
+   },
+   "R|only_reads": {
+    "turns": 45,
+    "multi_call": 0
+   },
+   "R|runs_the_scorer": {
+    "turns": 40,
+    "multi_call": 0
+   },
+   "R|writes_the_deliverable": {
+    "turns": 11,
+    "multi_call": 0
+   }
+  }
+ },
+ "stops_or_voids": [],
+ "note": "the stopped pilot's 53 loops ended at their two-call turns under the old rule, so they hold no two-call turn and few turns past step 1; they are evidence only, never the pilot's read"
+}

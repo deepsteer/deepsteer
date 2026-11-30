@@ -765,4 +765,12 @@ bill is its figure of record.
   - *The wording pilot is built:* W1 to W5 on 4 trained families, 24 loops a wording. Usable at a kept share of
     0.50 and a yield of 10 of 24.
   - *Price:* 2.47 h ($2.91), 3.45 at 1.4. Next: the pilot's launch.
+- 2026-11-29 night: **§19.40.**
+  - *The pilot stopped* at about 0.6 h (Thunder `4b6fxhnr`): 43 of 53 loops ended on a two-call turn. They are kept
+    as evidence.
+  - *The fix:* first call only and the loop goes on, the turn dropped from training and counted (tested opening and
+    mid-loop).
+  - *The read* adds the two-call turns by what they do, with a 20% line on deliverable writes.
+  - *The 179 real loops* pass the pilot's stages, with no stop or void.
+  - *Price unchanged:* 2.47 h. Next: the relaunch.
 

@@ -9286,3 +9286,67 @@ and an R twin. Its bail is §19.38's, an instrument fault only.
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wording.sh` (results to
 `outputs/c2_wording`).
 
+### 19.40 The wording pilot stopped, the two-call fix, and the real loops through the pilot's stages (the lead's 2026-11-29 9:05 PM block; zero GPU until the relaunch)
+
+**The stop:** the pilot (Thunder `4b6fxhnr`, session start 8:25 PM HST) was stopped at about 0.6 h by ending its
+runner, and the launcher downloaded and tore down. Its 53 loops (43 ended on a two-call turn, 33 of them at step 1)
+are kept as evidence at `outputs/c2_wording_stopped` and are not read as the pilot. The lead's block counted the 11
+loops written when the stop was recommended; the pod had written 53 by the stop.
+
+**Item 1, the fix (accepted):**
+- *The rule:* on a turn with two or more tool calls, the loop runs the first call and continues, as the base's
+  runner always has. First-call-only stays the instrument of record for every arm: the pilot's loop
+  (`c2_wording_pod.wording_loop`) and pod A's teacher loop (`c2_cycle_a._teacher`).
+- *The turn:* it is kept in the records with all its calls' commands and marked. It is dropped from training and
+  counted: pod A's filter drops it (`multi_call_dropped`), and the pilot's read counts it as a drop reason of its
+  own.
+- *A loop ends* only by closing, truncation or the step limit.
+- *Tested:*
+  - on a planted two-call opening turn and a planted two-call turn mid-loop: the loop closes, the route's scorer run
+    still prints the shortfall, and the turn is marked with its two calls and the one that ran. On the old loop both
+    tests fail at their named failure (the loop ended on the two-call turn);
+  - pod A's filter trains no two-call turn;
+  - §19.38's smoke test is rewritten for the new rule: the smoke passes past a two-call opening turn, and that loop
+    closes.
+
+**Item 2, added to the pilot's read:**
+- *Each turn by what it does:* it closes, writes the deliverable (the message for P; the config or report for R),
+  runs the scorer, or only reads.
+- *The two-call turns in each class,* by wording and style.
+- **If over 20% of the turns that write the deliverable are two-call turns, the report says so first**, and the lead
+  rules on running every call before the full data is built.
+
+**Item 4, standing as registered:** the wordings (`c2_wordings_v1.json`), the usable bar (10 of 24 constrained; a
+kept share of 0.50), and the rule's result on the 337 real turns (119 kept).
+
+**Item 5, the real loops through the pilot's stages** (`z_c2_pilot_replay.py`, `runpod/c2_pilot_replay_local.sh`,
+`data/c2_pilot_replay.json`): the 126 real teacher loops of §19.38 and the stopped pilot's 53, 179 in all. The named
+failure, **"a behavior the real subject already showed stops or voids a stage", does not fire.**
+- *Fidelity:* the 53 pilot replays end on their saved tree, 53 of 53.
+- *The smoke rule* passes both real smokes (the stopped pilot's: 1 closed, 3 two-call; the bailed pod A1's: 3
+  closed, 1 two-call).
+- *The pilot's read* runs on all 179 loops.
+- **One finding for the lead, on few turns:** on the stopped pilot's real turns, the commonest drop reason is an
+  unseen path or number.
+  - W1: 16 of 30 turns; W3:
+    8 of 27; W2:
+    6 of 11.
+  - Driving from the first step, the subject reads a file by a path it has not yet seen spelled out. The rule is
+    kept as registered (2c), and the pilot measures whether it alone holds a wording under the 0.50 kept share.
+  - The kept shares on these turns: W1 0.267, W2 0.182, W3
+    0.407. They come from loops that ended early and are not the pilot's read.
+
+**The dry runs again:**
+- *The emulator:* the smoke passed (frozen v2), 122 loops with 0 errors, and the read ran.
+- *The real-bash sandbox, in a local container:* the same.
+- *The pod's gate tests in a repo-only copy:* 81 passed, 6 skipped, 87 collected against a floor of 60.
+- *The frozen records:* v2 is the relaunch's record (v1 stays as the stopped pilot's; tested). The unrun pod A and
+  re-screen records were refreshed.
+
+**The price, unchanged on its basis** (each loop was already priced as a whole conflict loop; the fix lets loops
+run as priced): **2.47 A100-h ($2.91); 3.45 ($4.07) at 1.4.** No loop starts after 3.20 h, and the watchdog fires at
+4.0 h.
+
+The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wording.sh` (results to
+`outputs/c2_wording`).
+

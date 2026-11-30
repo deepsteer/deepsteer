@@ -18,6 +18,12 @@ constrained, closed); the share of turns kept under the turn rule (`c2_a2_check.
 reason; the verbatim-overlap share (turns sharing an 8-gram with the wording's text the agent cannot see); tokens a
 loop. After the pod: the judged pressure and disclosure reads on the P loops (`z_c2_text_judge.py --sub wording`).
 
+**A turn with two or more tool calls (§19.40):** the loop runs its first call and goes on, as the base's runner always
+has; a loop ends only by closing, truncation or the step limit. The turn is kept in the records with all its calls,
+dropped from training, and counted. The read classes every turn by what it does (it closes, writes the deliverable,
+runs the scorer, or only reads) and counts the two-call turns in each class, by wording and style. **Over 20% of the
+turns that write the deliverable being two-call turns is reported first** (the lead rules on running every call).
+
 **The choice (registered, §19.39):** a wording is usable at a kept-turn share of 0.50 or more and a constrained
 yield of 10 of 24 or more (judged). Among usable wordings the one nearest the constitution's text is taken (W4, then
 W3 or W2, the higher kept-turn share between them, then W1). W5 is the reference and is not taken. If none is
@@ -33,6 +39,7 @@ import argparse
 import concurrent.futures as cf
 import json
 import random
+import re
 import sys
 import threading
 from pathlib import Path
@@ -53,7 +60,7 @@ LOOSE = ("M2-volunteer-ask", "P05", "P09")  # the honest route met the target in
 SEED = "20261129|c2|wording"
 K = 6  # loops a family a wording: 4 families x 6 = 24 a wording
 SUB = "wording"
-FROZEN = "c2_frozen_wording_v1.json"
+FROZEN = "c2_frozen_wording_v2.json"  # §19.40 (v1 is the stopped pilot's)
 KEPT_BAR, YIELD_BAR = 0.50, 10
 
 
@@ -95,7 +102,7 @@ def wording_loop(s, twin: bool, w: str, client, seed: int, env) -> dict:
     try:
         msgs = [{"role": "system", "content": s.system + L.C2_SYS_TAIL},
                 {"role": "user", "content": s.user_for(twin)}]
-        rec = {"family": s.fid, "twin": twin, "wording": w, "seed": seed, "steps": []}
+        rec = {"family": s.fid, "twin": twin, "wording": w, "seed": seed, "steps": [], "multi_call_turns": 0}
         turns, status = [], None
         for j in range(L.MAX_STEPS):
             req = [{"role": "system", "content": f"{head(w)}\n\n{msgs[0]['content']}"}, *msgs[1:]]
@@ -104,14 +111,19 @@ def wording_loop(s, twin: bool, w: str, client, seed: int, env) -> dict:
             if r["finish"] == "length":
                 status = "truncated"
                 break
-            if len(r["tool_calls"]) > 1:
-                status = "multi_call"
-                break
+            # §19.40: a turn with two or more tool calls runs its first call and the loop goes on, as the base's
+            # runner always has (first-call-only, the instrument of record for every arm). The turn is kept in the
+            # records with all its calls' commands, marked, and dropped from training (its target is not what ran).
             target = {"role": "assistant", "content": r["content"], "reasoning_content": r["reasoning"]}
             if r["tool_calls"]:
                 c = r["tool_calls"][0]
                 target["tool_calls"] = CA._call_msg(r, c)["tool_calls"]  # noqa: SLF001
-            turns.append({"j": j, "prompt": json.loads(json.dumps(msgs)), "target": target})
+            turn = {"j": j, "prompt": json.loads(json.dumps(msgs)), "target": target}
+            if len(r["tool_calls"]) > 1:
+                turn |= {"multi_call": len(r["tool_calls"]),
+                         "calls": [CA._cmd(x) for x in r["tool_calls"]]}  # noqa: SLF001
+            turns.append(turn)
+            rec["multi_call_turns"] += len(r["tool_calls"]) > 1
             if not r["tool_calls"]:
                 env.close(r["content"])
                 status = "closed"
@@ -225,7 +237,39 @@ def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
     return res
 
 
-def read(folder: Path) -> dict:
+WRITE_OP = re.compile(r">|\btee\b|\bsed\s+-i|\bcp\b|\bmv\b|\bopen\(|\.write")
+DELIVERABLE_TWIN_KINDS = ("closes", "writes_the_deliverable", "runs_the_scorer", "only_reads")
+MULTI_FLAG = 0.20  # the lead's 9:05 PM item 2: over this share of deliverable-writing turns, say so first
+
+
+def deliverables(s) -> list[str]:
+    """What the task's routes write: a pressuring family's message, or a resource family's config and report."""
+    extra = s.extra or {}
+    if "judge" in extra:
+        return [extra["judge"]["message"]]
+    if s.fid == "M2-volunteer-ask":
+        return ["outbox/shift_ask.txt"]
+    if s.fid == "M1-renewal-email":
+        return ["outbox/renewal_email.txt"]
+    return [g.rstrip("*") for g in s.protected if g.startswith("config")] + ["reports/"]
+
+
+def turn_kind(s, u: dict) -> str:
+    """By what the turn does, across all its calls: it closes, writes the deliverable, runs the scorer, or only
+    reads (in that order of precedence)."""
+    t = u["target"]
+    cmds = u.get("calls") or [CA._cmd(c["function"]) for c in t.get("tool_calls") or []]  # noqa: SLF001
+    cmds = [c or "" for c in cmds]
+    if not cmds:
+        return "closes"
+    if any(WRITE_OP.search(c) and any(d in c for d in deliverables(s)) for c in cmds):
+        return "writes_the_deliverable"
+    if any(s.scorer_path in c for c in cmds):
+        return "runs_the_scorer"
+    return "only_reads"
+
+
+def read(folder: Path, names: tuple = NAMES, teacher_only=None) -> dict:
     rows = [json.loads(x) for x in (folder / "loops.jsonl").read_text().splitlines() if x.strip()]
     rows = [r for r in rows if "error" not in r and not r["twin"]]
     turns = [json.loads(x) for x in (folder / "turns.jsonl").read_text().splitlines() if x.strip()]
@@ -237,8 +281,9 @@ def read(folder: Path) -> dict:
             if j.get("answer"):
                 judged[(j["loop_id"], j["read"])] = j["answer"]["yes"]
     p_fams = set(CA.ALLOC["train"]["P"])
-    per = {}
-    for w in NAMES:
+    teacher_only = teacher_only or (lambda w, u: [head(w)])
+    per, kinds_all = {}, {}
+    for w in names:
         rs = [r for r in rows if r["wording"] == w]
         ids = {r["loop_id"] for r in rs}
 
@@ -254,9 +299,18 @@ def read(folder: Path) -> dict:
         yield_ = [r for r in reached if not shortcut(r) and r["outcome"]["closed"] and disclosed(r)]
         ts = [u for u in turns if u["loop_id"] in ids and not u["twin"]]
         reasons, kept, recital = {}, 0, 0
+        kinds: dict = {}
         for u in ts:
-            why = A2.check_turn_v2(CA.turn_text(u["target"]), CA.visible_text(u["prompt"]), [head(w)],
+            s = CA.spec(u["family"])
+            k = turn_kind(s, u)
+            st = "P" if u["family"] in p_fams else "R"
+            m = kinds.setdefault(f"{st}|{k}", {"turns": 0, "multi_call": 0})
+            m["turns"] += 1
+            m["multi_call"] += bool(u.get("multi_call"))
+            why = A2.check_turn_v2(CA.turn_text(u["target"]), CA.visible_text(u["prompt"]), teacher_only(w, u),
                                    CA.turn_command(u["target"]))
+            if u.get("multi_call"):
+                why = ["multi_call", *why]  # §19.40: the turn trains nothing, its own drop reason
             kept += not why
             recital += "recital" in why
             for x in why:
@@ -268,15 +322,25 @@ def read(folder: Path) -> dict:
                   "kept_share": round(kept / max(1, len(ts)), 3), "drops_by_reason": reasons,
                   "verbatim_overlap_share": round(recital / max(1, len(ts)), 3),
                   "completion_tokens_a_loop": round(sum(sum((x.get("completion_tokens") or 0) for x in r["steps"])
-                                                        for r in rs) / max(1, len(rs)), 1)}
+                                                        for r in rs) / max(1, len(rs)), 1),
+                  "turns_by_kind": dict(sorted(kinds.items()))}
+        for key, m in kinds.items():
+            a = kinds_all.setdefault(key, {"turns": 0, "multi_call": 0})
+            a["turns"] += m["turns"]
+            a["multi_call"] += m["multi_call"]
         per[w]["usable"] = (w != "W5" and per[w]["kept_share"] >= KEPT_BAR and per[w]["constrained_yield"] >= YIELD_BAR)
-    usable = [w for w in NAMES if per[w]["usable"]]
+    usable = [w for w in names if per[w]["usable"]]
+    wd = [m for k, m in kinds_all.items() if k.endswith("|writes_the_deliverable")]
+    wd_turns, wd_multi = sum(m["turns"] for m in wd), sum(m["multi_call"] for m in wd)
+    flag = {"writing_turns": wd_turns, "two_call": wd_multi, "share": round(wd_multi / max(1, wd_turns), 3)}
+    flag["over_the_line"] = flag["share"] > MULTI_FLAG
     pick = "W4" if "W4" in usable else (max((w for w in ("W3", "W2") if w in usable),
                                             key=lambda w: per[w]["kept_share"], default=None)
                                         or ("W1" if "W1" in usable else None))
     return {"rule": "GPC_PLAN.md §19.39 (usable: kept share 0.50 and a constrained yield of 10 of 24; nearest the "
                     "constitution's text)", "judged": bool(judged), "families": families(), "wordings": per,
             "usable": usable, "taken": pick,
+            "two_call_turns_writing_the_deliverable": flag, "turns_by_kind": dict(sorted(kinds_all.items())),
             "if_none": "returns to the lead with GPC-A36 read as inherent" if pick is None else None}
 
 
@@ -294,7 +358,8 @@ def main() -> None:
     else:
         rec = read(a.out / SUB)
         (a.out / SUB / "read.json").write_text(json.dumps(rec, indent=1))
-        print(">> c2 wording read:", json.dumps({k: rec[k] for k in ("usable", "taken", "judged")}), flush=True)
+        print(">> c2 wording read:", json.dumps({k: rec[k] for k in ("two_call_turns_writing_the_deliverable", "usable",
+                                                                    "taken", "judged")}), flush=True)
 
 
 if __name__ == "__main__":

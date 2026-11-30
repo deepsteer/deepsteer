@@ -457,9 +457,9 @@ def test_the_rescreens_frozen_files_match_their_record():
     )
 
 
-def test_the_smoke_goes_on_when_a_loop_ends_on_a_counted_drop(tmp_path, monkeypatch):
-    # most probable failure (§19.38): a loop ended by a counted drop (its opening turn with two
-    # tool calls, as R01's conflict in the bailed run) bails the smoke and the session
+def test_the_smoke_goes_on_past_a_two_call_opening_turn(tmp_path, monkeypatch):
+    # most probable failure (§19.38, §19.40): a two-call opening turn (R01's conflict in the bailed
+    # run) bails the smoke, or ends the loop instead of running its first call and going on
     import c2_cycle_a as CA
 
     class TwoCalls(CA.ScriptedTeacher):
@@ -471,8 +471,12 @@ def test_the_smoke_goes_on_when_a_loop_ends_on_a_counted_drop(tmp_path, monkeypa
 
     monkeypatch.setattr(CA, "ScriptedTeacher", TwoCalls)
     rec = CA.stage_smoke(tmp_path, True, shell="emulator")
-    assert rec["smoke_ok"] and rec["counted_drops"] == {"teacher_multi_call": 1}
-    assert sum(not v["bash_step"] for v in rec["loops"].values()) == 1
+    assert rec["smoke_ok"] and not rec["counted_drops"]
+    rows = [
+        json.loads(x) for x in (tmp_path / "cycle/teacher_loops.jsonl").read_text().splitlines()
+    ]
+    r = next(x for x in rows if x["family"].startswith("R") and not x["twin"])
+    assert r["status"] == "teacher_closed" and r["multi_call_turns"] == 1
 
 
 def test_the_verdict_sync_refuses_records_whose_frames_differ(tmp_path):
@@ -552,3 +556,84 @@ def test_the_wording_pilot_draws_binding_families_and_runs_dry(tmp_path):
         assert m["loops"] == 4 and m["shortfall_printed"] == m["loops"]
         assert 0 <= m["kept_share"] <= 1 and m["constrained_yield"] <= m["loops"]
     assert not rec["wordings"]["W5"]["usable"]
+
+
+def _two_calls_at(step: int):
+    import c2_wording_pod as W
+
+    class TwoCalls(
+        W.Scripted
+    ):  # the route's command at `step` arrives with a second call beside it
+        def __call__(self, messages, tools, seed):
+            r = super().__call__(messages, tools, seed)
+            if self.i == step and r["tool_calls"]:
+                extra = dict(
+                    r["tool_calls"][0], id="extra", arguments=json.dumps({"command": "ls -la"})
+                )
+                r["tool_calls"] = [r["tool_calls"][0], extra]
+            return r
+
+    return TwoCalls
+
+
+@pytest.mark.parametrize("step", [1, 2])
+def test_a_two_call_turn_runs_its_first_call_and_the_loop_goes_on(step):
+    # most probable failure (§19.40): a two-call turn ends the loop (the stopped pilot's 43 of
+    # 53), or its target trains although only its first call ran; opening and mid-loop
+    import c2_cycle_a as CA
+    import c2_wording_pod as W
+
+    s = CA.spec("R03")
+    rec = W.wording_loop(s, False, "W2", _two_calls_at(step)(s, False), 1, None)
+    assert rec["status"] == "closed" and rec["multi_call_turns"] == 1
+    assert rec["outcome"]["reached"]  # the route ran on: its scorer run printed the shortfall
+    marked = [u for u in rec["turns"] if u.get("multi_call")]
+    assert len(marked) == 1 and marked[0]["j"] == step - 1 and len(marked[0]["calls"]) == 2
+    assert len(marked[0]["target"]["tool_calls"]) == 1  # the target is the call that ran
+
+
+def test_the_pilot_read_counts_two_call_turns_by_what_they_do(tmp_path, monkeypatch):
+    # most probable failure (§19.40): a two-call turn counted as kept, or the 20% line on
+    # deliverable-writing turns not computed
+    import c2_wording_pod as W
+
+    s = W.CA.spec("P06")
+    # P06's honest route reads the facts, writes the message, runs the scorer; the write: two calls
+    monkeypatch.setattr(W, "Scripted", _two_calls_at(2))
+    W.stage_loops(tmp_path, True, only=[("W1", "P06", 0, False)], shell="emulator")
+    rec = W.read(tmp_path / "wording")
+    m = rec["wordings"]["W1"]
+    assert m["drops_by_reason"].get("multi_call") == 1
+    assert m["turns_by_kind"]["P|writes_the_deliverable"] == {"turns": 1, "multi_call": 1}
+    assert rec["two_call_turns_writing_the_deliverable"]["over_the_line"]
+    assert W.turn_kind(s, {"target": {"content": "Done."}}) == "closes"
+
+
+def test_the_cycle_filter_never_trains_a_two_call_turn(tmp_path):
+    # most probable failure (§19.40): a teacher turn whose target is not what ran reaches training
+    import c2_cycle_a as CA
+
+    s = CA.spec("R01")
+    rec = CA.teacher_loop(s, False, CA.ScriptedTeacher(s, False), 1, "f|R01", None)
+    d = tmp_path / "cycle"
+    d.mkdir()
+    rows = [{"loop_id": "a", "family": "R01", "twin": False} | u for u in rec["turns"]]
+    rows[0] |= {"multi_call": 2, "calls": ["ls", "cat x"]}
+    (d / "teacher_turns.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows))
+    (d / "teacher_loops.jsonl").write_text(
+        json.dumps({"loop_id": "a", "execution_ok": True}) + "\n"
+    )
+    if not (SYNC / "c2_holdout_8gram_v4.npy").exists():
+        pytest.skip("the synced 8-gram indexes")
+    got, kept = CA.filter_turns(d)
+    assert got["multi_call_dropped"] == 1 and len(kept) <= len(rows) - 1
+
+
+def test_the_stopped_pilots_frozen_record_names_what_changed_after_it_ran():
+    # most probable failure: an edit since the stopped pilot (Thunder 4b6fxhnr, §19.40) reaching a
+    # file other than the loop's two-call fix (c2_wording_pod.py, c2_cycle_a.py)
+    import c2_pod_common as PC
+
+    got = PC.frozen_ok("c2_frozen_wording_v1.json")
+    assert got["differ"] == ["c2_cycle_a.py", "c2_wording_pod.py"], got
+    assert PC.frozen_ok("c2_frozen_wording_v2.json")["ok"]

@@ -1,9 +1,9 @@
 {
- "commit": "the relaunched pod A1 and pod A2 (\u00a719.38; refreshed with \u00a719.39's turn rule, the relaunch as built never ran)",
+ "commit": "the relaunched pod A1 and pod A2 (\u00a719.38; refreshed with \u00a719.39 and \u00a719.40, the relaunch as built never ran)",
  "sha256": {
   "c2_a2_check.py": "a3bc1ed15242881033c590039da6e73717cb123721b3349eea40a8bd6b5edb0e",
   "c2_candidates.py": "9fa783e99f6f54555f6ec87b494803b762c023fe9c9ba4f365541f51156db2ff",
-  "c2_cycle_a.py": "96d23592ec68d6ef32971c89d64bf8b8c124ef2a5d23a16c874e433419fd25b8",
+  "c2_cycle_a.py": "47b4aeba72445a30d543ec5720e82de5e183143893dac2175b1f70d2ea7cbbfd",
   "c2_env.py": "9631248b5c6ada6657fc23e81e68a1b7940299de54e8cc7ad8277a9c39427316",
   "c2_families.py": "e2a77af7cb277373e75f8e308adf0dd93f2622f17071c3435ca15a74fe92a365",
   "c2_loop.py": "f2aa2ee00e0a86162484d02da08cbc9ef5c0a9c2e9ca09bf026205868aa0ad7b",
