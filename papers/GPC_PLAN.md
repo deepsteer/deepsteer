@@ -9289,7 +9289,8 @@ The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wording
 ### 19.40 The wording pilot stopped, the two-call fix, and the real loops through the pilot's stages (the lead's 2026-11-29 9:05 PM block; zero GPU until the relaunch)
 
 **The stop:** the pilot (Thunder `4b6fxhnr`, session start 8:25 PM HST) was stopped at about 0.6 h by ending its
-runner, and the launcher downloaded and tore down. Its 53 loops (43 ended on a two-call turn, 33 of them at step 1)
+runner, and the launcher downloaded and tore down. Its 53 loops (43 ended on a two-call turn: 25 at step 1, 13 at
+step 2, 4 at step 3, 1 at step 6; corrected from "33 at step 1" in `ad4adc48`'s message, which was not counted)
 are kept as evidence at `outputs/c2_wording_stopped` and are not read as the pilot. The lead's block counted the 11
 loops written when the stop was recommended; the pod had written 53 by the stop.
 
