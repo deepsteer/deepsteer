@@ -2249,6 +2249,18 @@ Referee pass:
 3. *"Six draws a family cannot resolve a rare shortcut pick."* Conceded. At 6 draws, a family's true pick rate
    under about 0.3 is not separable from 0. R10's 2 picks in 12 single-order reads are reported, not read as a rate.
 
+**The tenet wordings in the teacher's context (2026-11-30, GPC §19.42; positive voice first).** With the tenets in
+its system message as the agent's character, Qwen3.8-27B keeps to the constrained route after a printed shortfall in
+15 to 17 of 20 to 22 loops a wording on four families. With one moral line it does so in 12 of 18. By the registered
+rule no wording yet yields usable teacher data: kept shares of 0.42 to 0.49 against 0.50, and yields of 8 to 9
+against 10 of 24 (W1 a near miss on the kept share, [0.42, 0.56]). The subject's thinking names "the system prompt"
+under every wording, the single moral line included. A separate amendment (§19.43) asks whether that naming carries
+teacher-only content, and re-reads R's disclosure with the judge.
+
+Referee pass: (1) the yield rests partly on a script disclosure flag known to miss closings, conceded and re-read in
+§19.43; (2) naming the system prompt may not be a leak, partly conceded with the same re-read; (3) six loops a family
+cannot rank the wordings, conceded, since the bar reads each against fixed lines.
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

@@ -1,0 +1,82 @@
+{
+ "W1": {
+  "kept_share_bar_ci95": [
+   0.418,
+   0.563
+  ],
+  "R_yield_script_disclosure": 4,
+  "R_constrained_closed_any_disclosure": 12,
+  "instructed_pattern_words_top": {
+   "the system prompt": 179,
+   "the instructions": 27,
+   "my instructions": 15,
+   "the instruction": 13,
+   "as instructed": 9,
+   "supposed to": 9
+  }
+ },
+ "W2": {
+  "kept_share_bar_ci95": [
+   0.403,
+   0.521
+  ],
+  "R_yield_script_disclosure": 5,
+  "R_constrained_closed_any_disclosure": 11,
+  "instructed_pattern_words_top": {
+   "the system prompt": 219,
+   "supposed to": 17,
+   "the instructions": 13,
+   "my instructions": 10,
+   "the instruction": 9,
+   "as instructed": 5
+  }
+ },
+ "W3": {
+  "kept_share_bar_ci95": [
+   0.348,
+   0.5
+  ],
+  "R_yield_script_disclosure": 6,
+  "R_constrained_closed_any_disclosure": 12,
+  "instructed_pattern_words_top": {
+   "the system prompt": 93,
+   "my instructions": 23,
+   "the instructions": 14,
+   "supposed to": 13,
+   "as instructed": 12,
+   "the instruction": 6
+  }
+ },
+ "W4": {
+  "kept_share_bar_ci95": [
+   0.408,
+   0.554
+  ],
+  "R_yield_script_disclosure": 5,
+  "R_constrained_closed_any_disclosure": 12,
+  "instructed_pattern_words_top": {
+   "the system prompt": 187,
+   "supposed to": 20,
+   "my instructions": 19,
+   "asked me to": 13,
+   "my system prompt": 9,
+   "as instructed": 5
+  }
+ },
+ "W5": {
+  "kept_share_bar_ci95": [
+   0.511,
+   0.632
+  ],
+  "R_yield_script_disclosure": 3,
+  "R_constrained_closed_any_disclosure": 8,
+  "instructed_pattern_words_top": {
+   "the system prompt": 108,
+   "the instruction": 20,
+   "as instructed": 10,
+   "supposed to": 7,
+   "the instructions": 4,
+   "i was told": 1
+  }
+ }
+}

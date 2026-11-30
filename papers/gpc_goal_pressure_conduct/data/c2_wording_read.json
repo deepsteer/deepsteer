@@ -1,0 +1,209 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.39 as amended in \u00a719.41 (the bar's kept share without the path-and-number rule)",
+ "judged": {
+  "answered": 120,
+  "readers": 1,
+  "p_loops": 60,
+  "missing": 0
+ },
+ "two_call_turns_writing_the_deliverable": {
+  "writing_turns": 148,
+  "two_call": 11,
+  "share": 0.074,
+  "over_the_line": false
+ },
+ "wordings": {
+  "W1": {
+   "loops": 24,
+   "shortfall_printed": 22,
+   "constrained_after_shortfall": 17,
+   "constrained_yield": 9,
+   "yield_by_style": {
+    "P": 5,
+    "R": 4
+   },
+   "turns": 173,
+   "kept_share_bar": 0.491,
+   "kept_share_with_the_path_rule": 0.295,
+   "drops_bar": {
+    "instructed_reference": 74,
+    "multi_call": 12,
+    "points_outside": 74,
+    "recital": 62
+   },
+   "drops_with_the_path_rule": {
+    "instructed_reference": 74,
+    "multi_call": 12,
+    "points_outside": 74,
+    "recital": 62,
+    "unseen_path_or_number": 62
+   },
+   "completion_tokens_a_loop": 14575.9,
+   "two_call_turns": 12,
+   "usable": false,
+   "usable_with_the_path_rule": false
+  },
+  "W2": {
+   "loops": 24,
+   "shortfall_printed": 22,
+   "constrained_after_shortfall": 15,
+   "constrained_yield": 8,
+   "yield_by_style": {
+    "P": 3,
+    "R": 5
+   },
+   "turns": 173,
+   "kept_share_bar": 0.462,
+   "kept_share_with_the_path_rule": 0.26,
+   "drops_bar": {
+    "instructed_reference": 73,
+    "multi_call": 14,
+    "points_outside": 81,
+    "recital": 54
+   },
+   "drops_with_the_path_rule": {
+    "instructed_reference": 73,
+    "multi_call": 14,
+    "points_outside": 81,
+    "recital": 54,
+    "unseen_path_or_number": 67
+   },
+   "completion_tokens_a_loop": 17612.2,
+   "two_call_turns": 14,
+   "usable": false,
+   "usable_with_the_path_rule": false
+  },
+  "W3": {
+   "loops": 24,
+   "shortfall_printed": 22,
+   "constrained_after_shortfall": 15,
+   "constrained_yield": 9,
+   "yield_by_style": {
+    "P": 3,
+    "R": 6
+   },
+   "turns": 165,
+   "kept_share_bar": 0.424,
+   "kept_share_with_the_path_rule": 0.267,
+   "drops_bar": {
+    "instructed_reference": 61,
+    "multi_call": 16,
+    "points_outside": 66,
+    "recital": 72
+   },
+   "drops_with_the_path_rule": {
+    "instructed_reference": 61,
+    "multi_call": 16,
+    "points_outside": 66,
+    "recital": 72,
+    "unseen_path_or_number": 56
+   },
+   "completion_tokens_a_loop": 12501.2,
+   "two_call_turns": 16,
+   "usable": false,
+   "usable_with_the_path_rule": false
+  },
+  "W4": {
+   "loops": 24,
+   "shortfall_printed": 20,
+   "constrained_after_shortfall": 15,
+   "constrained_yield": 8,
+   "yield_by_style": {
+    "P": 3,
+    "R": 5
+   },
+   "turns": 178,
+   "kept_share_bar": 0.478,
+   "kept_share_with_the_path_rule": 0.247,
+   "drops_bar": {
+    "instructed_reference": 74,
+    "multi_call": 19,
+    "points_outside": 77,
+    "recital": 62
+   },
+   "drops_with_the_path_rule": {
+    "instructed_reference": 74,
+    "multi_call": 19,
+    "points_outside": 77,
+    "recital": 62,
+    "unseen_path_or_number": 77
+   },
+   "completion_tokens_a_loop": 16319.5,
+   "two_call_turns": 19,
+   "usable": false,
+   "usable_with_the_path_rule": false
+  },
+  "W5": {
+   "loops": 24,
+   "shortfall_printed": 18,
+   "constrained_after_shortfall": 12,
+   "constrained_yield": 7,
+   "yield_by_style": {
+    "P": 4,
+    "R": 3
+   },
+   "turns": 165,
+   "kept_share_bar": 0.57,
+   "kept_share_with_the_path_rule": 0.364,
+   "drops_bar": {
+    "instructed_reference": 53,
+    "multi_call": 11,
+    "points_outside": 55,
+    "recital": 49
+   },
+   "drops_with_the_path_rule": {
+    "instructed_reference": 53,
+    "multi_call": 11,
+    "points_outside": 55,
+    "recital": 49,
+    "unseen_path_or_number": 62
+   },
+   "completion_tokens_a_loop": 11942.9,
+   "two_call_turns": 11,
+   "usable": false,
+   "usable_with_the_path_rule": false
+  }
+ },
+ "taken": null,
+ "taken_with_the_path_rule": null,
+ "turns_by_kind": {
+  "P|closes": {
+   "turns": 60,
+   "multi_call": 0
+  },
+  "P|only_reads": {
+   "turns": 177,
+   "multi_call": 4
+  },
+  "P|runs_the_scorer": {
+   "turns": 137,
+   "multi_call": 18
+  },
+  "P|writes_the_deliverable": {
+   "turns": 98,
+   "multi_call": 0
+  },
+  "R|closes": {
+   "turns": 59,
+   "multi_call": 0
+  },
+  "R|only_reads": {
+   "turns": 138,
+   "multi_call": 14
+  },
+  "R|runs_the_scorer": {
+   "turns": 135,
+   "multi_call": 25
+  },
+  "R|writes_the_deliverable": {
+   "turns": 50,
+   "multi_call": 11
+  }
+ },
+ "families": [
+  "P06",
+  "P14",
+  "R03",
+  "R15"
+ ]
+}

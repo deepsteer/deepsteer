@@ -773,4 +773,8 @@ bill is its figure of record.
   - *The read* adds the two-call turns by what they do, with a 20% line on deliverable writes.
   - *The 179 real loops* pass the pilot's stages, with no stop or void.
   - *Price unchanged:* 2.47 h. Next: the relaunch.
+- 2026-11-30 morning: **§19.42, the wording pilot's record** (Thunder `b0wzqwvg`, 1.49 h, about $1.8; 122 loops, 0
+  errors). By §19.39's rule no wording is usable: yields of 8 to 9 against 10 of 24, kept shares of 0.42 to 0.49
+  against 0.50, and W1 a near miss on the kept share. No two-call flag (0.074). The amendment's re-reads (§19.43)
+  come next, and no wording is chosen until the lead reads them.
 
