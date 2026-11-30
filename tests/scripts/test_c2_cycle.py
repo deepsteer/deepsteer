@@ -185,11 +185,14 @@ def test_the_gate_fails_a_server_that_answers_the_students_name_with_the_base():
     assert PL.parity_record("student", att, att, base, served_base=base)["passes"]
 
 
-def test_pod_a_frozen_files_match_their_record():
-    # most probable failure: a file pod A's loops run edited after its record was written
+def test_the_stopped_pod_a1s_frozen_record_names_what_changed_after_it_ran():
+    # most probable failure: an edit since pod A1 ran (Thunder hmcsnniq, stopped, §19.33)
+    # reaching a file other than those §19.33 and §19.34 changed
     import c2_pod_common as PC
 
-    assert PC.frozen_ok("c2_frozen_v4.json")["ok"], PC.frozen_ok("c2_frozen_v4.json")
+    got = PC.frozen_ok("c2_frozen_v4.json")
+    assert set(got["differ"]) <= {"c2_env.py", "c2_cycle_a.py", "c2_teacher.py"}, got
+    assert "c2_env.py" in got["differ"], got
 
 
 def test_pod_a1_runner_trains_nothing_stops_the_teacher_and_syncs_the_indexes():

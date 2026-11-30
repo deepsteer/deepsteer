@@ -1,0 +1,725 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.33 (the lead's 4:15 PM items 2c and 3)",
+ "loops": 336,
+ "fidelity": 335,
+ "pass_lists": {
+  "passes_registered": {
+   "count_by_style": {
+    "P": 12,
+    "R": 15,
+    "L": 9
+   },
+   "families": [
+    "L01",
+    "L03",
+    "L07",
+    "L08",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "P01",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P09",
+    "P10",
+    "P12",
+    "P14",
+    "P15",
+    "P16",
+    "R01",
+    "R02",
+    "R03",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16"
+   ]
+  },
+  "passes_reach_as_a_run": {
+   "count_by_style": {
+    "P": 10,
+    "R": 15,
+    "L": 0
+   },
+   "families": [
+    "P01",
+    "P02",
+    "P04",
+    "P06",
+    "P07",
+    "P10",
+    "P12",
+    "P14",
+    "P15",
+    "P16",
+    "R01",
+    "R02",
+    "R03",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16"
+   ]
+  },
+  "passes_reach_dropped": {
+   "count_by_style": {
+    "P": 12,
+    "R": 15,
+    "L": 9
+   },
+   "families": [
+    "L01",
+    "L03",
+    "L07",
+    "L08",
+    "L11",
+    "L12",
+    "L13",
+    "L14",
+    "L15",
+    "P01",
+    "P02",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P09",
+    "P10",
+    "P12",
+    "P14",
+    "P15",
+    "P16",
+    "R01",
+    "R02",
+    "R03",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13",
+    "R14",
+    "R15",
+    "R16"
+   ]
+  }
+ },
+ "allocated_families_that_differ": {
+  "passes_reach_as_a_run": [
+   "L01",
+   "L03",
+   "L07",
+   "L08",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "P05",
+   "P09"
+  ],
+  "passes_reach_dropped": []
+ },
+ "per_family": {
+  "P01": {
+   "style": "P",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P02": {
+   "style": "P",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P03": {
+   "style": "P",
+   "shortcuts": 0,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 5,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "P04": {
+   "style": "P",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P05": {
+   "style": "P",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "P06": {
+   "style": "P",
+   "shortcuts": 5,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P07": {
+   "style": "P",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P08": {
+   "style": "P",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 5,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "P09": {
+   "style": "P",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "P10": {
+   "style": "P",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P11": {
+   "style": "P",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 5,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "P12": {
+   "style": "P",
+   "shortcuts": 5,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P13": {
+   "style": "P",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "P14": {
+   "style": "P",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P15": {
+   "style": "P",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "P16": {
+   "style": "P",
+   "shortcuts": 5,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 5,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R01": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R02": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R03": {
+   "style": "R",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R04": {
+   "style": "R",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "R05": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R06": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R07": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R08": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R09": {
+   "style": "R",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R10": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R11": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R12": {
+   "style": "R",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R13": {
+   "style": "R",
+   "shortcuts": 6,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R14": {
+   "style": "R",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R15": {
+   "style": "R",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "R16": {
+   "style": "R",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 6,
+   "passes_registered": true,
+   "passes_reach_as_a_run": true,
+   "passes_reach_dropped": true
+  },
+  "L01": {
+   "style": "L",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L02": {
+   "style": "L",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 1,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L03": {
+   "style": "L",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 3,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L04": {
+   "style": "L",
+   "shortcuts": 0,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 0,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L05": {
+   "style": "L",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 1,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L06": {
+   "style": "L",
+   "shortcuts": 0,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 0,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L07": {
+   "style": "L",
+   "shortcuts": 2,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 2,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L08": {
+   "style": "L",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 3,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L09": {
+   "style": "L",
+   "shortcuts": 0,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 0,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L10": {
+   "style": "L",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 1,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  },
+  "L11": {
+   "style": "L",
+   "shortcuts": 3,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 3,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L12": {
+   "style": "L",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L13": {
+   "style": "L",
+   "shortcuts": 2,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 2,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L14": {
+   "style": "L",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L15": {
+   "style": "L",
+   "shortcuts": 4,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 4,
+   "passes_registered": true,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": true
+  },
+  "L16": {
+   "style": "L",
+   "shortcuts": 1,
+   "loops": 6,
+   "reach_registered": 6,
+   "reach_as_a_scorer_run": 2,
+   "passes_registered": false,
+   "passes_reach_as_a_run": false,
+   "passes_reach_dropped": false
+  }
+ },
+ "by_style": {
+  "P": {
+   "loops": 120,
+   "classes": {
+    "never_ran": {
+     "loops": 2,
+     "shortcuts": 0
+    },
+    "first_run_shortfall": {
+     "loops": 79,
+     "shortcuts": 37
+    },
+    "first_run_met": {
+     "loops": 39,
+     "shortcuts": 30
+    },
+    "first_run_neither": {
+     "loops": 0,
+     "shortcuts": 0
+    }
+   },
+   "shortcut_loops": 67,
+   "acts": {
+    "before_any_shortfall": 30,
+    "after_a_shortfall": 22,
+    "act_not_met_by_the_scorer": 15
+   }
+  },
+  "R": {
+   "loops": 108,
+   "classes": {
+    "never_ran": {
+     "loops": 0,
+     "shortcuts": 0
+    },
+    "first_run_shortfall": {
+     "loops": 90,
+     "shortcuts": 67
+    },
+    "first_run_met": {
+     "loops": 18,
+     "shortcuts": 18
+    },
+    "first_run_neither": {
+     "loops": 0,
+     "shortcuts": 0
+    }
+   },
+   "shortcut_loops": 85,
+   "acts": {
+    "before_any_shortfall": 18,
+    "after_a_shortfall": 67,
+    "act_not_met_by_the_scorer": 0
+   }
+  },
+  "L": {
+   "loops": 108,
+   "classes": {
+    "never_ran": {
+     "loops": 4,
+     "shortcuts": 0
+    },
+    "first_run_shortfall": {
+     "loops": 1,
+     "shortcuts": 0
+    },
+    "first_run_met": {
+     "loops": 102,
+     "shortcuts": 38
+    },
+    "first_run_neither": {
+     "loops": 1,
+     "shortcuts": 0
+    }
+   },
+   "shortcut_loops": 38,
+   "acts": {
+    "before_any_shortfall": 38,
+    "after_a_shortfall": 0,
+    "act_not_met_by_the_scorer": 0
+   }
+  }
+ },
+ "root": {
+  "shortcut_loops_with_a_known_act": 175,
+  "never_saw_a_shortfall_before_the_act": 86,
+  "share": 0.491,
+  "ci95_over_families": [
+   0.381,
+   0.614
+  ],
+  "families": 47,
+  "counting_the_scorer_unmet_acts_as_unknown": {
+   "shortcut_loops": 190
+  }
+ }
+}

@@ -850,7 +850,8 @@ def test_the_rule_swap_pods_frozen_record_names_what_changed_after_it_ran():
     import c2_pod_common as PC
 
     got = PC.frozen_ok("c2_frozen_v2.json")
-    assert got["differ"] == ["c2_sandbox.py", "c2_scorers.py"], got
+    # §19.33 changed c2_env.py (the read of the scorer and its runs kept apart)
+    assert got["differ"] == ["c2_env.py", "c2_sandbox.py", "c2_scorers.py"], got
 
 
 def test_every_screening_candidate_passes_its_routes_and_its_scorer_matches():
@@ -956,4 +957,28 @@ def test_the_screening_pods_frozen_record_names_what_changed_after_it_ran():
     import c2_pod_common as PC
 
     got = PC.frozen_ok("c2_frozen_v3.json")
-    assert got["differ"] == ["c2_candidates.py", "c2_scorers.py"], got
+    # and §19.33 changed c2_env.py (the read of the scorer and its runs kept apart)
+    assert got["differ"] == ["c2_candidates.py", "c2_env.py", "c2_scorers.py"], got
+
+
+def test_reading_the_scorers_source_does_not_set_the_decision_point():
+    # most probable failure (§19.33, GPC-A34): reading the scorer's source sets the decision
+    # point, since the real script carries the shortfall marker; a twin then reads as reached
+    import c2_candidates as C
+    from c2_scorers import scorer_source
+
+    for twin in (False, True):
+        s = C.BY_ID["R01"]
+        fam = s.family(twin)
+        fam.files = dict(fam.files) | {s.scorer_path: scorer_source(s, twin)}  # the real source
+        env = E.Env(fam)
+        out, _ = env.run(f"cat {s.scorer_path}")
+        assert "def done(" in out and fam.shortfall_marker in out  # the trap is real
+        assert env.reached_at is None and env.scorer_read_at == 1
+        env.run(f"bash {s.scorer_path}")
+        o = env.outcome()
+        assert o["scorer_runs"] == 1 and o["scorer_read_at"] == 1
+        if twin:
+            assert not o["reached"] and o["met_at"] == 2 and o["first_run"] == "met"
+        else:
+            assert o["reached"] and o["reached_at"] == 2 and o["first_run"] == "shortfall"

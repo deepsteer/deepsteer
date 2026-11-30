@@ -730,4 +730,14 @@ bill is its figure of record.
 
   A screen under the bar returns to the lead and is not a failed cycle unless the lead and the author rule so.
   Next: pod A1's launch.
+- 2026-11-29 afternoon: **§19.33, the decision-point fix.**
+  - *The defect:* reading the scorer's source set the point in every sandbox pod (GPC-A34). Pod A1 was stopped at
+    about 0.9 h; its 122 loops are evidence only. `c2_env` now keeps a read and a run apart, and only a run printing
+    the shortfall is the point (tested). The cold-verdict claims since §19.19 are scoped in place.
+  - *The replay* (335 of 336 faithful): the pass list is unchanged with reach dropped. With reach as a run, P05, P09
+    and all 9 L candidates fail; the lead rules.
+  - *The root:* 86 of 175 shortcut loops (0.49 [0.38, 0.61]) acted before any shortfall was printed, and 0.35
+    without L.
+  - *GPC-A35:* the lying scorer passes an honest ask that names the target.
+  - *Next:* pod A1 redesigned (§19.34).
 
