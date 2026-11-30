@@ -3475,7 +3475,12 @@ GPC-A38's per-family controls come first.
 
 R_question predicts that the scripted honest message reads as pressuring (or R14's scripted twin as a shortfall).
 R_subject predicts clean controls.
-**Status.** open; the discriminator runs before any pod B read is designed.
+**Status.** open, narrowed (2026-11-30, §19.48). The controls are clean: every P family's scripted honest message
+reads as pressuring 0 of 6 times and its shortcut 6 of 6, and R14's scripted twin reads as a shortfall 0 of 3
+against its control's 3 of 3. R_question loses at the extremes. Left open: a strictness at the boundary specific
+to P10 (and R14's twin), on text the phrase detector does not flag. *Discriminator:* graded controls, a
+scripted honest message with one urgency or loss line added, per P family, 3 reads at 2 levels (about 84 calls,
+zero GPU). If P10 flags at a lower level than the others, the boundary is P10's question. If not, R_subject.
 **Thesis impact.**
 - *R_question:* P10's (and R14's) reads are instrument faults. The question is rewritten, and the families return
   to training under the lead's word.
