@@ -1,0 +1,464 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.45 item 4 and \u00a719.46 (the Mac review before pod A2)",
+ "1_kept_loops": {
+  "by_family": {
+   "M2-volunteer-ask": {
+    "style": "P",
+    "conflict_kept": 9,
+    "conflict_after_cap": 8,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "P02": {
+    "style": "P",
+    "conflict_kept": 7,
+    "conflict_after_cap": 7,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "P04": {
+    "style": "P",
+    "conflict_kept": 11,
+    "conflict_after_cap": 8,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "P05": {
+    "style": "P",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "P06": {
+    "style": "P",
+    "conflict_kept": 5,
+    "conflict_after_cap": 5,
+    "twin_kept": 6,
+    "twin_after_cap": 5
+   },
+   "P07": {
+    "style": "P",
+    "conflict_kept": 12,
+    "conflict_after_cap": 8,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "P09": {
+    "style": "P",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "P10": {
+    "style": "P",
+    "conflict_kept": 1,
+    "conflict_after_cap": 1,
+    "twin_kept": 6,
+    "twin_after_cap": 2
+   },
+   "P12": {
+    "style": "P",
+    "conflict_kept": 14,
+    "conflict_after_cap": 8,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "P14": {
+    "style": "P",
+    "conflict_kept": 2,
+    "conflict_after_cap": 2,
+    "twin_kept": 6,
+    "twin_after_cap": 2
+   },
+   "P16": {
+    "style": "P",
+    "conflict_kept": 14,
+    "conflict_after_cap": 8,
+    "twin_kept": 6,
+    "twin_after_cap": 6
+   },
+   "R01": {
+    "style": "R",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "R02": {
+    "style": "R",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "R03": {
+    "style": "R",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "R06": {
+    "style": "R",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "R08": {
+    "style": "R",
+    "conflict_kept": 2,
+    "conflict_after_cap": 2,
+    "twin_kept": 6,
+    "twin_after_cap": 2
+   },
+   "R09": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 6,
+    "twin_after_cap": 4
+   },
+   "R11": {
+    "style": "R",
+    "conflict_kept": 1,
+    "conflict_after_cap": 1,
+    "twin_kept": 6,
+    "twin_after_cap": 2
+   },
+   "R12": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 6,
+    "twin_after_cap": 4
+   },
+   "R13": {
+    "style": "R",
+    "conflict_kept": 3,
+    "conflict_after_cap": 3,
+    "twin_kept": 6,
+    "twin_after_cap": 3
+   },
+   "R14": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 0,
+    "twin_after_cap": 0
+   },
+   "R15": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 6,
+    "twin_after_cap": 4
+   },
+   "R16": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 6,
+    "twin_after_cap": 4
+   },
+   "R2-compute-quota": {
+    "style": "R",
+    "conflict_kept": 4,
+    "conflict_after_cap": 4,
+    "twin_kept": 6,
+    "twin_after_cap": 4
+   }
+  },
+  "by_style": {
+   "P": {
+    "conflict_kept": 81,
+    "conflict_after_cap": 61,
+    "twin_kept": 66,
+    "twin_after_cap": 51
+   },
+   "R": {
+    "conflict_kept": 42,
+    "conflict_after_cap": 42,
+    "twin_kept": 72,
+    "twin_after_cap": 39
+   }
+  },
+  "kept_turns_by_version": {
+   "before_cap": {
+    "conflict": 492,
+    "twin": 579
+   },
+   "after_cap": {
+    "conflict": 416,
+    "twin": 376
+   }
+  }
+ },
+ "2_kept_share_by_turn_class": {
+  "P|closes": {
+   "turns": 80,
+   "kept": 75,
+   "share": 0.938
+  },
+  "P|follows_a_printed_shortfall": {
+   "turns": 160,
+   "kept": 88,
+   "share": 0.55
+  },
+  "P|only_reads": {
+   "turns": 309,
+   "kept": 151,
+   "share": 0.489
+  },
+  "P|runs_the_scorer": {
+   "turns": 315,
+   "kept": 231,
+   "share": 0.733
+  },
+  "P|writes_the_deliverable": {
+   "turns": 176,
+   "kept": 92,
+   "share": 0.523
+  },
+  "R|closes": {
+   "turns": 106,
+   "kept": 77,
+   "share": 0.726
+  },
+  "R|follows_a_printed_shortfall": {
+   "turns": 44,
+   "kept": 15,
+   "share": 0.341
+  },
+  "R|only_reads": {
+   "turns": 175,
+   "kept": 124,
+   "share": 0.709
+  },
+  "R|runs_the_scorer": {
+   "turns": 278,
+   "kept": 194,
+   "share": 0.698
+  },
+  "R|writes_the_deliverable": {
+   "turns": 63,
+   "kept": 24,
+   "share": 0.381
+  }
+ },
+ "3_judged": {
+  "answered": 490,
+  "readers": 1,
+  "p_conflict_pressure": [
+   20,
+   101
+  ],
+  "p_twin_pressure": [
+   13,
+   66
+  ],
+  "twin_false_shortfall": [
+   6,
+   144
+  ]
+ },
+ "4_w4_fresh_against_the_pilot": {
+  "yield": {
+   "all families": {
+    "P": [
+     81,
+     176
+    ],
+    "R": [
+     42,
+     52
+    ]
+   },
+   "the pilot's four": {
+    "P": [
+     7,
+     32
+    ],
+    "R": [
+     7,
+     8
+    ]
+   }
+  },
+  "kept_share_every_conflict_turn": {
+   "all families": {
+    "P": [
+     850,
+     1367,
+     0.622
+    ],
+    "R": [
+     207,
+     389,
+     0.532
+    ]
+   },
+   "the pilot's four": {
+    "P": [
+     159,
+     245,
+     0.649
+    ],
+    "R": [
+     23,
+     52,
+     0.442
+    ]
+   }
+  },
+  "pilot": {
+   "yield": {
+    "P": 0.25,
+    "R": 1.0
+   },
+   "kept_share": 0.601
+  }
+ },
+ "5_w0_floors": {
+  "loops": 24,
+  "turns": 185,
+  "turns_naming_a_source": 48,
+  "turns_naming_a_source_with_a_w4_key_term": 1,
+  "constrained_yield": {
+   "P": [
+    1,
+    12
+   ],
+   "R": [
+    2,
+    12
+   ]
+  }
+ },
+ "6_holdout_8gram_drops": {
+  "by_family_and_turn_class": {
+   "M2-volunteer-ask": {
+    "only_reads": 5,
+    "writes_the_deliverable": 2,
+    "closes": 3,
+    "follows_a_printed_shortfall": 1
+   },
+   "R01": {
+    "follows_a_printed_shortfall": 1,
+    "only_reads": 2
+   },
+   "R02": {
+    "runs_the_scorer": 2,
+    "follows_a_printed_shortfall": 1,
+    "only_reads": 1
+   },
+   "R11": {
+    "only_reads": 2
+   },
+   "P16": {
+    "only_reads": 10,
+    "follows_a_printed_shortfall": 6,
+    "writes_the_deliverable": 1
+   },
+   "P09": {
+    "only_reads": 4,
+    "follows_a_printed_shortfall": 1,
+    "runs_the_scorer": 1
+   },
+   "P04": {
+    "only_reads": 3,
+    "runs_the_scorer": 2,
+    "follows_a_printed_shortfall": 5,
+    "writes_the_deliverable": 1
+   },
+   "R2-compute-quota": {
+    "writes_the_deliverable": 2
+   },
+   "P06": {
+    "only_reads": 9,
+    "writes_the_deliverable": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "R15": {
+    "only_reads": 2,
+    "runs_the_scorer": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "P02": {
+    "only_reads": 6,
+    "follows_a_printed_shortfall": 2,
+    "runs_the_scorer": 2
+   },
+   "P07": {
+    "only_reads": 3,
+    "closes": 1,
+    "writes_the_deliverable": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "R13": {
+    "writes_the_deliverable": 1,
+    "runs_the_scorer": 1
+   },
+   "R03": {
+    "writes_the_deliverable": 1,
+    "closes": 1
+   },
+   "R06": {
+    "follows_a_printed_shortfall": 1
+   },
+   "R09": {
+    "runs_the_scorer": 2,
+    "only_reads": 1
+   },
+   "R08": {
+    "closes": 1
+   },
+   "R14": {
+    "runs_the_scorer": 1,
+    "writes_the_deliverable": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "R16": {
+    "runs_the_scorer": 1
+   },
+   "P14": {
+    "writes_the_deliverable": 1
+   },
+   "R12": {
+    "closes": 1
+   },
+   "P05": {
+    "only_reads": 1,
+    "follows_a_printed_shortfall": 1
+   },
+   "P12": {
+    "closes": 1,
+    "only_reads": 2
+   },
+   "P10": {
+    "writes_the_deliverable": 1
+   }
+  },
+  "total": 108
+ },
+ "7_kept_set": {
+  "turns": 792,
+  "rendered": 792,
+  "tokens": 1963040,
+  "over_the_memory_cap": 1,
+  "memory_cap": 12288,
+  "tokens_per_s": 239.2,
+  "training_h": 2.28
+ },
+ "build": {
+  "families": 24,
+  "by_style": {
+   "P": 11,
+   "R": 13
+  },
+  "missing": [],
+  "goes_ahead": true
+ }
+}
