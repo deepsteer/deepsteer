@@ -9351,3 +9351,24 @@ run as priced): **2.47 A100-h ($2.91); 3.45 ($4.07) at 1.4.** No loop starts aft
 The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wording.sh` (results to
 `outputs/c2_wording`).
 
+
+### 19.41 Amendment: the wording pilot's kept share read without the path-and-number rule (the lead's 2026-11-29 9:50 PM item 2; dated and pushed before any loop of the relaunched pilot is read; plan text only)
+
+**The amendment to §19.39's usable bar:**
+- *The bar's kept share* is read under 2c without the path-and-number rule, so a turn is dropped for an instructed
+  reference, an outside pointer or recital only.
+- **The reason on record:** the teacher-only text is now the tenets alone, which hold no path and no number. An unseen
+  path or number cannot be a leak of it.
+- *The kept share with that rule* is reported beside it, with its drops.
+- *The code:* nothing the pod executes is edited. If the read needs code for this, it goes in a new file after the
+  pod's records are down.
+
+**The report after the pod** (item 3), in this order:
+1. any two-call flag on the deliverable-writing turns;
+2. by wording, the constrained yield against 10 of 24, and the kept share against 0.50, both ways;
+3. drops by reason;
+4. tokens a loop;
+5. which wording the registered choice selects, or that none is usable.
+
+The judged pressure and disclosure reads on the P loops come first. **Nothing is built for pod A1 until the lead has
+read the report** (item 4).
