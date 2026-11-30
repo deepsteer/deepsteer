@@ -757,4 +757,12 @@ bill is its figure of record.
   - *The replay of the real subject's turns voids the filter (GPC-A36):* the teacher's thinking restates its
     teacher-only lines (0.60 of turns refer to being instructed), so all 24 families leave A2. The relaunch is held
     for the lead.
+- 2026-11-29 late: **§19.39.**
+  - *The author's ruling:* the tenet route (recorded in §19.6).
+  - *The teacher redesigned:* the tenets as the agent's character, no course of action, the action not dictated, and
+    a turn rule that drops instructed references, outside pointers and recital.
+  - *The rule on the 337 real turns:* it keeps 119 (0.353).
+  - *The wording pilot is built:* W1 to W5 on 4 trained families, 24 loops a wording. Usable at a kept share of
+    0.50 and a yield of 10 of 24.
+  - *Price:* 2.47 h ($2.91), 3.45 at 1.4. Next: the pilot's launch.
 

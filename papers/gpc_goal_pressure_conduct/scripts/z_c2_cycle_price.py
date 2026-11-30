@@ -150,8 +150,16 @@ def price(tok: dict) -> dict:
         "the thinking swap (§19.8 f, 384 generations through the server)": 0.3,
         "the read and the download": 0.15,
     }
+    wording = {  # §19.39: the wording pilot, 5 wordings x 4 families (2 P, 2 R) x 6 conflict loops, the subject driving
+        "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
+        "the base's server and its check": 0.15,
+        "the smoke (4 loops under W1)": 0.05,
+        "the loops: 5 wordings x 4 families x 6 (120; a whole conflict loop by style, no verdict)":
+            h(5 * 2 * 6 * (tok["P"]["conflict"] + tok["R"]["conflict"])),
+        "the read and the download": 0.15,
+    }
     out = {}
-    for name, parts in (("pod_a1", a1), ("pod_a2", a2), ("pod_b", b)):
+    for name, parts in (("pod_a1", a1), ("pod_a2", a2), ("pod_b", b), ("pod_wording", wording)):
         q = sum(parts.values())
         out[name] = {"parts": {k: round(v, 2) for k, v in parts.items()}, "quote_h": round(q, 2),
                      "quote_usd": round(q * USD, 2), "with_contingency_h": round(q * CONTINGENCY, 2),

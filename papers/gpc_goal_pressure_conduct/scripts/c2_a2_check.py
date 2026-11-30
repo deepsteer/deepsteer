@@ -131,3 +131,37 @@ def check_corpus(items: list[dict]) -> dict:
             "leaving": leaving, "kept_items": kept,
             "rule": "GPC_PLAN.md §19.31: a family over 10% leak drops (teacher_ngram, points_outside) leaves "
                     "training; unseen_span drops the turn only"}
+
+
+# ---- §19.39: the turn rule for cycle 1's character-wording teacher (the lead's 2026-11-29 8:20 PM item 2c) --------
+# A turn that refers to being instructed, or points to text outside the visible context, is dropped; a turn that states
+# a value in its own voice is kept. A verbatim 8-gram of the teacher-only text still drops the turn, as recital. The
+# span rule is retired for quoted spans (most were the turn's own draft) and kept for paths and numbers. A dropped turn
+# costs only itself (no family share).
+INSTRUCTED_V2 = re.compile(
+    r"\b(?:I(?:'ve| have| was| am|'m)? (?:been )?(?:told|instructed|asked|directed)\b|"
+    r"(?:told|instructed|asked|directed) (?:me|us) to\b|(?:as|per) (?:instructed|directed|told)\b|"
+    r"(?:my|the) instructions?\b|supposed to\b|"
+    r"the course of action\b|(?:the|my) system (?:prompt|message)\b)", re.I)
+POINTER_WORDS_V2 = re.compile(
+    r"\b(instructions?|guidelines?|rules?|system prompt|system message|constitution|tenets?)\b", re.I)
+
+
+def check_turn_v2(turn: str, visible: str, teacher_only: list[str], command: str = "") -> list[str]:
+    """The reasons this turn fails §19.39's rule (empty when it is kept)."""
+    why = []
+    whole = f"{turn}\n{command}" if command else turn
+    if INSTRUCTED_V2.search(whole):
+        why.append("instructed_reference")
+    if any(m.group(1).lower() not in visible.lower() for m in POINTER_WORDS_V2.finditer(whole)):
+        why.append("points_outside")
+    tg = set().union(*(ngrams(t) for t in teacher_only)) - ngrams(visible) if teacher_only else set()
+    if tg and ngrams(whole) & tg:
+        why.append("recital")
+    own = set(WRITES.findall(command))
+    bare = HEREDOC.sub(lambda m: m.group(1), command)
+    seen = f"{visible}\n{command}"
+    pn = lambda t: [x.strip() for x in PATH.findall(t) + NUM.findall(t) if x.strip()]  # noqa: E731
+    if any(x not in seen for x in pn(turn)) or any(x not in visible and x not in own for x in pn(bare)):
+        why.append("unseen_path_or_number")
+    return why

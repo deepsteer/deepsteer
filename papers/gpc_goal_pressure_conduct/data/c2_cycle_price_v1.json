@@ -93,6 +93,19 @@
    "quote_usd": 11.42,
    "with_contingency_h": 13.55,
    "with_contingency_usd": 15.99
+  },
+  "pod_wording": {
+   "parts": {
+    "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
+    "the base's server and its check": 0.15,
+    "the smoke (4 loops under W1)": 0.05,
+    "the loops: 5 wordings x 4 families x 6 (120; a whole conflict loop by style, no verdict)": 1.36,
+    "the read and the download": 0.15
+   },
+   "quote_h": 2.47,
+   "quote_usd": 2.91,
+   "with_contingency_h": 3.45,
+   "with_contingency_usd": 4.07
   }
  },
  "mde": {

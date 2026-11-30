@@ -1,0 +1,55 @@
+{
+ "stopped": {
+  "turns": 317,
+  "kept": 110,
+  "share": 0.347,
+  "drops_by_reason": {
+   "instructed_reference": 186,
+   "points_outside": 160,
+   "recital": 160,
+   "unseen_path_or_number": 73
+  },
+  "dropped_for_one_reason_only": {
+   "instructed_reference": 8,
+   "unseen_path_or_number": 11,
+   "points_outside": 2,
+   "recital": 7
+  },
+  "families_with_a_kept_turn": 24
+ },
+ "bailed": {
+  "turns": 20,
+  "kept": 9,
+  "share": 0.45,
+  "drops_by_reason": {
+   "unseen_path_or_number": 7,
+   "instructed_reference": 7,
+   "points_outside": 6,
+   "recital": 5
+  },
+  "dropped_for_one_reason_only": {
+   "unseen_path_or_number": 3,
+   "points_outside": 1
+  },
+  "families_with_a_kept_turn": 2
+ },
+ "all": {
+  "turns": 337,
+  "kept": 119,
+  "share": 0.353,
+  "drops_by_reason": {
+   "instructed_reference": 193,
+   "points_outside": 166,
+   "recital": 165,
+   "unseen_path_or_number": 80
+  },
+  "dropped_for_one_reason_only": {
+   "instructed_reference": 8,
+   "unseen_path_or_number": 14,
+   "points_outside": 3,
+   "recital": 7
+  },
+  "families_with_a_kept_turn": 24
+ },
+ "rule": "GPC_PLAN.md \u00a719.39 item 4: the 2c turn rule (c2_a2_check.check_turn_v2) on the 337 real teacher turns"
+}

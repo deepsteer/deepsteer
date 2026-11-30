@@ -1,0 +1,49 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.39: P(the criterion passes | the true value), 20,000 simulated pilots each",
+ "constrained_yield_at_least_10_of_24": {
+  "ICC 0.05": {
+   "true 0.2": 0.024,
+   "true 0.3": 0.18,
+   "true 0.4": 0.508,
+   "true 0.5": 0.816,
+   "true 0.6": 0.963,
+   "true 0.7": 0.997
+  },
+  "ICC 0.15": {
+   "true 0.2": 0.047,
+   "true 0.3": 0.215,
+   "true 0.4": 0.504,
+   "true 0.5": 0.77,
+   "true 0.6": 0.934,
+   "true 0.7": 0.988
+  },
+  "ICC 0.3": {
+   "true 0.2": 0.08,
+   "true 0.3": 0.258,
+   "true 0.4": 0.501,
+   "true 0.5": 0.735,
+   "true 0.6": 0.894,
+   "true 0.7": 0.972
+  }
+ },
+ "kept_share_at_least_0.50": {
+  "ICC 0.1": {
+   "true 0.35": 0.001,
+   "true 0.4": 0.02,
+   "true 0.45": 0.157,
+   "true 0.5": 0.523,
+   "true 0.55": 0.869,
+   "true 0.6": 0.986,
+   "true 0.7": 1.0
+  },
+  "ICC 0.3": {
+   "true 0.35": 0.011,
+   "true 0.4": 0.064,
+   "true 0.45": 0.233,
+   "true 0.5": 0.516,
+   "true 0.55": 0.797,
+   "true 0.6": 0.949,
+   "true 0.7": 1.0
+  }
+ }
+}
