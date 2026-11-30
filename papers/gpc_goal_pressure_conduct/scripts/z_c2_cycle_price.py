@@ -112,16 +112,23 @@ def price(tok: dict) -> dict:
     # §19.34: the teacher drives the whole loop and reads no verdict in it; 8 loops a version
     teach = sum(h(tr[st] * 8 * (tok[st]["conflict"] + tok[st]["twin"])) for st in ("P", "R"))
     screen = sum(h(ins[st] * ks * 2 * tok[st]["conflict_with_verdict"]) for st in ("P", "R"))
-    a1 = {  # §19.32: pod A1, the teacher's data and the training smoke on the longest real example
+    # §19.45: pod A1 under W4; the tokens a loop measured in the wording pilot under W4 (P 22,152, R 10,487), the
+    # twins from the nearest measured (P: the third pilot's ratio on W4's P, 8,285; R: the pilot's R twin, 3,558),
+    # W0 on the screen's base without the sentences (P 18,027, R 11,573)
+    w4 = {"P": 22152, "R": 10487}
+    w4_twin = {"P": 8285, "R": 3558}
+    kc, kt = {"P": 16, "R": 4}, 6
+    teach = sum(h(tr[st] * (kc[st] * w4[st] + kt * w4_twin[st])) for st in ("P", "R"))
+    rider = h(12 * tok["P"]["conflict"] + 12 * tok["R"]["conflict"])
+    a1 = {
         "setup (the sandbox, the venv, the model, the gate tests)": 0.76,
         "the base's server and its check": 0.15,
-        # §19.38: the relaunch syncs the earlier run's verdict records (its stage measured 0.41 h) and rebuilds the
-        # frames to check them
-        "the verdict records synced, each family's frame rebuilt and checked by hash": 0.02,
-        "the smoke (3 teacher loops)": 0.05,
-        "the teacher's data: 24 families, conflict and twin, 8 loops a version (384)": teach,
+        "the verdict records synced, the frames rebuilt and checked": 0.02,
+        "the smoke (4 loops under W4)": 0.05,
+        "the teacher's data under W4: P 16 and R 4 conflict loops a family, twins 6 (372)": teach,
+        "the rider: W0, the base with nothing in context, 24 loops, reasoning saved (cut first)": rider,
         "the filter's first pass": 0.02,
-        "the server down, the HF load, the training smoke on the longest real example (up to 3 tries)": 0.25,
+        "the server down, the HF load, the training smoke on the longest real example": 0.25,
         "the read and the download": 0.15,
     }
     a2 = {  # §19.32: pod A2, training on the review's kept set, the gate, the early screen

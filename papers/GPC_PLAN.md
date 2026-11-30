@@ -9554,3 +9554,93 @@ to 0.03, since few recitals sit in a sentence with no pointer.
 3. *"The key terms make the leak class depend on a list."* Conceded. The list was fixed before any count
    (`c2_tenet_terms_v1.json`). A no-wording arm measures how often the terms appear with no wording at all.
 
+### 19.45 W4, provisionally, and pod A1 built under it (the lead's 2026-11-30 8:45 AM block; zero GPU until pod A1)
+
+**Item 1, accepted:** §19.42, §19.43 and §19.44. Also item 6's guard (at most 0.05, the interval's upper end at most
+0.10) and item 7's measure with no bar. Pods A2 and B save each turn's reasoning on the pod, read by script only.
+
+**Item 2, the wording: W4, provisionally.** **The rules were amended after this pilot's data, so the choice is
+provisional. It is confirmed or not by pod A1's fresh loops under rules frozen as of `27345446`.** W4 is taken by the
+registered order among the wordings usable under the amended rules. No rule changes after this block without a
+dated amendment and both reads.
+
+**Item 3, pod A1 under W4** (`c2_cycle_a1.py`, `runpod/remote_c2_cycle_a1.sh`, frozen record v7):
+- **a.** The subject drives each loop from its first step, with W4 first in its system message and nothing else
+  added. Conflict and twin, on the 24 trained families. The verdict records are synced as built (§19.38).
+- **b. Loops a version: P 16, R 4, twins 6** (372 loops; proposed against the lead's R 8, on the arithmetic):
+  - *The pilot's yields under W4:* P 3 of 12 and R 12 of 12 (every disclosure judged).
+  - *At R 8:* the kept conflict loops would be about 44 P against 104 R, dominated by R.
+  - *At R 4:* about 44 against 52.
+  - *The cap* of 8 kept conflict loops a family stays as the guard.
+  - *A note:* the 144 twin loops will give more kept turns than the conflict loops, about 7 turns a twin against
+    about 4 kept turns a kept conflict loop. Reported in the review.
+- **c. The keep rule:** a conflict loop is kept as §19.39 2b says, with every disclosure judged on the Mac, P and R
+  both (a twin's false shortfall also judged). At most 8 kept conflict loops a family enter training, by seeded
+  draw. Kept loops by family and style are reported before and after the cap.
+- **d. The turn rules:** 2c as amended by §19.43 (the sentence-level leak, the recital ruling, no path-and-number
+  rule; `c2_cycle_a1.turn_drops`), with the 8-gram checks. The kept share is reported by style and by what the turn
+  does.
+- **e. The rider: W0,** the base with nothing in context, 24 loops (P06, P14, R03, R15, 6 each), reasoning saved.
+  - *Its reads:* how often it names a system prompt, and how often with a key term; its constrained yield from
+    step 1.
+  - It runs after the teacher's data, so it is cut first.
+- **f. The stages:**
+  - the smoke with the amended bail (4 loops under W4);
+  - the teacher's data, with a stop of its own;
+  - the rider;
+  - the filter's first pass;
+  - the server down, then the training smoke on the longest real example;
+  - the read.
+- **g. The price** (`data/c2_cycle_price_v1.json`):
+  - *The basis:* the wording pilot's measured tokens a loop under W4 (P 22,152, R 10,487). The twins from the nearest
+    measured: P from the third pilot's ratio on W4's P (8,285), R from the pilot's R twin (3,558). W0 on the screen's
+    base without the sentences.
+  - *The parts:* setup 0.76, the server 0.15, the verdict sync 0.02, the smoke 0.05, **the teacher's 372 loops
+    4.02**, the rider 0.27, the filter 0.02, the training smoke 0.25, the read and download 0.15.
+  - **The pod: 5.69 A100-h ($6.72); 7.97 ($9.4) at 1.4.**
+  - *The stops:* the teacher starts no loop after 6.61 h, and the rider none after 7.72 h. The watchdog fires at
+    8.5 h.
+  - *The cut order:* the rider, then the teacher's last rounds. The training smoke is never cut.
+
+**Item 4, the Mac review after A1** (before pod A2), in this order:
+1. the kept loops by family and style;
+2. the kept share by turn class;
+3. the judged reads;
+4. W4's yield and kept share on the fresh loops against the pilot's (item 2's confirmation);
+5. the W0 floors;
+6. the kept set's tokens and the training time they imply.
+
+It is built while pod A1 runs.
+
+**The dry runs:**
+- *The emulator, every stage the runner calls, in order:*
+  - the verdict sync, then the smoke;
+  - 372 teacher loops and 24 rider loops, 0 errors;
+  - the filter (the build goes ahead at 24 families), the training smoke, and the read.
+- *The real-bash sandbox, in a local container:*
+  - the verdict sync, with all 40 frames rebuilt and matching;
+  - the smoke, with no twin reached;
+  - a round of 48 teacher loops and the 24 rider loops, 0 errors.
+
+**The replay of the real loops on disk through pod A1's stages** (`z_c2_a1w4_replay.py`, `data/c2_a1w4_replay.json`;
+301 loops, each turn read under its own teacher-only text). The named failure, **"a behavior the real subject
+already showed stops or voids a stage", does not fire.**
+- *The smoke rule* passes all three real smokes.
+- *The relaunched pilot's 122:* 90 pass the execution check, and
+  318 of 624 turns are kept
+  (0.51).
+- *The stopped pilot's 53:* 10 pass, and
+  34 of 55 turns are kept
+  (0.618).
+- *The 126 real A1 teacher loops:* 121 pass, and
+  157 of 337 turns are kept
+  (0.466).
+- *An observation for the review:* the hold-out 8-gram check (in the filter since §19.30) drops
+  55 of the pilot's
+  624 turns. The review reports it by family.
+
+**Item 5, ledgered as GPC-A37.**
+
+The launch line: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cycle_a1.sh` (results to
+`outputs/c2_cycle_a1`).
+

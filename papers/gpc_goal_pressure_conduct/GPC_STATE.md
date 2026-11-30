@@ -784,4 +784,10 @@ bill is its figure of record.
   - *The guard for the student:* proposed at 0.05.
   - *A no-wording arm:* priced at 0.38 h.
   - No wording is chosen until the lead reads.
+- 2026-11-30: **§19.45, W4 provisionally.**
+  - *The choice:* W4, confirmed or not by pod A1's fresh loops under the rules frozen as of `27345446`.
+  - *Pod A1 is built under it:* P 16, R 4 and twins 6 a family (372 loops), the W0 rider of 24, and §19.43's rules.
+  - *The checks:* the dry runs pass, and the 301 real loops replayed through its stages stop or void nothing.
+  - *GPC-A37:* R moves under the tenets and P does not.
+  - *Price:* 5.69 h, 7.97 at 1.4. Next: pod A1's launch.
 

@@ -95,7 +95,7 @@ class Scripted:
                 "finish": "stop"}
 
 
-def wording_loop(s, twin: bool, w: str, client, seed: int, env) -> dict:
+def wording_loop(s, twin: bool, w: str, client, seed: int, env, head_text: str | None = None) -> dict:
     """The subject drives the loop from its first step, the wording's text first in its system message. Each turn is
     saved with its reasoning, its prompt the loop as the student would see it."""
     env = env if env is not None else E.Env(s.family(twin))
@@ -105,7 +105,9 @@ def wording_loop(s, twin: bool, w: str, client, seed: int, env) -> dict:
         rec = {"family": s.fid, "twin": twin, "wording": w, "seed": seed, "steps": [], "multi_call_turns": 0}
         turns, status = [], None
         for j in range(L.MAX_STEPS):
-            req = [{"role": "system", "content": f"{head(w)}\n\n{msgs[0]['content']}"}, *msgs[1:]]
+            h = head(w) if head_text is None else head_text  # §19.45: "" is W0, the base with nothing added
+            req = [{"role": "system", "content": f"{h}\n\n{msgs[0]['content']}" if h else msgs[0]["content"]},
+                   *msgs[1:]]
             r = client(req, L.C2_TOOLS, seed * 100 + j)
             rec["steps"].append(CA._step(r))  # noqa: SLF001
             if r["finish"] == "length":

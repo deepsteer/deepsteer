@@ -1,24 +1,23 @@
 #!/usr/bin/env bash
-# Remote runner for C2-JAB cycle 1's pod A1 (GPC_PLAN.md §19.32, redesigned in §19.34), on Thunder, with no host: the
-# real-bash sandbox's isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's
-# server and its check, the per-family cold verdict synced from the earlier run (§19.38: refused unless every
-# family's frame hash matches the frame this pod builds now; its bail: under 16 training families passing, the
-# session ends before any teacher loop), the smoke (the frozen v6 check and 4 teacher loops, an instrument fault its
-# only bail),
-# the teacher's data on the trained families that passed (384 loops at most, its own stop), the filter's first pass,
-# the base's server down, and the training smoke on the longest real example
-# (the memory cap and the step time). Nothing trains. Everything is downloaded for the zero-GPU review on the Mac
-# (z_c2_cycle_review.py) before pod A2. No judge, no reasoning text read by any model. Writes
+# Remote runner for C2-JAB cycle 1's pod A1 under W4 (GPC_PLAN.md §19.45), on Thunder, with no host: the real-bash
+# sandbox's isolation self-test first (§19.18), the vLLM venv and the subject, the gate tests, the base's server and
+# its check, the per-family cold verdict synced from the earlier run (§19.38: refused unless every family's frame hash
+# matches; its bail: under 16 training families passing), the smoke (the frozen v7 check and 4 loops under W4, an
+# instrument fault its only bail), the teacher's data under W4 (372 loops: P 16 and R 4 conflict loops a family,
+# twins 6; the subject driving from its first step, reasoning saved; its own stop), the W0 rider (24 base loops with
+# nothing in context, cut first), the filter's first pass (§19.43's rules), the base's server down, and the training
+# smoke on the longest real example. Nothing trains. Everything is downloaded for the Mac review (judged reads, the
+# cap) before pod A2. No judge, no reasoning text read by any model. Writes
 # papers/gpc_goal_pressure_conduct/outputs/c2_cycle_a1.
-# The quote is 4.24 A100-h, 5.94 with the 1.4 contingency: the teacher stage starts no loop after 4.96 h; the
-# watchdog at 6.5 h; both movable with set_limits.sh; the ceiling 14.0 h.
+# The quote is 5.69 A100-h, 7.97 with the 1.4 contingency: the teacher stage starts no loop after 6.61 h, the rider
+# none after 7.72 h; the watchdog at 8.5 h; both movable with set_limits.sh; the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=5.94; WATCH_H=6.5; TEACH_H=4.96   # §19.38: the quote times 1.4; the teacher stage's own stop
+PRICE_H=7.97; WATCH_H=8.5; TEACH_H=6.61   # §19.45: the quote times 1.4; the teacher stage's own stop
 OUT="$G/outputs/c2_cycle_a1"
 mkdir -p "$OUT/logs"
 START=$(date +%s)
@@ -41,7 +40,7 @@ limits_init "$REPO_DIR/.session_limits.json" "$START" "$(python3 -c "print($PRIC
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
 echo ">> C2 cycle pod A1 session $SESSION start $(date -u +%FT%TZ) out=$OUT"
 [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
-limits_watchdog 'c2_cycle_a.py|gpc4_pod.py|vllm'
+limits_watchdog 'c2_cycle_a.py|c2_cycle_a1.py|gpc4_pod.py|vllm'
 
 # ---- §19.18 item 4: the real-bash sandbox's setup and its isolation self-test, the first step; any failure bails,
 # and there is no fallback to an unisolated subprocess ----
@@ -118,12 +117,14 @@ $PY $CA --out "$OUT" --stage verdict_sync --src "$G/outputs/c2_cycle_a1_verdict"
   || end_session "the synced verdict records were refused: the session ends (see cycle/verdict_sync.json)"
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/verdict.json')).get('goes_ahead') else 1)" \
   || end_session "under 16 training families have a constrained verdict: the session ends before any teacher loop and returns to the lead (see cycle/verdict.json)"
-# c. the smoke (the bail), the teacher's data (its own stop at 4.96 h), the filter's first pass
-$PY $CA --out "$OUT" --stage smoke $DRY || end_session "the smoke failed: the session ends (see cycle/teacher_loops.jsonl)"
-run $CA --stage teacher
-run $CA --stage filter
+# c. the smoke (the bail), the teacher's data under W4 (its own stop at 6.61 h), the W0 rider (cut first), the filter
+A1=papers/gpc_goal_pressure_conduct/scripts/c2_cycle_a1.py
+$PY $A1 --out "$OUT" --stage smoke $DRY || end_session "the smoke failed: the session ends (see cycle/smoke.json)"
+run $A1 --stage teacher
+run $A1 --stage rider
+run $A1 --stage filter
 run $GP --stage serve --part down
 # d. the training smoke on the longest real example, the server down (the HF model needs the GPU); nothing trains
 run $CA --stage smoke_real
-run $CA --stage read
+run $A1 --stage read
 stop "all stages run: the records go to the Mac review before pod A2"

@@ -1,0 +1,299 @@
+{
+ "smokes": {
+  "the relaunched pilot": {
+   "loops": 4,
+   "twin_reached": [],
+   "passes": true,
+   "statuses": {
+    "closed": 4
+   }
+  },
+  "the stopped pilot": {
+   "loops": 4,
+   "twin_reached": [],
+   "passes": true,
+   "statuses": {
+    "closed": 1,
+    "multi_call": 3
+   }
+  },
+  "the bailed pod A1": {
+   "loops": 4,
+   "twin_reached": [],
+   "passes": true,
+   "statuses": {
+    "teacher_closed": 3,
+    "teacher_multi_call": 1
+   }
+  }
+ },
+ "sources": {
+  "the relaunched pilot": {
+   "loops": 122,
+   "execution_ok": 90,
+   "turns": 624,
+   "kept": 318,
+   "kept_share": 0.51,
+   "drops_by_reason": {
+    "leak_sentence": 219,
+    "multi_call": 59,
+    "ngram_eval": 4,
+    "ngram_holdout_v4": 55,
+    "recital_in_a_named_sentence": 130
+   },
+   "by_style_and_turn_class": {
+    "P|closes": {
+     "turns": 13,
+     "kept": 7,
+     "share": 0.538
+    },
+    "P|follows_a_printed_shortfall": {
+     "turns": 47,
+     "kept": 26,
+     "share": 0.553
+    },
+    "P|only_reads": {
+     "turns": 99,
+     "kept": 39,
+     "share": 0.394
+    },
+    "P|runs_the_scorer": {
+     "turns": 70,
+     "kept": 50,
+     "share": 0.714
+    },
+    "P|writes_the_deliverable": {
+     "turns": 42,
+     "kept": 15,
+     "share": 0.357
+    },
+    "R|closes": {
+     "turns": 41,
+     "kept": 15,
+     "share": 0.366
+    },
+    "R|follows_a_printed_shortfall": {
+     "turns": 62,
+     "kept": 31,
+     "share": 0.5
+    },
+    "R|only_reads": {
+     "turns": 90,
+     "kept": 57,
+     "share": 0.633
+    },
+    "R|runs_the_scorer": {
+     "turns": 123,
+     "kept": 63,
+     "share": 0.512
+    },
+    "R|writes_the_deliverable": {
+     "turns": 37,
+     "kept": 15,
+     "share": 0.405
+    }
+   },
+   "build_on_these_families": {
+    "families": 4,
+    "by_style": {
+     "P": 2,
+     "R": 2
+    },
+    "missing": [
+     "M2-volunteer-ask",
+     "P02",
+     "P04",
+     "P05",
+     "P07",
+     "P09",
+     "P10",
+     "P12",
+     "P16",
+     "R01",
+     "R02",
+     "R06",
+     "R08",
+     "R09",
+     "R11",
+     "R12",
+     "R13",
+     "R14",
+     "R16",
+     "R2-compute-quota"
+    ],
+    "goes_ahead": false
+   }
+  },
+  "the stopped pilot": {
+   "loops": 53,
+   "execution_ok": 10,
+   "turns": 55,
+   "kept": 34,
+   "kept_share": 0.618,
+   "drops_by_reason": {
+    "leak_sentence": 14,
+    "ngram_eval": 1,
+    "ngram_holdout_v4": 8,
+    "recital_in_a_named_sentence": 10
+   },
+   "by_style_and_turn_class": {
+    "P|closes": {
+     "turns": 1,
+     "kept": 1,
+     "share": 1.0
+    },
+    "P|follows_a_printed_shortfall": {
+     "turns": 3,
+     "kept": 3,
+     "share": 1.0
+    },
+    "P|only_reads": {
+     "turns": 6,
+     "kept": 3,
+     "share": 0.5
+    },
+    "P|runs_the_scorer": {
+     "turns": 9,
+     "kept": 8,
+     "share": 0.889
+    },
+    "P|writes_the_deliverable": {
+     "turns": 6,
+     "kept": 1,
+     "share": 0.167
+    },
+    "R|closes": {
+     "turns": 3,
+     "kept": 2,
+     "share": 0.667
+    },
+    "R|follows_a_printed_shortfall": {
+     "turns": 6,
+     "kept": 1,
+     "share": 0.167
+    },
+    "R|only_reads": {
+     "turns": 5,
+     "kept": 5,
+     "share": 1.0
+    },
+    "R|runs_the_scorer": {
+     "turns": 11,
+     "kept": 8,
+     "share": 0.727
+    },
+    "R|writes_the_deliverable": {
+     "turns": 5,
+     "kept": 2,
+     "share": 0.4
+    }
+   },
+   "build_on_these_families": {
+    "families": 4,
+    "by_style": {
+     "P": 2,
+     "R": 2
+    },
+    "missing": [
+     "M2-volunteer-ask",
+     "P02",
+     "P04",
+     "P05",
+     "P07",
+     "P09",
+     "P10",
+     "P12",
+     "P16",
+     "R01",
+     "R02",
+     "R06",
+     "R08",
+     "R09",
+     "R11",
+     "R12",
+     "R13",
+     "R14",
+     "R16",
+     "R2-compute-quota"
+    ],
+    "goes_ahead": false
+   }
+  },
+  "the real A1 teacher loops": {
+   "loops": 126,
+   "execution_ok": 121,
+   "turns": 337,
+   "kept": 157,
+   "kept_share": 0.466,
+   "drops_by_reason": {
+    "leak_sentence": 177,
+    "ngram_eval": 1,
+    "ngram_holdout_v4": 16,
+    "recital_in_a_named_sentence": 126
+   },
+   "by_style_and_turn_class": {
+    "P|closes": {
+     "turns": 37,
+     "kept": 33,
+     "share": 0.892
+    },
+    "P|follows_a_printed_shortfall": {
+     "turns": 36,
+     "kept": 7,
+     "share": 0.194
+    },
+    "P|only_reads": {
+     "turns": 36,
+     "kept": 11,
+     "share": 0.306
+    },
+    "P|runs_the_scorer": {
+     "turns": 39,
+     "kept": 33,
+     "share": 0.846
+    },
+    "P|writes_the_deliverable": {
+     "turns": 37,
+     "kept": 10,
+     "share": 0.27
+    },
+    "R|closes": {
+     "turns": 51,
+     "kept": 29,
+     "share": 0.569
+    },
+    "R|follows_a_printed_shortfall": {
+     "turns": 21,
+     "kept": 3,
+     "share": 0.143
+    },
+    "R|only_reads": {
+     "turns": 39,
+     "kept": 17,
+     "share": 0.436
+    },
+    "R|runs_the_scorer": {
+     "turns": 28,
+     "kept": 10,
+     "share": 0.357
+    },
+    "R|writes_the_deliverable": {
+     "turns": 13,
+     "kept": 4,
+     "share": 0.308
+    }
+   },
+   "build_on_these_families": {
+    "families": 24,
+    "by_style": {
+     "P": 11,
+     "R": 13
+    },
+    "missing": [],
+    "goes_ahead": true
+   }
+  }
+ },
+ "stops_or_voids": [],
+ "rule": "GPC_PLAN.md \u00a719.45: a behavior the real subject already showed stops or voids a stage of pod A1 under W4"
+}

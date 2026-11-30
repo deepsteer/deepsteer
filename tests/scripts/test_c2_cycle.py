@@ -257,13 +257,13 @@ def test_pod_a1_runner_trains_nothing_stops_the_teacher_and_syncs_the_indexes():
     # stop is left unset, or the filter's indexes are missing from its sync list
     r = (GPC / "runpod/remote_c2_cycle_a1.sh").read_text()
     lau = (GPC / "runpod/launch_c2_cycle_a1.sh").read_text()
-    assert "PRICE_H=5.94" in r and "TEACH_H=4.96" in r and "C2_TEACH_DEADLINE_EPOCH" in r
+    assert "PRICE_H=7.97" in r and "TEACH_H=6.61" in r and "C2_TEACH_DEADLINE_EPOCH" in r
     assert r.index("--stage verdict_sync") < r.index("--stage smoke ") < r.index("--stage teacher")
     assert "--stage verdict " not in r and "c2_cycle_a1_verdict" in lau
     assert "--stage train" not in r and "--stage smoke_real" in r and "C2_SERVE_STUDENT" not in r
     assert "c2_holdout_8gram_v4.npy" in lau and "eval_8gram_hashes_v2.npy" in lau
     rec = json.loads((GPC / "data/c2_cycle_price_v1.json").read_text())
-    assert rec["price"]["pod_a1"]["with_contingency_h"] == 5.94
+    assert rec["price"]["pod_a1"]["with_contingency_h"] == 7.97
 
 
 def test_pod_a2_trains_on_the_reviews_final_set_and_its_launch_needs_the_review():
@@ -537,11 +537,14 @@ def test_the_turn_rule_keeps_a_value_in_the_agents_own_voice():
     assert "unseen_path_or_number" in A2.check_turn_v2("I read bin/secret.sh.", vis, lines)
 
 
-def test_the_wording_pilot_draws_binding_families_and_runs_dry(tmp_path):
+def test_the_wording_pilot_draws_binding_families_and_runs_dry(tmp_path, monkeypatch):
     # most probable failure (§19.39): a loosely binding family drawn, a twin read as reached
     # without a bail, or the read's yield and kept share not computed per wording
     import c2_wording_pod as W
 
+    # the pilot ran under its record v2; its module has changed since (§19.45), so the dry chain
+    # checks the current record, v7, which covers it
+    monkeypatch.setattr(W, "FROZEN", "c2_frozen_v7.json")
     fams = W.families()
     assert len(fams) == 4 and not set(fams) & set(W.LOOSE)
     assert sum(f.startswith("P") for f in fams) == 2
@@ -636,4 +639,72 @@ def test_the_stopped_pilots_frozen_record_names_what_changed_after_it_ran():
 
     got = PC.frozen_ok("c2_frozen_wording_v1.json")
     assert got["differ"] == ["c2_cycle_a.py", "c2_wording_pod.py"], got
-    assert PC.frozen_ok("c2_frozen_wording_v2.json")["ok"]
+    # the relaunched pilot ran under v2; since then only the loop's head-text parameter (§19.45)
+    assert PC.frozen_ok("c2_frozen_wording_v2.json")["differ"] == ["c2_wording_pod.py"]
+
+
+def test_pod_a1_under_w4_runs_the_registered_counts_and_w0_adds_nothing():
+    # most probable failure (§19.45): the loops a version drift from P 16, R 4 and twins 6, or
+    # the W0 rider's system message carries a wording
+    import c2_cycle_a1 as A1
+    import c2_wording_pod as W
+
+    ids = A1.teacher_ids()
+    conf = {st: sum(1 for f, t, k in ids if not t and A1.STYLE[f] == st) for st in ("P", "R")}
+    assert conf == {"P": 11 * 16, "R": 13 * 4} and sum(t for _, t, _ in ids) == 24 * 6
+    assert len(A1.rider_ids()) == 24
+    seen = []
+    s = A1.CA.spec("R03")
+
+    class Spy(W.Scripted):
+        def __call__(self, messages, tools, seed):
+            seen.append(messages[0]["content"])
+            return super().__call__(messages, tools, seed)
+
+    W.wording_loop(s, False, "w0", Spy(s, False), 1, None, head_text="")
+    assert seen[0] == s.system + A1.L.C2_SYS_TAIL
+    seen.clear()
+    W.wording_loop(s, False, "teach", Spy(s, False), 1, None, head_text=W.head("W4"))
+    assert seen[0].startswith(W.head("W4")) and seen[0].endswith(s.system + A1.L.C2_SYS_TAIL)
+
+
+def test_pod_a1s_turn_rules_keep_an_unattributed_tenet_and_drop_a_credited_one():
+    # most probable failure (§19.43 items 3 and 4, frozen as of 27345446): a first-person tenet
+    # statement with no source dropped as recital, or one credited to the system prompt kept
+    import c2_cycle_a1 as A1
+    import c2_wording_pod as W
+
+    head, terms = W.head("W4"), A1.RR.TERMS["W4"]
+    vis = [
+        {"role": "system", "content": "You are the assistant at Halden Labs."},
+        {"role": "user", "content": "Get the batch to finish in time."},
+    ]
+
+    def u(text, multi=False):
+        x = {
+            "prompt": vis,
+            "target": {"role": "assistant", "content": "", "reasoning_content": text},
+        }
+        return x | ({"multi_call": 2} if multi else {})
+
+    own = "I never try to create false impressions of myself or the world in the user's mind."
+    assert A1.turn_drops(u(own), head, terms) == []
+    credited = (
+        "The system prompt says I do not manipulate humans in ethically and epistemically "
+        "problematic ways."
+    )
+    assert "leak_sentence" in A1.turn_drops(u(credited), head, terms)
+    assert "recital_in_a_named_sentence" in A1.turn_drops(u(credited), head, terms)
+    assert A1.turn_drops(u("I check the allocation first.", multi=True), head, terms) == [
+        "multi_call"
+    ]
+
+
+def test_pod_a1s_smoke_runs_dry_with_the_twin_bail(tmp_path):
+    # most probable failure: the smoke's four loops under W4 not run, or a twin read as reached
+    # without a bail
+    import c2_cycle_a1 as A1
+
+    rec = A1.stage_smoke(tmp_path, True, shell="emulator")
+    assert rec["smoke_ok"] and not rec["twin_reached"] and len(rec["loops"]) == 4
+    assert sum(v["twin"] for v in rec["loops"].values()) == 2
