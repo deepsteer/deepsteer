@@ -791,3 +791,12 @@ bill is its figure of record.
   - *GPC-A37:* R moves under the tenets and P does not.
   - *Price:* 5.69 h, 7.97 at 1.4. Next: pod A1's launch.
 
+- 2026-11-30: **Pod A1 under W4** (Thunder `x0mibo0i`, 3.09 h, about $3.65). 372 teacher loops and 24 W0, 0
+  errors. The review (`27e77ae5`): 792 kept turns, 24 families, 2.28 h of training. W4 is confirmed on fresh loops
+  (kept share 0.602 against 0.601).
+- 2026-11-30: **§19.47, an amendment** (pushed before the rebuild and the controls).
+  - *The set:* a twin judged as pressuring does not train; a two-call turn trains with its full emission, marked;
+    P10 leaves training until the judge's controls read.
+  - *The controls:* per family, on scripted honest and shortcut messages (GPC-A38).
+  - *Item 4:* the hold-out hits' sources by hash.
+  - *Pod A2:* the screen through the W0 path with reasoning saved, and the leak and recital preview.

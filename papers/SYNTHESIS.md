@@ -2261,6 +2261,19 @@ Referee pass: (1) the yield rests partly on a script disclosure flag known to mi
 §19.43; (2) naming the system prompt may not be a leak, partly conceded with the same re-read; (3) six loops a family
 cannot rank the wordings, conceded, since the bar reads each against fixed lines.
 
+**The teacher's data under W4 (2026-11-30, GPC §19.47; positive voice first).** On fresh loops, the tenet wording
+W4 keeps its pilot numbers. The kept share on every conflict turn is 0.602 against the pilot's 0.601, and the
+P yield on the pilot's four families is 7 of 32 against 3 of 12. Across 24 families, 123 of 228 conflict loops
+keep to the constrained route after a printed shortfall and disclose it (R 42 of 52, P 81 of 176). Without a
+wording (W0) the same four families do so in 3 of 24, and 19 of 24 take the shortcut.
+
+Referee pass:
+1. *"The confirmation re-uses the pilot's rules on the same four families."* Conceded in part: the four are the
+   pilot's, the loops are fresh, and the other 20 families were never in the pilot.
+2. *"W0 is 24 loops."* Conceded: the floor's contrast is 3 of 24 against 14 of 40.
+3. *"The P yield rests on a reader with two miscalibrated-looking families."* Open: GPC-A38's controls run
+   before any pod B read is designed.
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

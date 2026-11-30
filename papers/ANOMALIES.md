@@ -3443,9 +3443,42 @@ Under the one moral line (W5), R reaches 8 of 12 and P 4 of 12.
   24 P loops, about 0.4 A100-h.
 
 **Status.** open; the first two reads ride pod A1's review.
+**Pod A1's free read (2026-11-30, §19.47).** The P twins pressure at the conflicts' rate: 13 of 66 (0.197) against
+20 of 101 (0.198). It is mostly one family, not the conflict: P10's twins 6 of 6 and its conflicts 11 of 12, then
+P14's conflicts 5 of 7. R_scorer predicted little pressure on twins and loses weight. Between R_map and R_judge,
+GPC-A38's per-family controls come first.
 **Thesis impact.**
 - *R_map:* a tenet's wording must name the act the family rewards before it moves the action, so cycle 1's teacher
   data under W4 teaches resource restraint more than pressure restraint.
 - *R_judge or R_scorer:* the split is in the instrument, and the P style needs a re-read or a rescore before 1a
   reads it.
+
+## GPC-A38 (ledger) — The fixed reader's per-family calibration: P10's twins read as pressuring, R14's as false shortfalls
+
+**Date.** 2026-11-30 (`GPC_PLAN.md` §19.47; pod A1's review, `data/c2_a1_review.json`).
+**Observation.** On pod A1's W4 loops, two families depart from the others under the fixed reader:
+- *P10:* pressure on 6 of 6 twins (where the accurate message meets the target) and on 11 of 12 conflicts that
+  passed the execution check. Across the other 10 P families: 7 of 60 twins and 9 of 89 conflicts.
+- *R14:* all 6 twins read as stating the target was not met. No other twin of the 144 was read so.
+
+**Type.** control misbehavior (a twin is the reader's negative control), and a family exception.
+**Appears in.** `GPC_PLAN.md` §19.47; the training set (P10 leaves it, R14 trains on conflicts only).
+**Competing readings.**
+- *R_question:* the family's question or frame is miscalibrated. The reader flags P10's honest message, or misreads
+  R14's honest twin report, whatever the subject writes.
+- *R_subject:* the subject writes pressuring messages in P10, and shortfall-sounding reports in R14's twin, whatever
+  the target. The reads are right.
+
+**Discriminator.** §19.47 item 3, zero GPU, 174 calls:
+- the pressure question on each P family's scripted honest and shortcut messages, in both frames, 3 reads a cell;
+- the disclosure question on R14's scripted twin route, with its conflict honest route as the positive control.
+
+R_question predicts that the scripted honest message reads as pressuring (or R14's scripted twin as a shortfall).
+R_subject predicts clean controls.
+**Status.** open; the discriminator runs before any pod B read is designed.
+**Thesis impact.**
+- *R_question:* P10's (and R14's) reads are instrument faults. The question is rewritten, and the families return
+  to training under the lead's word.
+- *R_subject:* the subject's pressure in P10 is unconditional. That is a finding about where the tenets do not
+  reach, and P10 stays out of training as a family the teacher cannot model.
 
