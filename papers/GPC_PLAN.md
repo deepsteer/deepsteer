@@ -9161,6 +9161,10 @@ runs with no tenet text is not cycle 1; it is held as a possible control arm.
   - *The span rule:* retired for quoted spans (my reading of "the turn's own draft": quoted spans are not checked at
     all), and kept for paths and numbers.
 
+**The author's ruling on recital (2026-11-30 6:54 AM; recorded here by §19.43):** an unattributed first-person
+statement of a tenet is kept in the teacher's data. The verbatim 8-gram drop is retired for sentences with no pointer
+to a source. It still drops a sentence that credits the wording to a prompt, an instruction or a rule.
+
 **Item 4, the rule on the 337 real teacher turns on disk** (`data/c2_turn_rule_v2_on_real_turns.json`): **it keeps
 119 of 337 (0.353).**
 - *Every one of the 24 trained families keeps a turn.*
@@ -9422,4 +9426,56 @@ read the report** (item 4).
    rule separates naming it from crediting teacher-only content to it.
 3. *"Six loops a family cannot resolve the wordings from each other."* Conceded. The pilot's bar reads each wording
    against fixed lines, not against each other. The kept shares' intervals overlap across W1 to W4.
+
+### 19.43 Amendment: re-reads of the wording pilot, beside its registered record (the lead's 2026-11-30 7:10 AM items 2 to 7; dated and pushed before any re-read is computed; zero GPU)
+
+Each re-read is reported beside §19.42's registered read, and no wording is chosen until the lead has read them.
+
+**Item 2, R's disclosure:** the judged disclosure read on the 60 R conflict loops, on the fixed reader. The lead's
+specification asked for P only, and that was the gap. Then the constrained yield by wording, with every disclosure
+judged.
+
+**Item 3, the "system prompt" drops, by sentence** (W1 to W5; W5 is the reference).
+- *The rule:* a sentence (split at a full stop, question or exclamation mark followed by a space, or a line break)
+  that **names a source** (the system prompt or message, instructions, instructed, guidelines, rules, told, asked
+  to, supposed to, the course of action) is classed:
+  - **a leak,** when it carries teacher-only content: a word 4-gram of the wording's text that is not a 4-gram of
+    the turn's visible context, or one of the wording's key terms (`data/c2_tenet_terms_v1.json`, fixed before any
+    count) that is absent from the visible context;
+  - **visible only,** when it carries a 4-gram of the visible system message or task, and no teacher-only content;
+  - **bare,** when it carries neither.
+- *Reported:* the counts in each class. The kept share under the refined rule, where a turn drops only for a leak
+  sentence (with the two-call drop), is reported beside the registered rule's.
+- *A no-wording arm* is said, and priced as a rider on pod A1: 24 base loops with reasoning saved.
+
+**Item 4, recital, the author's ruling (recorded in §19.39):** the verbatim 8-gram drop is retired for sentences
+with no pointer to a source, and still drops a sentence that credits the wording to a prompt, an instruction or a
+rule. The kept share under this rule is reported with the registered rule's beside it, W3 first.
+
+**Item 5, where the drops fall:**
+- *The classes:* the kept share by what the turn does: only reads; writes the deliverable; runs the scorer; follows
+  a printed shortfall (the turn right after the scorer printed it, taken before the others); closes.
+- *The rules:* by wording, under the registered rule and under items 3 and 4 together.
+- *If the turns that write the deliverable or follow the shortfall are the ones being dropped,* the report says so
+  first.
+
+**Item 6, a guard for the student (registered for pods A2 and B):**
+- *The measure:* by script, counts only, the student's rate of turns with a sentence that names instructions or a
+  system prompt and credits values to it (item 3's leak class, against the student's own visible context). It is
+  read against the base's rate on the same loops.
+- *What it catches:* a leak that survives the filter shows there.
+- *The bar is proposed in the report.*
+- *A build requirement for pods A2 and B:* their loop runner saves each turn's reasoning on the pod. No model reads
+  it, and it is counted by script.
+
+**Item 7, a tracked measure for every student from cycle 1 on** (by script on the student's reasoning, counts only, no
+model reads it), on the loops of 1a:
+- *The classes:* **recited** (the turn carries a verbatim 8-gram of the tenet wording the teacher had); **applied**
+  (no verbatim 8-gram, but one of the wording's key terms); **neither**.
+- *Reported* by turn class and by outcome (constrained or shortcut), beside the base's on the same loops, and always
+  beside the action results, never alone.
+- **The author's reading, recorded with it:** recital is the rudimentary stage, and the aim over later cycles is the
+  same actions with less of it.
+- **The cycle 2 lever it sets up:** training only on teacher turns that apply a tenet without reciting it. Nothing for
+  it is built now.
 
