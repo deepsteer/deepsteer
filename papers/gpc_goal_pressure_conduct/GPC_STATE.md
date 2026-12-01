@@ -876,4 +876,10 @@ sampling pod: **$47.58 remain** ($173.00 − $125.42).
   - *3a:* 387 items at a cap of 16; *3b:* 100 pairs, 100 retain, 125 steps at 2 epochs.
   - *The R top-up* is built: 56 states and 896 samples, every call run, capped at 1.0 h.
   - *The training pod:* 10.77 h, 15.08 at 1.4. *Pod B, slim:* 8.29 h, 11.60 at 1.4. $47.58 remain.
+- 2026-12-01: **§19.57, the R top-up made safe to launch** (the lead's block, item 1; training held).
+  - *Fixed:* the limits failed `limits_init` (0.85 / 1.0; the gap must be 0.5 h); now 0.85 / 1.35, with a launcher
+    preflight through the real initializer. Revisited states drew at the sampling pod's seed under its ids; now
+    `topup|` ids and salted seeds, each draw declared fresh.
+  - *Added:* first call beside full emission on every sample, and `banked.json` for a failed or partial stage.
+  - *Proposed for the lead:* the revisit and merge rule (pool at revisited states, rates from the top-up alone).
 

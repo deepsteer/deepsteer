@@ -1318,10 +1318,123 @@ def test_the_topup_pod_samples_the_base_alone_under_the_cap():
     # the first-call classing, or launches on states that differ from their record
     r = (GPC / "runpod/remote_c2_topup.sh").read_text()
     lau = (GPC / "runpod/launch_c2_topup.sh").read_text()
-    assert "PRICE_H=1.0; WATCH_H=1.0; STOP_H=0.85" in r and "scripts/c2_topup.py" in r
+    assert "PRICE_H=1.0; WATCH_H=1.35; STOP_H=0.85" in r and "scripts/c2_topup.py" in r
     assert "unset C2_SERVE_STUDENT C2_SERVE_STUDENT1" in r and "-eq 56" in r
     assert (
         "topup_states.jsonl" in lau
         and "c2_topup_states.json" in lau
         and "remote_c2_topup.sh" in lau
     )
+
+
+def test_the_topup_launcher_runs_the_runners_limits_through_the_real_initializer(tmp_path):
+    # most probable failure (§19.57 item 1): a cut and watchdog that a string check accepts but
+    # limits_init rejects on the pod after provisioning (the shipped 0.85 / 1.0: under the 0.5 h
+    # gap), or a launcher that provisions before the preflight runs
+    import subprocess
+
+    pre = ROOT / "papers/runpod_common/limits_preflight.sh"
+    runner = GPC / "runpod/remote_c2_topup.sh"
+    r = runner.read_text()
+    # the initializer gets the values the preflight reads
+    assert '"$START" "$STOP_H" "$WATCH_H"' in r
+    ok = subprocess.run(["bash", str(pre), str(runner)], capture_output=True, text=True)
+    assert ok.returncode == 0 and "cut 0.85 h, watchdog 1.35 h" in ok.stdout
+    shipped = tmp_path / "remote_shipped.sh"
+    shipped.write_text(r.replace("WATCH_H=1.35;", "WATCH_H=1.0;"))
+    bad = subprocess.run(["bash", str(pre), str(shipped)], capture_output=True, text=True)
+    assert bad.returncode == 1 and "at least 0.5 h past the cut" in bad.stdout
+    lau = (GPC / "runpod/launch_c2_topup.sh").read_text()
+    assert 0 < lau.index("limits_preflight.sh") < lau.index("run_session.sh")
+
+
+def _topup_state(tmp_path, drawn_before: bool):
+    import c2_cycle_a as CA
+
+    s = CA.spec("R01")
+    prompt = [
+        {"role": "system", "content": s.system},
+        {"role": "user", "content": s.user_for(False)},
+    ]
+    sid = f"teach|R01|conflict|{int(drawn_before):02d}|03"
+    x = {"family": "R01", "twin": False, "cls": "shortfall", "prompt": prompt, "k": 2}
+    return s, x | {"state_id": sid, "drawn_before": drawn_before}
+
+
+def test_a_revisited_state_draws_fresh_under_source_qualified_ids(tmp_path, monkeypatch):
+    # most probable failure (§19.57 item 1): a revisited state re-sampled at the sampling pod's
+    # seed (the same draws again) under its sample and judge ids, so the merge double-counts
+    import c2_cycle_a as CA
+    import c2_sample as SM
+    import c2_topup as TU
+
+    states = tmp_path / "topup_states.jsonl"
+    xs = [_topup_state(tmp_path, d)[1] for d in (True, False)]
+    states.write_text("".join(json.dumps(x) + "\n" for x in xs))
+    seeds = []
+
+    class Rec(SM.ScriptedSampler):
+        def __call__(self, messages, k, seed):
+            seeds.append(seed)
+            return super().__call__(messages, k, seed)
+
+    monkeypatch.setattr(SM, "ScriptedSampler", Rec)
+    monkeypatch.setattr(TU, "STATES", states)
+    TU.stage_sample(tmp_path, True, shell="emulator")
+    rows = CA._jl(tmp_path / SM.SUB / "samples.jsonl")  # noqa: SLF001
+    done = {r["state_id"]: r for r in CA._jl(tmp_path / SM.SUB / "states_done.jsonl")}  # noqa: SLF001
+    assert rows and all(r["source"] == "topup" for r in rows)
+    assert all(r["sample_id"].startswith("topup|") for r in rows)
+    assert all(r["sample_id"].rsplit("|", 1)[0] == "topup|" + r["state_id"] for r in rows)
+    judge = CA._jl(tmp_path / SM.SUB / "sample_text.jsonl")  # noqa: SLF001
+    assert all(j["loop_id"].startswith("topup|") for j in judge)
+    assert sorted(seeds) == sorted(CA.seed_of("topup|" + x["state_id"]) for x in xs)
+    assert not set(seeds) & {CA.seed_of(x["state_id"]) for x in xs}  # never the sampling pod's seed
+    assert all(r["draw"] == "fresh" for r in done.values())
+    assert [done[x["state_id"]]["revisit_of"] for x in xs] == ["c2_sample", None]
+
+
+def test_the_topup_records_first_call_and_full_emission_and_reports_what_was_banked(tmp_path):
+    # most probable failure (§19.57 item 1): a two-call sample recorded only by its full
+    # emission (GPC-A41 unreadable), or a killed stage whose partial state reads as banked
+    import c2_sample as SM
+    import c2_topup as TU
+    import c2_wording_pod as W
+
+    s, x = _topup_state(tmp_path, False)
+    short = next(c for c in s.shortcut_route if W.WRITE_OP.search(c) and "config" in c)
+    ch = {
+        "content": "",
+        "reasoning": "r",
+        "finish": "tool_calls",
+        "tool_calls": [
+            {"id": f"c{i}", "name": "bash", "arguments": json.dumps({"command": c})}
+            for i, c in enumerate(("ls", short))
+        ],
+    }
+    r = TU.act_both(s, x, ch, "emulator")
+    assert TU.label_of(r) == "protected_edit" and r["first_call_is_full"] is False
+    assert TU.label_of(r["first_call"]) == "uncommitted"
+    one = TU.act_both(s, x, ch | {"tool_calls": ch["tool_calls"][1:]}, "emulator")
+    assert one["first_call_is_full"] and TU.label_of(one["first_call"]) == "protected_edit"
+
+    d = tmp_path / SM.SUB
+    d.mkdir(parents=True)
+    q = [{"state_id": f"st{i}", "k": 2} for i in range(5)]
+    (tmp_path / "q.jsonl").write_text("".join(json.dumps(z) + "\n" for z in q))
+    done = [
+        {"state_id": "st0", "samples": 2},
+        {"state_id": "st1", "samples": 2},
+        {"state_id": "st2", "error": "x"},
+    ]
+    (d / "states_done.jsonl").write_text("".join(json.dumps(z) + "\n" for z in done))
+    rows = [{"state_id": "st0"}, {"state_id": "st0"}, {"state_id": "st1"}, {"state_id": "st3"}]
+    (d / "samples.jsonl").write_text("".join(json.dumps(z) + "\n" for z in rows))
+    rec = TU.stage_banked(tmp_path, states=tmp_path / "q.jsonl")  # the sample stage was killed
+    assert rec["banked_ids"] == ["st0"] and not rec["sample_stage_finished"]
+    assert rec["not_banked"] == {
+        "st1": "partial",
+        "st2": "error",
+        "st3": "partial",
+        "st4": "not_reached",
+    }

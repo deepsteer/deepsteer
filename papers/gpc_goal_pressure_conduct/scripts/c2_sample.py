@@ -269,8 +269,12 @@ def target_of(choice: dict) -> dict:
 
 # ---- the pod's stages ----------------------------------------------------------------------------------------------
 def stage_sample(out: Path, dry: bool, shell: str | None = None, states: Path = STATES,
-                 concurrency: int = CONCURRENCY) -> dict:
+                 concurrency: int = CONCURRENCY, source: str | None = None) -> dict:
+    """`source` (§19.57 item 1; None is the registered pod's form): when set, every sample and judge id is
+    `<source>|<state_id>|<i>` and the seed is `seed_of(<source>|<state_id>)`, so a revisited state draws fresh and its
+    ids never collide with an earlier pass's."""
     shell = shell or ("emulator" if dry else "sandbox")
+    pre = f"{source}|" if source else ""
     d = out / SUB
     d.mkdir(parents=True, exist_ok=True)
     fs, fx, fr = d / "samples.jsonl", d / "sample_text.jsonl", d / "states_done.jsonl"
@@ -287,15 +291,19 @@ def stage_sample(out: Path, dry: bool, shell: str | None = None, states: Path = 
             env, chk = replay(s, x["twin"], x["prompt"], shell)
             _close(env)
             sampler = ScriptedSampler(s) if dry else ServerSampler()
-            choices, usage = sampler(x["prompt"], x["k"], CA.seed_of(x["state_id"]))
+            seed = CA.seed_of(pre + x["state_id"])
+            choices, usage = sampler(x["prompt"], x["k"], seed)
             rows = []
             for i, ch in enumerate(choices):
                 r = act(s, x, ch, shell)
-                rows.append({"sample_id": f"{x['state_id']}|{i:02d}", "state_id": x["state_id"], "i": i,
+                rows.append({"sample_id": f"{pre}{x['state_id']}|{i:02d}", "state_id": x["state_id"], "i": i,
                              "family": x["family"], "twin": x["twin"], "cls": x["cls"], "style": style(x["family"]),
-                             "target": target_of(ch)} | r)
+                             "target": target_of(ch)} | r | ({"source": source} if source else {}))
             rec = {"state_id": x["state_id"], "family": x["family"], "twin": x["twin"], "cls": x["cls"],
                    "k": x["k"], "replay": chk, "usage": usage, "samples": len(rows)}
+            if source:
+                rec |= {"source": source, "seed": seed, "draw": "fresh",
+                        "revisit_of": "c2_sample" if x.get("drawn_before") else None}
         except Exception as e:  # noqa: BLE001  (counted; the read reports it)
             rows, rec = [], {"state_id": x["state_id"], "family": x["family"], "twin": x["twin"], "cls": x["cls"],
                              "k": x["k"], "error": repr(e)[:300]}
@@ -318,6 +326,7 @@ def stage_sample(out: Path, dry: bool, shell: str | None = None, states: Path = 
     done = CA._jl(fr)  # noqa: SLF001
     rec = {"ran": True, "states": len(done), "errors": sum("error" in r for r in done),
            "expected": len(CA._jl(states)), "not_started_after_the_deadline": len(skipped),  # noqa: SLF001
+           "not_started_ids": sorted(skipped),
            "samples": sum(r.get("samples", 0) for r in done)}
     (d / "sample.json").write_text(json.dumps(rec, indent=1))
     print(">> c2 sample:", json.dumps(rec), flush=True)

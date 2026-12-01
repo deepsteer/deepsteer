@@ -6,14 +6,15 @@
 # in order on its own replayed copy (c2_topup.py), and the read by script. No adapter, no judge; no reasoning text
 # read by any model. Writes papers/gpc_goal_pressure_conduct/outputs/c2_topup.
 # Capped at 1.0 A100-h: the quote is 0.87 h, 1.21 at 1.4 (data/c2_topup_price_v1.json), so no state starts after
-# 0.85 h and the watchdog fires at 1.0 h; the queue's tail (the base-floor families' shortfall states) is cut first.
+# 0.85 h, and the queue's tail (the base-floor families' shortfall states) is cut first. The watchdog, a hang's
+# backstop, fires at 1.35 h, the nearest the real initializer accepts (§19.57 item 1).
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
-PRICE_H=1.0; WATCH_H=1.0; STOP_H=0.85   # §19.56: data/c2_topup_price_v1.json (the lead's cap)
+PRICE_H=1.0; WATCH_H=1.35; STOP_H=0.85   # §19.57 item 1: 1.0 fails limits_init (0.5 h past the cut)
 OUT="$G/outputs/c2_topup"
 mkdir -p "$OUT/logs"
 START=$(date +%s)

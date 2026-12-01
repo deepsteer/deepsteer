@@ -14,6 +14,8 @@ done
 python3 -c "import json,sys; r=json.load(open('$G/data/c2_topup_states.json')); n=sum(1 for _ in open('$G/$STATES')); sys.exit(0 if n == r['states'] == 56 else 1)" \
   || { echo "BAIL: the states differ from their record: it returns to the lead"; exit 1; }
 [ -z "$(ls "$G/outputs/c2_topup/sample/samples.jsonl" 2>/dev/null)" ] || { echo "BAIL: outputs/c2_topup already holds samples"; exit 1; }
+# §19.57 item 1: the runner's cut and watchdog through the real initializer, before anything is provisioned
+bash papers/runpod_common/limits_preflight.sh "$G/runpod/remote_c2_topup.sh" || exit 1
 export SELF_PAPER=$G RESULTS_SUBPATH=outputs/c2_topup CST_SESSION=1
 export SYNC_OUTPUTS="$STATES,$PRIOR"
 export REMOTE_SCRIPT=$G/runpod/remote_c2_topup.sh MAX_SYNC_GB=3 DISK_GB=400

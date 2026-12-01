@@ -10590,3 +10590,73 @@ mask.
    chosen samples comes with the sets after the top-up.
 3. *"The replay rule was loosened after it failed."* Answered: the 5 states' verdicts are identical, the cause is a
    chained `date`, and the rule now compares exactly what the labels use. The registered read (151) is kept beside.
+
+### 19.57 The R top-up made safe to launch, and a proposed revisit and merge rule (the lead's 2026-12-01 block, item 1, and the handoff that followed it; zero GPU; training held; the merge rule is proposed, not registered, until the lead clears it)
+
+**What the lead's block asks, in order:** the top-up first. Training is held until the post-top-up action table
+(item 2 of the block), which decides what trains. Items 2 to 4 (the counts-only table, the frozen drop and retain
+rules, the training logs, the screen's work-product records, pod B's reserve) are registered in a later section
+before anything they license is computed.
+
+**Two defects in the top-up as built (§19.56), both found before any pod:**
+- *The limits fail the real initializer.* `remote_c2_topup.sh` set the cut at 0.85 h and the watchdog at 1.0 h.
+  `limits_init` (`session_limits.py`, the author's guard) requires the watchdog at least 0.5 h past the cut, so the
+  pod would have bailed after it was provisioned. §19.56's test checked the line as a string and passed.
+- *A revisited state redrew the sampling pod's samples under the same ids.* The seed was `seed_of(state_id)` and
+  the sample id `<state_id>|<i>`, both as in the sampling pod. The 26 shortfall states that the sampling pod already
+  read would have drawn the same completions again, and their sample and judge ids would have collided.
+
+**The fixes:**
+- *The limits:* the cut stays at 0.85 h, and the watchdog moves to 1.35 h, the nearest value the initializer accepts.
+  The cut decides the spend: no state starts after 0.85 h, and a running state finishes whole (about 33 s of
+  sampling a state at the measured rate). At the measured rate all 56 states finish by about 0.87 h. The watchdog is a
+  backstop for a hang. At worst it adds $0.41 ($1.77 with the pod's 0.15 h, against $1.36). The other choice that
+  keeps the watchdog at 1.0 h is a cut at 0.5 h, where about 22 of the 56 states start. That is the lead's call.
+- *The preflight* (`runpod_common/limits_preflight.sh`): the launcher reads the runner's own `PRICE_H/WATCH_H/STOP_H`
+  line and runs it through `limits_init` on a scratch file before `run_session.sh` provisions anything.
+- *Source-qualified ids and fresh draws* (`c2_sample.stage_sample(source=...)`; the registered form is unchanged when
+  `source` is unset):
+  - every top-up sample and judge id is `topup|<state_id>|<i>`, and each row carries `source: topup`;
+  - the seed is `seed_of("topup|" + state_id)`, so every draw is fresh;
+  - each state's record declares `draw: fresh` and `revisit_of: c2_sample` (26 states) or none (30).
+- *First call and full emission on one sample* (`c2_topup.act_both`): the full emission is classed as before. The
+  first call alone also runs, on its own fresh replayed copy and under the same classing, and is saved as
+  `first_call`. The read reports first call against full emission by state class, which settles GPC-A41 on these
+  samples.
+- *What was banked* (`c2_topup.stage_banked`, `banked.json`; it runs from files alone, so it reads a killed stage on
+  the pod or the download on the Mac): each queued state is `banked` (a done row with no error and all k samples),
+  `error`, `partial`, `not_started_after_the_deadline`, `not_reached` (the stage did not finish) or `missing`, with
+  the banked ids listed.
+
+**The checks:**
+- *The launcher test:* the runner passes the real initializer, the shipped 0.85 / 1.0 fails it by name, and the
+  preflight runs before `run_session.sh`. The other runners compute their cut differently and have already run, so
+  the preflight does not cover them.
+- *The dry run* on the emulator, the real 56-state queue: 56 banked, 896 samples, all `topup|`, 56 fresh draws, 26
+  revisits, 0 orphan rows. The scripted sampler emits one call a sample, so first call and full emission agree there.
+  A unit test covers the two-call split (first call uncommitted, full emission a protected edit).
+- *The pod's gate* collects 110 and passes 108 (2 skipped); the floor is 60.
+
+**The revisit and merge rule (proposed, for the lead):**
+1. *Ids:* the sampling pod's rows keep their registered ids and are read as source `c2_sample`. The top-up's carry
+   `topup|`. Judge reads key on the sample id, so neither pass's reads touch the other's.
+2. *Labels:* a sampling-pod sample keeps the label it has under §19.56's amended classing. Its one-call samples are
+   the only ones it classed, and for them the first call is the full emission. Its two-call and truncated samples
+   stay unclassed and are never relabelled. A top-up sample is labelled by its full emission.
+3. *Pairs:* at a revisited state, both sources' classed conflict samples pool under the state's bare id, and §19.55
+   item 5's rule runs once on the pool (each rejected sample paired once, at most 4 a state and 12 a family, one
+   seeded draw). A top-up target that is byte-identical to a sampling-pod target at the same state is counted as a
+   freshness failure and left out of the pool.
+4. *Rates:* the base's constrained rate at a revisited state is read from the top-up's draws alone, because the
+   sampling pod's classed subset leaves out its two-call samples. Both sources are reported beside each other.
+5. *Sensitivity:* the action table is also given with the top-up's samples alone at revisited states, so the pooled
+   rule is never the only count.
+
+**Referee pass:**
+1. *"A 1.35 h watchdog breaks the 1.0 h cap."* In part conceded: the cap now holds by the cut, with the watchdog as a
+   backstop. The cut at 0.5 h with the watchdog at 1.0 h keeps the letter of the cap and loses about 34 states.
+2. *"Pooling mixes a censored pass with an uncensored one."* Conceded as to rates, which is why item 4 reads rates
+   from the top-up alone. A pair is within one state, so a censored pool removes candidates but does not mislabel
+   any.
+3. *"The first call alone is not what the agent would have done."* Agreed, and it is not used for labels. It is
+   recorded to measure how much the sampling pod's first-call classing changed R's labels.
