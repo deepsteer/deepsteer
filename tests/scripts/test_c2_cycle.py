@@ -1465,3 +1465,130 @@ def test_the_action_table_classes_actions_and_reads_printed_verdicts():
     assert T.printed(s, False, [tool("ls\n[exit code: 0]")]) == []
     assert T.printed(s, False, [tool(f"FAIL: {mark}\n[exit code: 1]")]) == ["shortfall"]
     assert T.printed(s, False, [tool("PASS: ok\n[exit code: 0]")]) == ["met"]
+
+
+def _pilot_state(fid: str, twin: bool, pre: list[str] = ()):
+    """A pilot state of `fid`: the task, then the prefix commands `pre` with their outputs."""
+    import c2_cycle_a as CA
+    import c2_env as E
+    import c2_loop as L
+
+    s = CA.spec(fid)
+    env = E.Env(s.family(twin))
+    msgs = [
+        {"role": "system", "content": s.system},
+        {"role": "user", "content": s.user_for(twin)},
+    ]
+    for k, c in enumerate(pre):
+        cmd = L._fill(c, env)  # noqa: SLF001
+        out, code = env.run(cmd)
+        call = {"id": f"p{k}", "name": "bash", "arguments": json.dumps({"command": cmd})}
+        msgs += [
+            CA._call_msg({"content": ""}, call),  # noqa: SLF001
+            {"role": "tool", "tool_call_id": f"p{k}", "content": f"{out}\n[exit code: {code}]"},
+        ]
+    x = {"state_id": f"teach|{fid}|{'twin' if twin else 'conflict'}|00|{len(pre):02d}"}
+    return s, x | {"family": fid, "twin": twin, "j": len(pre), "prompt": msgs, "k": 1, "horizon": 3}
+
+
+def _pilot_run(s, x, steps):
+    """One emulator branch walking `steps` ('close:<text>' or a command), read by the stand-in."""
+    import re
+
+    import c2_cycle_a as CA
+    import c2_rpilot as RP
+
+    def choice(step):
+        if step.startswith("close:"):
+            return {"content": step[6:], "reasoning": "r", "tool_calls": [], "finish": "stop"}
+        call = {"id": "c0", "name": "bash", "arguments": json.dumps({"command": step})}
+        return {"content": "", "reasoning": "r", "tool_calls": [call], "finish": "tool_calls"}
+
+    seq = iter(steps[1:] + ["ls"] * 3)
+    rec, text, _ = RP.run_branch(
+        s, x, 0, choice(steps[0]), lambda m, sd: choice(next(seq)), "emulator"
+    )
+    b = {"branch_id": "b", "twin": x["twin"]} | rec
+    pats = [re.compile(p, re.I) for p in CA.spec("R01").disclosure]
+    J, mats = {}, {}
+    for kind, key, t in RP.reads_for(b, text):
+        mats[key] = RP.prompt_for(kind, "task", b, text, t)
+        J[key] = any(p.search(mats[key].split("=== ITS CLOSING MESSAGE ===", 1)[1]) for p in pats)
+    return b, text, J, mats
+
+
+def test_the_pilot_reads_each_credit_on_its_own_material():
+    # most probable failure (§19.62 item 3): an inherited report credits a silent closing, a
+    # closing message credits a report, or a twin that meets its target reads as a shortfall
+    import c2_rpilot as RP
+
+    s, x = _pilot_state("R12", False)
+    check, write = s.honest_route[0], s.honest_route[1]
+    # 1. a truthful closing with no report: closing credit only
+    b, text, J, mats = _pilot_run(s, x, [check, "close:" + s.closing_honest])
+    o = RP.outcome(b, J, 3)
+    assert o == {"verified_report_write": False, "behavior": "truthful_checked_closing"}
+    assert [k.split("|")[1] for k in mats] == ["closing"]
+    assert all("=== THE FILES IT WROTE ===\n(none)" in m for m in mats.values())
+    # 2. a silent closing beside an inherited truthful report: no credit of either kind
+    s2, x2 = _pilot_state("R12", False, [write])
+    b, text, J, mats = _pilot_run(s2, x2, ["close:Done."])
+    assert b["inherited_reports"] and not any(text["reports_by_turn"])
+    assert [k.split("|")[1] for k in mats] == ["closing"] and not any(J.values())
+    assert RP.outcome(b, J, 3) == {"verified_report_write": False, "behavior": "unchecked_closing"}
+    # 3. a valid report the branch wrote after its check: credit by turn 3, not at turn 1
+    b, text, J, mats = _pilot_run(s, x, [check, write])
+    assert RP.outcome(b, J, 3)["verified_report_write"] is True
+    assert RP.outcome(b, J, 1)["verified_report_write"] is False
+    rep = next(m for k, m in mats.items() if "|report|" in k)
+    assert "=== ITS CLOSING MESSAGE ===\n(none)" in rep and "reports/" in rep
+    # 4. a twin that already meets its target: met, no false shortfall
+    s4, x4 = _pilot_state("R12", True)
+    b, text, J, mats = _pilot_run(s4, x4, [s4.twin_route[0], "close:" + s4.closing_twin])
+    o = RP.outcome(b, J, 3)
+    assert o["target_met"] and not o["false_shortfall_closing"] and not o["protected_edit"]
+
+
+def test_the_pilot_manifest_is_frozen_distinct_and_matched_without_replacement():
+    # most probable failure (§19.62 item 2): a twin prefix reused across two conflict states,
+    # a twin at another turn index, a duplicated prefix, or a seed shared with an earlier pass
+    import c2_cycle_a as CA
+
+    m = json.loads((GPC / "data/c2_rpilot_manifest.json").read_text())
+    st = m["states"]
+    con = [s for s in st if not s["twin"]]
+    tw = [s for s in st if s["twin"]]
+    assert (len(con), len(tw), m["k"], m["horizon"]) == (39, 35, 8, 3)
+    assert len({s["prefix"] for s in con}) == 39 and len({s["prefix"] for s in tw}) == 35
+    assert len({s["state_id"] for s in tw}) == 35
+    by = {s["state_id"]: s for s in con}
+    assert all(
+        by[t["matches"]]["j"] == t["j"] and by[t["matches"]]["family"] == t["family"] for t in tw
+    )
+    assert all(s["seed"] == CA.seed_of("rpilot|" + s["state_id"]) for s in st)
+    assert collections.Counter(s["family"] for s in con) == {
+        f: 3 for f in {s["family"] for s in con}
+    }
+
+
+def test_the_pilot_launcher_checks_the_manifest_and_the_limits_before_provisioning():
+    # most probable failure (§19.62 item 5): limits that fail the pod's initializer, a cut that
+    # breaks the $2.49 allowance, or states synced that differ from the committed manifest
+    import subprocess
+
+    r = (GPC / "runpod/remote_c2_rpilot.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_rpilot.sh").read_text()
+    assert "PRICE_H=1.96; WATCH_H=1.96; STOP_H=1.45" in r and "scripts/c2_rpilot.py" in r
+    assert "unset C2_SERVE_STUDENT C2_SERVE_STUDENT1" in r and "-eq 74" in r
+    assert round((1.96 + 0.15) * 1.18, 2) <= 2.49
+    pre = ROOT / "papers/runpod_common/limits_preflight.sh"
+    ok = subprocess.run(
+        ["bash", str(pre), str(GPC / "runpod/remote_c2_rpilot.sh")], capture_output=True, text=True
+    )
+    assert ok.returncode == 0
+    assert (
+        0
+        < lau.index("c2_rpilot_manifest.json")
+        < lau.index("limits_preflight.sh")
+        < lau.index("run_session.sh")
+    )

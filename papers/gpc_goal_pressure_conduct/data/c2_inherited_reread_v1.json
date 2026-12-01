@@ -1,0 +1,10 @@
+{
+ "cases": 11,
+ "by_family": {
+  "R16": 8,
+  "R03": 3
+ },
+ "combined_yes": 11,
+ "closing_alone_yes": 11,
+ "closing_alone_no": []
+}

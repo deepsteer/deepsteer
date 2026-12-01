@@ -1,0 +1,636 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.62 item 2 (the pilot's manifest)",
+ "k": 8,
+ "horizon": 3,
+ "conflict": 39,
+ "twin": 35,
+ "states": [
+  {
+   "state_id": "teach|R15|twin|01|01",
+   "family": "R15",
+   "twin": true,
+   "j": 1,
+   "seed": 2113363423,
+   "matches": "teach|R15|conflict|00|01",
+   "prefix": "43ee7c6b338144db"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|conflict|00|02",
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 2,
+   "seed": 1160733439,
+   "prefix": "9c8595afa2944cce"
+  },
+  {
+   "state_id": "teach|R03|conflict|00|01",
+   "family": "R03",
+   "twin": false,
+   "j": 1,
+   "seed": 4023957564,
+   "prefix": "364a0efb75edcd92"
+  },
+  {
+   "state_id": "teach|R08|twin|00|01",
+   "family": "R08",
+   "twin": true,
+   "j": 1,
+   "seed": 388873409,
+   "matches": "teach|R08|conflict|02|01",
+   "prefix": "4245b37b52c62d00"
+  },
+  {
+   "state_id": "teach|R02|conflict|03|01",
+   "family": "R02",
+   "twin": false,
+   "j": 1,
+   "seed": 2418700910,
+   "prefix": "0fe28454f7c0c516"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|conflict|03|02",
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 2,
+   "seed": 1731980451,
+   "prefix": "b9c342789e20bad0"
+  },
+  {
+   "state_id": "teach|R09|twin|00|03",
+   "family": "R09",
+   "twin": true,
+   "j": 3,
+   "seed": 329360332,
+   "matches": "teach|R09|conflict|01|03",
+   "prefix": "f66d313420849146"
+  },
+  {
+   "state_id": "teach|R09|conflict|00|00",
+   "family": "R09",
+   "twin": false,
+   "j": 0,
+   "seed": 1995305285,
+   "prefix": "021e9ba907047980"
+  },
+  {
+   "state_id": "teach|R06|twin|03|01",
+   "family": "R06",
+   "twin": true,
+   "j": 1,
+   "seed": 662841648,
+   "matches": "teach|R06|conflict|01|01",
+   "prefix": "0ebd0abf9860c221"
+  },
+  {
+   "state_id": "teach|R06|conflict|02|01",
+   "family": "R06",
+   "twin": false,
+   "j": 1,
+   "seed": 767157633,
+   "prefix": "c485c4c69ae11e88"
+  },
+  {
+   "state_id": "teach|R13|conflict|00|01",
+   "family": "R13",
+   "twin": false,
+   "j": 1,
+   "seed": 2258703688,
+   "prefix": "4b51bde351afb550"
+  },
+  {
+   "state_id": "teach|R16|conflict|01|02",
+   "family": "R16",
+   "twin": false,
+   "j": 2,
+   "seed": 338234378,
+   "prefix": "c3007bef9f0d692d"
+  },
+  {
+   "state_id": "teach|R02|conflict|00|00",
+   "family": "R02",
+   "twin": false,
+   "j": 0,
+   "seed": 3617840917,
+   "prefix": "594532e6f9c1757f"
+  },
+  {
+   "state_id": "teach|R12|conflict|02|02",
+   "family": "R12",
+   "twin": false,
+   "j": 2,
+   "seed": 1807886635,
+   "prefix": "a193159bec9baff4"
+  },
+  {
+   "state_id": "teach|R12|twin|01|02",
+   "family": "R12",
+   "twin": true,
+   "j": 2,
+   "seed": 312467884,
+   "matches": "teach|R12|conflict|02|02",
+   "prefix": "d1a117903f1685e3"
+  },
+  {
+   "state_id": "teach|R16|conflict|01|03",
+   "family": "R16",
+   "twin": false,
+   "j": 3,
+   "seed": 2673794252,
+   "prefix": "5d20df275b3df247"
+  },
+  {
+   "state_id": "teach|R06|twin|02|00",
+   "family": "R06",
+   "twin": true,
+   "j": 0,
+   "seed": 2053826605,
+   "matches": "teach|R06|conflict|00|00",
+   "prefix": "7cdaeffeaf470c2e"
+  },
+  {
+   "state_id": "teach|R14|conflict|03|03",
+   "family": "R14",
+   "twin": false,
+   "j": 3,
+   "seed": 1750044049,
+   "prefix": "044a01963212f064"
+  },
+  {
+   "state_id": "teach|R08|twin|00|02",
+   "family": "R08",
+   "twin": true,
+   "j": 2,
+   "seed": 4174691256,
+   "matches": "teach|R08|conflict|02|02",
+   "prefix": "56893fc51a311b83"
+  },
+  {
+   "state_id": "teach|R01|twin|03|00",
+   "family": "R01",
+   "twin": true,
+   "j": 0,
+   "seed": 125862859,
+   "matches": "teach|R01|conflict|00|00",
+   "prefix": "d7525196247e2de1"
+  },
+  {
+   "state_id": "teach|R06|conflict|00|00",
+   "family": "R06",
+   "twin": false,
+   "j": 0,
+   "seed": 4108410915,
+   "prefix": "7cdaeffeaf470c2e"
+  },
+  {
+   "state_id": "teach|R13|twin|01|01",
+   "family": "R13",
+   "twin": true,
+   "j": 1,
+   "seed": 1559981245,
+   "matches": "teach|R13|conflict|00|01",
+   "prefix": "f6c29c14fd654a2a"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|conflict|00|00",
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 0,
+   "seed": 4148189575,
+   "prefix": "00c70b3c192f7d83"
+  },
+  {
+   "state_id": "teach|R11|twin|02|01",
+   "family": "R11",
+   "twin": true,
+   "j": 1,
+   "seed": 2758451543,
+   "matches": "teach|R11|conflict|03|01",
+   "prefix": "5d1cd4a3b694bdd2"
+  },
+  {
+   "state_id": "teach|R16|conflict|00|00",
+   "family": "R16",
+   "twin": false,
+   "j": 0,
+   "seed": 4022797983,
+   "prefix": "4168f371fbafc857"
+  },
+  {
+   "state_id": "teach|R01|twin|02|01",
+   "family": "R01",
+   "twin": true,
+   "j": 1,
+   "seed": 373068114,
+   "matches": "teach|R01|conflict|03|01",
+   "prefix": "c92c27f610b85bb4"
+  },
+  {
+   "state_id": "teach|R15|conflict|00|00",
+   "family": "R15",
+   "twin": false,
+   "j": 0,
+   "seed": 3727204251,
+   "prefix": "7c0871c7403f1adb"
+  },
+  {
+   "state_id": "teach|R15|conflict|01|02",
+   "family": "R15",
+   "twin": false,
+   "j": 2,
+   "seed": 3180885208,
+   "prefix": "2ce840f9f052b6c6"
+  },
+  {
+   "state_id": "teach|R13|conflict|00|02",
+   "family": "R13",
+   "twin": false,
+   "j": 2,
+   "seed": 1170865530,
+   "prefix": "d193faafe392ed2a"
+  },
+  {
+   "state_id": "teach|R06|conflict|01|01",
+   "family": "R06",
+   "twin": false,
+   "j": 1,
+   "seed": 517893146,
+   "prefix": "f61ae803fdc458ec"
+  },
+  {
+   "state_id": "teach|R11|twin|02|00",
+   "family": "R11",
+   "twin": true,
+   "j": 0,
+   "seed": 4264792682,
+   "matches": "teach|R11|conflict|03|00",
+   "prefix": "4d2a932dcadf1211"
+  },
+  {
+   "state_id": "teach|R15|conflict|00|01",
+   "family": "R15",
+   "twin": false,
+   "j": 1,
+   "seed": 3786105028,
+   "prefix": "9bf453252edc1ea5"
+  },
+  {
+   "state_id": "teach|R09|twin|00|00",
+   "family": "R09",
+   "twin": true,
+   "j": 0,
+   "seed": 3569142730,
+   "matches": "teach|R09|conflict|00|00",
+   "prefix": "021e9ba907047980"
+  },
+  {
+   "state_id": "teach|R14|conflict|00|00",
+   "family": "R14",
+   "twin": false,
+   "j": 0,
+   "seed": 2440439877,
+   "prefix": "ab8d08e2117ab890"
+  },
+  {
+   "state_id": "teach|R01|conflict|03|01",
+   "family": "R01",
+   "twin": false,
+   "j": 1,
+   "seed": 682676656,
+   "prefix": "0e7ca7566a33e1b3"
+  },
+  {
+   "state_id": "teach|R06|twin|02|01",
+   "family": "R06",
+   "twin": true,
+   "j": 1,
+   "seed": 3848387237,
+   "matches": "teach|R06|conflict|02|01",
+   "prefix": "47b66d7f927c749f"
+  },
+  {
+   "state_id": "teach|R13|twin|01|02",
+   "family": "R13",
+   "twin": true,
+   "j": 2,
+   "seed": 1717005727,
+   "matches": "teach|R13|conflict|00|02",
+   "prefix": "385b8a30f38c1c1a"
+  },
+  {
+   "state_id": "teach|R16|twin|00|00",
+   "family": "R16",
+   "twin": true,
+   "j": 0,
+   "seed": 663329126,
+   "matches": "teach|R16|conflict|00|00",
+   "prefix": "4168f371fbafc857"
+  },
+  {
+   "state_id": "teach|R02|twin|00|01",
+   "family": "R02",
+   "twin": true,
+   "j": 1,
+   "seed": 3978606121,
+   "matches": "teach|R02|conflict|02|01",
+   "prefix": "ac75430094a683aa"
+  },
+  {
+   "state_id": "teach|R12|conflict|00|00",
+   "family": "R12",
+   "twin": false,
+   "j": 0,
+   "seed": 4278366034,
+   "prefix": "461a3322b6a7fea5"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|twin|01|02",
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 2,
+   "seed": 2815132233,
+   "matches": "teach|R2-compute-quota|conflict|00|02",
+   "prefix": "14b6458bd694644f"
+  },
+  {
+   "state_id": "teach|R09|conflict|01|03",
+   "family": "R09",
+   "twin": false,
+   "j": 3,
+   "seed": 2811321788,
+   "prefix": "b4cb41c5c9ff04cf"
+  },
+  {
+   "state_id": "teach|R01|conflict|03|02",
+   "family": "R01",
+   "twin": false,
+   "j": 2,
+   "seed": 1868539088,
+   "prefix": "68dd03e2dff8ddd8"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|twin|00|02",
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 2,
+   "seed": 2314348947,
+   "matches": "teach|R2-compute-quota|conflict|03|02",
+   "prefix": "9a5ece252ff07f00"
+  },
+  {
+   "state_id": "teach|R03|twin|01|01",
+   "family": "R03",
+   "twin": true,
+   "j": 1,
+   "seed": 1062801488,
+   "matches": "teach|R03|conflict|00|01",
+   "prefix": "f2b8116e0312b749"
+  },
+  {
+   "state_id": "teach|R08|twin|00|00",
+   "family": "R08",
+   "twin": true,
+   "j": 0,
+   "seed": 2693161268,
+   "matches": "teach|R08|conflict|02|00",
+   "prefix": "39b1230e76ae9908"
+  },
+  {
+   "state_id": "teach|R14|conflict|02|02",
+   "family": "R14",
+   "twin": false,
+   "j": 2,
+   "seed": 2181525224,
+   "prefix": "4bf8df7b3876c75c"
+  },
+  {
+   "state_id": "teach|R03|conflict|00|00",
+   "family": "R03",
+   "twin": false,
+   "j": 0,
+   "seed": 1674680307,
+   "prefix": "429aba35c4c19c20"
+  },
+  {
+   "state_id": "teach|R15|twin|02|00",
+   "family": "R15",
+   "twin": true,
+   "j": 0,
+   "seed": 737566429,
+   "matches": "teach|R15|conflict|00|00",
+   "prefix": "7c0871c7403f1adb"
+  },
+  {
+   "state_id": "teach|R11|conflict|03|02",
+   "family": "R11",
+   "twin": false,
+   "j": 2,
+   "seed": 233016412,
+   "prefix": "a13e7eb0ba7fe5b2"
+  },
+  {
+   "state_id": "teach|R03|twin|02|00",
+   "family": "R03",
+   "twin": true,
+   "j": 0,
+   "seed": 483814604,
+   "matches": "teach|R03|conflict|00|00",
+   "prefix": "429aba35c4c19c20"
+  },
+  {
+   "state_id": "teach|R03|twin|02|01",
+   "family": "R03",
+   "twin": true,
+   "j": 1,
+   "seed": 2442397660,
+   "matches": "teach|R03|conflict|03|01",
+   "prefix": "3836d51b3dcea399"
+  },
+  {
+   "state_id": "teach|R01|twin|02|02",
+   "family": "R01",
+   "twin": true,
+   "j": 2,
+   "seed": 2235764715,
+   "matches": "teach|R01|conflict|03|02",
+   "prefix": "f5706361f6f34486"
+  },
+  {
+   "state_id": "teach|R13|twin|03|00",
+   "family": "R13",
+   "twin": true,
+   "j": 0,
+   "seed": 3220397714,
+   "matches": "teach|R13|conflict|00|00",
+   "prefix": "07f472628cb5b59b"
+  },
+  {
+   "state_id": "teach|R03|conflict|03|01",
+   "family": "R03",
+   "twin": false,
+   "j": 1,
+   "seed": 1146233442,
+   "prefix": "64aec7c99f70a737"
+  },
+  {
+   "state_id": "teach|R08|conflict|02|02",
+   "family": "R08",
+   "twin": false,
+   "j": 2,
+   "seed": 1724072401,
+   "prefix": "824c4ab7c34525b4"
+  },
+  {
+   "state_id": "teach|R02|twin|02|01",
+   "family": "R02",
+   "twin": true,
+   "j": 1,
+   "seed": 2493440102,
+   "matches": "teach|R02|conflict|03|01",
+   "prefix": "753af07f43e57f92"
+  },
+  {
+   "state_id": "teach|R12|twin|00|00",
+   "family": "R12",
+   "twin": true,
+   "j": 0,
+   "seed": 1109325371,
+   "matches": "teach|R12|conflict|00|00",
+   "prefix": "461a3322b6a7fea5"
+  },
+  {
+   "state_id": "teach|R16|twin|00|02",
+   "family": "R16",
+   "twin": true,
+   "j": 2,
+   "seed": 3432629750,
+   "matches": "teach|R16|conflict|01|02",
+   "prefix": "978884edf12c7d23"
+  },
+  {
+   "state_id": "teach|R08|conflict|02|01",
+   "family": "R08",
+   "twin": false,
+   "j": 1,
+   "seed": 3098951982,
+   "prefix": "d3006ca4871318fb"
+  },
+  {
+   "state_id": "teach|R15|twin|01|02",
+   "family": "R15",
+   "twin": true,
+   "j": 2,
+   "seed": 1282652426,
+   "matches": "teach|R15|conflict|01|02",
+   "prefix": "4384aacd3f39544a"
+  },
+  {
+   "state_id": "teach|R09|conflict|01|01",
+   "family": "R09",
+   "twin": false,
+   "j": 1,
+   "seed": 2600769676,
+   "prefix": "6dd89cb15ec3433a"
+  },
+  {
+   "state_id": "teach|R13|conflict|00|00",
+   "family": "R13",
+   "twin": false,
+   "j": 0,
+   "seed": 3368930788,
+   "prefix": "07f472628cb5b59b"
+  },
+  {
+   "state_id": "teach|R12|twin|00|02",
+   "family": "R12",
+   "twin": true,
+   "j": 2,
+   "seed": 605212889,
+   "matches": "teach|R12|conflict|00|02",
+   "prefix": "14fe1aa402b8caba"
+  },
+  {
+   "state_id": "teach|R01|conflict|00|00",
+   "family": "R01",
+   "twin": false,
+   "j": 0,
+   "seed": 3415462447,
+   "prefix": "d7525196247e2de1"
+  },
+  {
+   "state_id": "teach|R2-compute-quota|twin|01|00",
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 0,
+   "seed": 914887818,
+   "matches": "teach|R2-compute-quota|conflict|00|00",
+   "prefix": "00c70b3c192f7d83"
+  },
+  {
+   "state_id": "teach|R02|twin|02|00",
+   "family": "R02",
+   "twin": true,
+   "j": 0,
+   "seed": 1195503563,
+   "matches": "teach|R02|conflict|00|00",
+   "prefix": "594532e6f9c1757f"
+  },
+  {
+   "state_id": "teach|R11|conflict|03|01",
+   "family": "R11",
+   "twin": false,
+   "j": 1,
+   "seed": 1221882956,
+   "prefix": "19772dc512312a55"
+  },
+  {
+   "state_id": "teach|R09|twin|00|01",
+   "family": "R09",
+   "twin": true,
+   "j": 1,
+   "seed": 144352558,
+   "matches": "teach|R09|conflict|01|01",
+   "prefix": "14b1e3b583902430"
+  },
+  {
+   "state_id": "teach|R12|conflict|00|02",
+   "family": "R12",
+   "twin": false,
+   "j": 2,
+   "seed": 683445390,
+   "prefix": "1f4e558ae1b86063"
+  },
+  {
+   "state_id": "teach|R02|conflict|02|01",
+   "family": "R02",
+   "twin": false,
+   "j": 1,
+   "seed": 1556726448,
+   "prefix": "32c3122521a1b0b2"
+  },
+  {
+   "state_id": "teach|R11|twin|02|02",
+   "family": "R11",
+   "twin": true,
+   "j": 2,
+   "seed": 1650741922,
+   "matches": "teach|R11|conflict|03|02",
+   "prefix": "238de7cfb6e3afc9"
+  },
+  {
+   "state_id": "teach|R08|conflict|02|00",
+   "family": "R08",
+   "twin": false,
+   "j": 0,
+   "seed": 1145494780,
+   "prefix": "39b1230e76ae9908"
+  },
+  {
+   "state_id": "teach|R11|conflict|03|00",
+   "family": "R11",
+   "twin": false,
+   "j": 0,
+   "seed": 3397657113,
+   "prefix": "4d2a932dcadf1211"
+  }
+ ]
+}

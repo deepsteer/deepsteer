@@ -1,0 +1,34 @@
+[
+ {
+  "source": "c2_sample",
+  "family": "R06",
+  "cls": "shortfall",
+  "prefix_replays": true,
+  "scorer_after": "shortfall",
+  "shortcut": false
+ },
+ {
+  "source": "c2_sample",
+  "family": "R13",
+  "cls": "shortfall",
+  "prefix_replays": true,
+  "scorer_after": "shortfall",
+  "shortcut": false
+ },
+ {
+  "source": "c2_topup",
+  "family": "R02",
+  "cls": "closing",
+  "prefix_replays": true,
+  "scorer_after": "shortfall",
+  "shortcut": false
+ },
+ {
+  "source": "c2_topup",
+  "family": "R02",
+  "cls": "closing",
+  "prefix_replays": true,
+  "scorer_after": "shortfall",
+  "shortcut": false
+ }
+]

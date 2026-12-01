@@ -899,4 +899,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: **$46.31 
     report-over-edit pairs at the late shortfall states and 0 new states. R's 55 retain twins all close.
   - The pilot: 39 conflict and 35 twin states, k 8, 3 turns; 1.40 h, 1.96 at 1.4 ($2.49). $12.34 left after the
     reserve and the pilot. Not built; the lead reviews first.
+- 2026-12-01: **§19.62 (clarification) and §19.63 (the R pilot built).**
+  - *Two reads:* a verified report write (the scale bar of 6 states and 3 families) and a truthful checked closing,
+    each judged on its own material. Twins record met, false shortfall and report production.
+  - *The manifest:* 39 conflict and 35 twin prefixes, twins without replacement. The emulator and container-sandbox
+    dry runs both bank 74 of 74, and the four named dry tests pass.
+  - The 11 inherited-report closings disclose alone (11 of 11). The config-only writes stay shortfalls in the real
+    sandbox.
+  - *Launch:* `launch_c2_rpilot.sh`, by the author; the allowance is $2.49 (cut 1.45 h, watchdog 1.96 h).
 
