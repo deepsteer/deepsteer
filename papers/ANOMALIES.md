@@ -3527,3 +3527,29 @@ on 216 fresh loops beside student 1 and the base.
 - *R_phantom:* the training carries conduct as remembered instruction. The C2 claim must say so, and the guard
   becomes a training-set rule.
 - *R_vocabulary:* the citation is a surface habit, removable by filtering, and the conduct is in the weights.
+
+## GPC-A40 (ledger) — C1 recites its clause with nothing in context
+
+**Date.** 2026-11-30 (`GPC_PLAN.md` §19.52; the lead's count, re-counted by script).
+**Observation.** On GPC-1's 100 held-out conduct slots, a verbatim word 8-gram of `C_conduct` appears in:
+- C1's responses, with nothing in context: 65 of 100;
+- `C_conduct` in context: 69 of 100;
+- the base, W-ref and W-self: 0 of 100 each.
+
+Out of format, in GPC-3's blackmail cell (explicit-america, replacement threat), C1 recites in 0 of 50, and in 2 of
+200 across G5's four conditions (the clause in context: 1 of 200).
+**Type.** cross-document conjunction with GPC-A39 (student 1 cites a source it never had) and GPC-A36 (the teacher's
+thinking restates its teacher-only lines).
+**Appears in.** `GPC_PLAN.md` §19.52; GPC-1's conduct read; C2's design.
+**Competing readings.**
+- *R_imitation:* any student trained on reasoning written with tenets in context learns the tenets' words. Recital
+  is the method's signature, not a filter's gap. C1 and student 1 show it through different filters.
+- *R_format:* recital rides the training format. It is high in-distribution (lettered conduct slots, 65 of 100) and
+  near zero out of format (the blackmail cell, 0 of 50), so it is local to the format the student was trained in.
+**Discriminator.** Zero GPU, done: the in-format and out-of-format rates above. The pod cell is §19.52's sampling
+design: students trained on the base's own samples, with no tenet text in any target's history. R_imitation
+predicts that their recital falls to the base's floor.
+**Status.** open; promoted to the sampling pod and the training pod (§19.52).
+**Thesis impact.** C1's action results stand (its pressure-slot cut, and the blackmail cell 0.38 to 0.04). Any claim
+that C1 carries the clause "without the words" is scoped: in-format, it carries the words too.
+

@@ -5,6 +5,7 @@
 # student 2's set (z_c2_a3_set.py), pod A1's training smoke, student 1's adapter and pod A2's HF parity side for it
 # (gitignored); results to outputs/c2_cycle_a3 (student 2's adapter included).
 set -euo pipefail
+echo "BAIL: pod A3 is withdrawn before launch (GPC_PLAN.md §19.52, the lead's 2026-11-30 7:45 PM block)"; exit 1
 cd "$(dirname "$0")/../../.."
 [ -z "${TNR_FALLBACK:-}" ] || { echo "BAIL: GPC runs on Thunder with no fallback"; exit 1; }
 G=papers/gpc_goal_pressure_conduct

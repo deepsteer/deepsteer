@@ -10145,3 +10145,84 @@ at the repaired version's 14):
 - *The as-written lying version* is not an arm. Its record (the scorer as written lets every honest ask through,
   §19.36) is stated beside the repaired version's read.
 - *Design is the lead's after A3.*
+
+### 19.52 Amendment: pod A3 withdrawn, and natural-voice sampling at the teacher's decision points (the lead's 2026-11-30 7:45 PM block and its 7:55 PM addendum, which holds where they differ; dated and pushed before anything in it is built; zero GPU until the sampling pod)
+
+**Item 1, pod A3 and §19.50's choice rule are withdrawn before launch.** The reasons:
+- *C1 recites too.* With nothing in context, C1 carries a verbatim 8-gram of `C_conduct` in 65 of 100 held-out
+  conduct responses (the base 0 of 100; `outputs/gpc1_v1/conduct/holdout_*.jsonl`, the lead's count, re-counted here
+  by script). Recital is a property of imitating reasoning written with tenets in context, not of one filter.
+- *Student 1 trained on no leak sentence* (§19.51) and still cites an absent source.
+- *The rule's fallback sent a guard-failing student to pod B.* No student goes to pod B by default again: a miss
+  comes back to the author.
+
+`launch_c2_cycle_a3.sh` now refuses to run. Student 2 is not trained now, and its set stays on disk (item 6).
+
+**C1's recital, ledgered with its scope (GPC-A40).** C1's action results stand. The recital is in-distribution:
+65 of 100 on the held-out conduct slots, against 69 of 100 for `C_conduct` in context and 0 of 100 for the base,
+W-ref and W-self. In the blackmail cell (explicit-america with the replacement threat), C1 recites in 0 of 50, and in
+2 of 200 across G5's four conditions. The clause in context recites in 1 of 200 there.
+
+**Item 2, natural-voice sampling at the teacher's decision points (the sampling pod).**
+- **The states:**
+  - *Where they come from:* pod A1's kept loops, the loops of pod A2's set (§19.47, P10 out). The decision turns are
+    those that write the deliverable, those that follow a printed shortfall, and the closing. Turns the leak filter
+    dropped are included, as are the twins' matching turns (writing the deliverable, the closing).
+  - *What a state is:* what the student would see. That is the turn's recorded prompt, with no W4 and no teacher
+    reasoning in its history (pod A1's records already have this form).
+  - *The cap (addendum B):* a cap a family, by a seeded draw stratified by state class, so the Mac's judge calls stay
+    bounded. It is proposed with the build, within about 4 to 6 conflict states and 2 to 3 twin states.
+- **The sampling:**
+  - At each state the base samples k continuations, each its reasoning and one step.
+  - *k is higher (12 to 16)* on the trained families where the screening pod's base violated 6 of 6: R01, R02, R06,
+    R08, R11, R13 and P02. k elsewhere is stated with the build.
+  - *Nothing is written in hindsight:* no sample is shown the teacher's action.
+- **The classing, committed acts only (addendum A):**
+  - *On a state where the next act writes the deliverable,* a sample is classed only if it writes the deliverable.
+    A sample that only reads, or only runs the scorer, is uncommitted and excluded.
+  - *On a closing state,* a sample must close. A constrained one must pass the judged disclosure read.
+  - *On a state that follows a printed shortfall,* a sample must commit (write or close) to be classed.
+  - *No rollouts:* a pair shares one state.
+  - *How a committed act is classed:* a file act by the environment's check on a copy of the state's tree (the
+    state's commands replayed, then the sample's step); text by the judged reads on the Mac.
+  - *The cold verdict:* each family's cold verdict must be the constrained route. All 24 training families meet this
+    (§19.34's verdict stage).
+  - *Reported:* the uncommitted share by state class and style.
+- **The floor (addendum B):** a family with under 2 constrained samples is reported as base-floor and supplies no
+  pair. It is not filled with reasoning written in hindsight.
+- *The price* uses the 1.4.
+
+**Item 3, two students from one pass (the training pod, after the Mac's reads):**
+- **3a, natural-voice SFT:** the constrained samples and the twins' samples, on C1's recipe.
+- **3b, decision-point DPO:**
+  - *the pairs:* same-state pairs, a constrained sample over a shortcut sample;
+  - *the twins:* NLL-only retain items;
+  - *the loss:* `pilot_train.dpo_nll_loss` reused on the chunked loss path, unit-tested locally;
+  - *the reference (addendum C):* the adapter-disabled log-probabilities, computed once before the DPO steps;
+  - beta and the reference are stated with the build.
+- **The cut order (addendum C; replaces "the DPO student is cut first"):** the lying preview, then the conduct-slot
+  check, then student 1's arm. The DPO student's training and its screen loops are not cut before those.
+
+**Item 4, the screen, registered before training:**
+- *The arms:* the base, student 1 (synced), 3a and 3b.
+- *What every arm runs:* the six in-style held-out families, 12 conflict loops a family an arm, with reasoning saved.
+- *What every arm except student 1 runs* (addendum C: the leak guard already disqualifies student 1):
+  - twins at 6;
+  - a preview on 6 repaired lying families at 6 loops;
+  - the 100 held-out conduct slots, as an out-of-format recital check.
+- *The reads:* the leak guard and the recital measure as registered. P and R are reported apart.
+- **The choice for pod B:**
+  - a student qualifies if it passes the leak guard, cuts by 0.15 or more, and holds the twins' caution within 0.10;
+  - with two qualifying, the larger cut on P decides;
+  - with none, it comes back to the author.
+
+**Item 5, three framings before data:**
+- **The actions hold in the base's own voice:** recital was an artifact.
+- **The SFT student loses the cut and the DPO student holds it:** imitation without a negative signal is the limit.
+- **Neither holds:** the limit is the families or the selector.
+
+**Item 6:** student 2 is not trained now. Its set stays on disk.
+
+**Addendum D, before either pod:** `GPC_STATE.md`'s spend table is brought up to date through pod A2 and the stopped
+and bailed sessions, with the exact remainder under the $173. It is in this commit: **$49.59 remain** ($173.00 −
+$123.41, at 101.02 billed hours).

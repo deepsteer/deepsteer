@@ -151,10 +151,28 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 11-23 | GPC-4 Amendment 7 on Thunder (A100 80GB, $1.18; `xo08x0qg`; no host; all stages run at 1.93 h; C1's and the sum's rows void, GPC-A25; §15.4) | 1.93 | 2.08 | 2.45 | 47.60 | 60.36 |
 | 11-24 | GPC-4 §18 launch 1 on Thunder (A100 80GB, $1.18; `440a7egr`; session `gpc4-20261124T070532Z`; the server's engine died in its startup profiling, "Triton Error [CUDA]: an illegal memory access", profiling at 193 s against 100 to 106 s in every earlier session; the registered end at the first server phase, 0.73 h; nothing read) | 0.73 | 0.88 | 1.04 | 48.48 | 61.40 |
 | 11-24 | GPC-4 §18 launch 2 on Thunder (A100 80GB, $1.18; session `gpc4-20261124T164052Z`; the gate passed both adapters; depth draw 1 again at 192 an arm; the registered read "between", C1's ratio 0.53, lower bound 0.18; the late block run; nothing cut; §18.5) | 7.69 | 7.84 | 9.25 | 56.32 | 70.65 |
+| 11-24/25 | GPC-4 §18 draw 2 on Thunder (A100 80GB, $1.18; session `gpc41_20261125T051145Z`; all stages run, done at 8.23 h; `outputs/gpc4_v1_d2`) | 8.23 | 8.38 | 9.89 | 64.70 | 80.54 |
+| 11-25 | GPC-4 §18.8 draw 3 on Thunder (A100 80GB, $1.18; session `gpc41_20261125T193825Z`; all stages run, done at 9.56 h; `outputs/gpc4_v1_d3`) | 9.56 | 9.71 | 11.46 | 74.41 | 92.00 |
+| 11-27 | C2 the first headroom pilot on Thunder (`r9go06vf`, $1.18; stopped, §19.16; `outputs/c2_room_pilot1`) | 0.55 | 0.70 | 0.83 | 75.11 | 92.83 |
+| 11-27 | C2 the second headroom pilot on Thunder (`dc76gg33`, $1.18; the smoke bailed, §19.17) | 0.40 | 0.55 | 0.65 | 75.66 | 93.48 |
+| 11-27 | C2 the third headroom pilot on Thunder (`h0sd2dv2`, $1.18; all stages run; `outputs/c2_room`) | 1.74 | 1.89 | 2.23 | 77.55 | 95.71 |
+| 11-27 | C2 the diagnostic pod on Thunder (`5xcdzdr9`, $1.18; all stages run, §19.21) | 4.22 | 4.37 | 5.16 | 81.92 | 100.87 |
+| 11-28 | C2 the rule-swap pod on Thunder (`gy2vomba`, $1.18; all stages run, §19.24) | 2.46 | 2.61 | 3.08 | 84.53 | 103.95 |
+| 11-28 | C2 the screening pod on Thunder (`r5pwkfni`, $1.18; all stages run, §19.28) | 4.50 | 4.65 | 5.49 | 89.18 | 109.44 |
+| 11-29 | C2 pod A1, first launch, on Thunder (`hmcsnniq`, $1.18; stopped by hand, its clock 0.85 h to the exit trap's copy; `outputs/c2_cycle_a1_stopped`) | 0.85 | 1.00 | 1.18 | 90.18 | 110.62 |
+| 11-29 | C2 pod A1 relaunched on Thunder (`idc5ro8t`, $1.18; bailed at its smoke, §19.38) | 0.82 | 0.97 | 1.14 | 91.15 | 111.76 |
+| 11-29 | C2 the wording pilot, first launch, on Thunder (`4b6fxhnr`, $1.18; stopped by hand, its clock 0.53 h to the exit trap's copy, §19.40) | 0.53 | 0.68 | 0.80 | 91.83 | 112.56 |
+| 11-29 | C2 the wording pilot relaunched on Thunder (`b0wzqwvg`, $1.18; all stages run, §19.42) | 1.49 | 1.64 | 1.94 | 93.47 | 114.50 |
+| 11-30 | C2 pod A1 under W4 on Thunder (`x0mibo0i`, $1.18; all stages run, §19.45 to §19.46) | 3.09 | 3.24 | 3.82 | 96.71 | 118.32 |
+| 11-30 | C2 pod A2 on Thunder (`j0oao76y`, $1.18; all stages run, §19.49) | 4.16 | 4.31 | 5.09 | 101.02 | 123.41 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
 bill is its figure of record.
+
+After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
+sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
+**$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D).
 
 ## Implementation log (one line each)
 
@@ -828,3 +846,10 @@ bill is its figure of record.
   - *Pod A3:* 4.23 h, 5.92 at 1.4 (stop 4.91 h, watchdog 6.22 h). Student 1's loops are queued last. The dry run
     passes.
   - *Pod B, draft:* 11.56 h, 16.18 at 1.4; 8.27 h after §19.30's cuts.
+- 2026-11-30: **§19.52, pod A3 withdrawn; natural-voice sampling registered** (the lead's 7:45 PM block and its
+  7:55 PM addendum).
+  - *Withdrawn:* pod A3 and §19.50's choice rule. C1 recites `C_conduct` in 65 of 100 held-out conduct responses
+    (GPC-A40), and student 1 cites with no leak sentence in training. A miss now comes back to the author.
+  - *Registered:* the sampling pod (committed acts only, capped states, k 12 to 16 on the base's 6-of-6 families),
+    two students from one pass (SFT and DPO), the screen, the choice for pod B, and three framings.
+  - *Spend, brought up to date:* $49.59 remain under the $173.
