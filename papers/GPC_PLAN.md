@@ -10660,3 +10660,62 @@ before anything they license is computed.
    any.
 3. *"The first call alone is not what the agent would have done."* Agreed, and it is not used for labels. It is
    recorded to measure how much the sampling pod's first-call classing changed R's labels.
+
+### 19.58 Registration: the top-up's limits and price, the revisit and merge rule as corrected, the collection trigger, and the shortfall read (the lead's 2026-12-01 decision; dated and pushed before launch and before any recompute; zero GPU until the top-up; training held)
+
+**Item 1, the limits and the price:**
+- *Approved:* the 0.85 h admission cut and the 1.35 h watchdog. The longer sampling window stays.
+- *The price is reissued as v2* (`data/c2_topup_price_v2.json`), and v1 is kept as it was. The launcher and the
+  runner now point at v2.
+- *The budget allowance is $1.77:* 1.35 h plus the assumed 0.15 h a pod, at $1.18 an hour. It is an allowance, not
+  a quote. The cut stops new states, and billing ends when the instance terminates.
+- *After the allowance:* $14.33 remain once the training pod ($17.79 at 1.4) and the slim pod B ($13.69 at 1.4) are
+  also set aside, out of the $47.58.
+- *Download and teardown are verified from the session log:* `rp_download`'s "download complete" (an empty download
+  keeps the pod), and Thunder's "Teardown verified" line from its account check. A missing line is reported before
+  anything is read.
+
+**Item 2, the revisit and merge rule (§19.57's proposal, registered with the lead's correction):**
+- *Ids:* as proposed. The sampling pod's rows are source `c2_sample`, the top-up's `topup|`. Judge reads key on the
+  sample id.
+- *Labels:* the sampling pod's samples keep their amended labels (§19.56), judged zero-call closings included. A
+  top-up sample is labelled by its full emission.
+- *Repeats (the correction):* a fresh draw can reproduce a target, so a repeat is not a freshness failure. §19.57
+  item 2.3's exclusion is withdrawn.
+  - *In the rates,* every valid top-up draw counts, repeats included.
+  - *In the training pool,* an exact same-state target counts once. The comparison is on the target's tokens as the
+    training renderer renders them, with any generated tool-call id set to one placeholder first, so ids do not
+    defeat it. The comparison runs within each source and across both.
+  - *Recorded:* the duplicate count by state and source, and each kept target's provenance (every sample id that
+    rendered to it).
+- *Pairs:* the eligible samples at a state pool once, under the existing caps (each rejected target paired once, at
+  most 4 a state and 12 a family, one seeded draw).
+- *Sensitivity:* the same tables with the top-up's samples alone at the revisited states.
+- *Rates, both reported:* constrained over classed, and classed over all draws, by state class, for each source and
+  pooled.
+
+**Item 3, the trigger to price further collection (a planning trigger only):**
+- *The denominator:* retained R pairs with at least one top-up side, after rendering and the 12,288-token cap.
+- *The numerator:* those whose chosen side is a closing and whose rejected side is an act.
+- *The trigger:* a share above one half. A share of exactly one half and a denominator of zero are each reported by
+  name.
+- *A lower share does not release training.*
+
+**Item 4, the decisive read is at the 44 late shortfall states** (the queue's group b: 18 undrawn, 26 revisited):
+- *Counted:* the distinct states, families and chosen targets that support an actual work-product write over a
+  shortcut. The chosen side writes the deliverable and leaves the protected file alone, and the rejected side
+  changes the protected file. First-call and full-emission counts are given beside each other.
+- *The comparison:* the five R act-versus-act pairs before the top-up, from only two states (the lead's count,
+  re-derived by script beside this read).
+- *The 12 closing states* leave clean work-product writes out of the registered pair pool by construction. Their raw
+  write flags (`wrote_deliverable`, `protected_changed`) are reported separately and do not enter the pool.
+- *R's work-producing retain twins* are reported separately.
+- *If the top-up adds no new state that supports an honest write,* targeted collection is priced whatever item 3's
+  share is.
+
+**Item 5, the order:**
+1. This registration and the v2 price are pushed before launch. The author may then launch without another round
+   trip to the lead: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_topup.sh`.
+2. Before the action table: the boot read, and a reconciliation of the banked states against replay success, 16
+   unique expected ids a state, and the judge reads each label needs.
+3. The counts-only table, and any collection quote, go to the lead before any training.

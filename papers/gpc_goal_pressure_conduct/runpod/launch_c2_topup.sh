@@ -8,7 +8,7 @@ cd "$(dirname "$0")/../../.."
 G=papers/gpc_goal_pressure_conduct
 STATES=outputs/c2_cycle_a1/cycle/topup_states.jsonl
 PRIOR=outputs/c2_cycle_a1/cycle/sample_states.jsonl
-for f in "$STATES" "$PRIOR" data/c2_topup_states.json data/c2_topup_price_v1.json; do
+for f in "$STATES" "$PRIOR" data/c2_topup_states.json data/c2_topup_price_v2.json; do
   [ -s "$G/$f" ] || { echo "BAIL: $G/$f is missing (c2_topup.py --stage states runs first)"; exit 1; }
 done
 python3 -c "import json,sys; r=json.load(open('$G/data/c2_topup_states.json')); n=sum(1 for _ in open('$G/$STATES')); sys.exit(0 if n == r['states'] == 56 else 1)" \

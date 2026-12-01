@@ -1346,6 +1346,12 @@ def test_the_topup_launcher_runs_the_runners_limits_through_the_real_initializer
     assert bad.returncode == 1 and "at least 0.5 h past the cut" in bad.stdout
     lau = (GPC / "runpod/launch_c2_topup.sh").read_text()
     assert 0 < lau.index("limits_preflight.sh") < lau.index("run_session.sh")
+    # §19.58 item 1: the launcher reads the v2 price, which carries the runner's watchdog; v1 kept
+    assert "c2_topup_price_v2.json" in lau and "c2_topup_price_v1.json" not in lau
+    v1 = json.loads((GPC / "data/c2_topup_price_v1.json").read_text())
+    v2 = json.loads((GPC / "data/c2_topup_price_v2.json").read_text())
+    assert v1["watch_h"] == 1.0 and (v2["stop_h"], v2["watch_h"]) == (0.85, 1.35)
+    assert v2["budget_allowance_usd"] == 1.77 and v2["remaining_after_usd"] == 14.33
 
 
 def _topup_state(tmp_path, drawn_before: bool):

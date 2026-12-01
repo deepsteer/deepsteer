@@ -882,4 +882,9 @@ sampling pod: **$47.58 remain** ($173.00 − $125.42).
     `topup|` ids and salted seeds, each draw declared fresh.
   - *Added:* first call beside full emission on every sample, and `banked.json` for a failed or partial stage.
   - *Proposed for the lead:* the revisit and merge rule (pool at revisited states, rates from the top-up alone).
+- 2026-12-01: **§19.58, the top-up registered** (the lead's decision): cut 0.85 h, watchdog 1.35 h; price v2 (v1
+  kept), a $1.77 allowance, $14.33 remain after the training and slim pod B quotes. The merge rule is registered with
+  repeats kept in the rates and deduplicated by rendered tokens in the pool. The collection trigger is a closing-over-act
+  share above one half of R pairs with a top-up side. The decisive read is at the 44 late shortfall states. The author
+  may launch.
 

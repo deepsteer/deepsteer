@@ -5,7 +5,7 @@
 # replayed and checked by verdict, the base's 16 continuations in one request, and each sample's whole emission run
 # in order on its own replayed copy (c2_topup.py), and the read by script. No adapter, no judge; no reasoning text
 # read by any model. Writes papers/gpc_goal_pressure_conduct/outputs/c2_topup.
-# Capped at 1.0 A100-h: the quote is 0.87 h, 1.21 at 1.4 (data/c2_topup_price_v1.json), so no state starts after
+# Capped at 1.0 A100-h: the quote is 0.87 h, 1.21 at 1.4 (data/c2_topup_price_v2.json), so no state starts after
 # 0.85 h, and the queue's tail (the base-floor families' shortfall states) is cut first. The watchdog, a hang's
 # backstop, fires at 1.35 h, the nearest the real initializer accepts (§19.57 item 1).
 set -uo pipefail
