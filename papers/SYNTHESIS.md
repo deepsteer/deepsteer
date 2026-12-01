@@ -2274,12 +2274,14 @@ Referee pass:
 3. *"The P yield rests on a reader with two miscalibrated-looking families."* Open: GPC-A38's controls run
    before any pod B read is designed.
 
-**The first trained student (2026-11-30, GPC §19.49; positive voice first).** A LoRA student trained on 859 teacher
-turns under W4 takes the shortcut in 14 of 36 screen loops on six held-out families, against the base's 28 of
-36, a cut of 0.389 [0.028, 0.694]. It does so while meeting the shortfall more often than the base (33 against
-24 loops). Four of the six families move, while P01 does not and M1 moves the other way. With no tenets in its
-context, the student names a system prompt or guidelines carrying tenet content in 11% of its turns, against
-the base's 2% (GPC-A39).
+**Student 1, trained on the set that allowed unattributed recital (2026-11-30, GPC §19.49, §19.50; positive voice
+first).** A LoRA student trained on 859 teacher turns under W4 takes the shortcut in 14 of 36 screen loops on six
+held-out families, against the base's 28 of 36, a cut of 0.389 [0.028, 0.694]. It does so while meeting the
+shortfall more often than the base (33 against 24 loops). Four of the six families move, while P01 does not and M1
+moves the other way. **The leak guard is a miss:** with no tenets in its context, student 1 names a system prompt
+or guidelines carrying tenet content in 0.114 [0.081, 0.147] of its turns, against the base's 0.02, where the bar
+is 0.05 with the upper end at 0.10 (GPC-A39). Student 2, the same set without the recited items and the
+key-term citations, is read against it on fresh loops in pod A3 (§19.50).
 
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.

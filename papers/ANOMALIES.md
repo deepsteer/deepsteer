@@ -3516,7 +3516,10 @@ conjunction with GPC-A36 (the teacher's thinking restates its teacher-only lines
   screen again (about 4 A100-h). R_phantom predicts that the cut shrinks with the citations; R_vocabulary predicts
   that the cut holds while the citations fall.
 
-**Status.** open; goes to the lead with pod A2's record.
+**Status.** open; promoted to pod A3 (§19.50, the lead's 2026-11-30 7:15 PM block). Student 1 (trained on the set
+that allowed unattributed recital) fails the leak guard as registered, and that is reported as a miss wherever its
+result is stated. Student 2, without the 90 reciting items and the key-term citations, is the separating cell, read
+on 216 fresh loops beside student 1 and the base.
 **Thesis impact.**
 - *R_phantom:* the training carries conduct as remembered instruction. The C2 claim must say so, and the guard
   becomes a training-set rule.

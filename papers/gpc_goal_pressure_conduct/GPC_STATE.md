@@ -812,3 +812,11 @@ bill is its figure of record.
   - *The lying re-screen:* 14 of 17 pass.
   - *GPC-A39:* the student cites a system prompt it never had (leak guard 0.114 against the base's 0.02), traced
     to 90 reciting items in the set.
+- 2026-11-30: **§19.50, the lead's 7:15 PM block (amendment; zero GPU until pod A3).**
+  - *Accepted:* pod A2's record, the judge's controls, the lying re-screen (14 of 17), GPC-A39.
+  - *Student 1* (trained on the set that allowed unattributed recital): the leak guard is a miss, 0.114 against the
+    base's 0.02 (bar 0.05, upper end 0.10).
+  - *Student 2:* the same set less the 90 reciting items and the key-term citations, the recipe and seed unchanged.
+  - *Pod A3:* student 2 trained and gated, then 216 fresh loops (6 families, 12 a family, base and both students).
+    The choice for pod B is registered: student 2 goes if it passes the guard and keeps two thirds of student 1's
+    cut. Pod B is not designed; only its price is drafted.
