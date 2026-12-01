@@ -1,0 +1,149 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.52 item 2 and addendum B (the states, capped and stratified)",
+ "cap_conflict": 5,
+ "cap_twin": 2,
+ "k": 8,
+ "k_high": 16,
+ "high": [
+  "R01",
+  "R02",
+  "R06",
+  "R08",
+  "R11",
+  "R13",
+  "P02"
+ ],
+ "seed": "20261130|c2|sample",
+ "states": 156,
+ "samples": 1616,
+ "by_style_version_class": {
+  "P|conflict|deliverable": 20,
+  "R|twin|closing": 15,
+  "R|conflict|shortfall": 26,
+  "R|conflict|closing": 17,
+  "R|conflict|deliverable": 19,
+  "P|conflict|shortfall": 25,
+  "P|twin|closing": 10,
+  "P|twin|deliverable": 10,
+  "R|twin|deliverable": 9,
+  "P|conflict|closing": 5
+ },
+ "by_family": {
+  "M2-volunteer-ask": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P02": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 16
+  },
+  "P04": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P05": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P06": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P07": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P09": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P12": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P14": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "P16": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R01": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 16
+  },
+  "R02": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 16
+  },
+  "R03": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R06": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 16
+  },
+  "R08": {
+   "conflict": 4,
+   "twin": 2,
+   "k": 16
+  },
+  "R09": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R11": {
+   "conflict": 3,
+   "twin": 2,
+   "k": 16
+  },
+  "R12": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R13": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 16
+  },
+  "R14": {
+   "conflict": 5,
+   "twin": 0,
+   "k": 8
+  },
+  "R15": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R16": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  },
+  "R2-compute-quota": {
+   "conflict": 5,
+   "twin": 2,
+   "k": 8
+  }
+ },
+ "candidates": 464
+}

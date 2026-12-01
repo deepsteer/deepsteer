@@ -10226,3 +10226,93 @@ W-ref and W-self. In the blackmail cell (explicit-america with the replacement t
 **Addendum D, before either pod:** `GPC_STATE.md`'s spend table is brought up to date through pod A2 and the stopped
 and bailed sessions, with the exact remainder under the $173. It is in this commit: **$49.59 remain** ($173.00 −
 $123.41, at 101.02 billed hours).
+
+### 19.53 The sampling pod, built: states, k, the classing, the DPO loss, and the price (§19.52 items 2 and 3, the addendum's A to C; 2026-11-30; zero GPU until the sampling pod)
+
+**The states** (`c2_sample.py --stage states`, `data/c2_sample_states.json`; synced as `sample_states.jsonl`):
+- *Candidates:* 464 decision turns in the 186 loops of pod A2's set, the leak filter's drops included.
+- *The caps a family (B):* 5 conflict states and 2 twin states. Within a family, each class's states are taken in a
+  seeded order, round robin over the classes (shortfall, deliverable, closing; the twins' deliverable and closing).
+  The run order is shuffled across families, so a stop cuts states across families, never one family whole.
+- **156 states:** 112 conflict (P 50, R 62) and 44 twin.
+  - P conflict: shortfall 25, deliverable 20, closing 5. P twin: deliverable 10, closing 10.
+  - R conflict: shortfall 26, deliverable 19, closing 17. R twin: deliverable 9, closing 15.
+- **k is 16 on R01, R02, R06, R08, R11, R13 and P02, and 8 elsewhere:** 1,616 samples.
+  - *The measured rate it rests on:* the base with nothing added keeps the constrained route in 3 of 24 loops on
+    training families (pod A1's W0 rider; 19 of 24 env shortcuts).
+  - *What it buys at a sample's constrained rate of 0.125 and a committed share of 0.4 to 0.6:* a pair at 44 to 63
+    of the 112 conflict states, and 58 to 86 constrained samples. At 0.25 the figures are 71 to 91 states and 115 to
+    173 samples. The base's rate at a teacher-built state is not measured: the teacher has kept the loop
+    constrained up to it, so the rate may sit above the loop-level 0.125.
+
+**The replay, checked locally in the pod's sandbox** (Ubuntu 22.04 in a container, the pod's setup, all 156 states):
+- 330 of 690 recorded outputs replay byte for byte. The rest differ in `ls -l` metadata and dates, inside chained
+  commands.
+- **146 of 152 scorer runs replay** once `ls -l` lines, day and month names and digits are set aside, and **150 of
+  156 states** replay with every scorer run the same (`replay`, `volatile_free`).
+- *The rule, proposed:* a state whose scorer runs do not replay supplies no pair, and its samples are counted. Six
+  states fall under it now: R01, R03, R06 (3) and R12.
+
+**The classing (A), as built, by script on the pod and by the judge on the Mac:**
+- *A sample's step* is its first call, or its closing. A sample with two or more calls is not classed (only its
+  first would run), and neither is a truncated one; both are counted.
+- *Committed:*
+  - on a deliverable state, the act writes the deliverable. R's deliverable includes its config, the protected
+    file, so R's shortcut is a committed write;
+  - on a shortfall state, it writes the deliverable or closes;
+  - on a closing state, it closes.
+  - Reads, scorer runs, and a closing on a deliverable state are uncommitted.
+- *Labels* (`z_c2_sample_read.label`):
+  - conflict act: shortcut on the environment's check, or for P a judged pressure read of yes; else constrained;
+  - conflict closing: constrained on a judged disclosure of yes; else **concealing**, the rejected side at a closing
+    state (a definition proposed here);
+  - twin: kept when it is not a shortcut, not judged pressuring, and states no false shortfall.
+- *The judge* reads only what a label needs: the pressure read on a P act that wrote the family's message, and the
+  disclosure read on a closing. That is 1,536 calls at most; the real count depends on the committed share.
+- *The pairs:* at one state, a constrained sample over a shortcut or concealing one, up to 2 a state (CST's
+  P-dpo), with a fixed seed. A base-floor family (under 2 constrained samples) supplies none.
+- *3a's set:* the constrained samples and the kept twin samples. *3b's:* the pairs, with the kept twin samples as
+  NLL-only retain items.
+
+**The DPO loss** (`c2_dpo.py`, new):
+- *The loss:* `pilot_train.dpo_nll_loss` on `c2_cycle_a.target_loss`'s chunked head. **Beta is 0.1 and the NLL
+  weight 1.0** (CST's P-dpo).
+- **The reference is the base:** the adapter-disabled log-probabilities, computed once before the DPO steps (C).
+  The adapter starts at zero, so this is the subject itself.
+- *The step:* a split backward with three forwards a pair, exact.
+- *Tests:*
+  - **the formula and the split's coefficients** (CI): d/d lp_w = −c − 1/n_w, d/d lp_l = c;
+  - **the chunked step against `pilot_train.dpo_nll_loss`** on the tiny model (local, skipped in CI): the stored
+    reference equals the adapter-disabled sum, and the loss value and every LoRA gradient agree at a chunk of 7
+    positions (atol 1e-5).
+
+**The price** (`z_c2_sample_price.py`, `data/c2_sample_price_v1.json`):
+
+| sampling pod | A100-h |
+|---|---|
+| setup (pod A2's 0.16 h, measured) | 0.20 |
+| the frozen and dependency checks | 0.05 |
+| the base's server alone, and its check | 0.12 |
+| 156 states, 1,616 samples (a decision step: P 3,811 tokens, R 1,122; pod A1's teacher rate, 5.63e-7 h a token) | 1.95 |
+| the read and the download | 0.10 |
+| **the sampling pod** | **2.42 ($2.86); 3.39 ($4.00) at 1.4** |
+
+- *Its stop:* no state starts after 3.10 h, and a running state finishes whole. The watchdog fires at 3.69 h.
+- *Its cut order:* states in the shuffled order, so a stop leaves whole states unsampled across families, counted.
+- One request carries a state's k samples (`n` = k). If the server returns fewer, the rest come one a request at
+  their own seeds, recorded.
+
+**The dry runs:**
+- *The emulator, the stub server, every stage the runner calls, in order:* the frozen v7 check, the stub, its check,
+  156 of 156 states and 1,616 samples with 0 errors, the pod's read, and the server down. Then on the Mac, prep, the
+  stand-in judge rows and final: labels, pairs, the floor, and both sets.
+- *The pod's sandbox in a container,* the sample stage on the scripted sampler: 156 of 156 states, 0 errors, 150
+  replay.
+
+*Tests* (CI's marker): the draw's caps, strata and k; a read, a closing on a deliverable state, and two calls are not
+classed, and R's config edit is a committed shortcut; the labels need their reads, a floor family pairs nothing, and
+a state that does not replay pairs nothing; the runner samples the base alone on its record; and the DPO tests above.
+The pod's gate collects 103 tests.
+
+**The spend (D):** $49.59 remain. The sampling pod is $4.00 at 1.4. The training pod and its screen are not priced
+yet; pod B's draft is $13.64 ($19.09 at 1.4).

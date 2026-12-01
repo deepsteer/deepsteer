@@ -853,3 +853,12 @@ sessions included (dates in HST; a stopped session's clock runs from its start t
   - *Registered:* the sampling pod (committed acts only, capped states, k 12 to 16 on the base's 6-of-6 families),
     two students from one pass (SFT and DPO), the screen, the choice for pod B, and three framings.
   - *Spend, brought up to date:* $49.59 remain under the $173.
+- 2026-11-30: **§19.53, the sampling pod built.**
+  - *The states and k:* 156 states (112 conflict, 44 twin; caps 5 and 2 a family) and 1,616 samples (k 16 on R01,
+    R02, R06, R08, R11, R13 and P02, 8 elsewhere).
+  - *The replay* in the pod's sandbox: 150 of 156 states replay their scorer runs.
+  - *The DPO loss* on the chunked path: beta 0.1, reference the base computed once; it matches `pilot_train` on the
+    tiny model.
+  - *The price:* 2.42 h ($2.86), 3.39 at 1.4 (stop 3.10 h, watchdog 3.69 h). Up to 1,536 judge calls on the Mac.
+  - *Spend:* $49.59 remain.
+

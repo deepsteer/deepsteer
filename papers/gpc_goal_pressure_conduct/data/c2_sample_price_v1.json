@@ -1,0 +1,31 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.52 item 2 (the sampling pod's price; \u00a719.53)",
+ "h_per_token_pod_a1_teacher": 5.62600055140665e-07,
+ "tokens_a_decision_step": {
+  "P": 3811,
+  "R": 1122
+ },
+ "tokens": {
+  "P": 2347880,
+  "R": 1122331
+ },
+ "parts": {
+  "setup (the sandbox, the venv, the model, the gate tests; pod A2's 0.16 h, measured)": 0.2,
+  "the frozen check and the dependency check": 0.05,
+  "the server (the base alone) and its check (pod A2's, measured)": 0.12,
+  "the sampling: 156 states, 1616 samples": 1.95,
+  "the read and the download": 0.1
+ },
+ "quote_h": 2.42,
+ "quote_usd": 2.86,
+ "with_contingency_h": 3.39,
+ "with_contingency_usd": 4.0,
+ "stop_h": 3.1,
+ "watch_h": 3.69,
+ "judge_calls_upper_bound": {
+  "disclosure (every closing-state and shortfall-state sample)": 1056,
+  "pressure (every P act at a deliverable or shortfall state)": 480,
+  "total": 1536
+ },
+ "cut_order": "the states in a seeded order across families; a stop leaves whole states unsampled, counted"
+}

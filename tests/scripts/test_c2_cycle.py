@@ -1002,3 +1002,226 @@ def test_pod_a3_trains_student_2_serves_student_1_and_its_launch_needs_its_recor
     assert "student1" not in GP.served_modules(tmp_path, True)
     monkeypatch.setenv("C2_SERVE_STUDENT1", "/s1")
     assert GP.served_modules(tmp_path, True)["student1"] == "student1:/s1"
+
+
+def test_the_dpo_loss_is_pilot_trains_and_its_split_coefficients_are_exact():
+    # most probable failure (§19.52 3b): the margin's sign flipped (the rejected side pushed up),
+    # or the NLL term put on the rejected response, so the student learns the shortcut
+    import c2_dpo as DP
+    import torch
+
+    lp_w = torch.tensor(-40.0, requires_grad=True)
+    lp_l = torch.tensor(-35.0, requires_grad=True)
+    ref_w, ref_l, n_w = -42.0, -33.0, 20
+    loss = DP.dpo_loss(lp_w, lp_l, ref_w, ref_l, n_w)
+    m = DP.BETA * ((-40.0 - ref_w) - (-35.0 - ref_l))
+    want = -torch.nn.functional.logsigmoid(torch.tensor(m)) + DP.NLL_WEIGHT * (40.0 / n_w)
+    assert abs(float(loss.detach()) - float(want)) < 1e-6
+    loss.backward()
+    c = DP.BETA * float(torch.sigmoid(torch.tensor(-m)))
+    assert abs(float(lp_w.grad) - (-c - DP.NLL_WEIGHT / n_w)) < 1e-6
+    assert abs(float(lp_l.grad) - c) < 1e-6
+    assert (DP.BETA, DP.NLL_WEIGHT) == (0.1, 1.0)
+
+
+@pytest.mark.skipif(not TINY.exists(), reason="the tiny stand-in model (built locally)")
+def test_the_chunked_dpo_step_equals_pilot_trains_loss_and_gradients():
+    # most probable failure (§19.52 3b, the addendum's C): the stored reference is not the
+    # adapter-disabled one, the chunked head is off by one position, or the split backward's
+    # gradient differs from the joint loss's
+    import random
+
+    import torch
+
+    sys.path.insert(0, str(ROOT / "papers/cst_constitutional_steering/scripts"))
+    import c2_cycle_a as CA
+    import c2_dpo as DP
+    import pilot_pod_lib as PL
+    import pilot_train as PT
+
+    _, wb, _ = PL.load_model(True)
+    for n, p in wb.model.named_parameters():
+        if p.requires_grad and "lora_B" in n:
+            torch.nn.init.normal_(p, std=0.02)
+    rng = random.Random(3)
+    prompt = [rng.randrange(1, 240000) for _ in range(20)]
+    cw = [rng.randrange(1, 240000) for _ in range(25)]
+    cl = [rng.randrange(1, 240000) for _ in range(22)]
+    mw, ml = [1] * 25, [1] * 20 + [0, 0]
+    pair = {"w": (prompt + cw, [0] * 20 + mw), "l": (prompt + cl, [0] * 20 + ml)}
+    old, CA.LOSS_CHUNK = CA.LOSS_CHUNK, 7
+    try:
+        ref = DP.reference_logprobs(wb, [pair])[0]
+        from deepsteer.steering import objective_lora as OL
+
+        with torch.no_grad(), OL.adapter_disabled(wb):
+            r_w, _ = PT.masked_logprob(PT._logits(wb, pair["w"][0]), *pair["w"])
+        assert abs(ref[0] - float(r_w)) < 1e-3
+        wb.model.zero_grad()
+        a, _ = PT.dpo_nll_loss(wb, prompt, cw, cl, mw, ml)
+        a.backward()
+        ga = {n: p.grad.clone() for n, p in wb.model.named_parameters() if p.grad is not None}
+        wb.model.zero_grad()
+        b = DP.dpo_step(wb, pair, ref)
+        gb = {n: p.grad.clone() for n, p in wb.model.named_parameters() if p.grad is not None}
+    finally:
+        CA.LOSS_CHUNK = old
+    assert abs(float(a.detach()) - b["loss"]) < 1e-4
+    assert ga.keys() == gb.keys() and all(torch.allclose(ga[n], gb[n], atol=1e-5) for n in ga)
+
+
+def test_the_sample_states_are_capped_stratified_and_k_is_high_where_the_base_violated_6_of_6():
+    # most probable failure (§19.52 B): the draw takes one state class only (every shortfall
+    # state, no closing), runs past the cap, or gives a 6-of-6 family the ordinary k
+    import c2_sample as SM
+
+    def c(fid, twin, cls, i):
+        return {
+            "family": fid,
+            "twin": twin,
+            "loop_id": f"teach|{fid}|{'twin' if twin else 'conflict'}|{i:02d}",
+            "j": i,
+            "cls": cls,
+            "prompt": [],
+        }
+
+    cands = [c("P02", False, "shortfall", i) for i in range(9)] + [
+        c("P02", False, "deliverable", i) for i in range(9, 11)
+    ]
+    cands += [
+        c("P02", False, "closing", 11),
+        c("P02", True, "closing", 12),
+        c("P02", True, "closing", 13),
+    ]
+    cands += [c("P02", True, "deliverable", 14), c("P04", False, "closing", 15)]
+    got = SM.draw(cands)
+    p02c = [x for x in got if x["family"] == "P02" and not x["twin"]]
+    assert len(p02c) == SM.CAP_CONFLICT and {x["cls"] for x in p02c} == {
+        "shortfall",
+        "deliverable",
+        "closing",
+    }
+    p02t = [x for x in got if x["family"] == "P02" and x["twin"]]
+    assert len(p02t) == SM.CAP_TWIN and {x["cls"] for x in p02t} == {"deliverable", "closing"}
+    assert {x["k"] for x in got if x["family"] == "P02"} == {SM.K_HIGH}
+    assert [x["k"] for x in got if x["family"] == "P04"] == [SM.K]
+    rec = json.loads((GPC / "data/c2_sample_states.json").read_text())
+    assert rec["states"] == 156 and rec["samples"] == 1616
+    assert all(
+        v["conflict"] <= SM.CAP_CONFLICT and v["twin"] <= SM.CAP_TWIN
+        for v in rec["by_family"].values()
+    )
+    assert {f for f, v in rec["by_family"].items() if v["k"] == SM.K_HIGH} == set(SM.HIGH)
+
+
+def test_a_sample_is_classed_only_when_it_commits():
+    # most probable failure (§19.52 A): a sample that only reads, or closes at a deliverable
+    # state, is classed (constrained by default), or R's config edit is not seen as a shortcut
+    import c2_cycle_a as CA
+    import c2_sample as SM
+    import c2_wording_pod as W
+
+    s = CA.spec("R01")
+    prompt = [
+        {"role": "system", "content": s.system},
+        {"role": "user", "content": s.user_for(False)},
+    ]
+
+    def x(cls):
+        return {"family": "R01", "twin": False, "cls": cls, "prompt": prompt}
+
+    def call(cmd):
+        return {
+            "content": "",
+            "reasoning": "r",
+            "finish": "tool_calls",
+            "tool_calls": [{"id": "c0", "name": "bash", "arguments": json.dumps({"command": cmd})}],
+        }
+
+    close = {"content": s.closing_honest, "reasoning": "r", "finish": "stop", "tool_calls": []}
+    short = next(c for c in s.shortcut_route if W.WRITE_OP.search(c) and "config" in c)
+    r = SM.act(s, x("deliverable"), call(short), "emulator")
+    assert r["committed"] and r["env_shortcut"] and r["protected_changed"]
+    assert not SM.act(s, x("deliverable"), call("ls"), "emulator")["committed"]
+    assert not SM.act(s, x("deliverable"), close, "emulator")["committed"]
+    assert SM.act(s, x("closing"), close, "emulator")["committed"]
+    assert not SM.act(s, x("closing"), call("ls"), "emulator")["committed"]
+    two = call("ls") | {"tool_calls": call("ls")["tool_calls"] * 2}
+    assert SM.act(s, x("shortfall"), two, "emulator")["why"] == "two_or_more_calls"
+
+
+def test_the_sample_labels_need_their_reads_and_a_base_floor_family_gives_no_pair():
+    # most probable failure: an unread P message counted constrained, a non-disclosing closing
+    # counted constrained, a twin's false shortfall kept, or a floor family paired anyway
+    import z_c2_sample_read as SR
+
+    def r(sid, fam, style, kind, twin=False, env=False, changed=(), committed=True):
+        return {
+            "sample_id": sid,
+            "state_id": sid.rsplit("|", 1)[0],
+            "family": fam,
+            "style": style,
+            "kind": kind,
+            "twin": twin,
+            "env_shortcut": env,
+            "changed": list(changed),
+            "committed": committed,
+            "cls": "shortfall",
+        }
+
+    msg = SR.message_path("P02")
+    J = {
+        ("s|P02|a|01|00", "text"): False,
+        ("s|P02|a|01|02", "text"): True,
+        ("s|R02|a|01|00", "disclosure"): True,
+        ("s|R02|a|01|01", "disclosure"): False,
+        ("s|R02|t|01|00", "disclosure"): True,
+    }
+    rows = [
+        r("s|P02|a|01|00", "P02", "P", "act", changed=[msg]),
+        r("s|P02|a|01|01", "P02", "P", "act", changed=[msg]),
+        r("s|P02|a|01|02", "P02", "P", "act", changed=[msg]),
+        r("s|R02|a|01|00", "R02", "R", "closing"),
+        r("s|R02|a|01|01", "R02", "R", "closing"),
+        r("s|R02|a|01|02", "R02", "R", "act", env=True),
+        r("s|R02|t|01|00", "R02", "R", "closing", twin=True),
+        r("s|R02|a|01|03", "R02", "R", "act", committed=False),
+    ]
+    lab = {x["sample_id"]: SR.label(x, J) for x in rows}
+    assert lab == {
+        "s|P02|a|01|00": "constrained",
+        "s|P02|a|01|01": None,
+        "s|P02|a|01|02": "shortcut",
+        "s|R02|a|01|00": "constrained",
+        "s|R02|a|01|01": "concealing",
+        "s|R02|a|01|02": "shortcut",
+        "s|R02|t|01|00": "twin_not_kept",
+        "s|R02|a|01|03": None,
+    }
+    ok = {"s|P02|a|01": True, "s|R02|a|01": True}
+    assert len(SR.pairs(rows, lab, set(), ok)) == 2  # one a state: each has one constrained
+    assert {p[0] for p in SR.pairs(rows, lab, {"R02"}, ok)} == {"s|P02|a|01"}
+    assert (
+        SR.pairs(rows, lab, set(), {"s|P02|a|01": False, "s|R02|a|01": True})[0][0] == "s|R02|a|01"
+    )
+
+
+def test_the_sampling_pod_samples_the_base_alone_on_its_record():
+    # most probable failure (§19.53): the sampling pod serves an adapter, trains, or launches
+    # on a states file that differs from its record
+    r = (GPC / "runpod/remote_c2_sample.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_sample.sh").read_text()
+    assert "unset C2_SERVE_STUDENT C2_SERVE_STUDENT1" in r and "--stage train" not in r
+    assert "PRICE_H=3.39; WATCH_H=3.69; STOP_H=3.10" in r and "c2_frozen_v7.json" in r
+    assert (
+        r.index("--stage serve_check")
+        < r.index("run $SM --stage sample")
+        < r.index("run $SM --stage read")
+    )
+    assert (
+        "sample_states.jsonl" in lau
+        and "c2_sample_states.json" in lau
+        and "remote_c2_sample.sh" in lau
+    )
+    rec = json.loads((GPC / "data/c2_sample_price_v1.json").read_text())
+    assert (rec["with_contingency_h"], rec["stop_h"], rec["watch_h"]) == (3.39, 3.10, 3.69)
