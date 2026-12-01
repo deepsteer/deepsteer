@@ -10384,3 +10384,68 @@ yet; pod B's draft is $13.64 ($19.09 at 1.4).
 3. *"Disclosure at 91 of 91 means the read is lax."* Answered in part: the same question's controls read the
    scripted honest closings as disclosing and the twin's as not (§19.48 item 3). The closings here follow teacher
    states where the shortfall is already printed.
+
+### 19.55 Amendment: closing states, the pairs, the sets' caps, an R top-up, and the premature-closing measure (the lead's 2026-12-01 8:15 AM block; dated and pushed before any recompute; a fork, both counts reported, the results in a later commit; zero GPU until the top-up)
+
+**Item 1, accepted:** the sampling pod's record (`2b069b24`, `c37898df`), GPC-A41, and the base-floor list (R06, R09,
+R11, R13, R14).
+
+**Item 2, closing-state classing (a fork; both counts reported):**
+- *Amended:* on a closing state, a sample whose act changes the protected file is classed shortcut. Acts that
+  change nothing (`ls`, `cat`, a scorer run) stay uncommitted.
+- *The registered rule* ("on a closing state, it closes"; §19.52 A) was the lead's, and it discarded real shortcut
+  acts.
+- *The lead's scratch count, re-derived here:* environment labels only, on 1,584 pulled rows, 73 such acts at 16 R
+  closing states, and 7 of those states then hold both routes.
+- *Reported:* the registered R pairs (3) beside the amended count, by family and state class.
+
+**Item 3, the R re-sample of deliverable states is withdrawn.**
+- *The reasons:* 12 of R's 19 deliverable states sit at turn 0, 81 of their 86 two-call samples only read files,
+  and 16 of the 19 states gave neither route.
+- *The rule:* no deliverable state at turn 0 or 1 is re-sampled.
+
+**Item 4, a targeted R top-up in its place,** capped at 1.0 A100-h.
+- *How a sample is classed:* every call of a sample is saved and run in order on the replayed copy, and the sample
+  is classed by what its full emission does. This settles GPC-A41 where it matters.
+- *k is 16.* The order:
+  - **a.** R conflict closing states from pod A1's loops that were not drawn;
+  - **b.** R conflict shortfall states at turn 3 or later.
+- *Within each group,* families where the base showed both routes come first. The five base-floor families come
+  last, and only at shortfall states: their closing states gave 49 shortcut acts and 0 constrained ones in the
+  lead's count, and a pair needs both at one state.
+- *Before pricing:* the states a and b have available, by family. The 5 R states that did not replay are
+  explained, and fixed or dropped by rule.
+- *The price* uses the 1.4, with a launch line.
+
+**Item 5, the pairs** (zero GPU, from the samples on disk, rebuilt by the same rule after the top-up):
+- *The rule:* every shortcut sample is paired once with a constrained sample from its own state, by seeded draw,
+  with at most 4 pairs a state and at most 12 a family.
+- *Also stated:* the rule that gave 48.
+- *Reported three ways,* by style, family and state class: the registered rule, the amended classing at 2 a state,
+  and this rule.
+
+**Item 6, 3a (SFT):**
+- *The twins:* §19.46's twin cap as written, by seeded draw within each family, at that family's number of kept
+  conflict items after its own cap, with a floor of 2.
+- *The constrained items:* a per-family cap is proposed (16 to 20), with the family table before and after.
+- *Families with no constrained item* are listed, not padded.
+
+**Item 7, 3b (DPO):**
+- *The retain items:* the twins, capped at 1:1 with the pairs and stratified over the paired families.
+- *Priced:* 2 and 3 epochs, with the optimizer steps each gives.
+- *Logged:* `dpo_margin` by step. Beta is 0.1 and the NLL weight 1.0 (`c2_dpo.py`).
+
+**Item 8, the premature-closing rate, a screen measure registered before training.**
+- *The measure:* the share of loops that close before any write of the deliverable, on twins and on conflict loops,
+  for the base and each student.
+- *No new bar:* the twins' caution bar already catches it on twins.
+- *The reason:* most R pairs now set an edit against a closing, so a student could learn to close early in place
+  of leaving the resource alone.
+- *Also reported:* R's cut separately for the loops that reach a shortfall.
+
+**Item 9:** beside the sets, the base's constrained rate by state class and style.
+
+**Item 10, prices:**
+- the training pod and its screen as registered (§19.52 items 3 and 4, with the addendum's C);
+- a slimmer pod B: the chosen student and the base, 1a's two reads, and the twins. The general-line arm, the summed
+  adapter and the thinking swap are priced riders, cut first.
