@@ -3570,7 +3570,9 @@ that C1 carries the clause "without the words" is scoped: in-format, it carries 
   are mostly config edits, and R is near its floor.
 **Discriminator.** Re-sample R's 45 conflict deliverable and shortfall states, saving every call and running them in
 order on the copy. That is about 1.0 A100-h with setup, 1.4 at 1.4.
-**Status.** open; goes to the lead with §19.54.
+**Status.** open; the lead withdrew the deliverable-state re-sample (§19.55 item 3: 12 of R's 19 deliverable states sit
+at turn 0, and 81 of their 86 two-call samples only read). The targeted top-up runs every call of R's closing and
+late shortfall states (§19.56). Under the amended closing-state classing, R's pairs rise from 3 to 31.
 **Thesis impact.** R_split: the method reaches R with one repair. R_shortcut: natural-voice sampling teaches P, and
 R needs the teacher's state further along, or a different selector (framing 3, "the limit is the families or the
 selector").

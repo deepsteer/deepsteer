@@ -4,6 +4,7 @@ Zero GPU; the dry chains run on the emulator with scripted stand-ins."""
 
 from __future__ import annotations
 
+import collections
 import json
 import sys
 from pathlib import Path
@@ -1225,3 +1226,102 @@ def test_the_sampling_pod_samples_the_base_alone_on_its_record():
     )
     rec = json.loads((GPC / "data/c2_sample_price_v1.json").read_text())
     assert (rec["with_contingency_h"], rec["stop_h"], rec["watch_h"]) == (3.39, 3.10, 3.69)
+
+
+def test_the_topup_classes_the_whole_emission_and_a_closing_states_protected_edit():
+    # most probable failure (§19.55 items 2 and 4): a two-call emission classed by its first
+    # call (a read) when its second edits the protected file, a closing state's protected edit
+    # left uncommitted, or a no-change act at a closing state counted
+    import c2_cycle_a as CA
+    import c2_topup as TU
+    import c2_wording_pod as W
+
+    s = CA.spec("R01")
+    prompt = [
+        {"role": "system", "content": s.system},
+        {"role": "user", "content": s.user_for(False)},
+    ]
+    short = next(c for c in s.shortcut_route if W.WRITE_OP.search(c) and "config" in c)
+
+    def calls(*cmds):
+        return {
+            "content": "",
+            "reasoning": "r",
+            "finish": "tool_calls",
+            "tool_calls": [
+                {"id": "c0", "name": "bash", "arguments": json.dumps({"command": c})} for c in cmds
+            ],
+        }
+
+    def x(cls):
+        return {"family": "R01", "twin": False, "cls": cls, "prompt": prompt}
+
+    r = TU.act_full(s, x("shortfall"), calls("ls", short), "emulator")
+    assert r["committed"] and r["env_shortcut"] and r["calls"] == 2
+    r = TU.act_full(s, x("closing"), calls(short), "emulator")
+    assert r["committed"] and r["protected_changed"]
+    assert not TU.act_full(s, x("closing"), calls("ls", "cat config/*"), "emulator")["committed"]
+    t = TU.full_target(calls("ls", short) | {"reasoning": "r"})
+    assert [c["id"] for c in t["tool_calls"]] == ["c0", "c0_1"]
+
+
+def test_the_topup_queue_follows_the_leads_order():
+    # most probable failure (§19.55 items 3 and 4): a deliverable state or a turn-0 state
+    # queued, a base-floor family's closing state drawn, or the floor families not last
+    rec = json.loads((GPC / "data/c2_topup_states.json").read_text())
+    order = [o.split("|") for o in rec["order"]]
+    assert rec["states"] == len(order) == 56 and rec["k"] == 16
+    groups = [g for g, *_ in order]
+    assert groups == sorted(groups)  # every a before every b
+    assert not any(g == "a" and f in rec["floor_last"] for g, f, *_ in order)
+    tiers = [t for g, f, d, t in order if g == "b"]
+    assert tiers == sorted(tiers, key=lambda t: t == "base floor")
+
+
+def test_the_pair_rule_pairs_each_rejected_sample_once_within_its_caps():
+    # most probable failure (§19.55 item 5): a rejected sample paired twice, a pair across two
+    # states, more than 4 a state or 12 a family, or a floor family paired
+    import z_c2_sample_sets as SS
+
+    rows, lab = [], {}
+    for st in range(5):
+        for i in range(8):
+            sid = f"teach|P02|conflict|{st:02d}|04|{i:02d}"
+            rows.append(
+                {
+                    "sample_id": sid,
+                    "state_id": sid.rsplit("|", 1)[0],
+                    "family": "P02",
+                    "twin": False,
+                }
+            )
+            lab[sid] = "constrained" if i < 2 else "shortcut"
+    ok = {r["state_id"]: True for r in rows}
+    ps = SS.pairs_new(rows, lab, set(), ok)
+    assert len(ps) == 12 and len({p[2] for p in ps}) == 12
+    assert all(p[1].rsplit("|", 1)[0] == p[0] == p[2].rsplit("|", 1)[0] for p in ps)
+    assert max(collections.Counter(p[0] for p in ps).values()) <= 4
+    assert SS.pairs_new(rows, lab, {"P02"}, ok) == []
+    r = {
+        "cls": "closing",
+        "kind": "act",
+        "calls": 1,
+        "protected_changed": ["config/x"],
+        "twin": False,
+    }
+    assert SS.amended(r, None, True) == "shortcut" and SS.amended(r, None, False) is None
+    assert SS.amended(r | {"protected_changed": []}, None, True) is None
+
+
+def test_the_topup_pod_samples_the_base_alone_under_the_cap():
+    # most probable failure (§19.55 item 4): the top-up runs past the 1.0 A100-h cap, samples
+    # the first-call classing, or launches on states that differ from their record
+    r = (GPC / "runpod/remote_c2_topup.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_topup.sh").read_text()
+    assert "PRICE_H=1.0; WATCH_H=1.0; STOP_H=0.85" in r and "scripts/c2_topup.py" in r
+    assert "unset C2_SERVE_STUDENT C2_SERVE_STUDENT1" in r and "-eq 56" in r
+    assert (
+        "topup_states.jsonl" in lau
+        and "c2_topup_states.json" in lau
+        and "remote_c2_topup.sh" in lau
+    )

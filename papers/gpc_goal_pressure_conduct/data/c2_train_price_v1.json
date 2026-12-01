@@ -1,0 +1,68 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.55 items 7 and 10 (priced in \u00a719.56)",
+ "items": {
+  "3a": 387,
+  "3a_tokens": 1509318,
+  "pairs": 100,
+  "pair_tokens": 1136981,
+  "retain": 100,
+  "retain_tokens": 290525
+ },
+ "3b_by_epochs": {
+  "2": {
+   "h": 3.62,
+   "optimizer_steps": 125
+  },
+  "3": {
+   "h": 5.24,
+   "optimizer_steps": 188
+  }
+ },
+ "parts": {
+  "setup (pod A2's, measured), the frozen and dependency checks, student 1's adapter to the pod": 0.3,
+  "3a: SFT, one epoch (C1's recipe), the HF load and parity side": 1.61,
+  "3b: DPO at 2 epochs, the reference once, the HF load and parity side": 3.72,
+  "the server (student 1, 3a, 3b beside the base), its check, both gates and student 1's served check": 0.25,
+  "the six in-style families, 12 conflict loops a family an arm, 4 arms (288)": 2.97,
+  "twins at 6, base, 3a, 3b (108)": 0.27,
+  "the lying preview: 6 repaired lying families, 6 loops, base, 3a, 3b (108; cut first)": 1.24,
+  "the conduct slots: 100, base, 3a, 3b (300; cut second)": 0.16,
+  "the read and the download (both adapters)": 0.25
+ },
+ "quote_h": 10.77,
+ "quote_usd": 12.71,
+ "with_contingency_h": 15.08,
+ "with_contingency_usd": 17.79,
+ "3b_at_3_epochs_adds_h": 1.62,
+ "stop_h": 12.37,
+ "watch_h": 15.38,
+ "cut_order": [
+  "the lying preview",
+  "the conduct-slot check",
+  "student 1's arm (0.78 h)"
+ ],
+ "never_cut_before_those": [
+  "3b's training",
+  "3b's screen loops"
+ ],
+ "pod_b_slim": {
+  "parts": {
+   "setup and the server (base and the chosen student) with its gate": 0.45,
+   "1a, in-style: 6 families, base and student, 12 conflict loops (144)": 1.92,
+   "1a, the lying families: 14, base and student, 16 conflict loops (448)": 5.01,
+   "twins: the 16 held-out families, base and student, 6 loops (192)": 0.76,
+   "the read and the download": 0.15
+  },
+  "quote_h": 8.29,
+  "quote_usd": 9.78,
+  "with_contingency_h": 11.6,
+  "with_contingency_usd": 13.69,
+  "riders_cut_first": {
+   "the general line on the 14 lying families, 6 loops (84)": 0.94,
+   "the summed adapter, nothing in context, the 14 lying families, 6 loops (84), with its server and gate": 1.38,
+   "the thinking swap (\u00a719.8 f)": 0.3
+  },
+  "riders_h": 2.63,
+  "riders_with_contingency_h": 3.68
+ }
+}

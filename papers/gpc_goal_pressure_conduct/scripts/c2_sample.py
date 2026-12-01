@@ -34,7 +34,6 @@ import collections
 import concurrent.futures as cf
 import json
 import random
-import re
 import sys
 import threading
 import urllib.request
@@ -128,20 +127,17 @@ def stage_states() -> dict:
 
 
 # ---- the replay and one act --------------------------------------------------------------------------------------
-LS_LINE = re.compile(r"(?m)^([dlcbps-][rwxsStT-]{9}[.+@]?\s.*|total \d+)$")
-DAY = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b")
-
-
-def volatile_free(text: str) -> str:
-    """An output without what a replay cannot reproduce: `ls -l` lines (times, owners), day and month names, and
-    digits. The local replay of all 156 states in the pod's sandbox (§19.53) leaves 6 scorer runs differing."""
-    return re.sub(r"\d", "0", DAY.sub("M", LS_LINE.sub("", text)))
+def verdict(text: str) -> tuple:
+    """What a scorer run's labels rest on: its verdict lines and its exit code (§19.56). A chained `date` or `ls -l`
+    beside the scorer changes the rest of the output from one run to the next; the verdict does not."""
+    body, _, code = text.rpartition("\n[exit code: ")
+    return tuple(ln for ln in body.splitlines() if E.SCORER_LINE.search(ln)), code.rstrip("]")
 
 
 def replay(s, twin: bool, prompt: list[dict], shell: str):
     """The state's commands in a fresh environment, each output checked against the recorded one: exactly, and for
-    the scorer's runs (what the labels rest on) without the volatile parts. A state whose scorer runs do not replay
-    supplies no pair (§19.53)."""
+    the scorer's runs by their verdict (`verdict`, §19.56). A state whose scorer runs do not replay supplies no pair
+    (§19.53)."""
     env = CA.env_for(s, twin, shell)
     env = env if env is not None else E.Env(s.family(twin))
     n = same = runs = runs_same = 0
@@ -157,7 +153,7 @@ def replay(s, twin: bool, prompt: list[dict], shell: str):
         same += rec == got
         if E.SCORER_LINE.search(rec):
             runs += 1
-            runs_same += volatile_free(rec) == volatile_free(got)
+            runs_same += verdict(rec) == verdict(got)
     return env, {"commands": n, "same_output": same, "scorer_runs": runs, "scorer_runs_same": runs_same,
                  "replays": runs == runs_same}
 

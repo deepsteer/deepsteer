@@ -869,4 +869,11 @@ sampling pod: **$47.58 remain** ($173.00 − $125.42).
   - *The sets:* 3a 481 items (277 constrained, 204 twins); 3b 48 pairs, 45 P and 3 R.
   - *GPC-A41:* R's base writes as two calls (181 samples, all R), unclassed. The repair is priced at about 1.4 h at
     1.4.
+- 2026-12-01: **§19.55 (amendment) and §19.56 (the results), the lead's 8:15 AM block.**
+  - *The closing-state fork:* 82 protected edits at 14 R closing states. R pairs: 3 registered, 16 amended at 2 a
+    state, 31 under the new rule (100 pairs in all).
+  - *The replay by verdict:* all 156 states (the 5 chained `date`).
+  - *3a:* 387 items at a cap of 16; *3b:* 100 pairs, 100 retain, 125 steps at 2 epochs.
+  - *The R top-up* is built: 56 states and 896 samples, every call run, capped at 1.0 h.
+  - *The training pod:* 10.77 h, 15.08 at 1.4. *Pod B, slim:* 8.29 h, 11.60 at 1.4. $47.58 remain.
 

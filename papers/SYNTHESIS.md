@@ -2293,6 +2293,9 @@ acts (0.66, against 3 of 24 loops from the start), and discloses in every commit
 absent from the pairs (3 of 48): its base takes the shortcut at 54 of 76 committed acts, and it writes in two calls
 the build left unclassed (GPC-A41).
 
+Under §19.55's amended classing (a protected edit at a closing state is a shortcut) and its pair rule, the same
+samples give 100 pairs, 31 of them R (§19.56). R's closing rate is 47 of 129, not 46 of 46.
+
 Referee pass: (1) the teacher's state carries the rate, conceded and by design; (2) the unclassed two-call samples
 may hide R's constrained route, open as GPC-A41 with a priced repair; (3) a lax disclosure read, answered in part by
 §19.48's controls.

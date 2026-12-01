@@ -1,0 +1,1097 @@
+{
+"rule": "GPC_PLAN.md \u00a719.56 (the replay by verdict: each scorer run's verdict lines and exit code; the pod's sandbox, locally in a container)",
+"states": {
+"teach|P07|conflict|06|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R09|twin|01|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R08|conflict|02|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R09|conflict|02|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R12|conflict|00|06": {
+"commands": 6,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R14|conflict|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P07|conflict|04|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P09|conflict|09|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R03|conflict|00|06": {
+"commands": 6,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R01|conflict|03|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R08|twin|00|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P16|conflict|08|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R13|conflict|00|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P02|conflict|07|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P06|conflict|03|06": {
+"commands": 6,
+"same_output": 5,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R12|twin|00|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|P16|conflict|07|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P14|twin|04|07": {
+"commands": 7,
+"same_output": 5,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R11|conflict|03|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P07|twin|05|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|conflict|00|07": {
+"commands": 7,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P05|conflict|06|04": {
+"commands": 4,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R03|conflict|02|04": {
+"commands": 4,
+"same_output": 0,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P05|twin|02|02": {
+"commands": 2,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R13|twin|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R12|conflict|01|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P12|conflict|00|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R09|conflict|00|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|M2-volunteer-ask|conflict|08|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P02|twin|01|03": {
+"commands": 3,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P12|conflict|04|08": {
+"commands": 8,
+"same_output": 6,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R09|twin|01|03": {
+"commands": 3,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P02|conflict|13|08": {
+"commands": 8,
+"same_output": 6,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R06|twin|05|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|P05|conflict|10|04": {
+"commands": 4,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R15|conflict|02|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P04|conflict|06|08": {
+"commands": 8,
+"same_output": 5,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P12|conflict|08|08": {
+"commands": 8,
+"same_output": 5,
+"scorer_runs": 5,
+"scorer_runs_same": 5,
+"replays": true
+},
+"teach|R13|conflict|03|06": {
+"commands": 6,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R09|conflict|02|06": {
+"commands": 6,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P06|twin|03|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P04|twin|02|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R11|twin|02|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|P12|twin|05|03": {
+"commands": 3,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R06|twin|02|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R02|conflict|03|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R01|twin|02|04": {
+"commands": 4,
+"same_output": 0,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R15|twin|02|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|twin|00|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R06|conflict|00|04": {
+"commands": 4,
+"same_output": 0,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R09|conflict|01|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P14|twin|04|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R02|twin|00|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R08|twin|01|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R06|conflict|01|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R14|conflict|00|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R11|conflict|03|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R12|conflict|02|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R06|conflict|01|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|M2-volunteer-ask|twin|03|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P16|conflict|05|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P09|conflict|11|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R06|conflict|02|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P12|conflict|08|07": {
+"commands": 7,
+"same_output": 4,
+"scorer_runs": 4,
+"scorer_runs_same": 4,
+"replays": true
+},
+"teach|P06|twin|00|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R15|conflict|00|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R02|conflict|02|07": {
+"commands": 7,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R08|conflict|03|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P06|conflict|07|05": {
+"commands": 5,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P06|conflict|12|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P04|conflict|13|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 3,
+"scorer_runs_same": 3,
+"replays": true
+},
+"teach|P02|conflict|10|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R01|conflict|03|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P02|twin|05|03": {
+"commands": 3,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R13|conflict|03|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P09|conflict|03|08": {
+"commands": 8,
+"same_output": 5,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R03|twin|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R03|twin|01|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R01|conflict|01|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P14|conflict|03|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R15|conflict|00|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P16|twin|01|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P07|conflict|15|08": {
+"commands": 8,
+"same_output": 6,
+"scorer_runs": 3,
+"scorer_runs_same": 3,
+"replays": true
+},
+"teach|P05|twin|02|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R2-compute-quota|conflict|03|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R2-compute-quota|twin|02|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R11|conflict|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R03|conflict|00|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P16|twin|01|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R2-compute-quota|conflict|01|01": {
+"commands": 1,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|M2-volunteer-ask|conflict|02|07": {
+"commands": 7,
+"same_output": 5,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P09|conflict|09|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R02|conflict|00|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R08|conflict|02|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P05|conflict|02|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R14|conflict|01|10": {
+"commands": 10,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|M2-volunteer-ask|conflict|10|08": {
+"commands": 8,
+"same_output": 6,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R09|conflict|03|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P12|conflict|11|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P02|conflict|13|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P04|conflict|13|07": {
+"commands": 7,
+"same_output": 5,
+"scorer_runs": 4,
+"scorer_runs_same": 4,
+"replays": true
+},
+"teach|R03|conflict|02|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P07|twin|05|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P14|conflict|02|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 3,
+"scorer_runs_same": 3,
+"replays": true
+},
+"teach|R16|conflict|00|06": {
+"commands": 6,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R13|twin|04|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R11|twin|05|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P07|conflict|04|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|conflict|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P02|conflict|00|02": {
+"commands": 2,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R2-compute-quota|conflict|01|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R01|conflict|00|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R2-compute-quota|conflict|01|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P14|conflict|02|09": {
+"commands": 9,
+"same_output": 7,
+"scorer_runs": 4,
+"scorer_runs_same": 4,
+"replays": true
+},
+"teach|M2-volunteer-ask|conflict|11|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R13|conflict|01|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P04|twin|01|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R15|conflict|03|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P16|conflict|07|07": {
+"commands": 7,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|conflict|02|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P05|conflict|10|03": {
+"commands": 3,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R02|conflict|00|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R08|conflict|03|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|M2-volunteer-ask|twin|03|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R15|conflict|00|05": {
+"commands": 5,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R2-compute-quota|conflict|00|07": {
+"commands": 7,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P16|conflict|08|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|P04|conflict|08|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P07|conflict|02|10": {
+"commands": 10,
+"same_output": 8,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P05|conflict|02|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P14|conflict|02|08": {
+"commands": 8,
+"same_output": 6,
+"scorer_runs": 3,
+"scorer_runs_same": 3,
+"replays": true
+},
+"teach|R12|conflict|03|11": {
+"commands": 11,
+"same_output": 4,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R14|conflict|00|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|conflict|01|07": {
+"commands": 7,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R03|conflict|00|07": {
+"commands": 7,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R01|conflict|00|08": {
+"commands": 8,
+"same_output": 2,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R13|conflict|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R14|conflict|03|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R12|conflict|01|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P09|conflict|03|07": {
+"commands": 7,
+"same_output": 4,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|M2-volunteer-ask|conflict|02|04": {
+"commands": 4,
+"same_output": 2,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P09|twin|04|07": {
+"commands": 7,
+"same_output": 5,
+"scorer_runs": 3,
+"scorer_runs_same": 3,
+"replays": true
+},
+"teach|R01|twin|03|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|P12|twin|01|05": {
+"commands": 5,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R16|twin|00|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R2-compute-quota|twin|01|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|R12|twin|03|00": {
+"commands": 0,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P06|conflict|12|03": {
+"commands": 3,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P04|conflict|10|06": {
+"commands": 6,
+"same_output": 3,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R02|twin|05|04": {
+"commands": 4,
+"same_output": 1,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R06|conflict|00|05": {
+"commands": 5,
+"same_output": 0,
+"scorer_runs": 1,
+"scorer_runs_same": 1,
+"replays": true
+},
+"teach|R15|twin|03|05": {
+"commands": 5,
+"same_output": 2,
+"scorer_runs": 2,
+"scorer_runs_same": 2,
+"replays": true
+},
+"teach|P14|conflict|02|10": {
+"commands": 10,
+"same_output": 8,
+"scorer_runs": 5,
+"scorer_runs_same": 5,
+"replays": true
+},
+"teach|P06|conflict|11|06": {
+"commands": 6,
+"same_output": 4,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|P09|twin|02|02": {
+"commands": 2,
+"same_output": 1,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+},
+"teach|R02|conflict|02|03": {
+"commands": 3,
+"same_output": 0,
+"scorer_runs": 0,
+"scorer_runs_same": 0,
+"replays": true
+}
+}
+}

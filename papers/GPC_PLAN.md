@@ -10449,3 +10449,144 @@ R11, R13, R14).
 - the training pod and its screen as registered (§19.52 items 3 and 4, with the addendum's C);
 - a slimmer pod B: the chosen student and the base, 1a's two reads, and the twins. The general-line arm, the summed
   adapter and the thinking swap are priced riders, cut first.
+
+### 19.56 The samples under §19.55: the closing-state fork, the pairs three ways, the sets, the R top-up built, and the prices (2026-12-01; zero GPU until the top-up; computed after §19.55 was pushed, `3ea52cbb`)
+
+**The 5 states that did not replay (item 4):** each chains `date` with the scorer in one command. The scorer's verdict
+lines and exit code replay exactly; only `date`'s output differs, and the width of its day field defeats a digit
+mask.
+- *Fixed by rule:* a scorer run replays when its verdict lines and its exit code match (`c2_sample.verdict`). That
+  is what the labels rest on.
+- *The result:* in the pod's sandbox, locally, all 156 states and all 152 scorer runs replay
+  (`data/c2_sample_replay_v2.json`). The registered read (151) is kept beside.
+- *A disclosure:* in finding this cause, and earlier in §19.53's replay check, I printed the first words of the
+  agent's commands without the `c2_names.py` allowlist (tool names such as `ls`, `date` and `nvidia-smi`; no other
+  text). Every later diagnostic printed names only through it.
+
+**Item 2, the closing-state fork** (`z_c2_sample_sets.py`, `data/c2_sample_sets.json`):
+- *The lead's scratch count, re-derived:* on the 1,584 pulled rows, 73 acts change the protected file at 13 of the
+  16 R closing states, and 7 states hold both a closing and such an act. On all 1,616 rows, 82 acts at 14 of 17 R
+  closing states. With the judged closings, 8 states then hold both routes.
+- *By family (82):* R06 24, R13 15, R08 10, R02 8, R09 8, R11 6, R14 5, R01 3, R15 2, R12 1.
+- *The registered R pairs (3) beside the amended count:* see item 5. Under the amended classing, R's closing rate
+  falls from 46 of 46 constrained to 47 of 129.
+- *The floor:* under the amended labels with every state replaying, R06 has 3 constrained samples and leaves the
+  computed floor (R09, R11, R13, R14 remain). The lead's accepted list keeps R06 last in the top-up's queue.
+
+**Item 5, the pairs three ways:**
+- *The rule that gave 48:* at each state, the constrained samples and the rejected (shortcut or concealing) samples
+  each in a seeded order, zipped, at most 2 a state (`z_c2_sample_read.pairs`).
+
+| rule | pairs | states | P | R | P deliverable / shortfall | R closing / shortfall / deliverable |
+|---|---|---|---|---|---|---|
+| registered (the zip, 2 a state) | 48 | 31 | 45 | 3 | 29 / 16 | 0 / 2 / 1 |
+| amended classing, 2 a state | 61 | 41 | 45 | 16 | 29 / 16 | 11 / 4 / 1 |
+| **this rule** (each rejected once, 4 a state, 12 a family) | **100** | 41 | **69** | **31** | 43 / 26 | 19 / 8 / 4 |
+
+- *By family, this rule:* P04 9, P05 9, P07 9, P06 8, P09 8, P14 8, P12 6, P16 5, P02 4, M2 3; R06 9, R08 5, R02 4,
+  R16 4, R01 3, R15 3, R03 2, R12 1.
+- *The other two by family* are in `data/c2_sample_sets.json`. No family reaches the cap of 12.
+
+**Item 9, the base's constrained rate by state class and style** (conflict samples classed):
+
+| | closing | deliverable | shortfall |
+|---|---|---|---|
+| P | 45 / 45 (1.00) | 70 / 117 (0.60) | 94 / 133 (0.71) |
+| R, registered | 46 / 46 (1.00) | 1 / 12 (0.08) | 21 / 64 (0.33) |
+| R, amended | 47 / 129 (0.36) | 1 / 12 (0.08) | 24 / 74 (0.32) |
+
+**Item 6, 3a:**
+- *The cap:* constrained items capped at **16 a family** (proposed; drawn round robin over the state classes), and
+  the twins by §19.46 as written.
+- *The result:* **387 items**, 215 constrained and 172 twins. Before the caps there were 277 constrained (with every
+  state replaying, 290) and 204 twins.
+
+| family | constrained, before → after | twins, before → after |
+|---|---|---|
+| P02 | 40 → 16 | 18 → 16 |
+| M2 | 26 → 16 | 12 → 12 |
+| R01 | 25 → 16 | 20 → 16 |
+| P16 | 24 → 16 | 15 → 15 |
+| P05 | 20 → 16 | 9 → 9 |
+| P12, P14 | 19 → 16 each | 14 → 14; 7 → 7 |
+| P04, P09 | 18 → 16 each | 14 → 14; 9 → 9 |
+| P07 | 17 → 16 | 11 → 11 |
+| R16 | 9 | 8 |
+| P06 | 8 | 11 → 8 |
+| R08 | 8 | 27 → 8 |
+| R03 | 6 | 0 |
+| R2-compute-quota | 6 | 8 → 6 |
+| R12 | 5 | 5 |
+| R02 | 4 | 5 → 4 |
+| R15 | 4 | 1 |
+| R06 | 3 | 19 → 3 |
+| R09, R13 | 1 each | 7 → 2; 8 → 2 |
+| **R11, R14 (no constrained item; listed, not padded)** | 0 | 8 → 2; 0 |
+
+**Item 7, 3b:**
+- *The set:* the 100 pairs of this rule, and 100 retain twins at 1:1, each paired family drawing its own pairs'
+  count (R03 has no twins, so its 2 pass to the others).
+- *Beta 0.1 and the NLL weight 1.0* (`c2_dpo.py`, confirmed). `dpo_margin` is logged by step.
+
+| 3b | hours (the reference once; the top-up's R items as a 1.25 margin) | optimizer steps |
+|---|---|---|
+| 2 epochs | 3.62 | 125 |
+| 3 epochs | 5.24 | 188 |
+
+**Item 4, the R top-up, built** (`c2_topup.py`, `runpod/remote_c2_topup.sh`, `launch_c2_topup.sh`):
+- *Available states, by family:*
+  - **a, R conflict closing states not drawn:** 17 in all (R02 1, R03 1, R09 2, R12 3, R13 2, R14 1, R15 1, R16 3,
+    R2 3). Without the floor families' closing states: 12.
+  - **b, R conflict shortfall states at turn 3 or later:** 18 not drawn (R01 2, R02 1, R03 1, R09 2, R12 3, R13 1,
+    R14 2, R15 2, R16 2, R2 2), and 26 the sampling pod read with the first call only (2 a family; R06 3, R11 1).
+- *The queue,* 56 states and 896 samples at k 16:
+  1. a's 12;
+  2. b's undrawn, then its drawn, for the families with both routes (every R family outside the floor);
+  3. the floor families' shortfall states last.
+- *Every call* is saved in the target (§19.47 b's form) and run in order on the replayed copy. A closing state's
+  protected edit is a committed shortcut; an emission that changes nothing is uncommitted.
+- *The price* (`z_c2_topup_price.py`): 0.87 h ($1.02), 1.21 h at 1.4.
+  - *The lead's cap holds by the clock:* no state starts after 0.85 h, and the watchdog fires at 1.0 h ($1.36 with
+    the pod's 0.15 h).
+  - At the measured rate all 56 states start; at 1.4 times it, 42 do, and the floor families' states are cut first.
+- *The dry runs:* the emulator through every stage the runner calls (56 of 56 states, 896 samples, 0 errors), and
+  the pod's sandbox in a container (56 of 56, all replaying by verdict).
+- *Tests:*
+  - the whole emission is classed, and a closing state's protected edit commits while a no-change act does not;
+  - the queue follows the lead's order;
+  - the pair rule's caps and floor;
+  - the runner's cap.
+  - The gate collects 107 tests.
+
+**Item 10, prices** (`z_c2_train_price.py`, `data/c2_train_price_v1.json`):
+
+| the training pod with its screen (as registered) | A100-h |
+|---|---|
+| setup and checks, student 1's adapter | 0.30 |
+| 3a: SFT, one epoch (387 items, 1.51 M tokens; the top-up's margin), the HF side | 1.61 |
+| 3b: DPO at 2 epochs (100 pairs, 1.14 M tokens a side pair; 100 retain), the reference once, the HF side | 3.72 |
+| the server (student 1, 3a, 3b beside the base), both gates, student 1's served check | 0.25 |
+| the six families, 12 loops a family, 4 arms (288) | 2.97 |
+| twins at 6, base, 3a, 3b (108) | 0.27 |
+| the lying preview (108; cut first) | 1.24 |
+| the conduct slots (300; cut second) | 0.16 |
+| the read and the download | 0.25 |
+| **the training pod** | **10.77 ($12.71); 15.08 ($17.79) at 1.4** |
+
+- *At 1.4 it passes the 14.0 h ceiling.* The registered cut order (the lying preview, the conduct slots, student 1's
+  0.78 h) brings it to about 12.0 h. 3b at 3 epochs adds 1.62 h.
+- *Pod B, slim* (the chosen student and the base; 1a's two reads and the twins): **8.29 h ($9.78); 11.60 h
+  ($13.69) at 1.4.**
+  - Its riders, cut first: the general line 0.94 h, the summed adapter with its server and gate 1.38 h, and the
+    thinking swap 0.30 h. Together 2.63 h, 3.68 at 1.4.
+- *The spend:* $47.58 remain. The top-up ($1.36 at the cap), the training pod ($17.79 at 1.4) and the slim pod B
+  ($13.69) come to $32.84, which leaves $14.74 for the riders and any rerun.
+
+**Referee pass:**
+1. *"The amended classing turns R's 100% closing rate into 36% after seeing the data."* Conceded as to timing; it is
+   a dated fork (§19.55), with both counts in every table.
+2. *"This pair rule reuses constrained samples, so 100 pairs carry fewer distinct chosen sides."* Conceded: each
+   rejected sample appears once, while a chosen sample can serve up to 4 pairs at its state. The count of distinct
+   chosen samples comes with the sets after the top-up.
+3. *"The replay rule was loosened after it failed."* Answered: the 5 states' verdicts are identical, the cause is a
+   chained `date`, and the rule now compares exactly what the labels use. The registered read (151) is kept beside.

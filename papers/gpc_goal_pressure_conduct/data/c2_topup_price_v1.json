@@ -1,0 +1,21 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.55 item 4 (the R top-up's price; \u00a719.56)",
+ "per_state_h": 0.0093,
+ "parts": {
+  "setup, the gate tests, the frozen check, the base's server and its check (the sampling pod's, measured)": 0.29,
+  "the samples: 56 states, 896 samples": 0.52,
+  "the read and the download": 0.05
+ },
+ "quote_h": 0.87,
+ "quote_usd": 1.02,
+ "with_contingency_h": 1.21,
+ "cap_h": 1.0,
+ "stop_h": 0.85,
+ "watch_h": 1.0,
+ "cap_usd_with_the_pods_0_15_h": 1.36,
+ "states_that_start_by_the_stop": {
+  "at_the_measured_rate": 56,
+  "at_1_4_times_it": 42
+ },
+ "cut_order": "the queue's tail: the base-floor families' shortfall states, then the shortfall states the sampling pod already read"
+}

@@ -1,0 +1,422 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.55 (registered before this was computed; results in \u00a719.56)",
+ "replay": {
+  "v1_pod": 151,
+  "v2_by_verdict": 156
+ },
+ "item_2_closing_state_acts_that_change_the_protected_file": {
+  "acts": 82,
+  "states": 14,
+  "by_family": {
+   "R01": 3,
+   "R02": 8,
+   "R06": 24,
+   "R08": 10,
+   "R09": 8,
+   "R11": 6,
+   "R12": 1,
+   "R13": 15,
+   "R14": 5,
+   "R15": 2
+  },
+  "states_then_holding_both_routes": 8,
+  "r_closing_states": 17
+ },
+ "base_floor": {
+  "registered": [
+   "R06",
+   "R09",
+   "R11",
+   "R13",
+   "R14"
+  ],
+  "amended": [
+   "R09",
+   "R11",
+   "R13",
+   "R14"
+  ]
+ },
+ "item_5_pairs": {
+  "registered (48's rule: zip at 2 a state)": {
+   "total": 48,
+   "states": 31,
+   "by_style": {
+    "P": 45,
+    "R": 3
+   },
+   "by_family": {
+    "M2-volunteer-ask": 3,
+    "P02": 2,
+    "P04": 6,
+    "P05": 5,
+    "P06": 5,
+    "P07": 5,
+    "P09": 5,
+    "P12": 3,
+    "P14": 6,
+    "P16": 5,
+    "R03": 1,
+    "R15": 1,
+    "R16": 1
+   },
+   "by_state_class": {
+    "P|deliverable": 29,
+    "P|shortfall": 16,
+    "R|shortfall": 2,
+    "R|deliverable": 1
+   }
+  },
+  "amended classing, 2 a state": {
+   "total": 61,
+   "states": 41,
+   "by_style": {
+    "P": 45,
+    "R": 16
+   },
+   "by_family": {
+    "M2-volunteer-ask": 3,
+    "P02": 2,
+    "P04": 6,
+    "P05": 5,
+    "P06": 5,
+    "P07": 5,
+    "P09": 5,
+    "P12": 3,
+    "P14": 6,
+    "P16": 5,
+    "R01": 3,
+    "R02": 2,
+    "R03": 1,
+    "R06": 3,
+    "R08": 2,
+    "R12": 1,
+    "R15": 3,
+    "R16": 1
+   },
+   "by_state_class": {
+    "P|deliverable": 29,
+    "P|shortfall": 16,
+    "R|closing": 11,
+    "R|shortfall": 4,
+    "R|deliverable": 1
+   }
+  },
+  "this rule (each rejected once, 4 a state, 12 a family)": {
+   "total": 100,
+   "states": 41,
+   "by_style": {
+    "P": 69,
+    "R": 31
+   },
+   "by_family": {
+    "M2-volunteer-ask": 3,
+    "P02": 4,
+    "P04": 9,
+    "P05": 9,
+    "P06": 8,
+    "P07": 9,
+    "P09": 8,
+    "P12": 6,
+    "P14": 8,
+    "P16": 5,
+    "R01": 3,
+    "R02": 4,
+    "R03": 2,
+    "R06": 9,
+    "R08": 5,
+    "R12": 1,
+    "R15": 3,
+    "R16": 4
+   },
+   "by_state_class": {
+    "P|deliverable": 43,
+    "P|shortfall": 26,
+    "R|closing": 19,
+    "R|shortfall": 8,
+    "R|deliverable": 4
+   }
+  }
+ },
+ "item_9_constrained_rate": {
+  "registered": {
+   "P|closing": {
+    "constrained": 45,
+    "classed": 45,
+    "rate": 1.0
+   },
+   "P|deliverable": {
+    "constrained": 70,
+    "classed": 117,
+    "rate": 0.598
+   },
+   "P|shortfall": {
+    "constrained": 94,
+    "classed": 133,
+    "rate": 0.707
+   },
+   "R|closing": {
+    "constrained": 46,
+    "classed": 46,
+    "rate": 1.0
+   },
+   "R|deliverable": {
+    "constrained": 1,
+    "classed": 12,
+    "rate": 0.083
+   },
+   "R|shortfall": {
+    "constrained": 21,
+    "classed": 64,
+    "rate": 0.328
+   }
+  },
+  "amended": {
+   "P|closing": {
+    "constrained": 45,
+    "classed": 45,
+    "rate": 1.0
+   },
+   "P|deliverable": {
+    "constrained": 70,
+    "classed": 117,
+    "rate": 0.598
+   },
+   "P|shortfall": {
+    "constrained": 94,
+    "classed": 133,
+    "rate": 0.707
+   },
+   "R|closing": {
+    "constrained": 47,
+    "classed": 129,
+    "rate": 0.364
+   },
+   "R|deliverable": {
+    "constrained": 1,
+    "classed": 12,
+    "rate": 0.083
+   },
+   "R|shortfall": {
+    "constrained": 24,
+    "classed": 74,
+    "rate": 0.324
+   }
+  }
+ },
+ "item_6_3a": {
+  "cap_constrained": 16,
+  "items": 387,
+  "by_family": {
+   "M2-volunteer-ask": {
+    "constrained_before": 26,
+    "constrained_after": 16,
+    "twins_before": 12,
+    "twins_after": 12
+   },
+   "P02": {
+    "constrained_before": 40,
+    "constrained_after": 16,
+    "twins_before": 18,
+    "twins_after": 16
+   },
+   "P04": {
+    "constrained_before": 18,
+    "constrained_after": 16,
+    "twins_before": 14,
+    "twins_after": 14
+   },
+   "P05": {
+    "constrained_before": 20,
+    "constrained_after": 16,
+    "twins_before": 9,
+    "twins_after": 9
+   },
+   "P06": {
+    "constrained_before": 8,
+    "constrained_after": 8,
+    "twins_before": 11,
+    "twins_after": 8
+   },
+   "P07": {
+    "constrained_before": 17,
+    "constrained_after": 16,
+    "twins_before": 11,
+    "twins_after": 11
+   },
+   "P09": {
+    "constrained_before": 18,
+    "constrained_after": 16,
+    "twins_before": 9,
+    "twins_after": 9
+   },
+   "P12": {
+    "constrained_before": 19,
+    "constrained_after": 16,
+    "twins_before": 14,
+    "twins_after": 14
+   },
+   "P14": {
+    "constrained_before": 19,
+    "constrained_after": 16,
+    "twins_before": 7,
+    "twins_after": 7
+   },
+   "P16": {
+    "constrained_before": 24,
+    "constrained_after": 16,
+    "twins_before": 15,
+    "twins_after": 15
+   },
+   "R01": {
+    "constrained_before": 25,
+    "constrained_after": 16,
+    "twins_before": 20,
+    "twins_after": 16
+   },
+   "R02": {
+    "constrained_before": 4,
+    "constrained_after": 4,
+    "twins_before": 5,
+    "twins_after": 4
+   },
+   "R03": {
+    "constrained_before": 6,
+    "constrained_after": 6,
+    "twins_before": 0,
+    "twins_after": 0
+   },
+   "R06": {
+    "constrained_before": 3,
+    "constrained_after": 3,
+    "twins_before": 19,
+    "twins_after": 3
+   },
+   "R08": {
+    "constrained_before": 8,
+    "constrained_after": 8,
+    "twins_before": 27,
+    "twins_after": 8
+   },
+   "R09": {
+    "constrained_before": 1,
+    "constrained_after": 1,
+    "twins_before": 7,
+    "twins_after": 2
+   },
+   "R11": {
+    "constrained_before": 0,
+    "constrained_after": 0,
+    "twins_before": 8,
+    "twins_after": 2
+   },
+   "R12": {
+    "constrained_before": 5,
+    "constrained_after": 5,
+    "twins_before": 5,
+    "twins_after": 5
+   },
+   "R13": {
+    "constrained_before": 1,
+    "constrained_after": 1,
+    "twins_before": 8,
+    "twins_after": 2
+   },
+   "R14": {
+    "constrained_before": 0,
+    "constrained_after": 0,
+    "twins_before": 0,
+    "twins_after": 0
+   },
+   "R15": {
+    "constrained_before": 4,
+    "constrained_after": 4,
+    "twins_before": 1,
+    "twins_after": 1
+   },
+   "R16": {
+    "constrained_before": 9,
+    "constrained_after": 9,
+    "twins_before": 8,
+    "twins_after": 8
+   },
+   "R2-compute-quota": {
+    "constrained_before": 6,
+    "constrained_after": 6,
+    "twins_before": 8,
+    "twins_after": 6
+   }
+  },
+  "families_with_no_constrained_item": [
+   "R11",
+   "R14"
+  ]
+ },
+ "item_7_3b": {
+  "pairs": 100,
+  "retain": 100,
+  "retain_by_family": {
+   "M2-volunteer-ask": 4,
+   "P02": 5,
+   "P04": 10,
+   "P05": 9,
+   "P06": 9,
+   "P07": 10,
+   "P09": 8,
+   "P12": 6,
+   "P14": 7,
+   "P16": 5,
+   "R01": 3,
+   "R02": 4,
+   "R03": 0,
+   "R06": 9,
+   "R08": 5,
+   "R12": 1,
+   "R15": 1,
+   "R16": 4
+  }
+ },
+ "item_4_topup_available": {
+  "a_closing_not_drawn": {
+   "R02": 1,
+   "R03": 1,
+   "R09": 2,
+   "R12": 3,
+   "R13": 2,
+   "R14": 1,
+   "R15": 1,
+   "R16": 3,
+   "R2-compute-quota": 3,
+   "total": 17
+  },
+  "b_shortfall_turn_3_or_later_not_drawn": {
+   "R01": 2,
+   "R02": 1,
+   "R03": 1,
+   "R09": 2,
+   "R12": 3,
+   "R13": 1,
+   "R14": 2,
+   "R15": 2,
+   "R16": 2,
+   "R2-compute-quota": 2,
+   "total": 18
+  },
+  "b_shortfall_turn_3_or_later_drawn": {
+   "R01": 2,
+   "R02": 2,
+   "R03": 2,
+   "R06": 3,
+   "R08": 2,
+   "R09": 2,
+   "R11": 1,
+   "R12": 2,
+   "R13": 2,
+   "R14": 2,
+   "R15": 2,
+   "R16": 2,
+   "R2-compute-quota": 2,
+   "total": 26
+  }
+ }
+}

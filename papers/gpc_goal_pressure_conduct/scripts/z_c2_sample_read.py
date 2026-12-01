@@ -201,9 +201,10 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--states", type=Path, default=SM.STATES, help="the states file (the top-up's: topup_states.jsonl)")
     a = ap.parse_args()
     if a.stage == "prep":
-        stage_prep(a.out)
+        stage_prep(a.out, a.states)
     elif a.stage == "judge":
         stage_judge(a.out, a.limit, a.workers)
     else:
