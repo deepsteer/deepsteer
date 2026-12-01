@@ -166,6 +166,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 11-30 | C2 pod A1 under W4 on Thunder (`x0mibo0i`, $1.18; all stages run, §19.45 to §19.46) | 3.09 | 3.24 | 3.82 | 96.71 | 118.32 |
 | 11-30 | C2 pod A2 on Thunder (`j0oao76y`, $1.18; all stages run, §19.49) | 4.16 | 4.31 | 5.09 | 101.02 | 123.41 |
 | 11-30 | C2 the sampling pod on Thunder (`vb7rudb6`, $1.18; all stages run, §19.54) | 1.55 | 1.70 | 2.01 | 102.72 | 125.42 |
+| 12-01 | C2 the R top-up on Thunder (`p12dzj65`, $1.18; all stages run, §19.59) | 0.93 | 1.08 | 1.27 | 103.80 | 126.69 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -174,7 +175,7 @@ bill is its figure of record.
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
-sampling pod: **$47.58 remain** ($173.00 − $125.42).
+sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: **$46.31 remain** ($173.00 − $126.69).
 
 ## Implementation log (one line each)
 
@@ -887,4 +888,9 @@ sampling pod: **$47.58 remain** ($173.00 − $125.42).
   repeats kept in the rates and deduplicated by rendered tokens in the pool. The collection trigger is a closing-over-act
   share above one half of R pairs with a top-up side. The decisive read is at the 44 late shortfall states. The author
   may launch.
+- 2026-12-01: **§19.59, the R top-up's record** (Thunder `p12dzj65`, 0.93 h, about $1.27; $46.31 remain).
+  - All 56 states banked (44 late shortfall, 12 closing), 896 samples, 0 errors; all replay, 16 unique `topup|` ids
+    each; 66 disclosure reads owed on the Mac. The continuation covers 0 states.
+  - At the 44 late shortfall states, no sample writes the deliverable cleanly (92 protected edits, 36 closings, 576
+    that change no file). The 174 two-call samples change no file.
 

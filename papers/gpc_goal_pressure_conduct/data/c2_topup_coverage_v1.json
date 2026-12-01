@@ -1,0 +1,129 @@
+{
+ "rule": "the lead's 2026-12-01 decision after the launch (GPC_PLAN.md \u00a719.58 item 5): coverage, reconciliation and a continuation's price, counts only",
+ "sample_stage_finished": true,
+ "late_shortfall": {
+  "states": 44,
+  "by_status": {
+   "banked": 44
+  },
+  "by_new_or_revisited": {
+   "new": {
+    "banked": 18
+   },
+   "revisited": {
+    "banked": 26
+   }
+  },
+  "by_family": {
+   "R01": {
+    "banked": 4
+   },
+   "R02": {
+    "banked": 3
+   },
+   "R03": {
+    "banked": 3
+   },
+   "R06": {
+    "banked": 3
+   },
+   "R08": {
+    "banked": 2
+   },
+   "R09": {
+    "banked": 4
+   },
+   "R11": {
+    "banked": 1
+   },
+   "R12": {
+    "banked": 5
+   },
+   "R13": {
+    "banked": 3
+   },
+   "R14": {
+    "banked": 4
+   },
+   "R15": {
+    "banked": 4
+   },
+   "R16": {
+    "banked": 4
+   },
+   "R2-compute-quota": {
+    "banked": 4
+   }
+  },
+  "by_tier": {
+   "base floor": {
+    "banked": 15
+   },
+   "both routes": {
+    "banked": 29
+   }
+  }
+ },
+ "closing": {
+  "states": 12,
+  "by_status": {
+   "banked": 12
+  },
+  "by_new_or_revisited": {
+   "new": {
+    "banked": 12
+   }
+  },
+  "by_family": {
+   "R02": {
+    "banked": 1
+   },
+   "R03": {
+    "banked": 1
+   },
+   "R12": {
+    "banked": 3
+   },
+   "R15": {
+    "banked": 1
+   },
+   "R16": {
+    "banked": 3
+   },
+   "R2-compute-quota": {
+    "banked": 3
+   }
+  },
+  "by_tier": {
+   "both routes": {
+    "banked": 12
+   }
+  }
+ },
+ "partial_states": [],
+ "error_states": [],
+ "reconciliation": {
+  "banked": 56,
+  "banked_with_a_problem": {},
+  "sixteen_unique_expected_ids": 56,
+  "judge": {
+   "disclosure_reads_needed": 66,
+   "committed_closings_missing_their_text": 0,
+   "text_rows_without_a_banked_sample": 0
+  }
+ },
+ "continuation": {
+  "states": 0,
+  "samples": 0,
+  "order": [],
+  "tokens_a_sample_measured_at_shortfall_states": 1305,
+  "h_per_token_measured_over_the_sample_stage": 4.891598212294599e-07,
+  "sample_stage_h": 0.641,
+  "fresh_setup_h_measured_this_session": 0.2909,
+  "sampling_h": 0.0,
+  "quote_h": 0.34,
+  "quote_usd_with_the_pods_0_15_h": 0.58,
+  "at_1_4_h": 0.48,
+  "at_1_4_usd_with_the_pods_0_15_h": 0.74
+ }
+}

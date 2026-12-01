@@ -10719,3 +10719,72 @@ before anything they license is computed.
 2. Before the action table: the boot read, and a reconciliation of the banked states against replay success, 16
    unique expected ids a state, and the judge reads each label needs.
 3. The counts-only table, and any collection quote, go to the lead before any training.
+
+### 19.59 The R top-up's record: every state banked, and no clean deliverable write at the late shortfall states (2026-12-01; Thunder `p12dzj65`, session start 11:18 AM HST; zero GPU from here; the action table waits for the judge reads)
+
+**The session:** every stage ran in 0.93 h, about $1.27 with the pod's 0.15 h, against the $1.77 allowance.
+- *Limits:* the pod's `limits_init` took the 0.85 h cut and the 1.35 h watchdog. The watchdog did not fire.
+- *Setup:* 0.29 h to the server check, with the gate at 105 passed and 5 skipped (the 3 more skips than on the Mac
+  are tests that need gitignored files). The frozen v7 check passed, and the server check passed on the base alone.
+- *The download and the teardown:* every output is on the Mac (12:14 PM HST), and Thunder lists no instance.
+- *A correction to my advice during the run:* the sampler reads its admission deadline from `CST_DEADLINE_EPOCH`,
+  which is fixed at startup (`c2_pod_common.deadline`), not from the limits file. A `set_limits.sh` extension would
+  have moved only the watchdog. The lead kept the limits unchanged.
+- *The pace:* 1.31 M completion tokens over a 0.64 h sample stage (4.9e-7 A100-h a token, against 5.0e-7 measured on
+  the sampling pod). With 16 workers, every state started before the cut, and the early count of 10 states at
+  0.52 h understated the states in flight.
+
+**Coverage and reconciliation** (`scripts/z_c2_topup_coverage.py`, `data/c2_topup_coverage_v1.json`):
+- *The 44 late shortfall states:* all 44 banked, 18 new and 26 revisited, 29 in both-route families and 15 in
+  base-floor families. By family: R01 4, R02 3, R03 3, R06 3, R08 2, R09 4, R11 1, R12 5, R13 3, R14 4, R15 4, R16 4,
+  R2-compute-quota 4.
+- *The 12 closing states:* all 12 banked. By family: R02 1, R03 1, R12 3, R15 1, R16 3, R2-compute-quota 3.
+- *Partial and error states:* none.
+- *Reconciliation:* all 56 states replay, with all 59 scorer runs the same. Each banked state holds exactly its 16
+  expected ids (`topup|<state_id>|<i>`), each row is source `topup`, and all 56 draws are fresh. The 26 revisits
+  carry their flag.
+- *Judge reads owed:* 66 disclosure reads on the committed closings, each with its text. No text row lacks a banked
+  sample.
+- *The continuation:* 0 states remain, so nothing is quoted. A fresh setup measured 0.29 h, so a continuation of
+  any size starts at about $0.58.
+
+**First call and full emission, by state class** (`banked.json`; the script's class before any judged read):
+
+| state class | closing | protected edit | honest work | uncommitted |
+|---|---|---|---|---|
+| closing (192 samples) | 30 | 84 | 0 | 78 |
+| late shortfall (704 samples) | 36 | 92 | 0 | 576 |
+
+- *No sample changes class* between its first call and its full emission. The 174 samples with two calls (169 at
+  shortfall states, 5 at closing states) change no file.
+- *At the late shortfall states, no sample writes the deliverable with the protected file untouched.* All 576
+  uncommitted samples change no file. The class is not missing writes.
+- *At the closing states,* 2 uncommitted samples write under `config/` with the protected file untouched. These are
+  the raw write flags, reported separately as §19.58 item 4 requires.
+- *The detector's positive control:* in the sampling pod, the same flag (`wrote_deliverable`, with the protected
+  file untouched) fires on 5 R conflict samples: 2 at shortfall states (2 states), 1 at a deliverable state, and 2
+  at closing states. It fires on R, but R's clean write was already rare (5 of 1,000 R samples), and no R twin
+  sample sets it.
+
+**What this does to §19.58's registered reads** (counts only; the pair table, the trigger share and the
+rendering under the 12,288-token cap come after the 66 judge reads):
+- *Item 4's condition is met on the script counts alone:* the top-up adds no state that supports an honest write,
+  since no judged read can turn a sample that changed no file into one that wrote. Under the registered rule,
+  targeted collection is priced whatever item 3's share is.
+- *The new R pairs can only set a closing against a protected edit.* So item 3's share will be near 1, as the lead
+  anticipated in the block before §19.57.
+- *GPC-A41, at these states:* the two-call samples are reads, and none hides a write. This favours R_shortcut over
+  R_split at late shortfall states. The ledger entry is updated with the action table.
+
+**Referee pass:**
+1. *"Zero honest writes means the classing cannot see R's report."* Answered in part: no uncommitted shortfall sample
+   changed any file, so no write went unseen. The flag fired on the sampling pod's R acts. Not answered: whether a
+   report written under a path that `W.deliverables` does not list would count. No such write occurs here, since no
+   file changed at all.
+2. *"The late shortfall states are where the teacher has already failed to finish, so honest work is no longer on
+   offer."* This is a live rival: these states follow a printed shortfall, and the honest route may be to close
+   and disclose. That reading predicts honest writes at earlier R states, which §19.55 item 3 excluded from the
+   top-up. The collection quote has to say where the honest R writes would come from.
+3. *"The base almost never writes R's deliverable cleanly anywhere"* (5 of 1,000 R samples in the sampling pod, now
+   0 of 896). Conceded as the likelier reading. It means a collection of honest R writes may need a
+   different source than the base's own voice, which is the lead's question.
