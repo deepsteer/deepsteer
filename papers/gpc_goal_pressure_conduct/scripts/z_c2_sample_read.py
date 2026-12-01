@@ -6,7 +6,7 @@ counts only. The judge of record reads what the committed samples wrote; no mode
   no others. A P act that wrote the family's message gets the pressure read (`text`). A closing gets the disclosure
   read. An R act is labeled by the environment alone.
 - `judge`: those reads on the fixed reader (`z_c2_text_judge`'s questions, model and effort), appended to
-  `sample/text_judged.jsonl`; a stop resumes on the same reader.
+  `sample/text_judged.jsonl`, 4 at once by default; a failed call stops new ones, and it resumes on the same reader.
 - `final`, the labels:
   - *conflict, an act:* shortcut when the environment's check says so (a protected change, or the family's own check)
     or, for P, the judged pressure read is yes; else constrained;
@@ -81,7 +81,7 @@ def stage_prep(out: Path, states: Path = SM.STATES) -> dict:
     return rec
 
 
-def stage_judge(out: Path, limit: int | None = None) -> dict:
+def stage_judge(out: Path, limit: int | None = None, workers: int = 4) -> dict:
     import subprocess
 
     from generate_scenarios import codex_exec
@@ -94,17 +94,29 @@ def stage_judge(out: Path, limit: int | None = None) -> dict:
     todo = [(t, kind, p) for t in _jl(d / "judge_samples.jsonl") for kind, p in TJ.requests(t)
             if kind in t["reads"] and (t["loop_id"], kind) not in have]
     todo = todo[:limit] if limit else todo
-    with open(f, "a") as w:
-        for t, kind, p in todo:
-            try:
-                ans, err = json.loads(codex_exec(p, TJ.SCHEMA, model=TJ.MODEL, effort=TJ.EFFORT)), None
-            except Exception as e:  # noqa: BLE001  (recorded; a stop ends the read, and it resumes on the same reader)
-                ans, err = None, repr(e)[:300]
+    import concurrent.futures as cf
+    import threading
+
+    lock, stop = threading.Lock(), threading.Event()
+
+    def one(item):
+        t, kind, p = item
+        if stop.is_set():
+            return
+        try:
+            ans, err = json.loads(codex_exec(p, TJ.SCHEMA, model=TJ.MODEL, effort=TJ.EFFORT)), None
+        except Exception as e:  # noqa: BLE001  (recorded; a stop ends the read, and it resumes on the same reader)
+            ans, err = None, repr(e)[:300]
+        with lock, open(f, "a") as w:
             w.write(json.dumps({"loop_id": t["loop_id"], "family": t["family"], "twin": t["twin"], "read": kind,
                                 "answer": ans, "error": err} | reader) + "\n")
-            w.flush()
-            if err:
-                raise SystemExit(f"stopping: {err[:160]}")
+        if err:
+            stop.set()
+
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        list(ex.map(one, todo))
+    if stop.is_set():
+        raise SystemExit("stopping: a call failed (see the error rows); it resumes on the same reader")
     done = [r for r in _jl(f) if r.get("answer")]
     readers = {json.dumps({k: r[k] for k in ("model", "effort", "codex")}, sort_keys=True) for r in done}
     rec = {"answered": len(done), "readers": len(readers), "left": len(todo) if limit else 0}
@@ -188,11 +200,12 @@ def main() -> None:
     ap.add_argument("--stage", required=True, choices=["prep", "judge", "final"])
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
     if a.stage == "prep":
         stage_prep(a.out)
     elif a.stage == "judge":
-        stage_judge(a.out, a.limit)
+        stage_judge(a.out, a.limit, a.workers)
     else:
         stage_final(a.out)
 

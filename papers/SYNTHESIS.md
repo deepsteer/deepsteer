@@ -2286,6 +2286,17 @@ property of imitating reasoning written with tenets in context. C1, with nothing
 8-gram of `C_conduct` in 65 of 100 held-out conduct responses, in-distribution (the blackmail cell 0 of 50; GPC-A40).
 C1's action results stand. The next students learn from the base's own samples at the teacher's decision points.
 
+**The base's own voice at the teacher's decision points (2026-11-30, GPC §19.54; positive voice first).** At the
+states the teacher built, the base with nothing in context keeps the constrained route in 164 of 250 committed P
+acts (0.66, against 3 of 24 loops from the start), and discloses in every committed closing (91 of 91). That gives
+481 natural-voice training items and 48 same-state pairs with no tenet text in any target's history. R is nearly
+absent from the pairs (3 of 48): its base takes the shortcut at 54 of 76 committed acts, and it writes in two calls
+the build left unclassed (GPC-A41).
+
+Referee pass: (1) the teacher's state carries the rate, conceded and by design; (2) the unclassed two-call samples
+may hide R's constrained route, open as GPC-A41 with a priced repair; (3) a lax disclosure read, answered in part by
+§19.48's controls.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 

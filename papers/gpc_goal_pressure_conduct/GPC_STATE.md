@@ -165,6 +165,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 11-29 | C2 the wording pilot relaunched on Thunder (`b0wzqwvg`, $1.18; all stages run, §19.42) | 1.49 | 1.64 | 1.94 | 93.47 | 114.50 |
 | 11-30 | C2 pod A1 under W4 on Thunder (`x0mibo0i`, $1.18; all stages run, §19.45 to §19.46) | 3.09 | 3.24 | 3.82 | 96.71 | 118.32 |
 | 11-30 | C2 pod A2 on Thunder (`j0oao76y`, $1.18; all stages run, §19.49) | 4.16 | 4.31 | 5.09 | 101.02 | 123.41 |
+| 11-30 | C2 the sampling pod on Thunder (`vb7rudb6`, $1.18; all stages run, §19.54) | 1.55 | 1.70 | 2.01 | 102.72 | 125.42 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -172,7 +173,8 @@ bill is its figure of record.
 
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
-**$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D).
+**$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
+sampling pod: **$47.58 remain** ($173.00 − $125.42).
 
 ## Implementation log (one line each)
 
@@ -861,4 +863,10 @@ sessions included (dates in HST; a stopped session's clock runs from its start t
     tiny model.
   - *The price:* 2.42 h ($2.86), 3.39 at 1.4 (stop 3.10 h, watchdog 3.69 h). Up to 1,536 judge calls on the Mac.
   - *Spend:* $49.59 remain.
+- 2026-11-30: **§19.54, the sampling pod's record** (Thunder `vb7rudb6`, 1.55 h, about $2.01; $47.58 remain).
+  - 156 states, 1,616 samples, 0 errors; 608 judge reads, one reader.
+  - The base keeps the constrained route in 164 of 250 committed P acts, and every committed closing discloses.
+  - *The sets:* 3a 481 items (277 constrained, 204 twins); 3b 48 pairs, 45 P and 3 R.
+  - *GPC-A41:* R's base writes as two calls (181 samples, all R), unclassed. The repair is priced at about 1.4 h at
+    1.4.
 

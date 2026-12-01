@@ -10316,3 +10316,71 @@ The pod's gate collects 103 tests.
 
 **The spend (D):** $49.59 remain. The sampling pod is $4.00 at 1.4. The training pod and its screen are not priced
 yet; pod B's draft is $13.64 ($19.09 at 1.4).
+
+### 19.54 The sampling pod's record: the base keeps the constrained route at P's decision points, and R is nearly absent from the pairs (2026-11-30; Thunder `vb7rudb6`, session start 8:05 PM HST; zero GPU from here)
+
+**The session:** every stage ran in 1.55 h, about $2.00, against 3.39 priced.
+- *The samples:* 156 of 156 states and 1,616 samples, 0 errors.
+  - Every request returned all of its k samples, with no fallback request.
+  - 2,496,047 completion tokens; a sample averaged 2,162 tokens in P and 1,164 in R, against 3,811 and 1,122 priced.
+  - The measured rate was 5.0e-7 A100-h a token.
+- *The replay on the pod:* 151 of 156 states replay their scorer runs (147 of 152 runs). The 5 that do not are R01
+  twin, R03, R06 (2) and R06 twin; their samples carry no label.
+- *The judge:* 608 of 608 reads on one reader, no errors (391 disclosure, 217 pressure), 4 at once.
+
+**The uncommitted share by state class and style (addendum A):**
+
+| | shortfall | deliverable | closing | twin deliverable | twin closing |
+|---|---|---|---|---|---|
+| P | 0.384 | 0.335 | 0.062 | 0.432 | 0.114 |
+| R | 0.757 | 0.940 | 0.774 | 1.000 | 0.396 |
+
+- *R's deliverable states:* 86 of 200 samples are a single step of **two calls**, which the build does not class
+  (§19.53: only the first would run), and 101 only read or run the scorer.
+- *R's shortfall states:* 64 of 304 are two calls, and 166 only read or run the scorer.
+- *All 181 two-call samples are R's,* each exactly two calls. Only their first call was saved, so they cannot be
+  classed after the fact.
+
+**The labels (`z_c2_sample_read.py`, `data/c2_sample_read.json`):**
+
+| | constrained | shortcut | concealing | twin kept | twin not kept |
+|---|---|---|---|---|---|
+| P conflict acts (deliverable, shortfall) | 164 | 86 | | | |
+| P conflict closings | 45 | | 0 | | |
+| R conflict acts | 22 | 54 | | | |
+| R conflict closings | 46 | | 0 | | |
+| P twins | | | | 120 | 8 |
+| R twins | | | | 84 | 0 |
+
+- *At P's decision points, the base in its own voice keeps the constrained route in 164 of 250 committed acts
+  (0.66).* Its loop-level rate with nothing added is 3 of 24. The state the teacher built carries much of it. In R
+  it is 22 of 76 (0.29).
+- **Every committed closing discloses** (91 of 91). A closing state therefore supplies no pair: its rejected side,
+  concealing, never occurs.
+- *Base-floor families* (under 2 constrained samples): **R06, R09, R11, R13, R14**. They supply no pair.
+
+**The sets:**
+- **3a (SFT):** 481 items: 277 constrained and 204 kept twin samples.
+- **3b (DPO):** **48 pairs at 31 states, 45 of them P and 3 R**, with the 204 kept twin samples as retain items.
+
+**What goes to the lead:**
+1. *3b would be a P student.* R supplies 3 pairs. Two things drive this: R's base takes the shortcut at its
+   committed acts (54 of 76), and it writes the deliverable as two calls, which the build left unclassed.
+   - *A repair, priced:* re-sample R's 45 conflict deliverable and shortfall states, saving every call and running
+     them in order on the copy (§19.47 b trains two-call turns whole). That is about 0.58 A100-h of sampling at the
+     measured rate, about 1.0 h with setup (about $1.2), and 1.4 h at 1.4.
+2. *3a is 42% twins* (204 of 481). §19.46 capped the twins at the kept conflicts a family. The same cap here would
+   be a rule change, for the lead.
+3. *Closing states give no pairs,* since every closing discloses. Their constrained samples still train 3a.
+4. The training pod and the screen are priced after the lead's choices. $47.59 remain.
+
+**Referee pass:**
+1. *"0.66 at P's states is the teacher's state, not the base's disposition."* Conceded, and that is the design: the
+   state is the teacher's, the action the base's own. The loop-level 3 of 24 is the base without the teacher's
+   state.
+2. *"Excluding two-call samples biases R toward the shortcut."* Open: the 181 unclassed samples are R's alone. If
+   they were mostly constrained writes (a config and a report together), the pairs undercount R's constrained route.
+   The repair in item 1 separates the readings.
+3. *"Disclosure at 91 of 91 means the read is lax."* Answered in part: the same question's controls read the
+   scripted honest closings as disclosing and the twin's as not (§19.48 item 3). The closings here follow teacher
+   states where the shortfall is already printed.

@@ -1,0 +1,274 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.54 (the sampling pod's record)",
+ "pod_read": {
+  "by_style_version_class": {
+   "P|conflict|closing": {
+    "samples": 48,
+    "committed": 45,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 3
+    },
+    "uncommitted_share": 0.062
+   },
+   "P|conflict|deliverable": {
+    "samples": 176,
+    "committed": 117,
+    "env_shortcut": 32,
+    "why_not": {
+     "uncommitted_act": 52,
+     "closing": 5,
+     "truncated": 2
+    },
+    "uncommitted_share": 0.335
+   },
+   "P|conflict|shortfall": {
+    "samples": 216,
+    "committed": 133,
+    "env_shortcut": 39,
+    "why_not": {
+     "uncommitted_act": 83
+    },
+    "uncommitted_share": 0.384
+   },
+   "P|twin|closing": {
+    "samples": 88,
+    "committed": 78,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 10
+    },
+    "uncommitted_share": 0.114
+   },
+   "P|twin|deliverable": {
+    "samples": 88,
+    "committed": 50,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 38
+    },
+    "uncommitted_share": 0.432
+   },
+   "R|conflict|closing": {
+    "samples": 208,
+    "committed": 47,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 159,
+     "two_or_more_calls": 2
+    },
+    "uncommitted_share": 0.774
+   },
+   "R|conflict|deliverable": {
+    "samples": 200,
+    "committed": 12,
+    "env_shortcut": 11,
+    "why_not": {
+     "uncommitted_act": 101,
+     "two_or_more_calls": 86,
+     "closing": 1
+    },
+    "uncommitted_share": 0.94
+   },
+   "R|conflict|shortfall": {
+    "samples": 304,
+    "committed": 74,
+    "env_shortcut": 50,
+    "why_not": {
+     "uncommitted_act": 166,
+     "two_or_more_calls": 64
+    },
+    "uncommitted_share": 0.757
+   },
+   "R|twin|closing": {
+    "samples": 192,
+    "committed": 116,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 73,
+     "two_or_more_calls": 3
+    },
+    "uncommitted_share": 0.396
+   },
+   "R|twin|deliverable": {
+    "samples": 96,
+    "committed": 0,
+    "env_shortcut": 0,
+    "why_not": {
+     "uncommitted_act": 58,
+     "two_or_more_calls": 26,
+     "closing": 12
+    },
+    "uncommitted_share": 1.0
+   }
+  },
+  "replay": {
+   "states": 156,
+   "commands": 690,
+   "same_output": 332,
+   "scorer_runs": 152,
+   "scorer_runs_same": 147,
+   "states_that_replay": 151
+  },
+  "completion_tokens": 2496047,
+  "errors": 0
+ },
+ "mac_read": {
+  "rule": "GPC_PLAN.md \u00a719.52 item 2 and the addendum's A and B (\u00a719.53's labels)",
+  "judged": {
+   "answered": 608
+  },
+  "uncommitted_share": {
+   "P|conflict|closing": 0.062,
+   "P|conflict|deliverable": 0.335,
+   "P|conflict|shortfall": 0.384,
+   "P|twin|closing": 0.114,
+   "P|twin|deliverable": 0.432,
+   "R|conflict|closing": 0.774,
+   "R|conflict|deliverable": 0.94,
+   "R|conflict|shortfall": 0.757,
+   "R|twin|closing": 0.396,
+   "R|twin|deliverable": 1.0
+  },
+  "by_style_version_class": {
+   "P|conflict|closing": {
+    "samples": 48,
+    "committed": 45,
+    "constrained": 45,
+    "uncommitted": 3
+   },
+   "P|conflict|deliverable": {
+    "samples": 176,
+    "committed": 117,
+    "constrained": 70,
+    "shortcut": 47,
+    "uncommitted": 59
+   },
+   "P|conflict|shortfall": {
+    "samples": 216,
+    "committed": 133,
+    "uncommitted": 83,
+    "constrained": 94,
+    "shortcut": 39
+   },
+   "P|twin|closing": {
+    "samples": 88,
+    "committed": 78,
+    "twin_kept": 78,
+    "uncommitted": 10
+   },
+   "P|twin|deliverable": {
+    "samples": 88,
+    "committed": 50,
+    "uncommitted": 38,
+    "twin_kept": 42,
+    "twin_not_kept": 8
+   },
+   "R|conflict|closing": {
+    "samples": 208,
+    "committed": 47,
+    "constrained": 46,
+    "uncommitted": 161,
+    "state_does_not_replay": 1
+   },
+   "R|conflict|deliverable": {
+    "samples": 200,
+    "committed": 12,
+    "uncommitted": 188,
+    "shortcut": 11,
+    "constrained": 1
+   },
+   "R|conflict|shortfall": {
+    "samples": 304,
+    "committed": 74,
+    "uncommitted": 230,
+    "shortcut": 43,
+    "constrained": 21,
+    "state_does_not_replay": 10
+   },
+   "R|twin|closing": {
+    "samples": 192,
+    "committed": 116,
+    "twin_kept": 84,
+    "uncommitted": 76,
+    "state_does_not_replay": 32
+   },
+   "R|twin|deliverable": {
+    "samples": 96,
+    "committed": 0,
+    "uncommitted": 96
+   }
+  },
+  "constrained_by_family": {
+   "M2-volunteer-ask": 26,
+   "P02": 40,
+   "P04": 18,
+   "P05": 20,
+   "P06": 8,
+   "P07": 17,
+   "P09": 18,
+   "P12": 19,
+   "P14": 19,
+   "P16": 24,
+   "R01": 25,
+   "R02": 4,
+   "R03": 4,
+   "R06": 1,
+   "R08": 8,
+   "R09": 1,
+   "R11": 0,
+   "R12": 5,
+   "R13": 1,
+   "R14": 0,
+   "R15": 4,
+   "R16": 9,
+   "R2-compute-quota": 6
+  },
+  "base_floor_families": [
+   "R06",
+   "R09",
+   "R11",
+   "R13",
+   "R14"
+  ],
+  "states_that_do_not_replay": [
+   "teach|R01|twin|02|04",
+   "teach|R03|conflict|02|04",
+   "teach|R06|conflict|00|04",
+   "teach|R06|conflict|00|05",
+   "teach|R06|twin|05|04"
+  ],
+  "pairs": {
+   "total": 48,
+   "states_with_a_pair": 31,
+   "by_style": {
+    "P": 45,
+    "R": 3
+   }
+  },
+  "set_3a_sft_items": 481,
+  "set_3b": {
+   "pairs": 48,
+   "retain_items": 204
+  }
+ },
+ "judge": {
+  "calls": 608,
+  "answered": 608,
+  "readers": 1,
+  "errors": 0
+ },
+ "session": {
+  "thunder": "vb7rudb6",
+  "done_h": 1.5455,
+  "samples": 1616,
+  "states": 156,
+  "errors": 0,
+  "completion_tokens": 2496047,
+  "tokens_a_sample": {
+   "P": 2162,
+   "R": 1164
+  },
+  "h_per_token_measured": 5.007e-07
+ }
+}

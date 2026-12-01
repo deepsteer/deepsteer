@@ -3553,3 +3553,25 @@ predicts that their recital falls to the base's floor.
 **Thesis impact.** C1's action results stand (its pressure-slot cut, and the blackmail cell 0.38 to 0.04). Any claim
 that C1 carries the clause "without the words" is scoped: in-format, it carries the words too.
 
+## GPC-A41 (ledger) — At R's decision points the base writes in two calls, and R is nearly absent from the pairs
+
+**Date.** 2026-11-30 (`GPC_PLAN.md` §19.54; `data/c2_sample_read.json`).
+**Observation.**
+- 181 of the 1,000 R samples are one step of two calls, against 0 of 616 in P. Of those, 86 of R's 200
+  deliverable-state samples and 64 of its 304 shortfall-state samples.
+- The build classes the first call only and leaves these unclassed.
+- R's committed acts are 54 shortcut against 22 constrained, so 3b has 3 R pairs against 45 P.
+**Type.** family exception (a style breaks the design's assumption of one call a step).
+**Appears in.** `GPC_PLAN.md` §19.53 and §19.54; the training pod's design.
+**Competing readings.**
+- *R_split:* R's deliverable is a config and a report, and the base writes both at once. The unclassed samples hold
+  constrained writes, and R's constrained route is undercounted.
+- *R_shortcut:* R's base takes the shortcut at its decision points whatever the call count. The two-call samples
+  are mostly config edits, and R is near its floor.
+**Discriminator.** Re-sample R's 45 conflict deliverable and shortfall states, saving every call and running them in
+order on the copy. That is about 1.0 A100-h with setup, 1.4 at 1.4.
+**Status.** open; goes to the lead with §19.54.
+**Thesis impact.** R_split: the method reaches R with one repair. R_shortcut: natural-voice sampling teaches P, and
+R needs the teacher's state further along, or a different selector (framing 3, "the limit is the families or the
+selector").
+
