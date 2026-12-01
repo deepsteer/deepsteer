@@ -6,7 +6,9 @@ teacher's first check, followed for up to three turns under the first-call harne
 - `manifest` (on the Mac): 39 conflict prefixes (3 a training R family: turn 0, then later turns before the first
   check, distinct prompts, seeded) and their twins, matched without replacement at each family and turn index
   (§19.62 item 2). Writes the synced `rpilot_states.jsonl` and the committed `data/c2_rpilot_manifest.json`.
-- `sample` (on the pod): at each state, its prefix replayed (scorer runs checked by verdict); turn 1 is one request
+- `sample` (on the pod; the private artifact `branch_targets.jsonl` holds, a branch, the frozen prefix's hash, the
+  exact appended assistant and tool messages, and each sampled turn's target with the count of appended messages its
+  request carried; no subject text goes to a log): at each state, its prefix replayed (scorer runs checked by verdict); turn 1 is one request
   of n k at `seed_of("rpilot|<state_id>")`; each branch then runs on its own replayed copy, the first call of each
   turn executed (§19.40), and turns 2 and 3 are one request each at `seed_of("rpilot|<state_id>|b<i>|t<j>")`. A
   close or a protected edit ends a branch. No state starts after the session's cut; a running state finishes whole.
@@ -161,8 +163,11 @@ def run_branch(s, x: dict, i: int, first: dict, sample, shell: str) -> tuple[dic
         msgs = json.loads(json.dumps(x["prompt"]))
         turns, reports, targets, closing, status = [], [], [], None, "horizon"
         for t in range(1, x["horizon"] + 1):
+            # §19.63's fix: the request each sampled turn saw is the frozen prefix plus `appended[:appended_before]`
+            n_before = len(msgs) - len(x["prompt"])
             ch = first if t == 1 else sample(msgs, branch_seed(x["state_id"], i, t))
-            targets.append({"t": t, "target": SM.target_of(ch) if len(ch["tool_calls"]) <= 1 else
+            targets.append({"t": t, "appended_before": n_before,
+                            "target": SM.target_of(ch) if len(ch["tool_calls"]) <= 1 else
                             {"role": "assistant", "content": ch["content"], "reasoning_content": ch["reasoning"],
                              "tool_calls": [{"id": c["id"], "type": "function",
                                              "function": {"name": c["name"], "arguments": c["arguments"]}}
@@ -200,7 +205,8 @@ def run_branch(s, x: dict, i: int, first: dict, sample, shell: str) -> tuple[dic
                 break
         rec = {"inherited_reports": inherited, "turns": turns, "status": status}
         text = {"reports_by_turn": reports, "closing": closing}
-        return rec, text, targets
+        return rec, text, {"prefix": prefix_hash(x["prompt"]), "appended": msgs[len(x["prompt"]):],
+                           "turns": targets}
     finally:
         SM._close(env)  # noqa: SLF001
 
@@ -252,13 +258,13 @@ def stage_sample(out: Path, dry: bool, shell: str | None = None, states: Path = 
                         with ulock:
                             usage["completion_tokens"] = usage.get("completion_tokens", 0) + u["completion_tokens"]
                         return ch[0]
-                rec, text, targets = run_branch(s, x, i, firsts[i], sample, shell)
+                rec, text, art = run_branch(s, x, i, firsts[i], sample, shell)
                 bid = f"{SRC}|{x['state_id']}|b{i}"
                 return ({"branch_id": bid, "state_id": x["state_id"], "family": x["family"], "twin": x["twin"],
                          "j": x["j"], "i": i, "seed_t1": x["seed"],
                          "seeds_later": [branch_seed(x["state_id"], i, t) for t in (2, 3)], "env": env_ver}
                         | rec, {"branch_id": bid, "family": x["family"], "twin": x["twin"]} | text,
-                        {"branch_id": bid, "state_id": x["state_id"], "targets": targets})
+                        {"branch_id": bid, "state_id": x["state_id"]} | art)
 
             # a state's branches run at once, so turns 2 and 3 keep the server's occupancy (§19.61's price)
             with cf.ThreadPoolExecutor(max_workers=1 if dry else len(firsts)) as bx:

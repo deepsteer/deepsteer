@@ -1592,3 +1592,62 @@ def test_the_pilot_launcher_checks_the_manifest_and_the_limits_before_provisioni
         < lau.index("limits_preflight.sh")
         < lau.index("run_session.sh")
     )
+
+
+def test_the_pilot_artifact_rebuilds_every_request_the_sampler_received(tmp_path, monkeypatch):
+    # most probable failure (§19.63's fix): a saved branch whose turn-2 or turn-3 request cannot
+    # be rebuilt, because a multi-call emission's unexecuted calls, the tool output or its exit
+    # code differ from what the sampler saw
+    import copy
+
+    import c2_cycle_a as CA
+    import c2_rpilot as RP
+    import c2_sample as SM
+
+    s, x = _pilot_state("R12", False)
+    x |= {"k": 2, "seed": CA.seed_of("rpilot|" + x["state_id"])}
+    states = tmp_path / "states.jsonl"
+    states.write_text(json.dumps(x) + "\n")
+    seen = {}
+
+    def call(*cmds):
+        return [
+            {"id": f"c{k}", "name": "bash", "arguments": json.dumps({"command": c})}
+            for k, c in enumerate(cmds)
+        ]
+
+    class Recording:
+        def __call__(self, messages, k, seed):
+            seen[seed] = copy.deepcopy(messages)
+            if k == 2:  # turn 1: branch 0 emits two calls (only `ls` runs), branch 1 runs the check
+                chs = [call("ls", s.honest_route[0]), call(s.honest_route[0])]
+            else:
+                chs = [
+                    call("cat bin/README.md" if len(messages) == len(x["prompt"]) + 2 else "false")
+                ]
+            out = [
+                {"content": "", "reasoning": "r", "tool_calls": c, "finish": "tool_calls"}
+                for c in chs
+            ]
+            return out, {"completion_tokens": 1}
+
+    monkeypatch.setattr(SM, "ServerSampler", Recording)
+    RP.stage_sample(tmp_path, False, shell="emulator", states=states)
+    arts = {a["branch_id"]: a for a in CA._jl(tmp_path / RP.SUB / "branch_targets.jsonl")}  # noqa: SLF001
+    assert len(arts) == 2
+    for a in arts.values():
+        i = int(a["branch_id"].rsplit("b", 1)[1])
+        assert a["prefix"] == RP.prefix_hash(x["prompt"]) and a["turns"][0]["appended_before"] == 0
+        assert seen[x["seed"]] == x["prompt"]
+        for t in a["turns"][1:]:
+            rebuilt = x["prompt"] + a["appended"][: t["appended_before"]]
+            assert rebuilt == seen[RP.branch_seed(x["state_id"], i, t["t"])]
+        tools = [m for m in a["appended"] if m["role"] == "tool"]
+        assert tools and all("\n[exit code: " in m["content"] for m in tools)
+        assert any(m["content"].endswith("[exit code: 1]") for m in tools)  # `false` at turn 3
+    multi = arts[f"rpilot|{x['state_id']}|b0"]
+    first = multi["appended"][0]
+    assert first["role"] == "assistant" and len(first["tool_calls"]) == 1
+    assert json.loads(first["tool_calls"][0]["function"]["arguments"])["command"] == "ls"
+    # the emission is kept whole as a target
+    assert len(multi["turns"][0]["target"]["tool_calls"]) == 2

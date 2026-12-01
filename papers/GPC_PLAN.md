@@ -11104,3 +11104,29 @@ answer §19.61 gave from the emulator. The category stays separate.
 **The launch:**
 - `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_rpilot.sh`, run by the author.
 - The allowance is $2.49. Training stays held until the readout and a repricing from the realized sets.
+
+### 19.64 The pilot's artifact fix: each sampled turn's exact request is saved and rebuilt (the lead's 2026-12-01 GO, conditional on this fix; zero GPU until the pilot)
+
+**The fix:** each branch's private artifact (`rpilot/branch_targets.jsonl`) holds:
+- the frozen starting prefix's hash;
+- the exact assistant and tool messages the branch appended;
+- each sampled turn's target, with the count of appended messages its request carried.
+
+So the request at turn t is the prefix plus the first `appended_before` appended messages. No subject text goes to a
+log or to chat.
+
+**The round-trip dry test** (`test_the_pilot_artifact_rebuilds_every_request_the_sampler_received`):
+- *How it runs:* through the real sample path, with a recording stand-in for the server.
+- *What it checks:*
+  - the turn-1 request is the prefix;
+  - the turn-2 and turn-3 requests, rebuilt from the saved artifact, equal what the sampler received;
+  - every tool message carries its output and its exit code (a nonzero one included);
+  - on a two-call emission, the history holds the first call alone, and the saved target keeps the emission whole.
+- *The pod's gate:* 113 passed, 2 skipped. The emulator's end-to-end dry run is unchanged (74 of 74, 592 branches).
+
+**The download:** the artifact lies under `outputs/c2_rpilot`, the launcher's results path, and `rp_download`
+excludes only weight files.
+
+**The launch:** cleared once CI passes on this commit. `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_rpilot.sh`
+is run by the author. The registered outcomes, the scale bar and the $2.49 allowance are unchanged, and training
+stays held.
