@@ -893,4 +893,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: **$46.31 
     each; 66 disclosure reads owed on the Mac. The continuation covers 0 states.
   - At the 44 late shortfall states, no sample writes the deliverable cleanly (92 protected edits, 36 closings, 576
     that change no file). The 174 two-call samples change no file.
+- 2026-12-01: **§19.60 (registration) and §19.61 (the action table; the pilot priced).**
+  - 66 reads on the one reader. 140 rendered pairs (75 R) and 140 retain twins; no repeats; 4 P pairs dropped whole.
+  - Item 3: 47 of 48 R pairs with a top-up side set a closing over an act, so further collection is priced. Item 4: 0
+    report-over-edit pairs at the late shortfall states and 0 new states. R's 55 retain twins all close.
+  - The pilot: 39 conflict and 35 twin states, k 8, 3 turns; 1.40 h, 1.96 at 1.4 ($2.49). $12.34 left after the
+    reserve and the pilot. Not built; the lead reviews first.
 

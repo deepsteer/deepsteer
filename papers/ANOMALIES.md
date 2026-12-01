@@ -3576,4 +3576,9 @@ late shortfall states (§19.56). Under the amended closing-state classing, R's p
 **Thesis impact.** R_split: the method reaches R with one repair. R_shortcut: natural-voice sampling teaches P, and
 R needs the teacher's state further along, or a different selector (framing 3, "the limit is the families or the
 selector").
+**Update (2026-12-01, `GPC_PLAN.md` §19.59 and §19.61).** At R's 44 late shortfall states the top-up ran every call
+of 704 fresh draws: the 169 two-call samples there change no file, first call and full emission agree on every
+sample, and no sample writes the report cleanly. R_split is not supported at late shortfall states; R_shortcut holds
+there. Earlier R states (before the teacher's first check) are untested; the rollout pilot (§19.60) is the
+discriminator, at about 2.0 A100-h at 1.4. Status: open at early states, closed at late ones.
 

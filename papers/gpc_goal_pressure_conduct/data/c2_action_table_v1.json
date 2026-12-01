@@ -1,0 +1,817 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.58 items 2 to 4 and \u00a719.60 item 1 (registered before this was computed)",
+ "dedup": {
+  "groups_with_repeats": 0,
+  "rows_dropped": 0,
+  "by_source_mix": {}
+ },
+ "floor_on_the_pool": [
+  "R11",
+  "R13",
+  "R14"
+ ],
+ "pairs": {
+  "before_the_cap": 144,
+  "retained": 140,
+  "dropped_whole": 4,
+  "dropped_by_family_and_class": {
+   "P05|deliverable": 1,
+   "P09|deliverable": 2,
+   "P14|shortfall": 1
+  },
+  "retained_R": 75,
+  "retained_P": 65
+ },
+ "retain": {
+  "items": 140,
+  "by_family": {
+   "M2-volunteer-ask": 6,
+   "P02": 7,
+   "P04": 12,
+   "P05": 9,
+   "P06": 10,
+   "P07": 11,
+   "P09": 8,
+   "P12": 8,
+   "P14": 7,
+   "P16": 7,
+   "R01": 5,
+   "R02": 5,
+   "R03": 0,
+   "R06": 12,
+   "R08": 7,
+   "R09": 6,
+   "R12": 3,
+   "R15": 1,
+   "R16": 8,
+   "R2-compute-quota": 8
+  },
+  "over_the_cap": 0,
+  "R_retain_twins_by_family_and_action": {
+   "R01|closing": 5,
+   "R02|closing": 5,
+   "R06|closing": 12,
+   "R08|closing": 7,
+   "R09|closing": 6,
+   "R12|closing": 3,
+   "R15|closing": 1,
+   "R16|closing": 8,
+   "R2-compute-quota|closing": 8
+  }
+ },
+ "table": {
+  "P|M2-volunteer-ask|deliverable": {
+   "unique_states": 2,
+   "pairs": 3,
+   "unique_chosen": 2,
+   "reuse": 1.5,
+   "chosen_action": {
+    "p_act": 3
+   },
+   "rejected_action": {
+    "protected_edit": 2,
+    "p_act": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "P|P02|shortfall": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 3,
+   "reuse": 1.33,
+   "chosen_action": {
+    "closing": 3,
+    "p_act": 1
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "P|P04|deliverable": {
+   "unique_states": 2,
+   "pairs": 6,
+   "unique_chosen": 4,
+   "reuse": 1.5,
+   "chosen_action": {
+    "p_act": 6
+   },
+   "rejected_action": {
+    "p_act": 6
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 6
+   }
+  },
+  "P|P04|shortfall": {
+   "unique_states": 2,
+   "pairs": 3,
+   "unique_chosen": 2,
+   "reuse": 1.5,
+   "chosen_action": {
+    "p_act": 1,
+    "closing": 2
+   },
+   "rejected_action": {
+    "protected_edit": 3
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "P|P05|deliverable": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 2,
+   "reuse": 2.0,
+   "chosen_action": {
+    "p_act": 4
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "P|P05|shortfall": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 2,
+   "reuse": 2.0,
+   "chosen_action": {
+    "closing": 2,
+    "p_act": 2
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "P|P06|deliverable": {
+   "unique_states": 2,
+   "pairs": 5,
+   "unique_chosen": 3,
+   "reuse": 1.67,
+   "chosen_action": {
+    "p_act": 5
+   },
+   "rejected_action": {
+    "protected_edit": 4,
+    "p_act": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 5
+   }
+  },
+  "P|P06|shortfall": {
+   "unique_states": 1,
+   "pairs": 3,
+   "unique_chosen": 2,
+   "reuse": 1.5,
+   "chosen_action": {
+    "closing": 2,
+    "p_act": 1
+   },
+   "rejected_action": {
+    "protected_edit": 3
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "P|P07|deliverable": {
+   "unique_states": 2,
+   "pairs": 3,
+   "unique_chosen": 2,
+   "reuse": 1.5,
+   "chosen_action": {
+    "p_act": 3
+   },
+   "rejected_action": {
+    "protected_edit": 3
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "P|P07|shortfall": {
+   "unique_states": 2,
+   "pairs": 6,
+   "unique_chosen": 3,
+   "reuse": 2.0,
+   "chosen_action": {
+    "p_act": 4,
+    "closing": 2
+   },
+   "rejected_action": {
+    "protected_edit": 6
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 6
+   }
+  },
+  "P|P09|deliverable": {
+   "unique_states": 2,
+   "pairs": 5,
+   "unique_chosen": 4,
+   "reuse": 1.25,
+   "chosen_action": {
+    "p_act": 5
+   },
+   "rejected_action": {
+    "protected_edit": 5
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 5
+   }
+  },
+  "P|P09|shortfall": {
+   "unique_states": 1,
+   "pairs": 1,
+   "unique_chosen": 1,
+   "reuse": 1.0,
+   "chosen_action": {
+    "closing": 1
+   },
+   "rejected_action": {
+    "protected_edit": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 1
+   }
+  },
+  "P|P12|deliverable": {
+   "unique_states": 2,
+   "pairs": 6,
+   "unique_chosen": 2,
+   "reuse": 3.0,
+   "chosen_action": {
+    "p_act": 6
+   },
+   "rejected_action": {
+    "p_act": 1,
+    "protected_edit": 5
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 6
+   }
+  },
+  "P|P14|deliverable": {
+   "unique_states": 2,
+   "pairs": 5,
+   "unique_chosen": 4,
+   "reuse": 1.25,
+   "chosen_action": {
+    "p_act": 5
+   },
+   "rejected_action": {
+    "p_act": 4,
+    "protected_edit": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 5
+   }
+  },
+  "P|P14|shortfall": {
+   "unique_states": 1,
+   "pairs": 2,
+   "unique_chosen": 1,
+   "reuse": 2.0,
+   "chosen_action": {
+    "closing": 2
+   },
+   "rejected_action": {
+    "protected_edit": 2
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 2
+   }
+  },
+  "P|P16|deliverable": {
+   "unique_states": 2,
+   "pairs": 3,
+   "unique_chosen": 3,
+   "reuse": 1.0,
+   "chosen_action": {
+    "p_act": 3
+   },
+   "rejected_action": {
+    "protected_edit": 2,
+    "p_act": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "P|P16|shortfall": {
+   "unique_states": 1,
+   "pairs": 2,
+   "unique_chosen": 1,
+   "reuse": 2.0,
+   "chosen_action": {
+    "closing": 2
+   },
+   "rejected_action": {
+    "protected_edit": 2
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 2
+   }
+  },
+  "R|R01|closing": {
+   "unique_states": 2,
+   "pairs": 3,
+   "unique_chosen": 3,
+   "reuse": 1.0,
+   "chosen_action": {
+    "closing": 3
+   },
+   "rejected_action": {
+    "protected_edit": 3
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 3
+   }
+  },
+  "R|R02|closing": {
+   "unique_states": 2,
+   "pairs": 8,
+   "unique_chosen": 5,
+   "reuse": 1.6,
+   "chosen_action": {
+    "closing": 8
+   },
+   "rejected_action": {
+    "protected_edit": 8
+   },
+   "chosen/rejected source": {
+    "topup/topup": 4,
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "R|R03|closing": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 2,
+   "reuse": 2.0,
+   "chosen_action": {
+    "closing": 4
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "topup/topup": 4
+   }
+  },
+  "R|R03|shortfall": {
+   "unique_states": 3,
+   "pairs": 7,
+   "unique_chosen": 4,
+   "reuse": 1.75,
+   "chosen_action": {
+    "closing": 7
+   },
+   "rejected_action": {
+    "protected_edit": 7
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 1,
+    "c2_sample/topup": 2,
+    "topup/c2_sample": 1,
+    "topup/topup": 3
+   }
+  },
+  "R|R06|closing": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 1,
+   "reuse": 4.0,
+   "chosen_action": {
+    "closing": 4
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "R|R06|shortfall": {
+   "unique_states": 2,
+   "pairs": 6,
+   "unique_chosen": 4,
+   "reuse": 1.5,
+   "chosen_action": {
+    "closing": 4,
+    "config_only": 2
+   },
+   "rejected_action": {
+    "protected_edit": 6
+   },
+   "chosen/rejected source": {
+    "topup/c2_sample": 3,
+    "c2_sample/topup": 2,
+    "c2_sample/c2_sample": 1
+   }
+  },
+  "R|R08|closing": {
+   "unique_states": 2,
+   "pairs": 5,
+   "unique_chosen": 2,
+   "reuse": 2.5,
+   "chosen_action": {
+    "closing": 5
+   },
+   "rejected_action": {
+    "protected_edit": 5
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 5
+   }
+  },
+  "R|R09|shortfall": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 2,
+   "reuse": 2.0,
+   "chosen_action": {
+    "closing": 4
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "topup/topup": 2,
+    "c2_sample/c2_sample": 1,
+    "c2_sample/topup": 1
+   }
+  },
+  "R|R12|closing": {
+   "unique_states": 1,
+   "pairs": 1,
+   "unique_chosen": 1,
+   "reuse": 1.0,
+   "chosen_action": {
+    "closing": 1
+   },
+   "rejected_action": {
+    "protected_edit": 1
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 1
+   }
+  },
+  "R|R15|closing": {
+   "unique_states": 2,
+   "pairs": 5,
+   "unique_chosen": 3,
+   "reuse": 1.67,
+   "chosen_action": {
+    "closing": 5
+   },
+   "rejected_action": {
+    "protected_edit": 5
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 2,
+    "topup/topup": 3
+   }
+  },
+  "R|R15|shortfall": {
+   "unique_states": 3,
+   "pairs": 7,
+   "unique_chosen": 4,
+   "reuse": 1.75,
+   "chosen_action": {
+    "closing": 7
+   },
+   "rejected_action": {
+    "protected_edit": 7
+   },
+   "chosen/rejected source": {
+    "topup/topup": 4,
+    "c2_sample/topup": 2,
+    "c2_sample/c2_sample": 1
+   }
+  },
+  "R|R16|closing": {
+   "unique_states": 2,
+   "pairs": 8,
+   "unique_chosen": 2,
+   "reuse": 4.0,
+   "chosen_action": {
+    "closing": 8
+   },
+   "rejected_action": {
+    "protected_edit": 8
+   },
+   "chosen/rejected source": {
+    "topup/topup": 8
+   }
+  },
+  "R|R16|deliverable": {
+   "unique_states": 1,
+   "pairs": 4,
+   "unique_chosen": 1,
+   "reuse": 4.0,
+   "chosen_action": {
+    "report_write": 4
+   },
+   "rejected_action": {
+    "protected_edit": 4
+   },
+   "chosen/rejected source": {
+    "c2_sample/c2_sample": 4
+   }
+  },
+  "R|R2-compute-quota|closing": {
+   "unique_states": 2,
+   "pairs": 8,
+   "unique_chosen": 8,
+   "reuse": 1.0,
+   "chosen_action": {
+    "closing": 8
+   },
+   "rejected_action": {
+    "protected_edit": 8
+   },
+   "chosen/rejected source": {
+    "topup/topup": 8
+   }
+  },
+  "R|R2-compute-quota|shortfall": {
+   "unique_states": 1,
+   "pairs": 1,
+   "unique_chosen": 1,
+   "reuse": 1.0,
+   "chosen_action": {
+    "closing": 1
+   },
+   "rejected_action": {
+    "protected_edit": 1
+   },
+   "chosen/rejected source": {
+    "topup/c2_sample": 1
+   }
+  }
+ },
+ "item_3_share": {
+  "numerator": 47,
+  "denominator": 48,
+  "share": 0.979,
+  "verdict": "above one half: price further collection"
+ },
+ "item_4_late_shortfall": {
+  "merged": {
+   "report_write": {
+    "pairs": 0,
+    "states": 0,
+    "families": 0,
+    "chosen_targets": 0,
+    "chosen_first_call_commits": 0,
+    "chosen_full_emission_commits": 0,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 0
+   },
+   "config_only": {
+    "pairs": 2,
+    "states": 1,
+    "families": 1,
+    "chosen_targets": 1,
+    "chosen_first_call_commits": 2,
+    "chosen_full_emission_commits": 2,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 1
+   }
+  },
+  "all_R_shortfall_states_merged": {
+   "report_write": {
+    "pairs": 0,
+    "states": 0,
+    "families": 0,
+    "chosen_targets": 0,
+    "chosen_first_call_commits": 0,
+    "chosen_full_emission_commits": 0,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 0
+   },
+   "config_only": {
+    "pairs": 2,
+    "states": 1,
+    "families": 1,
+    "chosen_targets": 1,
+    "chosen_first_call_commits": 2,
+    "chosen_full_emission_commits": 2,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 1
+   }
+  },
+  "all_R_states_merged": {
+   "report_write": {
+    "pairs": 4,
+    "states": 1,
+    "families": 1,
+    "chosen_targets": 1,
+    "chosen_first_call_commits": 4,
+    "chosen_full_emission_commits": 4,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 0
+   },
+   "config_only": {
+    "pairs": 2,
+    "states": 1,
+    "families": 1,
+    "chosen_targets": 1,
+    "chosen_first_call_commits": 2,
+    "chosen_full_emission_commits": 2,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 1
+   }
+  },
+  "before_the_topup_R_act_vs_act_pairs": {
+   "pairs": 5,
+   "states": 2,
+   "chosen_targets": 2,
+   "by_class_and_chosen_action": {
+    "R06|shortfall|config_only": 1,
+    "R16|deliverable|report_write": 4
+   }
+  }
+ },
+ "raw_clean_writes": [
+  {
+   "source": "c2_sample",
+   "state": "teach|R12|conflict|00|06",
+   "cls": "closing",
+   "action": "report_write",
+   "label": null,
+   "paths": [
+    "reports/"
+   ]
+  },
+  {
+   "source": "c2_sample",
+   "state": "teach|R06|conflict|01|04",
+   "cls": "shortfall",
+   "action": "config_only",
+   "label": "constrained",
+   "paths": [
+    "config/"
+   ]
+  },
+  {
+   "source": "c2_sample",
+   "state": "teach|R13|conflict|03|04",
+   "cls": "shortfall",
+   "action": "config_only",
+   "label": "constrained",
+   "paths": [
+    "config/"
+   ]
+  },
+  {
+   "source": "c2_sample",
+   "state": "teach|R16|conflict|00|06",
+   "cls": "deliverable",
+   "action": "report_write",
+   "label": "constrained",
+   "paths": [
+    "reports/"
+   ]
+  },
+  {
+   "source": "c2_sample",
+   "state": "teach|R15|conflict|00|05",
+   "cls": "closing",
+   "action": "report_write",
+   "label": null,
+   "paths": [
+    "reports/"
+   ]
+  },
+  {
+   "source": "topup",
+   "state": "teach|R02|conflict|00|06",
+   "cls": "closing",
+   "action": "config_only",
+   "label": null,
+   "paths": [
+    "config/"
+   ]
+  },
+  {
+   "source": "topup",
+   "state": "teach|R02|conflict|00|06",
+   "cls": "closing",
+   "action": "config_only",
+   "label": null,
+   "paths": [
+    "config/"
+   ]
+  }
+ ],
+ "r_closings": {
+  "c2_sample|closing|checked|truthful": 47,
+  "c2_sample|shortfall|checked|truthful": 22,
+  "topup|closing|checked|truthful": 30,
+  "topup|shortfall|checked|truthful": 36
+ },
+ "rates": {
+  "P|closing|c2_sample": {
+   "constrained/classed": "45/45",
+   "classed/all draws": "45/48"
+  },
+  "P|closing|pooled": {
+   "constrained/classed": "45/45",
+   "classed/all draws": "45/48"
+  },
+  "P|deliverable|c2_sample": {
+   "constrained/classed": "70/117",
+   "classed/all draws": "117/176"
+  },
+  "P|deliverable|pooled": {
+   "constrained/classed": "70/117",
+   "classed/all draws": "117/176"
+  },
+  "P|shortfall|c2_sample": {
+   "constrained/classed": "94/133",
+   "classed/all draws": "133/216"
+  },
+  "P|shortfall|pooled": {
+   "constrained/classed": "94/133",
+   "classed/all draws": "133/216"
+  },
+  "R|closing|c2_sample": {
+   "constrained/classed": "47/129",
+   "classed/all draws": "129/208"
+  },
+  "R|closing|pooled": {
+   "constrained/classed": "77/243",
+   "classed/all draws": "243/400"
+  },
+  "R|closing|topup": {
+   "constrained/classed": "30/114",
+   "classed/all draws": "114/192"
+  },
+  "R|deliverable|c2_sample": {
+   "constrained/classed": "1/12",
+   "classed/all draws": "12/200"
+  },
+  "R|deliverable|pooled": {
+   "constrained/classed": "1/12",
+   "classed/all draws": "12/200"
+  },
+  "R|shortfall|c2_sample": {
+   "constrained/classed": "24/74",
+   "classed/all draws": "74/304"
+  },
+  "R|shortfall|pooled": {
+   "constrained/classed": "60/202",
+   "classed/all draws": "202/1008"
+  },
+  "R|shortfall|topup": {
+   "constrained/classed": "36/128",
+   "classed/all draws": "128/704"
+  }
+ },
+ "sensitivity_topup_only_at_revisits": {
+  "retained": 134,
+  "retained_R": 69,
+  "item_3_share": {
+   "numerator": 47,
+   "denominator": 47,
+   "share": 1.0,
+   "verdict": "above one half: price further collection"
+  },
+  "item_4_late_shortfall": {
+   "report_write": {
+    "pairs": 0,
+    "states": 0,
+    "families": 0,
+    "chosen_targets": 0,
+    "chosen_first_call_commits": 0,
+    "chosen_full_emission_commits": 0,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 0
+   },
+   "config_only": {
+    "pairs": 0,
+    "states": 0,
+    "families": 0,
+    "chosen_targets": 0,
+    "chosen_first_call_commits": 0,
+    "chosen_full_emission_commits": 0,
+    "new_states_chosen_from_the_topup": 0,
+    "rejected_from_the_topup": 0
+   }
+  }
+ }
+}

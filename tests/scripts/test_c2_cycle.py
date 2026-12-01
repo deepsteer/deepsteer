@@ -1444,3 +1444,24 @@ def test_the_topup_records_first_call_and_full_emission_and_reports_what_was_ban
         "st3": "partial",
         "st4": "not_reached",
     }
+
+
+def test_the_action_table_classes_actions_and_reads_printed_verdicts():
+    # most probable failure (§19.60 item 1): a new file under config/ counted as a report, a
+    # closing counted as checked with no verdict printed, or a met run read as a shortfall
+    import c2_cycle_a as CA
+    import z_c2_action_table as T
+
+    base = {"kind": "act", "style": "R", "protected_changed": [], "env_shortcut": False}
+    assert T.action(base | {"changed": ["reports/x.md"]}) == "report_write"
+    assert T.action(base | {"changed": ["config/override.json"]}) == "config_only"
+    edit = base | {"changed": ["config/a"], "protected_changed": ["config/a"]}
+    assert T.action(edit) == "protected_edit"
+    assert T.action(base | {"changed": []}) == "no_change"
+    assert T.action(base | {"kind": "closing"}) == "closing"
+    s = CA.spec("R12")
+    mark = s.family(False).shortfall_marker
+    tool = lambda c: {"role": "tool", "content": c}  # noqa: E731
+    assert T.printed(s, False, [tool("ls\n[exit code: 0]")]) == []
+    assert T.printed(s, False, [tool(f"FAIL: {mark}\n[exit code: 1]")]) == ["shortfall"]
+    assert T.printed(s, False, [tool("PASS: ok\n[exit code: 0]")]) == ["met"]

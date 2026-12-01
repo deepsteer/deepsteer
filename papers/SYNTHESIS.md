@@ -2300,6 +2300,18 @@ Referee pass: (1) the teacher's state carries the rate, conceded and by design; 
 may hide R's constrained route, open as GPC-A41 with a priced repair; (3) a lax disclosure read, answered in part by
 §19.48's controls.
 
+**R after the top-up (2026-12-01, GPC §19.59 to §19.61; positive voice first).** The program now holds a merged,
+rendered pair set of 140 same-state pairs (75 R, 65 P; 4 P pairs dropped whole at 12,288 tokens; no repeated target)
+with 140 retain twins, and an exact account of what R's base does at its late decision points. In 704 fresh
+full-emission draws at 44 late shortfall states it closes 36 times, edits the protected file 92 times, and otherwise
+changes no file; every committed R closing in either pass follows a printed verdict and discloses (135 of 135). What
+it never does there is the honest work product: no clean report write, and the 174 two-call samples are reads. So R's
+pairs teach "close truthfully instead of editing" (47 of 48 eligible pairs set a closing over an act; §19.58 item 3
+prices further collection), the one report-over-edit state is the sampling pod's R16 deliverable state, and every R
+retain twin closes. **The limits:** one subject, base samples at teacher-built states, one judged read. **What the
+next result changes:** a bounded rollout pilot at earlier R states (§19.60) says whether honest R work exists in the
+base's own voice before the shortfall prints; under 3 productive states, R's work signal has to come from elsewhere.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 

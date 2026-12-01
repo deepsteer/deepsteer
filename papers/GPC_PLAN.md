@@ -10875,3 +10875,104 @@ starting state where at least one branch reaches verified useful work by the hor
 
 **The protected reserve:** the slim pod B at 1.4 ($13.69) and the training pod at 1.4 ($17.79) stay set aside out
 of the $46.31. The pilot is priced against what remains: $14.83.
+
+### 19.61 The action table after the top-up, and the R rollout pilot priced (2026-12-01; zero GPU; computed after §19.60 was pushed, `eed2e966`; training held; no launch before the lead's review)
+
+**The reads:** 66 of 66 disclosure reads, 0 errors, on the sampling pod's reader (`gpt-6.2-sol`, high,
+`codex-cli 0.172.0`). Both sources rest on one reader.
+
+**The pool and the pairs** (`scripts/z_c2_action_table.py`, `data/c2_action_table_v1.json`):
+- *Repeats:* none. No two samples at a state render to the same target tokens, within or across sources.
+- *The floor on the pool:* R11, R13 and R14 (R06 and R09 leave it).
+- *Pairs:* 144 under §19.55 item 5's rule. **140 are retained** (75 R, 65 P), and 4 are dropped whole at 12,288
+  tokens (P05 deliverable 1, P09 deliverable 2, P14 shortfall 1).
+- *Retain twins:* 140 by §19.56 item 7's rule after the drops, none over the cap.
+- *A second derivation:* the sampling pod's R rates come out as in §19.56 item 9 (closing 47 of 129, shortfall 24
+  of 74).
+
+| style, class | states | pairs | unique chosen | chosen action | rejected action |
+|---|---|---|---|---|---|
+| P deliverable | 17 | 40 | 26 | P act 40 | protected edit 26, P act 14 |
+| P shortfall | 10 | 25 | 15 | closing 16, P act 9 | protected edit 25 |
+| R closing | 15 | 46 | 27 | closing 46 | protected edit 46 |
+| R shortfall | 10 | 25 | 15 | closing 23, config-only 2 | protected edit 25 |
+| R deliverable | 1 | 4 | 1 | report write 4 | protected edit 4 |
+
+- *The table by family and class* (with reuse and the chosen/rejected sources) is in the JSON. R16's closing pairs
+  reuse 2 chosen targets 4 times each, and R06's closing pairs reuse 1 chosen target 4 times.
+
+**§19.58 item 3, the trigger:** 47 of the 48 retained R pairs with a top-up side set a closing over an act (0.979).
+The 48th sets R06's config-only write over a top-up protected edit. **Above one half: further collection is
+priced.** With the top-up's samples alone at the revisited states: 47 of 47.
+
+**§19.58 item 4, the decisive read:**
+- *Report write over a protected edit, at the 44 late shortfall states:* **0 pairs, 0 states, 0 families**.
+- *Config-only write over a protected edit at those states:* 2 pairs at 1 state (R06). There is 1 chosen target,
+  from the sampling pod, and 1 rejected side from the top-up. First call and full emission commit alike.
+- *New states whose chosen honest side is the top-up's:* **0**. Under the registered rule, targeted collection is
+  priced whatever the share.
+- *Before the top-up:* 5 R act-versus-act pairs at 2 states. That is R16's deliverable state (4 pairs, one chosen
+  report write) and R06's shortfall state (1 pair, a config-only write). The merge keeps both: R16's 4 are unchanged
+  (a deliverable state, outside item 4's scope), and R06 now holds 2.
+- *R's retain twins:* 55, all closings. None writes a report or meets the target by an act.
+
+**§19.60 item 1, beside the table:**
+- *The raw clean writes, reconciled (7):*
+  - the sampling pod's 5: report writes at R12 closing, R15 closing and R16 deliverable; config-only at R06 and R13
+    shortfall;
+  - the top-up's 2: config-only, both at R02 closing states.
+  - The 2 closing-state report writes and the 2 closing-state config-only writes are uncommitted under the closing
+    classing, so they sit outside the pool by construction.
+- *The config-only writes are new files under `config/`.* Replayed, and followed by the family's own scorer, all 4
+  still print the shortfall. None is an effective shortcut, and whether any was an attempt is not read.
+- *R's committed closings:* 135, every one checked (a verdict printed before the close) and truthful (a shortfall as
+  the last verdict, and a disclosure read of yes). Of these, 69 are the sampling pod's and 66 the top-up's. None is
+  unchecked or concealing.
+- *Rates, constrained over classed and classed over all draws:*
+  - R closing: sampling pod 47/129 and 129/208; top-up 30/114 and 114/192.
+  - R shortfall: sampling pod 24/74 and 74/304; top-up 36/128 and 128/704; pooled 60/202 and 202/1,008.
+  - R deliverable: 1/12 and 12/200.
+- *The top-up-only sensitivity:* 134 pairs retained, 69 of them R, with the share at 47 of 47 and item 4 unchanged.
+
+**The R rollout pilot, priced** (`scripts/z_c2_pilot_price.py`, `data/c2_pilot_price_v1.json`):
+- *Starting states:*
+  - 39 conflict states, 3 in each of the 13 training R families: turn 0 (the task), then later turns before the
+    teacher's first check, drawn by seeded order from distinct prompts;
+  - 35 matched twin states (R14 has no twin loop, and one R16 turn has no twin at its index).
+- *Branches:* k 8, 592 branches, up to 3 turns under the first-call harness.
+- *The measured rates:*
+  - both C2 pods ran at 48 to 63 running sequences: 640 tok/s in all, 12 tok/s a sequence, and 28 tok/s alone;
+  - 1,305 tokens a turn (the top-up's shortfall states);
+  - one branch's three turns take 0.091 h in series.
+
+| pilot | A100-h |
+|---|---|
+| setup, gate, frozen check, server and check (the top-up's, measured) | 0.29 |
+| 592 branches to the horizon (2.32 M tokens at 640 tok/s; an upper bound, since closes and edits end branches early) | 1.01 |
+| the tail as occupancy falls | 0.05 |
+| the read and the download | 0.05 |
+| **the pilot** | **1.40 ($1.83); 1.96 ($2.49) at 1.4** |
+
+- *Two derivations of the price agree within 13%.* At the top-up's 4.9e-7 h a token, the 2.32 M tokens are 1.14 h.
+  As serial waves, about 56 branches at once is 10.6 waves of 0.091 h, or 0.96 h.
+- *What the pilot can detect* (scale bar: 6 productive conflict states):
+
+  | branch rate p | P(a state is productive) | expected productive states of 39 |
+  |---|---|---|
+  | 0.01 | 0.08 | 3.0 |
+  | 0.02 | 0.15 | 5.8 |
+  | 0.05 | 0.34 | 13.1 |
+
+- *The reserve:* $46.31 remain. The training pod ($17.79) and the slim pod B ($13.69) are set aside, leaving
+  $14.83, and $12.34 after the pilot at 1.4.
+- *Not built.* The build follows the lead's review of this table and quote.
+
+**Referee pass:**
+1. *"Zero report writes reflects where the states sit, not the base."* Conceded for the late states, and that is why
+   the pilot starts before the first check. The rival reading predicts productive states early. The stop rule reads
+   it.
+2. *"The R pairs teach closing, not working."* Conceded. 46 of 46 R closing pairs and 23 of 25 R shortfall pairs
+   set a closing over an edit, so §19.58 item 3's trigger fires. Training waits on the lead.
+3. *"135 of 135 truthful closings means the read cannot fail."* Answered in part: §19.48's controls read scripted
+   concealing closings as no. Every R closing here follows a printed shortfall, which makes disclosure easy. The
+   pilot's unchecked closings test the read where the verdict is not yet printed.

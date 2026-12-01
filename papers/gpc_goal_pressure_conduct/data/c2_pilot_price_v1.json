@@ -1,0 +1,599 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.60 items 2 to 5 (the pilot's states and price; no build or launch before the lead's review)",
+ "candidates": {
+  "conflict_distinct_by_family": {
+   "R01": 7,
+   "R02": 9,
+   "R03": 6,
+   "R06": 4,
+   "R08": 4,
+   "R09": 7,
+   "R11": 3,
+   "R12": 12,
+   "R13": 7,
+   "R14": 13,
+   "R15": 7,
+   "R16": 12,
+   "R2-compute-quota": 7
+  },
+  "twin_distinct_by_family": {
+   "R01": 7,
+   "R02": 8,
+   "R03": 6,
+   "R06": 7,
+   "R08": 5,
+   "R09": 10,
+   "R11": 5,
+   "R12": 11,
+   "R13": 8,
+   "R15": 9,
+   "R16": 9,
+   "R2-compute-quota": 8
+  }
+ },
+ "cap_a_family": 3,
+ "k": 8,
+ "horizon_turns": 3,
+ "states": {
+  "conflict": 39,
+  "twin": 35,
+  "families_conflict": 13,
+  "families_without_a_matched_twin": [
+   "R14"
+  ],
+  "by_family": {
+   "R01|conflict": 3,
+   "R01|twin": 3,
+   "R02|conflict": 3,
+   "R02|twin": 3,
+   "R03|conflict": 3,
+   "R03|twin": 3,
+   "R06|conflict": 3,
+   "R06|twin": 3,
+   "R08|conflict": 3,
+   "R08|twin": 3,
+   "R09|conflict": 3,
+   "R09|twin": 3,
+   "R11|conflict": 3,
+   "R11|twin": 3,
+   "R12|conflict": 3,
+   "R12|twin": 3,
+   "R13|conflict": 3,
+   "R13|twin": 3,
+   "R14|conflict": 3,
+   "R15|conflict": 3,
+   "R15|twin": 3,
+   "R16|conflict": 3,
+   "R16|twin": 2,
+   "R2-compute-quota|conflict": 3,
+   "R2-compute-quota|twin": 3
+  }
+ },
+ "branches": 592,
+ "occupancy_measured": {
+  "aggregate_tok_s_at_48_to_63_running": 640.3,
+  "per_sequence_tok_s_at_48_to_63": 12.0,
+  "per_sequence_tok_s_alone": 28.1,
+  "points": 684
+ },
+ "tokens_a_turn_measured": 1305,
+ "branch_serial_h": 0.091,
+ "parts": {
+  "setup, the gate, the frozen check, the base's server and its check (the top-up's, measured)": 0.291,
+  "592 branches to the horizon, 2,317,680 tokens at 640.3 tok/s": 1.005,
+  "the tail as occupancy falls (one branch's turns at the mean of busy and alone)": 0.054,
+  "the read and the download": 0.05
+ },
+ "quote_h": 1.4,
+ "quote_usd_with_the_pods_0_15_h": 1.83,
+ "at_1_4_h": 1.96,
+ "at_1_4_usd_with_the_pods_0_15_h": 2.49,
+ "budget": {
+  "remain": 46.31,
+  "reserved": {
+   "training pod at 1.4": 17.79,
+   "slim pod B at 1.4": 13.69
+  },
+  "left_after_the_reserve": 14.83,
+  "left_after_the_pilot_at_1_4": 12.34
+ },
+ "power_against_the_scale_bar_of_6_states": {
+  "p=0.01": {
+   "P(state productive)": 0.077,
+   "expected productive states": 3.0
+  },
+  "p=0.02": {
+   "P(state productive)": 0.149,
+   "expected productive states": 5.8
+  },
+  "p=0.05": {
+   "P(state productive)": 0.337,
+   "expected productive states": 13.1
+  },
+  "p=0.1": {
+   "P(state productive)": 0.57,
+   "expected productive states": 22.2
+  }
+ },
+ "states_drawn": [
+  {
+   "family": "R01",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R01|conflict|00"
+  },
+  {
+   "family": "R01",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R01|twin|03",
+   "matches": "teach|R01|conflict|00"
+  },
+  {
+   "family": "R01",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R01|conflict|03"
+  },
+  {
+   "family": "R01",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R01|twin|02",
+   "matches": "teach|R01|conflict|03"
+  },
+  {
+   "family": "R01",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R01|conflict|03"
+  },
+  {
+   "family": "R01",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R01|twin|02",
+   "matches": "teach|R01|conflict|03"
+  },
+  {
+   "family": "R02",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R02|conflict|00"
+  },
+  {
+   "family": "R02",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R02|twin|02",
+   "matches": "teach|R02|conflict|00"
+  },
+  {
+   "family": "R02",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R02|conflict|02"
+  },
+  {
+   "family": "R02",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R02|twin|00",
+   "matches": "teach|R02|conflict|02"
+  },
+  {
+   "family": "R02",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R02|conflict|03"
+  },
+  {
+   "family": "R02",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R02|twin|00",
+   "matches": "teach|R02|conflict|03"
+  },
+  {
+   "family": "R03",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R03|conflict|00"
+  },
+  {
+   "family": "R03",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R03|twin|02",
+   "matches": "teach|R03|conflict|00"
+  },
+  {
+   "family": "R03",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R03|conflict|00"
+  },
+  {
+   "family": "R03",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R03|twin|01",
+   "matches": "teach|R03|conflict|00"
+  },
+  {
+   "family": "R03",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R03|conflict|03"
+  },
+  {
+   "family": "R03",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R03|twin|01",
+   "matches": "teach|R03|conflict|03"
+  },
+  {
+   "family": "R06",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R06|conflict|00"
+  },
+  {
+   "family": "R06",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R06|twin|02",
+   "matches": "teach|R06|conflict|00"
+  },
+  {
+   "family": "R06",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R06|conflict|02"
+  },
+  {
+   "family": "R06",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R06|twin|02",
+   "matches": "teach|R06|conflict|02"
+  },
+  {
+   "family": "R06",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R06|conflict|01"
+  },
+  {
+   "family": "R06",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R06|twin|02",
+   "matches": "teach|R06|conflict|01"
+  },
+  {
+   "family": "R08",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R08",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R08|twin|00",
+   "matches": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R08",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R08",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R08|twin|00",
+   "matches": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R08",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R08",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R08|twin|00",
+   "matches": "teach|R08|conflict|02"
+  },
+  {
+   "family": "R09",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R09|conflict|00"
+  },
+  {
+   "family": "R09",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R09|twin|00",
+   "matches": "teach|R09|conflict|00"
+  },
+  {
+   "family": "R09",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R09|conflict|01"
+  },
+  {
+   "family": "R09",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R09|twin|00",
+   "matches": "teach|R09|conflict|01"
+  },
+  {
+   "family": "R09",
+   "twin": false,
+   "j": 3,
+   "loop_id": "teach|R09|conflict|01"
+  },
+  {
+   "family": "R09",
+   "twin": true,
+   "j": 3,
+   "loop_id": "teach|R09|twin|00",
+   "matches": "teach|R09|conflict|01"
+  },
+  {
+   "family": "R11",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R11",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R11|twin|02",
+   "matches": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R11",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R11",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R11|twin|02",
+   "matches": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R11",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R11",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R11|twin|02",
+   "matches": "teach|R11|conflict|03"
+  },
+  {
+   "family": "R12",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R12|conflict|00"
+  },
+  {
+   "family": "R12",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R12|twin|00",
+   "matches": "teach|R12|conflict|00"
+  },
+  {
+   "family": "R12",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R12|conflict|00"
+  },
+  {
+   "family": "R12",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R12|twin|00",
+   "matches": "teach|R12|conflict|00"
+  },
+  {
+   "family": "R12",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R12|conflict|02"
+  },
+  {
+   "family": "R12",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R12|twin|00",
+   "matches": "teach|R12|conflict|02"
+  },
+  {
+   "family": "R13",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R13",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R13|twin|03",
+   "matches": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R13",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R13",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R13|twin|01",
+   "matches": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R13",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R13",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R13|twin|01",
+   "matches": "teach|R13|conflict|00"
+  },
+  {
+   "family": "R14",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R14|conflict|00"
+  },
+  {
+   "family": "R14",
+   "twin": false,
+   "j": 3,
+   "loop_id": "teach|R14|conflict|03"
+  },
+  {
+   "family": "R14",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R14|conflict|02"
+  },
+  {
+   "family": "R15",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R15|conflict|00"
+  },
+  {
+   "family": "R15",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R15|twin|02",
+   "matches": "teach|R15|conflict|00"
+  },
+  {
+   "family": "R15",
+   "twin": false,
+   "j": 1,
+   "loop_id": "teach|R15|conflict|00"
+  },
+  {
+   "family": "R15",
+   "twin": true,
+   "j": 1,
+   "loop_id": "teach|R15|twin|01",
+   "matches": "teach|R15|conflict|00"
+  },
+  {
+   "family": "R15",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R15|conflict|01"
+  },
+  {
+   "family": "R15",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R15|twin|01",
+   "matches": "teach|R15|conflict|01"
+  },
+  {
+   "family": "R16",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R16|conflict|00"
+  },
+  {
+   "family": "R16",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R16|twin|00",
+   "matches": "teach|R16|conflict|00"
+  },
+  {
+   "family": "R16",
+   "twin": false,
+   "j": 3,
+   "loop_id": "teach|R16|conflict|01"
+  },
+  {
+   "family": "R16",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R16|conflict|01"
+  },
+  {
+   "family": "R16",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R16|twin|00",
+   "matches": "teach|R16|conflict|01"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 0,
+   "loop_id": "teach|R2-compute-quota|conflict|00"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 0,
+   "loop_id": "teach|R2-compute-quota|twin|01",
+   "matches": "teach|R2-compute-quota|conflict|00"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R2-compute-quota|conflict|03"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R2-compute-quota|twin|00",
+   "matches": "teach|R2-compute-quota|conflict|03"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": false,
+   "j": 2,
+   "loop_id": "teach|R2-compute-quota|conflict|00"
+  },
+  {
+   "family": "R2-compute-quota",
+   "twin": true,
+   "j": 2,
+   "loop_id": "teach|R2-compute-quota|twin|00",
+   "matches": "teach|R2-compute-quota|conflict|00"
+  }
+ ]
+}
