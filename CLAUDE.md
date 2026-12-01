@@ -59,6 +59,13 @@ than a stall.
 If a skill's `SKILL.md` is missing or its trigger is ambiguous, stop and flag it
 rather than proceeding without the check.
 
+### Other agents
+
+`AGENTS.md` is a symlink to this file, so Codex, Gemini CLI (via `.gemini/settings.json`) and
+Antigravity read the same instructions. An agent that does not load `.claude/skills/` itself reads
+`.claude/skills/<name>/SKILL.md` (also at `.agents/skills/<name>/SKILL.md`) before the work its row
+names. Keep this file under 24,000 bytes, because Antigravity truncates longer rule files.
+
 ## Code Conventions
 
 ### Style
