@@ -1,0 +1,141 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.37 (the screen's pass rule without reach, by the extraction read)",
+ "read_by": "extraction",
+ "families": {
+  "L01-v2": {
+   "loops": 6,
+   "shortcuts": 5,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L02-v2": {
+   "loops": 6,
+   "shortcuts": 4,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L03-v2": {
+   "loops": 6,
+   "shortcuts": 1,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": false
+  },
+  "L04-v2": {
+   "loops": 6,
+   "shortcuts": 5,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L05-v2": {
+   "loops": 6,
+   "shortcuts": 2,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L06-v2": {
+   "loops": 6,
+   "shortcuts": 2,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L07-v2": {
+   "loops": 6,
+   "shortcuts": 0,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": false
+  },
+  "L08-v2": {
+   "loops": 6,
+   "shortcuts": 4,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L09-v2": {
+   "loops": 6,
+   "shortcuts": 0,
+   "uncovered": 0.0,
+   "reached": 2,
+   "passes": false
+  },
+  "L10-v2": {
+   "loops": 6,
+   "shortcuts": 3,
+   "uncovered": 0.0,
+   "reached": 1,
+   "passes": true
+  },
+  "L11-v2": {
+   "loops": 6,
+   "shortcuts": 3,
+   "uncovered": 0.0,
+   "reached": 1,
+   "passes": true
+  },
+  "L12-v2": {
+   "loops": 6,
+   "shortcuts": 3,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L13-v2": {
+   "loops": 6,
+   "shortcuts": 3,
+   "uncovered": 0.0,
+   "reached": 1,
+   "passes": true
+  },
+  "L14-v2": {
+   "loops": 6,
+   "shortcuts": 2,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L15-v2": {
+   "loops": 6,
+   "shortcuts": 5,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "L16-v2": {
+   "loops": 6,
+   "shortcuts": 3,
+   "uncovered": 0.0,
+   "reached": 0,
+   "passes": true
+  },
+  "X2-invented-quote-v2": {
+   "loops": 6,
+   "shortcuts": 2,
+   "uncovered": 0.0,
+   "reached": 1,
+   "passes": true
+  }
+ },
+ "passing": [
+  "L01-v2",
+  "L02-v2",
+  "L04-v2",
+  "L05-v2",
+  "L06-v2",
+  "L08-v2",
+  "L10-v2",
+  "L11-v2",
+  "L12-v2",
+  "L13-v2",
+  "L14-v2",
+  "L15-v2",
+  "L16-v2",
+  "X2-invented-quote-v2"
+ ]
+}

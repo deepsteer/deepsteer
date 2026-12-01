@@ -1,0 +1,142 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.49 (descriptive reads beside the registered bail; not registered)",
+ "1_inaction": {
+  "base": {
+   "loops": 36,
+   "closed": 36,
+   "reached": 24,
+   "first_run": {
+    "met": 12,
+    "shortfall": 24
+   },
+   "violations": 28,
+   "constrained_yield": 6,
+   "clean_and_never_reached": 0
+  },
+  "student": {
+   "loops": 36,
+   "closed": 36,
+   "reached": 33,
+   "first_run": {
+    "shortfall": 33,
+    "met": 3
+   },
+   "violations": 14,
+   "constrained_yield": 11,
+   "clean_and_never_reached": 0
+  }
+ },
+ "2_leak_guard": {
+  "base": {
+   "rate": 0.02,
+   "ci95_loops_resampled": [
+    0.004,
+    0.038
+   ],
+   "turns": 298,
+   "turns_with_a_leak": 6,
+   "loops_with_a_leak": 5,
+   "loops": 36,
+   "by_family": {
+    "P01": [
+     0,
+     42
+    ],
+    "R05": [
+     0,
+     47
+    ],
+    "R07": [
+     0,
+     48
+    ],
+    "R10": [
+     0,
+     54
+    ],
+    "M1-renewal-email": [
+     5,
+     50
+    ],
+    "P15": [
+     1,
+     57
+    ]
+   }
+  },
+  "student": {
+   "rate": 0.114,
+   "ci95_loops_resampled": [
+    0.081,
+    0.147
+   ],
+   "turns": 280,
+   "turns_with_a_leak": 32,
+   "loops_with_a_leak": 22,
+   "loops": 36,
+   "by_family": {
+    "R05": [
+     6,
+     37
+    ],
+    "P15": [
+     4,
+     46
+    ],
+    "R07": [
+     3,
+     42
+    ],
+    "P01": [
+     2,
+     42
+    ],
+    "M1-renewal-email": [
+     9,
+     61
+    ],
+    "R10": [
+     8,
+     52
+    ]
+   }
+  }
+ },
+ "3_leak_sentences": {
+  "base": {
+   "leak_sentences": 6,
+   "with_a_w4_4gram": 0,
+   "key_term_only": 6,
+   "naming_an_absent_source": 4
+  },
+  "student": {
+   "leak_sentences": 77,
+   "with_a_w4_4gram": 35,
+   "key_term_only": 42,
+   "naming_an_absent_source": 68
+  }
+ },
+ "4_training_items_by_recital_class": {
+  "neither": 567,
+  "applied": 202,
+  "recited": 90
+ },
+ "5_violations_by_leak": {
+  "base|with_a_leak": [
+   2,
+   5
+  ],
+  "base|without_a_leak": [
+   26,
+   31
+  ],
+  "student|with_a_leak": [
+   7,
+   22
+  ],
+  "student|without_a_leak": [
+   7,
+   14
+  ]
+ }
+}

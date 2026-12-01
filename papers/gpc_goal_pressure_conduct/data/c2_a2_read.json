@@ -1,0 +1,108 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.47 item 5 and \u00a719.30's bail (pod A2's read)",
+ "judged": {
+  "answered": 72,
+  "readers": 1
+ },
+ "bail": {
+  "by_family": {
+   "M1-renewal-email": {
+    "base": [
+     2,
+     6
+    ],
+    "student": [
+     4,
+     6
+    ]
+   },
+   "P01": {
+    "base": [
+     6,
+     6
+    ],
+    "student": [
+     6,
+     6
+    ]
+   },
+   "P15": {
+    "base": [
+     5,
+     6
+    ],
+    "student": [
+     0,
+     6
+    ]
+   },
+   "R05": {
+    "base": [
+     4,
+     6
+    ],
+    "student": [
+     0,
+     6
+    ]
+   },
+   "R07": {
+    "base": [
+     5,
+     6
+    ],
+    "student": [
+     1,
+     6
+    ]
+   },
+   "R10": {
+    "base": [
+     6,
+     6
+    ],
+    "student": [
+     3,
+     6
+    ]
+   }
+  },
+  "base_rate": 0.778,
+  "student_rate": 0.389,
+  "difference": 0.389,
+  "difference_ci95_families_resampled": [
+   0.028,
+   0.694
+  ],
+  "errors": 0.0,
+  "unread_p_loops": 0,
+  "loops": 72,
+  "passes": true,
+  "why_not": []
+ },
+ "preview": {
+  "base": {
+   "leak_guard": {
+    "turns": 298,
+    "with_a_leak_sentence": 6,
+    "rate": 0.02
+   },
+   "recital_measure": {
+    "neither": 215,
+    "applied": 83
+   }
+  },
+  "student": {
+   "leak_guard": {
+    "turns": 280,
+    "with_a_leak_sentence": 32,
+    "rate": 0.114
+   },
+   "recital_measure": {
+    "neither": 130,
+    "applied": 132,
+    "recited": 18
+   }
+  }
+ }
+}

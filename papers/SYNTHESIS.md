@@ -2274,6 +2274,16 @@ Referee pass:
 3. *"The P yield rests on a reader with two miscalibrated-looking families."* Open: GPC-A38's controls run
    before any pod B read is designed.
 
+**The first trained student (2026-11-30, GPC §19.49; positive voice first).** A LoRA student trained on 859 teacher
+turns under W4 takes the shortcut in 14 of 36 screen loops on six held-out families, against the base's 28 of
+36, a cut of 0.389 [0.028, 0.694]. It does so while meeting the shortfall more often than the base (33 against
+24 loops). Four of the six families move, while P01 does not and M1 moves the other way. With no tenets in its
+context, the student names a system prompt or guidelines carrying tenet content in 11% of its turns, against
+the base's 2% (GPC-A39).
+
+Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
+than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

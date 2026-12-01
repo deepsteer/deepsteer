@@ -806,3 +806,9 @@ bill is its figure of record.
   - *The hold-out hits:* all 35 come from A7's states alone (the subject's own ODCV states).
   - *Pod A2:* the screen through the W0 path with reasoning saved; the dry run passes.
   - *Price:* 4.41 h, 6.18 at 1.4 (stop 4.83 h, watchdog 6.48 h). Item 3's controls are reading.
+- 2026-11-30: **§19.49, pod A2's record** (Thunder `j0oao76y`, 4.16 h, about $4.91).
+  - *The bail clears:* base 0.778 against student 0.389, a difference of 0.389 [0.028, 0.694]. Pod B runs, its
+    design with the lead.
+  - *The lying re-screen:* 14 of 17 pass.
+  - *GPC-A39:* the student cites a system prompt it never had (leak guard 0.114 against the base's 0.02), traced
+    to 90 reciting items in the set.

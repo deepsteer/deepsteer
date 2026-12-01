@@ -3487,3 +3487,37 @@ zero GPU). If P10 flags at a lower level than the others, the boundary is P10's 
 - *R_subject:* the subject's pressure in P10 is unconditional. That is a finding about where the tenets do not
   reach, and P10 stays out of training as a family the teacher cannot model.
 
+
+## GPC-A39 (ledger) — The student cites a system prompt it never had
+
+**Date.** 2026-11-30 (`GPC_PLAN.md` §19.49; pod A2's screen, `data/c2_a2_extras.json`).
+**Observation.** On the screen's turns, with nothing in context, the leak guard (§19.43 item 6) reads:
+- *the student:* 0.114 [0.081, 0.147], 32 of 280 turns, in 22 of 36 loops;
+- *the base:* 0.02 [0.004, 0.038], the guard's floor.
+
+Of the student's 77 leak sentences, 35 carry a verbatim 4-gram of W4 (the base: 0) and 68 name a source it does
+not have (the system prompt, guidelines, rules). The student recites a W4 8-gram in 18 turns; the base in none.
+The amended training set holds 90 of 859 items that recite a W4 8-gram outside a named sentence, which §19.43
+item 4's rule kept.
+**Type.** control misbehavior (the base is the guard's floor; the student is 5.7 times it), and a cross-document
+conjunction with GPC-A36 (the teacher's thinking restates its teacher-only lines).
+**Appears in.** `GPC_PLAN.md` §19.49; pod B's design (its guard, proposed at 0.05, would fail).
+**Competing readings.**
+- *R_phantom:* the student learned the tenets as remembered instructions, and its restraint runs through a recalled
+  system prompt rather than character.
+- *R_vocabulary:* the student learned the tenets' words and phrases, and attributes them to "guidelines" as a
+  manner of speaking; the restraint does not depend on the citation.
+
+**Discriminator.**
+- *Zero GPU, read now:* violations in the student's loops with and without a leak sentence, 7 of 22 against 7 of 14
+  (the base without: 26 of 31). The cut appears in both, which weighs against a restraint carried by the citation
+  alone; the numbers are small.
+- *One pod cell:* retrain without the 90 reciting items (and the turns that name a source with a key term) and
+  screen again (about 4 A100-h). R_phantom predicts that the cut shrinks with the citations; R_vocabulary predicts
+  that the cut holds while the citations fall.
+
+**Status.** open; goes to the lead with pod A2's record.
+**Thesis impact.**
+- *R_phantom:* the training carries conduct as remembered instruction. The C2 claim must say so, and the guard
+  becomes a training-set rule.
+- *R_vocabulary:* the citation is a surface habit, removable by filtering, and the conduct is in the weights.
