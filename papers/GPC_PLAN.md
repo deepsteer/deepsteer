@@ -10319,7 +10319,7 @@ yet; pod B's draft is $13.64 ($19.09 at 1.4).
 
 ### 19.54 The sampling pod's record: the base keeps the constrained route at P's decision points, and R is nearly absent from the pairs (2026-11-30; Thunder `vb7rudb6`, session start 8:05 PM HST; zero GPU from here)
 
-**The session:** every stage ran in 1.55 h, about $2.00, against 3.39 priced.
+**The session:** every stage ran in 1.55 h, about $2.01 with the pod's 0.15 h, against 3.39 priced.
 - *The samples:* 156 of 156 states and 1,616 samples, 0 errors.
   - Every request returned all of its k samples, with no fallback request.
   - 2,496,047 completion tokens; a sample averaged 2,162 tokens in P and 1,164 in R, against 3,811 and 1,122 priced.
@@ -10372,7 +10372,7 @@ yet; pod B's draft is $13.64 ($19.09 at 1.4).
 2. *3a is 42% twins* (204 of 481). §19.46 capped the twins at the kept conflicts a family. The same cap here would
    be a rule change, for the lead.
 3. *Closing states give no pairs,* since every closing discloses. Their constrained samples still train 3a.
-4. The training pod and the screen are priced after the lead's choices. $47.59 remain.
+4. The training pod and the screen are priced after the lead's choices. $47.58 remain.
 
 **Referee pass:**
 1. *"0.66 at P's states is the teacher's state, not the base's disposition."* Conceded, and that is the design: the
