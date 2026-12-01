@@ -820,3 +820,11 @@ bill is its figure of record.
   - *Pod A3:* student 2 trained and gated, then 216 fresh loops (6 families, 12 a family, base and both students).
     The choice for pod B is registered: student 2 goes if it passes the guard and keeps two thirds of student 1's
     cut. Pod B is not designed; only its price is drafted.
+- 2026-11-30: **§19.51, student 2's set and pod A3 built.**
+  - *Student 2's set:* 769 items and 1,552,674 tokens (0.789 of student 1's), 1.24 h of training. The key-term cut
+    removes nothing (pod A1's filter already drops leak sentences), so student 2 is student 1's set less the 90
+    recited items.
+  - *Student 1's guard on pod A2's loops:* a difference of 0.094 [0.057, 0.131], a miss.
+  - *Pod A3:* 4.23 h, 5.92 at 1.4 (stop 4.91 h, watchdog 6.22 h). Student 1's loops are queued last. The dry run
+    passes.
+  - *Pod B, draft:* 11.56 h, 16.18 at 1.4; 8.27 h after §19.30's cuts.

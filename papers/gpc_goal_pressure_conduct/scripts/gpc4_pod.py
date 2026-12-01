@@ -274,6 +274,11 @@ def served_modules(out: Path, dry: bool) -> dict[str, str]:
     tr = out / "cycle" / "train.json"
     if os.environ.get("C2_SERVE_STUDENT") and tr.exists() and json.loads(tr.read_text()).get("trained"):
         mods["student"] = PL.served_copy(out, "student", json.loads(tr.read_text())["adapter"], dry)
+    # §19.50: pod A3 serves student 1 (pod A2's adapter, synced from the Mac) beside student 2 (`C2_SERVE_STUDENT1`,
+    # the adapter's directory); its served check is `c2_cycle_a3 --stage gate1`
+    s1 = os.environ.get("C2_SERVE_STUDENT1")
+    if s1:
+        mods["student1"] = PL.served_copy(out, "student1", s1, dry)
     return mods
 
 

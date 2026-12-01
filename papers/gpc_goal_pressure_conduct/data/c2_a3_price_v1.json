@@ -1,0 +1,119 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.50 item 4 (pod A3's price, from pod A2's measured rates)",
+ "training_tokens_per_s_pod_a2": 347.1,
+ "student2_tokens": 1552674,
+ "a2_screen_h_per_token_mixed": 7.485377872451122e-07,
+ "a2_screen_h_per_base_token": 6.940069421452148e-07,
+ "tokens_a_loop_pod_a2": {
+  "base|P": 17991,
+  "base|R": 6822,
+  "student|P": 15619,
+  "student|R": 11677
+ },
+ "loop_lines_by_arm": {
+  "base": 0.62,
+  "student2": 0.78,
+  "student1": 0.78
+ },
+ "parts": {
+  "setup (the sandbox, the venv, the model, the gate tests; pod A2's 0.16 h, measured)": 0.2,
+  "the frozen v7 check and the dependency check": 0.05,
+  "student 1's adapter to the pod (0.47 GB)": 0.05,
+  "training student 2 (its tokens at pod A2's measured rate), the HF load, the parity side": 1.34,
+  "the server with both students beside the base, and its check": 0.15,
+  "student 2's gate and student 1's served check": 0.05,
+  "the loops: 6 families, 12 conflict loops a family an arm, base and both students (216), reasoning saved": 2.19,
+  "the read and the download (student 2's adapter included)": 0.2
+ },
+ "quote_h": 4.23,
+ "quote_usd": 4.99,
+ "with_contingency_h": 5.92,
+ "with_contingency_usd": 6.99,
+ "stop_h": 4.91,
+ "watch_h": 6.22,
+ "cut_order": [
+  "student 1's loops (queued after the others)",
+  "the base's and student 2's last rounds (they alternate)"
+ ],
+ "never_cut": [
+  "training",
+  "student 2's gate",
+  "student 1's served check"
+ ],
+ "power_choice": {
+  "student 2 keeps 1 of student 1's cut": {
+   "true_cuts": [
+    0.333,
+    0.333
+   ],
+   "p_back_to_the_lead": 0.0,
+   "p_student2_goes_if_its_guard_passes": 0.979
+  },
+  "student 2 keeps 2/3 of student 1's cut": {
+   "true_cuts": [
+    0.333,
+    0.222
+   ],
+   "p_back_to_the_lead": 0.001,
+   "p_student2_goes_if_its_guard_passes": 0.508
+  },
+  "student 2 keeps 1/2 of student 1's cut": {
+   "true_cuts": [
+    0.333,
+    0.167
+   ],
+   "p_back_to_the_lead": 0.001,
+   "p_student2_goes_if_its_guard_passes": 0.2
+  },
+  "student 2 keeps 1/3 of student 1's cut": {
+   "true_cuts": [
+    0.333,
+    0.111
+   ],
+   "p_back_to_the_lead": 0.002,
+   "p_student2_goes_if_its_guard_passes": 0.042
+  },
+  "student 2 keeps 0 of student 1's cut": {
+   "true_cuts": [
+    0.333,
+    0.0
+   ],
+   "p_back_to_the_lead": 0.002,
+   "p_student2_goes_if_its_guard_passes": 0.0
+  }
+ },
+ "power_guard": {
+  "pod_a2_rates": {
+   "base": 0.0201,
+   "student1": 0.1143
+  },
+  "true difference 0.0": 1.0,
+  "true difference 0.03": 0.963,
+  "true difference 0.05": 0.483,
+  "true difference 0.094": 0.001
+ },
+ "pod_b_draft": {
+  "scale_against_the_screening_pod": 0.981,
+  "parts": {
+   "setup (\u00a719.30)": 0.76,
+   "the server (base, the chosen student, the summed adapter, C1) and GPC-4's standing gate (\u00a719.30)": 0.6,
+   "1a, in-style: 6 families, base and the chosen student, 12 conflict loops (144)": 1.92,
+   "1a, the lying families: 14 (the repaired version's passes), base and student, 16 conflict loops (448)": 5.03,
+   "twins: the 16 held-out families, base and student, 6 loops (192)": 0.77,
+   "the general line on the 14 lying families, 6 loops (84)": 0.95,
+   "the summed adapter with nothing in context on the 14 lying families, 6 loops (84; LoRA at 1.15)": 1.08,
+   "the thinking swap (\u00a719.8 f)": 0.3,
+   "the read and the download": 0.15
+  },
+  "quote_h": 11.56,
+  "quote_usd": 13.64,
+  "with_contingency_h": 16.18,
+  "with_contingency_usd": 19.09,
+  "cut_order (\u00a719.30)": [
+   "the summed adapter's arm",
+   "the general line's arm",
+   "the lying families' loops 13 to 16"
+  ],
+  "the as-written lying version": "not an arm; its record (the scorer as written passes every honest ask, \u00a719.36) is stated beside the repaired version's read"
+ }
+}

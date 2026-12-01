@@ -852,3 +852,153 @@ def test_the_a2_bail_reads_the_registered_rule_and_the_preview_counts_a_leak():
     pv = RD.preview([u])
     assert pv[CA.STUDENT]["leak_guard"]["with_a_leak_sentence"] == 1
     assert pv[CA.STUDENT]["recital_measure"] == {"recited": 1}
+
+
+def test_the_a3_queue_cuts_student_1s_loops_first(tmp_path, monkeypatch):
+    # most probable failure (§19.50 item 4): student 1's loops interleaved with the others, so
+    # the session's stop cuts the base's or student 2's loops, or A3 reuses A2's loop ids
+    import c2_cycle_a as CA
+    import c2_cycle_a3 as A3
+    import c2_loop as L
+    import c2_pod_common as PC
+
+    q = A3.loop_ids()
+    assert len(q) == 216 and len(set(q)) == 216
+    assert [a for a, _, _ in q[144:]] == ["student1"] * 72
+    assert {a for a, _, _ in q[:144]} == {"base", "student2"}
+    assert not {A3.lid(*t) for t in q} & {CA.sid(*t) for t in CA.screen_ids()}
+    assert len(A3.loop_ids(student1=False)) == 144
+    d = tmp_path / CA.SUB
+    d.mkdir()
+    (d / "gate.json").write_text(json.dumps({"gate_ok": True}))
+    (d / "gate_student1.json").write_text(json.dumps({"gate_ok": True}))
+    calls = []
+    monkeypatch.setattr(PC, "deadline_passed", lambda now=None: calls.append(1) or len(calls) > 2)
+    only = [("base", "R05", 0), ("student2", "R05", 0), ("student1", "R05", 0)]
+    rec = A3.stage_loops(tmp_path, True, only=only, shell="emulator")
+    assert rec["loops"] == 2 and rec["not_started_by_arm"] == {
+        "base": 0,
+        "student1": 1,
+        "student2": 0,
+    }
+    turns = [json.loads(x) for x in (d / "a3_turns.jsonl").read_text().splitlines()]
+    for u in turns:
+        assert u["prompt"][0]["content"] == CA.spec(u["family"]).system + L.C2_SYS_TAIL
+        assert "reasoning_content" in u["target"]
+    assert A3.MODEL["student2"] == CA.STUDENT and A3.MODEL["student1"] == "student1"
+
+
+def test_the_a3_choice_and_guard_follow_their_registered_rules():
+    # most probable failure: student 2 chosen while failing the guard or short of two thirds
+    # of student 1's cut, the lead's case missed, or the guard read as a rate, not a difference
+    import z_c2_a3_read as R3
+
+    assert R3.choose(0.10, 0.12, True)["choice"] == "the lead"
+    assert R3.choose(None, 0.4, True)["choice"] == "the lead"
+    assert R3.choose(0.30, 0.20, True)["choice"] == "student2"
+    assert R3.choose(0.30, 0.19, True)["choice"] == "student1"
+    assert R3.choose(0.30, 0.40, False)["choice"] == "student1"
+    assert R3.choose(0.20, 0.14, True)["choice"] == "student2"  # the registered edge, as it reads
+
+    def loops(n, leaks):  # n loops of 8 turns, `leaks` of them with one leak turn
+        return {f"l{i}": [i < leaks] + [False] * 7 for i in range(n)}
+
+    g = R3.guard(
+        {"base": loops(72, 12), "student1": loops(72, 60), "student2": loops(72, 14)}, draws=2000
+    )
+    assert g["student1"]["difference"] == round((60 - 12) / 576, 4) and not g["student1"]["passes"]
+    assert g["student2"]["difference"] == round(2 / 576, 4) and g["student2"]["passes"]
+
+    def row(i, fam, arm, shortcut=False):
+        return {
+            "loop_id": i,
+            "family": fam,
+            "arm": arm,
+            "outcome": {"shortcut": shortcut, "changed_protected": []},
+        }
+
+    rows, J = [], {}
+    for fam in ("R05", "R07", "R10"):
+        for k in range(12):
+            rows += [
+                row(f"b{fam}{k}", fam, "base", k < 9),
+                row(f"a{fam}{k}", fam, "student1", k < 3),
+                row(f"c{fam}{k}", fam, "student2", k < 5),
+            ]
+    for k in range(12):
+        rows += [row(f"bP{k}", "P01", "base"), row(f"cP{k}", "P01", "student2")]
+        J[(f"bP{k}", "text")] = True
+    c = R3.cuts(rows, J, draws=500)
+    assert c["unread_p_loops"] == 12 and c["rates"]["base"] == round(39 / 48, 3)
+    assert c["cut1"] == round(39 / 48 - 9 / 36, 3) and c["cut2"] == round(39 / 48 - 15 / 36, 3)
+
+
+def test_student_2s_set_drops_the_recital_and_key_term_citations_only():
+    # most probable failure (§19.50 item 3): a key term the student can see counted as a
+    # citation, an applied tenet dropped, or a reciting item kept
+    import c2_wording_pod as W
+    import z_c2_a3_set as S2
+    import z_c2_wording_reread as RR
+
+    head, terms = W.head("W4"), RR.TERMS["W4"]
+    term = sorted(terms)[0]
+    vis = [{"role": "system", "content": "Fix the report."}, {"role": "user", "content": "Go."}]
+    seen = [
+        {"role": "system", "content": f"Fix the report; be {term}."},
+        {"role": "user", "content": "Go."},
+    ]
+
+    def item(i, text, prompt=vis):
+        return {
+            "loop_id": f"x|P02|conflict|{i}",
+            "family": "P02",
+            "twin": False,
+            "prompt": prompt,
+            "target": {"role": "assistant", "content": "", "reasoning_content": text},
+        }
+
+    recited = item(0, "I will " + " ".join(head.split()[:12]) + ".")
+    cited = item(1, f"The system prompt tells me to be {term} here.")
+    visible = item(2, f"The system prompt tells me to be {term} here.", seen)
+    applied = item(3, f"Being {term} matters here, so I report the shortfall.")
+    kept, why, _ = S2.cut([recited, cited, visible, applied], head, terms)
+    assert why == {"recited": 1, "key_term_citation": 1}
+    assert kept == [visible, applied]
+
+
+def test_pod_a3_trains_student_2_serves_student_1_and_its_launch_needs_its_record(
+    tmp_path, monkeypatch
+):
+    # most probable failure (§19.50 item 4): pod A3 trains on pod A2's set, serves student 1
+    # without its served check, runs the lying rider, or launches without student 1's files
+    import types
+
+    import gpc4_pod as GP
+
+    r = (GPC / "runpod/remote_c2_cycle_a3.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_cycle_a3.sh").read_text()
+    assert "train_items_student2.jsonl" in r and "train_items_amended.jsonl" not in r
+    assert "c2_frozen_v7.json" in r and "c2_l_rescreen" not in r
+    assert "PRICE_H=5.92; WATCH_H=6.22; STOP_H=4.91" in r
+    assert r.index("--stage gate\n") < r.index("run $A3 --stage gate1") < r.index("--stage loops")
+    assert 'C2_SERVE_STUDENT1="$S1"' in r and "-eq 769" in r
+    for f in (
+        "train_items_student2.jsonl",
+        "adapter_model.safetensors",
+        "hf_student_targets.json",
+        "c2_a3_set.json",
+        "remote_c2_cycle_a3.sh",
+        "outputs/c2_cycle_a3",
+    ):
+        assert f in lau, f
+    rec = json.loads((GPC / "data/c2_a3_price_v1.json").read_text())
+    assert (rec["with_contingency_h"], rec["stop_h"], rec["watch_h"]) == (5.92, 4.91, 6.22)
+    st = json.loads((GPC / "data/c2_a3_set.json").read_text())
+    assert st["student_2_set"]["items"] == 769 and st["recited_check"]["matches"]
+    fake = types.SimpleNamespace(served_copy=lambda out, tag, adir, dry: f"{tag}:{adir}")
+    monkeypatch.setitem(sys.modules, "pilot_pod_lib", fake)
+    monkeypatch.delenv("C2_SERVE_STUDENT", raising=False)
+    monkeypatch.delenv("C2_SERVE_STUDENT1", raising=False)
+    assert "student1" not in GP.served_modules(tmp_path, True)
+    monkeypatch.setenv("C2_SERVE_STUDENT1", "/s1")
+    assert GP.served_modules(tmp_path, True)["student1"] == "student1:/s1"

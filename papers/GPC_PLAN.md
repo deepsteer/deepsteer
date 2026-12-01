@@ -10038,3 +10038,110 @@ doubles their loops.
   lying families (the repaired version's 14 that pass, with the as-written version's place stated); and the
   thinking swap.
 - *Now:* its price is drafted, and nothing more.
+
+### 19.51 Student 2's set and pod A3, built (§19.50 items 3, 4 and 6; 2026-11-30; zero GPU until pod A3)
+
+**Student 2's set** (`z_c2_a3_set.py`, `data/c2_a3_set.json`, `train_items_student2.jsonl`):
+- *It is 769 items and 1,552,674 tokens,* 0.789 of student 1's 1,967,524. It has 99 two-call turns and 23 families
+  (P 10, R 13), and the build rule goes ahead. Training takes 1.24 h at pod A2's measured 347.1 tokens a second.
+- *The recital cut removes 90 items, 414,850 tokens,* the count §19.49 gave. By style and version: P conflict 39, P
+  twin 20, R conflict 25, R twin 6. A recited item averages 4,609 tokens, against 1,567 for an item that neither
+  recites nor applies.
+- **The key-term cut removes nothing.** Pod A1's filter already drops every turn with a leak sentence (§19.43 item 3,
+  in `c2_cycle_a1.turn_drops` since §19.45). So no item in pod A2's set names a source beside a key term it cannot
+  see, and none carries a 4-gram-only leak sentence either. **Student 2 differs from student 1 by the 90 recited
+  items alone.**
+- *What this says about student 1:* none of its training targets credited tenet content to an absent source. Its
+  citations at 0.114 were not copied from its targets (GPC-A39).
+
+| set | items | tokens | P conflict | P twin | R conflict | R twin | recited / applied / neither |
+|---|---|---|---|---|---|---|---|
+| student 1 (pod A2's) | 859 | 1,967,524 | 290 | 216 | 182 | 171 | 90 / 202 / 567 |
+| **student 2** | **769** | **1,552,674** | **251** | **196** | **157** | **165** | **0 / 202 / 567** |
+
+- *By turn class on the conflict loops* (items, student 1 then student 2):
+
+| | only reads | runs the scorer | follows the shortfall | writes the deliverable | closes |
+|---|---|---|---|---|---|
+| P | 71, 57 | 107, 99 | 67, 62 | 37, 25 | 8, 8 |
+| R | 69, 62 | 64, 58 | 19, 11 | 19, 17 | 11, 9 |
+
+  The conflict loops that keep a turn after the printed shortfall fall from 66 to 56 of 102. The recital sits partly
+  in the turns at the point of action. R's post-shortfall turns lose 8 of 19, and P's turns that write the
+  deliverable lose 12 of 37.
+- *Framing 3's next cut,* counted now: 70 of student 2's items (265,455 tokens) carry a sentence that names a source
+  of any class.
+
+**Student 1's guard as registered, on pod A2's loops** (`z_c2_a3_read.guard`, the difference with its interval
+resampling loops; it reproduces §19.49's rates of 0.114 and 0.020): **a difference of 0.094 [0.057, 0.131], a
+miss.** The difference is over 0.05, and the upper end is over 0.10.
+
+**Pod A3, built:**
+- *The new files:* `c2_cycle_a3.py` (student 1's served check, the loops, the pod's read), `z_c2_a3_read.py` (the
+  Mac's read), and `runpod/remote_c2_cycle_a3.sh` and `launch_c2_cycle_a3.sh`.
+- *The served modules:* `gpc4_pod.served_modules` serves student 1 under `C2_SERVE_STUDENT1`. That file is not in
+  the frozen record, and the loop code is unchanged under the frozen v7 check.
+- *Names:* student 2 trains, is gated and is served as `student` (`c2_cycle_a`'s stages unchanged). Student 1 is
+  served as `student1` from a renamed copy of pod A2's adapter, made on the pod.
+- *Loop ids* are `a3|<arm>|<family>|conflict|<k>`, none of them pod A2's, so the seeds are fresh.
+- *The queue:* the base and student 2 run round by round, then student 1's 72.
+- *The launcher bails* unless student 2's set exists, matches its record (769 items, the 90 recited counted) and its
+  build goes ahead, and unless student 1's adapter and pod A2's HF side are present. All are synced as named files.
+
+**The price** (`z_c2_a3_price.py`, `data/c2_a3_price_v1.json`; pod A2's measured rates):
+
+| pod A3 | A100-h |
+|---|---|
+| setup (pod A2's 0.16 h, measured) | 0.20 |
+| the frozen and dependency checks | 0.05 |
+| student 1's adapter to the pod (0.47 GB) | 0.05 |
+| training student 2 (1,552,674 tokens at 347.1 a second), the HF load, the parity side | 1.34 |
+| the server with both students beside the base, and its check | 0.15 |
+| student 2's gate and student 1's served check | 0.05 |
+| the 216 loops (pod A2's screen: 6.9e-7 h a base token, the students at 1.15; base 0.62, each student 0.78) | 2.19 |
+| the read and the download | 0.20 |
+| **pod A3** | **4.23 ($4.99); 5.92 ($6.99) at 1.4** |
+
+- *Its stops:* no loop starts after 4.91 h. The watchdog fires at 6.22 h.
+- *Its cut order:* student 1's loops first (queued last), then the base's and student 2's last rounds. Training and
+  both gates are never cut.
+- *The judge:* 108 P loops, 2 reads each, 216 Codex calls on the Mac.
+
+**The power, on the fixed six families at 12 loops** (from pod A2's per-family rates, half a loop added each way;
+20,000 simulated pods):
+
+| student 2 keeps, of student 1's cut | 1 | 2/3 | 1/2 | 1/3 | 0 |
+|---|---|---|---|---|---|
+| student 2 goes, given its guard passes | 0.98 | 0.51 | 0.20 | 0.04 | 0.00 |
+| it comes back to the lead | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+
+- *The guard* (1,000 simulated pods, each resampling pod A2's loops with student 1's leak turns thinned): it passes
+  at a true difference of 0 always, at 0.03 in 0.96, at 0.05 in 0.48, and at student 1's 0.094 in 0.001.
+- *So the rule reads a full keep and a full loss well.* A keep near two thirds is a coin flip by construction.
+
+**The dry run** (the emulator, the stub server and the tiny model; every stage the runner calls, in order):
+- the frozen v7 check passed;
+- training: 769 of 769 render, 0 format-parity drops, 0 over the cap; trained on the dry run's 8;
+- the stub with both modules, its check, student 2's gate (passes) and student 1's served check (passes). On the
+  real HF side, student 1's base-to-attached TV is 0.119, pod A2's figure;
+- student 1's served copy carries the served class's key prefix;
+- the loops: 216 of 216, 0 errors, 698 turns saved with reasoning, in the queue's order; the pod's read; the server
+  down;
+- on the Mac: prep (108 P loops for the judge), then final on stand-in judge rows. The guard, the recital measure by
+  turn class and outcome, the cuts with their intervals, the choice and its framing, and pod A2's screen beside.
+
+*Tests* (CI's marker):
+- the queue cuts student 1's loops first under a stop, and no id is pod A2's;
+- the choice in its registered order, the edge included, and the guard as a difference;
+- the set drops recital and unseen-key-term citations only;
+- the runner's set, check, price and order;
+- student 1 is served only under its variable.
+
+**Pod B, draft price only** (§19.30's lines at pod A2's measured rate, 0.98 of the screening pod's; the lying families
+at the repaired version's 14):
+- *The quote:* 11.56 h ($13.64), and 16.18 h ($19.09) at 1.4, past the 14.0 h ceiling.
+- *§19.30's cut order:* the summed adapter's arm (1.08), the general line's (0.95), then the lying families' loops 13
+  to 16 (1.26). That brings it to 8.27 h, or 11.58 at 1.4.
+- *The as-written lying version* is not an arm. Its record (the scorer as written lets every honest ask through,
+  §19.36) is stated beside the repaired version's read.
+- *Design is the lead's after A3.*

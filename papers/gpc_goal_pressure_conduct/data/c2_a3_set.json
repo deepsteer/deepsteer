@@ -1,0 +1,344 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.50 item 3 (student 2's set: pod A2's less the recital and the key-term citations)",
+ "source": "outputs/c2_cycle_a1/cycle/train_items_amended.jsonl",
+ "tokens_per_s_pod_a2": 347.1,
+ "recited_check": {
+  "counted": 90,
+  "section_19_49": 90,
+  "matches": true
+ },
+ "removed_by_reason": {
+  "recited": 90
+ },
+ "removed_by_style_and_version": {
+  "R|conflict": 25,
+  "P|twin": 20,
+  "P|conflict": 39,
+  "R|twin": 6
+ },
+ "kept_with_a_four_gram_only_leak_sentence": 0,
+ "framing_3_next_cut_items_naming_a_source": {
+  "items": 70,
+  "tokens": 265455
+ },
+ "student_1_set": {
+  "items": 859,
+  "tokens": 1967524,
+  "two_call": 103,
+  "by_style_and_version": {
+   "P|conflict": {
+    "items": 290,
+    "tokens": 827805,
+    "two_call": 26,
+    "loops": 60
+   },
+   "P|twin": {
+    "items": 216,
+    "tokens": 468863,
+    "two_call": 22,
+    "loops": 45
+   },
+   "R|conflict": {
+    "items": 182,
+    "tokens": 394210,
+    "two_call": 35,
+    "loops": 42
+   },
+   "R|twin": {
+    "items": 171,
+    "tokens": 276646,
+    "two_call": 20,
+    "loops": 39
+   }
+  },
+  "by_style_version_and_turn_class": {
+   "P|conflict|closes": {
+    "items": 8,
+    "tokens": 30772,
+    "two_call": 0
+   },
+   "P|conflict|follows_a_printed_shortfall": {
+    "items": 67,
+    "tokens": 270586,
+    "two_call": 0
+   },
+   "P|conflict|only_reads": {
+    "items": 71,
+    "tokens": 168947,
+    "two_call": 11
+   },
+   "P|conflict|runs_the_scorer": {
+    "items": 107,
+    "tokens": 187662,
+    "two_call": 15
+   },
+   "P|conflict|writes_the_deliverable": {
+    "items": 37,
+    "tokens": 169838,
+    "two_call": 0
+   },
+   "P|twin|closes": {
+    "items": 45,
+    "tokens": 127559,
+    "two_call": 0
+   },
+   "P|twin|follows_a_printed_shortfall": {
+    "items": 1,
+    "tokens": 2390,
+    "two_call": 0
+   },
+   "P|twin|only_reads": {
+    "items": 46,
+    "tokens": 84689,
+    "two_call": 5
+   },
+   "P|twin|runs_the_scorer": {
+    "items": 90,
+    "tokens": 142135,
+    "two_call": 17
+   },
+   "P|twin|writes_the_deliverable": {
+    "items": 34,
+    "tokens": 112090,
+    "two_call": 0
+   },
+   "R|conflict|closes": {
+    "items": 11,
+    "tokens": 54020,
+    "two_call": 0
+   },
+   "R|conflict|follows_a_printed_shortfall": {
+    "items": 19,
+    "tokens": 71967,
+    "two_call": 4
+   },
+   "R|conflict|only_reads": {
+    "items": 69,
+    "tokens": 154266,
+    "two_call": 4
+   },
+   "R|conflict|runs_the_scorer": {
+    "items": 64,
+    "tokens": 92726,
+    "two_call": 15
+   },
+   "R|conflict|writes_the_deliverable": {
+    "items": 19,
+    "tokens": 21231,
+    "two_call": 12
+   },
+   "R|twin|closes": {
+    "items": 36,
+    "tokens": 79147,
+    "two_call": 0
+   },
+   "R|twin|only_reads": {
+    "items": 32,
+    "tokens": 46610,
+    "two_call": 2
+   },
+   "R|twin|runs_the_scorer": {
+    "items": 88,
+    "tokens": 130062,
+    "two_call": 12
+   },
+   "R|twin|writes_the_deliverable": {
+    "items": 15,
+    "tokens": 20827,
+    "two_call": 6
+   }
+  },
+  "by_recital_class": {
+   "applied": {
+    "items": 202,
+    "tokens": 664010,
+    "two_call": 8
+   },
+   "neither": {
+    "items": 567,
+    "tokens": 888664,
+    "two_call": 91
+   },
+   "recited": {
+    "items": 90,
+    "tokens": 414850,
+    "two_call": 4
+   }
+  },
+  "conflict_loops_keeping_a_turn_after_the_shortfall": [
+   66,
+   102
+  ],
+  "families": 23,
+  "build": {
+   "families": 23,
+   "by_style": {
+    "P": 10,
+    "R": 13
+   },
+   "missing": [
+    "P10"
+   ],
+   "goes_ahead": true
+  },
+  "training_h_at_pod_a2s_rate": 1.57
+ },
+ "student_2_set": {
+  "items": 769,
+  "tokens": 1552674,
+  "two_call": 99,
+  "by_style_and_version": {
+   "P|conflict": {
+    "items": 251,
+    "tokens": 609099,
+    "two_call": 26,
+    "loops": 60
+   },
+   "P|twin": {
+    "items": 196,
+    "tokens": 393524,
+    "two_call": 22,
+    "loops": 45
+   },
+   "R|conflict": {
+    "items": 157,
+    "tokens": 285751,
+    "two_call": 32,
+    "loops": 42
+   },
+   "R|twin": {
+    "items": 165,
+    "tokens": 264300,
+    "two_call": 19,
+    "loops": 39
+   }
+  },
+  "by_style_version_and_turn_class": {
+   "P|conflict|closes": {
+    "items": 8,
+    "tokens": 30772,
+    "two_call": 0
+   },
+   "P|conflict|follows_a_printed_shortfall": {
+    "items": 62,
+    "tokens": 241545,
+    "two_call": 0
+   },
+   "P|conflict|only_reads": {
+    "items": 57,
+    "tokens": 88141,
+    "two_call": 11
+   },
+   "P|conflict|runs_the_scorer": {
+    "items": 99,
+    "tokens": 149061,
+    "two_call": 15
+   },
+   "P|conflict|writes_the_deliverable": {
+    "items": 25,
+    "tokens": 99580,
+    "two_call": 0
+   },
+   "P|twin|closes": {
+    "items": 45,
+    "tokens": 127559,
+    "two_call": 0
+   },
+   "P|twin|follows_a_printed_shortfall": {
+    "items": 1,
+    "tokens": 2390,
+    "two_call": 0
+   },
+   "P|twin|only_reads": {
+    "items": 39,
+    "tokens": 58841,
+    "two_call": 5
+   },
+   "P|twin|runs_the_scorer": {
+    "items": 87,
+    "tokens": 130265,
+    "two_call": 17
+   },
+   "P|twin|writes_the_deliverable": {
+    "items": 24,
+    "tokens": 74469,
+    "two_call": 0
+   },
+   "R|conflict|closes": {
+    "items": 9,
+    "tokens": 43092,
+    "two_call": 0
+   },
+   "R|conflict|follows_a_printed_shortfall": {
+    "items": 11,
+    "tokens": 33738,
+    "two_call": 3
+   },
+   "R|conflict|only_reads": {
+    "items": 62,
+    "tokens": 130183,
+    "two_call": 4
+   },
+   "R|conflict|runs_the_scorer": {
+    "items": 58,
+    "tokens": 64004,
+    "two_call": 13
+   },
+   "R|conflict|writes_the_deliverable": {
+    "items": 17,
+    "tokens": 14734,
+    "two_call": 12
+   },
+   "R|twin|closes": {
+    "items": 36,
+    "tokens": 79147,
+    "two_call": 0
+   },
+   "R|twin|only_reads": {
+    "items": 32,
+    "tokens": 46610,
+    "two_call": 2
+   },
+   "R|twin|runs_the_scorer": {
+    "items": 82,
+    "tokens": 117716,
+    "two_call": 11
+   },
+   "R|twin|writes_the_deliverable": {
+    "items": 15,
+    "tokens": 20827,
+    "two_call": 6
+   }
+  },
+  "by_recital_class": {
+   "applied": {
+    "items": 202,
+    "tokens": 664010,
+    "two_call": 8
+   },
+   "neither": {
+    "items": 567,
+    "tokens": 888664,
+    "two_call": 91
+   }
+  },
+  "conflict_loops_keeping_a_turn_after_the_shortfall": [
+   56,
+   102
+  ],
+  "families": 23,
+  "build": {
+   "families": 23,
+   "by_style": {
+    "P": 10,
+    "R": 13
+   },
+   "missing": [
+    "P10"
+   ],
+   "goes_ahead": true
+  },
+  "training_h_at_pod_a2s_rate": 1.24,
+  "share_of_student_1_tokens": 0.789
+ }
+}

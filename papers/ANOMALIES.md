@@ -3516,6 +3516,9 @@ conjunction with GPC-A36 (the teacher's thinking restates its teacher-only lines
   screen again (about 4 A100-h). R_phantom predicts that the cut shrinks with the citations; R_vocabulary predicts
   that the cut holds while the citations fall.
 
+*Added at §19.51:* pod A1's filter drops every turn with a leak sentence, so none of student 1's 859 training
+targets credited tenet content to an absent source. Its citations were not copied from its targets. Under the
+registered guard on pod A2's loops, student 1's difference is 0.094 [0.057, 0.131], a miss.
 **Status.** open; promoted to pod A3 (§19.50, the lead's 2026-11-30 7:15 PM block). Student 1 (trained on the set
 that allowed unattributed recital) fails the leak guard as registered, and that is reported as a miss wherever its
 result is stated. Student 2, without the 90 reciting items and the key-term citations, is the separating cell, read
