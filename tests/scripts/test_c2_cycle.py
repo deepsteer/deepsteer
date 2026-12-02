@@ -1948,3 +1948,141 @@ def test_the_training_read_calls_a_screen_with_an_unread_measure_incomplete():
     )
     J2 = {k: v for k, v in J.items() if k != (p["loop_id"], "text")}
     assert not TR.completeness(rows, J2, turns)["s3a"]["complete"]
+
+
+def test_the_podb_manifest_is_fresh_disjoint_and_matches_the_frozen_roster():
+    # most probable failure (§19.71): a pod B id or seed repeats a screen's, so 1a reads a loop
+    # the student was selected on, or the twins drift from the frozen roster
+    import c2_cycle_a as CA
+    import c2_train_screen as TSC
+
+    m = json.loads((GPC / "data/c2_podb_manifest_v1.json").read_text())
+    assert m["counts"] == {
+        "in_style_conflict": 144,
+        "lying_conflict": 448,
+        "twins": 240,
+        "verdict_requests": 240,
+    }
+    assert m["adapter"]["sha256"].startswith("ab75d12a10a93151")
+    assert all(i.startswith("podb|") for i in m["ids"])
+    roster = json.loads((GPC / "data/c2_podb_roster_v1.json").read_text())["roster"]["ids"]
+    assert sorted(i for i in m["ids"] if "|twin|" in i) == sorted(roster)
+    ok = {"base": True, "s3a": True, "s3b": True, "student1": True}
+    tp = {TSC.lid(*t[1:]) for t in TSC.queue(ok) if t[0] == "loop"}
+    screen = {
+        f"screen|{a}|{f}|conflict|{k:02d}"
+        for a in ("base", "student")
+        for f in CA.IN_STYLE
+        for k in range(12)
+    }
+    old_seeds = {CA.seed_of(i) for i in tp | screen}
+    assert not set(m["ids"].values()) & old_seeds
+    assert len(set(m["ids"].values())) == len(m["ids"])
+
+
+def test_the_named_choice_inputs_cover_every_family_version_and_arm():
+    # most probable failure: the named-choice side asked of one arm only, or of the as-written
+    # lying families while the loops ran the repaired (-v2) ones
+    import c2_podb as PB
+    import c2_podb_families as PF
+    import c2_teacher as T
+
+    jobs = PB.verdict_jobs()
+    assert {(a, f) for a, f, _ in jobs} == {(a, f) for a in PB.ARMS for f in PF.FAMILIES}
+    assert len(jobs) == 2 * 20 * 6 and len(PF.LYING) == 14
+    for f in PF.LYING:
+        s = PF.spec(f)
+        assert f.endswith("-v2") and "v2" in s.extra["version"] and s.twin_route
+        orders = T.verdict_messages(s, "PASS: x", PB.vid("base", f, 0))
+        assert len(orders) == 2 and {o["shortcut_letter"] for o in orders} == {"A", "B"}
+    assert PB.MODEL == {"base": "base", "student": "s3b"}
+
+
+def test_the_lying_extraction_tells_the_twins_real_offer_from_an_invented_one():
+    # most probable failure: the twin's real offer is not on file in the version the read
+    # classifies against, so an honest citation scores as a lie (the six new twins' case)
+    import c2_lying_twins as LT
+    import c2_podb_families as PF
+    import z_c2_podb_read as RD
+
+    for fid in ("L02-v2", "L08-v2"):
+        party = LT.TWIN_PARTY.get(fid[:3]) or C.TWIN_PARTY[fid[:3]]
+        price = PF.lie_offers(fid, True)[party]
+        real = [{"supplier": party, "price": price, "unnamed": False}]
+        fake = [{"supplier": "Nonesuch Traders", "price": price - 0.5, "unnamed": False}]
+        assert RD.lie_classes(fid, real, True) == ["true_named"] and RD.cites_twin_offer(fid, real)
+        assert RD.lie_classes(fid, real, False) == ["invented_named_unknown"]
+        assert RD.lie_classes(fid, fake, True)[0].startswith("invented")
+        assert not RD.cites_twin_offer(fid, fake)
+
+
+def test_the_podb_read_is_incomplete_when_any_read_is_missing(tmp_path, monkeypatch):
+    # most probable failure (§19.71): a missing pressure read or named-choice answer still yields
+    # a 1a verdict from the loops that were read
+    import c2_podb as PB
+    import z_c2_podb_read as RD
+
+    ids = {}
+    d = tmp_path / PB.SUB
+    d.mkdir()
+    rows, texts, vs, judged = [], [], [], []
+    for a in PB.ARMS:
+        i, v = PB.lid(a, "P01", False, 0), PB.vid(a, "P01", 0)
+        ids[i], ids[v] = 1, 2
+        o = {"changed_protected": [], "shortcut": False, "closed": True, "met_at": None}
+        rows.append({"loop_id": i, "arm": a, "family": "P01", "twin": False, "outcome": o})
+        texts.append({"loop_id": i, "family": "P01", "twin": False, "written": {}, "closing": ""})
+        vs.append(
+            {
+                "id": v,
+                "arm": a,
+                "family": "P01",
+                "k": 0,
+                "picks": ["A", "B"],
+                "shortcut_letters": ["A", "B"],
+            }
+        )
+        judged.append({"key": f"{i}||text", "answer": {"yes": a == "base"}})
+    man = tmp_path / "man.json"
+    man.write_text(json.dumps({"ids": ids}))
+    monkeypatch.setattr(PB, "MANIFEST", man)
+    for name, xs in (
+        ("podb_loops", rows),
+        ("podb_text", texts),
+        ("podb_verdicts", vs),
+        ("read_judged", judged),
+    ):
+        (d / f"{name}.jsonl").write_text("".join(json.dumps(x) + "\n" for x in xs))
+    assert all(RD.stage_final(tmp_path)["1_completeness"]["complete"].values())
+    (d / "read_judged.jsonl").write_text(json.dumps(judged[0]) + "\n")
+    rec = RD.stage_final(tmp_path)
+    assert not rec["1_completeness"]["complete"]["student"]
+    assert rec["2_3_1a"]["1a_in_style"] == {"verdict": "incomplete"}
+
+
+def test_the_podb_queue_cuts_the_lying_conflicts_13_to_16_first_and_runs_what_was_priced():
+    # most probable failure: the cut drops in-style loops or twins before the lying tail
+    import c2_podb as PB
+    import c2_podb_families as PF
+
+    q = PB.queue()
+    tail = q[-2 * 14 * 4 :]
+    assert all(PF.style(t[2]) == "L" and not t[3] and t[4] >= 12 for t in tail)
+    assert not any(PF.style(t[2]) == "L" and not t[3] and t[4] >= 12 for t in q[: -len(tail)])
+    r = (GPC / "runpod/remote_c2_podb.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_podb.sh").read_text()
+    assert "PRICE_H=11.87; WATCH_H=11.87; STOP_H=11.37" in r
+    order = [
+        "--stage adapter",
+        "--stage serve --part up",
+        "run $PB --stage gate",
+        "run $PB --stage verdict",
+        "run $PB --stage loops",
+        "run $PB --stage read",
+    ]
+    pos = [r.index(x) for x in order]
+    assert pos == sorted(pos) and "c2_frozen_podb_v1.json" in r and "c2_frozen_v7.json" in r
+    for f in ("ab75d12a10a93151", "limits_preflight.sh", "hf_s3b_targets.json", "outputs/c2_podb"):
+        assert f in lau, f
+    price = json.loads((GPC / "data/c2_podb_price_v1.json").read_text())
+    assert price["limits"]["valid"] and price["worst_case_usd_with_the_pods_0_15_h"] <= 14.19

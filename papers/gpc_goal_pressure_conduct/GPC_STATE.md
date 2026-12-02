@@ -948,4 +948,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - R verified checked disclosures: base 5, 3b 26, student 1 30 of 36. Twin honest completion: base 29, 3b 33 of 36.
   - The choice is 3b; pod B is held for the lead. GPC-A42 (P01 and R10 do not move) and GPC-A43 (the dose is
     confounded with the recipe) are open.
+- 2026-12-02: **The §19.65 correction applied** (the author's approval; its own commit, `45d77ecd`). **§19.71, slim
+  pod B registered and built** (the lead's GO, $14.19).
+  - 3b epoch two (`ab75d12a…`) against the base, on 144 in-style and 448 lying conflicts, 240 twins and 240
+    named-choice requests. The ids and seeds are fresh.
+  - The lying style runs its `-v2` versions with twins on all 14. A defect where the extraction would have called a
+    new twin's real offer invented was avoided.
+  - Cut 11.37 h and watchdog 11.87 h, about $14.18 worst case. The dry chain, the sandbox twins (240 of 240 met) and
+    the pod gate (121 passed) all pass.
 

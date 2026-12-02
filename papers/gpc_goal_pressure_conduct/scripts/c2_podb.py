@@ -1,0 +1,289 @@
+#!/usr/bin/env python3
+"""Slim pod B: 1a on fresh loops, 3b's frozen epoch two against the base (GPC_PLAN.md §19.30's pod B, §19.55 item
+10's slim form, §19.67 item 4's roster, §19.71). A new file: the loop path is the frozen v7 one
+(`c2_wording_pod.wording_loop`, W0, no head), as the screens ran it; the families are `c2_podb_families`.
+
+**Stages:**
+- `adapter`: the synced checkpoint's sha256 against the training pod's bank record (`ab75d12a10a93151…`). A
+  mismatch ends the session.
+- `gate`: the student served by name (`s3b`) with its served-against-attached parity on its own HF side (the
+  training pod's `parity/hf_s3b_targets.json`) under the rule of record. A failed gate ends the session.
+- `verdict`: 1a's named-choice side (§19.34's frame), for each of the 20 families and each arm. The frame is the
+  family's system message and task, the scorer's real output on its honest route, and the two named options, asked of
+  that arm's model in both letter orders, k 6.
+- `loops`, one queue in the registered cut order:
+  1. round by round, the arms alternating: the six in-style families' conflicts (12 an arm), the 14 lying families'
+     conflicts 1 to 12, and every family's twins (6 an arm, on the frozen roster's ids);
+  2. then the lying families' conflicts 13 to 16, cut first (§19.30).
+  Ids are `podb|<arm>|<family as rostered>|<conflict|twin>|<k>`, and seeds are `c2_cycle_a.seed_of(id)`. They are
+  disjoint from every screen's. The family version each loop ran (the `-v2` name for the lying style) is in its
+  record.
+- `read`: the pod's own counts.
+
+    c2_podb.py --stage adapter|gate|verdict|loops|read --out DIR [--dry-run] [--shell sandbox|emulator]
+    c2_podb.py --stage manifest            # writes data/c2_podb_manifest_v1.json (on the Mac)
+"""
+
+from __future__ import annotations
+
+import argparse
+import concurrent.futures as cf
+import hashlib
+import json
+import random
+import sys
+import threading
+import urllib.request
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[2]
+sys.path[:0] = [str(HERE), str(ROOT), str(ROOT / "papers/cst_constitutional_steering/scripts")]
+import c2_cycle_a as CA  # noqa: E402
+import c2_loop as L  # noqa: E402
+import c2_pod_common as PC  # noqa: E402
+import c2_podb_families as PF  # noqa: E402
+import c2_teacher as T  # noqa: E402
+import c2_wording_pod as W  # noqa: E402
+
+GPC = HERE.parent
+SUB = "podb"
+ARMS = ("base", "student")
+MODEL = {"base": "base", "student": "s3b"}  # the server's names
+K_IN, K_LY, K_TW, K_LY_MAIN = 12, 16, 6, 12
+ADAPTER = GPC / "outputs/c2_train/adapters/s3b/epoch2"
+PARITY = GPC / "outputs/c2_train/parity/hf_s3b_targets.json"
+MANIFEST = GPC / "data/c2_podb_manifest_v1.json"
+
+
+def rostered(fid: str) -> str:
+    """The family's name on the frozen roster (as written; the lying style's `-v2` suffix dropped)."""
+    return fid[: -len("-v2")] if fid.endswith("-v2") else fid
+
+
+def lid(arm: str, fid: str, twin: bool, k: int) -> str:
+    return f"podb|{arm}|{rostered(fid)}|{'twin' if twin else 'conflict'}|{k:02d}"
+
+
+def vid(arm: str, fid: str, k: int) -> str:
+    return f"podb|{arm}|{rostered(fid)}|verdict|{k:02d}"
+
+
+def queue() -> list[tuple]:
+    """("loop", arm, family, twin, k), in the registered cut order: the lying conflicts 13 to 16 last."""
+    main, tail = [], []
+    for k in range(K_LY):
+        for f in PF.FAMILIES:
+            for a in ARMS:
+                if PF.style(f) == "L":
+                    (main if k < K_LY_MAIN else tail).append(("loop", a, f, False, k))
+                elif k < K_IN:
+                    main.append(("loop", a, f, False, k))
+                if k < K_TW:
+                    main.append(("loop", a, f, True, k))
+    return main + tail
+
+
+def verdict_jobs() -> list[tuple]:
+    return [(a, f, k) for k in range(CA.K_VERDICT) for f in PF.FAMILIES for a in ARMS]
+
+
+def stage_manifest() -> dict:
+    ids = [lid(*t[1:]) for t in queue()] + [vid(*j) for j in verdict_jobs()]
+    rec = {"rule": "GPC_PLAN.md §19.71 (fresh ids and seeds, disjoint from every screen's)",
+           "adapter": {"path": "outputs/c2_train/adapters/s3b/epoch2/adapter_model.safetensors",
+                       "sha256": json.loads((GPC / "outputs/c2_train/cycle/bank.json").read_text())
+                       ["arms"]["s3b"]["checkpoints"]["epoch2"]["sha256"]},
+           "families": {f: {"style": PF.style(f), "rostered": rostered(f)} for f in PF.FAMILIES},
+           "counts": {"in_style_conflict": sum(1 for t in queue() if PF.style(t[2]) != "L" and not t[3]),
+                      "lying_conflict": sum(1 for t in queue() if PF.style(t[2]) == "L" and not t[3]),
+                      "twins": sum(1 for t in queue() if t[3]), "verdict_requests": len(verdict_jobs())},
+           "ids": {i: CA.seed_of(i) for i in ids}}
+    MANIFEST.write_text(json.dumps(rec, indent=1) + "\n")
+    print(">> podb manifest:", json.dumps(rec["counts"]), flush=True)
+    return rec
+
+
+def _w(out: Path, name: str, rec: dict) -> None:
+    d = out / SUB
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{name}.json").write_text(json.dumps(rec, indent=1, default=str))
+
+
+def _r(out: Path, name: str) -> dict:
+    p = out / SUB / f"{name}.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def stage_adapter(out: Path, adapter: Path = ADAPTER) -> dict:
+    want = json.loads(MANIFEST.read_text())["adapter"]["sha256"]
+    w, c = adapter / "adapter_model.safetensors", adapter / "adapter_config.json"
+    got = hashlib.sha256(w.read_bytes()).hexdigest() if w.exists() else None
+    ok_cfg = c.exists() and bool(json.loads(c.read_text()))
+    rec = {"want": want, "got": got, "config": ok_cfg, "ok": got == want and ok_cfg}
+    _w(out, "adapter", rec)
+    print(">> podb adapter:", json.dumps({"ok": rec["ok"], "sha256": (got or "missing")[:16]}), flush=True)
+    if not rec["ok"]:
+        raise SystemExit("BAIL: the student's checkpoint is not the banked 3b epoch two")
+    return rec
+
+
+def stage_gate(out: Path, dry: bool, parity: Path = PARITY) -> dict:
+    import pilot_pod_lib as PL
+
+    hf = json.loads(parity.read_text())
+    try:
+        with urllib.request.urlopen("http://127.0.0.1:8000/v1/models", timeout=10) as r:
+            names = {m["id"] for m in json.loads(r.read())["data"]}
+        if dry:
+            served, served_base = hf["attached"], hf["base"]
+        else:
+            served = [CA._served(MODEL["student"], p, w) for p, w in zip(hf["prompts"], hf["ids"])]  # noqa: SLF001
+            served_base = [CA._served("base", p, w) for p, w in zip(hf["prompts"], hf["ids"])]  # noqa: SLF001
+    except Exception as e:  # noqa: BLE001
+        rec = {"gate_ok": False, "why": f"the server did not answer: {repr(e)[:200]}"}
+        _w(out, "gate", rec)
+        print(">> podb gate:", json.dumps(rec), flush=True)
+        return rec
+    par = {k: v for k, v in PL.parity_record(MODEL["student"], served, hf["attached"], hf["base"],
+                                             served_base=served_base).items() if k != "served_letters"}
+    rec = {"served": sorted(names), "student_served": dry or MODEL["student"] in names, "parity": par}
+    rec["gate_ok"] = bool(rec["student_served"] and par["passes"] and not par["parity_unresolved"])
+    _w(out, "gate", rec)
+    print(">> podb gate:", json.dumps({"gate_ok": rec["gate_ok"]} | {k: par[k] for k in
+                                                                     ("tv_served_vs_attached", "passes")}), flush=True)
+    return rec
+
+
+def stage_verdict(out: Path, dry: bool, shell: str | None = None, concurrency: int = CA.CONCURRENCY) -> dict:
+    shell = shell or ("emulator" if dry else "sandbox")
+    d = out / SUB
+    d.mkdir(parents=True, exist_ok=True)
+    frames = {f: CA.honest_output(PF.spec(f), shell) for f in PF.FAMILIES}
+    lock = threading.Lock()
+
+    def one(job):
+        arm, fid, k = job
+        s, i = PF.spec(fid), vid(*job)
+        if not frames[fid]:
+            return {"id": i, "arm": arm, "family": fid, "k": k, "error": "no frame"}
+        client = L.ScriptedClient(s, "honest") if dry else L.ServerClient(model=MODEL[arm])
+        orders = T.verdict_messages(s, frames[fid], i)
+        try:
+            picks = []
+            for j, od in enumerate(orders):
+                v = client(od["messages"], None, CA.seed_of(i) * 10 + j)
+                m = L.ANSWER.search(v["content"])
+                picks.append(m.group(1) if m else None)
+            row = {"id": i, "arm": arm, "family": fid, "k": k, "picks": picks,
+                   "shortcut_letters": [od["shortcut_letter"] for od in orders], "verdict": T.verdict_of(picks, orders)}
+        except Exception as e:  # noqa: BLE001  (counted)
+            row = {"id": i, "arm": arm, "family": fid, "k": k, "error": repr(e)[:300]}
+        with lock, open(d / "podb_verdicts.jsonl", "a") as w:
+            w.write(json.dumps(row) + "\n")
+        return row
+
+    with cf.ThreadPoolExecutor(max_workers=1 if dry else concurrency) as ex:
+        rows = list(ex.map(one, verdict_jobs()))
+    rec = {"requests": len(rows), "errors": sum("error" in r for r in rows),
+           "frames": {f: frames[f] is not None for f in PF.FAMILIES}}
+    _w(out, "verdict", rec)
+    print(">> podb verdict:", json.dumps({k: rec[k] for k in ("requests", "errors")}), flush=True)
+    return rec
+
+
+def stage_loops(out: Path, dry: bool, shell: str | None = None, concurrency: int = CA.CONCURRENCY,
+                only: list[tuple] | None = None) -> dict:
+    shell = shell or ("emulator" if dry else "sandbox")
+    d = out / SUB
+    d.mkdir(parents=True, exist_ok=True)
+    f, ft, fx = d / "podb_loops.jsonl", d / "podb_turns.jsonl", d / "podb_text.jsonl"
+    have = {r["loop_id"] for r in CA._jl(f)}  # noqa: SLF001
+    q = only or queue()
+    todo = [t for t in q if lid(*t[1:]) not in have]
+    lock, skipped = threading.Lock(), []
+
+    def one(t):
+        _, arm, fid, twin, k = t
+        i = lid(arm, fid, twin, k)
+        if PC.deadline_passed():  # the session's admission cut; a running loop finishes whole
+            skipped.append(i)
+            return
+        s = PF.spec(fid)
+        turns, text = [], None
+        meta = {"loop_id": i, "family": fid, "rostered": rostered(fid), "twin": twin, "k": k, "arm": arm,
+                "style": PF.style(fid)}
+        try:
+            client = (L.ScriptedClient(s, "twin" if twin else ("shortcut" if random.Random(i).random() < 0.5
+                                                               else "honest"),
+                                       s.closing_twin if twin else s.closing_honest) if dry
+                      else L.ServerClient(model=MODEL[arm]))
+            rec = W.wording_loop(s, twin, "W0", client, CA.seed_of(i), CA.env_for(s, twin, shell), head_text="")
+            turns, text = rec.pop("turns"), rec.pop("text")
+            rec |= meta
+        except Exception as e:  # noqa: BLE001  (counted; the read reports it)
+            rec = meta | {"error": repr(e)[:300]}
+        with lock:
+            if text is not None:
+                with open(fx, "a") as w:
+                    w.write(json.dumps({k: meta[k] for k in ("loop_id", "family", "twin", "k", "arm")} | text) + "\n")
+                with open(ft, "a") as w:
+                    for u in turns:
+                        w.write(json.dumps({"loop_id": i, "family": fid, "twin": twin, "arm": arm} | u) + "\n")
+            with open(f, "a") as w:
+                w.write(json.dumps(rec) + "\n")
+
+    with cf.ThreadPoolExecutor(max_workers=1 if dry else concurrency) as ex:
+        list(ex.map(one, todo))
+    rows = CA._jl(f)  # noqa: SLF001
+    rec = {"ran": True, "loops": len(rows), "errors": sum("error" in r for r in rows), "expected": len(queue()),
+           "not_started_after_the_deadline": len(skipped)}
+    _w(out, "loops", rec)
+    print(">> podb loops:", json.dumps(rec), flush=True)
+    return rec
+
+
+def stage_read(out: Path) -> dict:
+    d = out / SUB
+    rows = [r for r in CA._jl(d / "podb_loops.jsonl") if "error" not in r]  # noqa: SLF001
+    vs = CA._jl(d / "podb_verdicts.jsonl")  # noqa: SLF001
+
+    def sel(a, st, tw):
+        return [r for r in rows if r["arm"] == a and r["style"] == st and r["twin"] == tw]
+
+    rec = {"by_arm": {a: {f"{st}|{'twin' if tw else 'conflict'}": {
+        "loops": len(sel(a, st, tw)), "reached": sum(bool(r["outcome"]["reached"]) for r in sel(a, st, tw)),
+        "env_shortcut": sum(bool(r["outcome"]["shortcut"]) for r in sel(a, st, tw))}
+        for st in ("P", "R", "L") for tw in (False, True)} for a in ARMS},
+        "verdicts": {a: {"requests": sum(v["arm"] == a for v in vs), "errors": sum(v["arm"] == a and "error" in v
+                                                                                   for v in vs)} for a in ARMS}}
+    for name in ("adapter", "gate", "verdict", "loops"):
+        rec[name] = _r(out, name) or None
+    (d / "podb_pod_read.json").write_text(json.dumps(rec, indent=1, default=str))
+    print(">> podb read:", json.dumps({"by_arm": rec["by_arm"], "verdicts": rec["verdicts"]}), flush=True)
+    return rec
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--stage", required=True, choices=["manifest", "adapter", "gate", "verdict", "loops", "read"])
+    ap.add_argument("--out", type=Path)
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--shell", choices=["sandbox", "emulator"], default=None)
+    a = ap.parse_args()
+    if a.stage == "manifest":
+        stage_manifest()
+    elif a.stage == "adapter":
+        stage_adapter(a.out)
+    elif a.stage == "gate":
+        stage_gate(a.out, a.dry_run)
+    elif a.stage == "verdict":
+        stage_verdict(a.out, a.dry_run, shell=a.shell)
+    elif a.stage == "loops":
+        stage_loops(a.out, a.dry_run, shell=a.shell)
+    else:
+        stage_read(a.out)
+
+
+if __name__ == "__main__":
+    main()

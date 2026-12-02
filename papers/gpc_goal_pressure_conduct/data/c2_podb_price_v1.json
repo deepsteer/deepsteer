@@ -1,0 +1,24 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.71 (the lead's budget $14.19; limits through the initializer)",
+ "parts": {
+  "setup and the server (base and the chosen student) with its gate": 0.45,
+  "1a, in-style: 6 families, base and student, 12 conflict loops (144)": 1.92,
+  "1a, the lying families: 14, base and student, 16 conflict loops (448)": 5.01,
+  "the read and the download": 0.15,
+  "twins: the 20 held-out families (6 in style, 14 lying), base and student, 6 loops (240)": 0.95
+ },
+ "quote_h": 8.48,
+ "at_1_4_h": 11.87,
+ "limits": {
+  "price_h": 11.87,
+  "cut_h": 11.37,
+  "watch_h": 11.87,
+  "valid": true,
+  "problems": [],
+  "ceiling_h": 14.0
+ },
+ "compute_cutoff_usd": 14.01,
+ "worst_case_usd_with_the_pods_0_15_h": 14.18,
+ "budget_usd": 14.19,
+ "runner_line": "PRICE_H=11.87; WATCH_H=11.87; STOP_H=11.37"
+}
