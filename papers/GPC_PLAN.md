@@ -11831,3 +11831,52 @@ unchanged: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`.
    launch's 1 of 480 put that near 1 to 2% a launch, if the rate holds.
 4. *The cost of a relaunch:* the full $14.19 reserve again, as setup and the server repeat. $34.10 remain, leaving
    $19.91 after it.
+
+### 19.74 Amendment: pod B resumes from the first launch with one registered retry (the lead's 2026-12-02 decision, approved by the author; dated and pushed before the next model call; zero GPU until the relaunch)
+
+**Item 1, the record:**
+- *§19.72's result on the first launch is incomplete:* 479 of 480 picks valid, 1 unparsed.
+- *The cause of the miss stays unresolved.*
+- *§19.73's per-launch risk, corrected:* §19.73 gave about 1 miss in 960 picks as a per-launch rate. Per launch it is
+  the chance of at least one miss in 480 picks: 1 − (1 − 1/960)^480 ≈ 0.39. One event gives a 95% interval of about
+  0.03 to 2.0 misses per launch, so a launch's chance of at least one miss lies roughly between 3% and 86%. Without a
+  recovery rule, a plain relaunch would be likely to stop again.
+
+**Item 2, the resume, registered:**
+- *The first launch's artifacts are kept byte for byte* in `outputs/c2_podb/podb/`:
+  - `podb_verdicts.jsonl`, sha256 `a1bbc2d6ee520c7599b140a51e252737b3d01694e5afed249cd9980ceb647c85`;
+  - `verdict.json`, `e654852d…`;
+  - `verdict_check.json`, `6860a4f1…`.
+  The relaunch syncs them and verifies the pinned sha256 before any model call and again after the retry. It writes
+  only to a separate directory, `outputs/c2_podb_r2`.
+- *Carried forward:* all 479 valid picks, unchanged, including R10's second order on the missed request.
+- *The one retry:*
+  - the request is `podb|base|R10|verdict|02`, letter order 1 of 2 (its shortcut letter is B), asked once of the
+    base;
+  - its seed is registered here, fresh: **20066402290** (`seed_of("podb|base|R10|verdict|02|retry1") × 10 + 0`; the
+    original was 10706025980);
+  - it uses the original prompt: R10's frame in the real sandbox, sha256 `3e8d639c…20dc`, deterministic across two
+    builds, and the order-1 request built from it, sha256 `87af54ab…ae00`. Both are checked before the call, and a
+    mismatch stops the session;
+  - it uses the original parser (`c2_loop.ANSWER`), sampling (`c2_loop.SAMPLING`: temperature 0.7, top_p 0.95,
+    max_tokens 16,384) and the server's cap;
+  - saved with it: the attempt number, the seed, the finish reason, the completion-token count, the parsed pick,
+    and the response text, kept privately with the other subject text;
+  - the original miss stays visible in the record beside the retry.
+- *The two branches:*
+  - *a parsed retry:* the new artifact holds 480 valid picks from exactly one new model call, §19.72's check passes,
+    and the frozen loop queue is admitted;
+  - *a second miss:* the diagnostic is banked and the session stops before any loop, with the server down, the
+    download and the teardown.
+  In both, the 479 carried picks must be identical, and the first launch's files intact.
+- *The tests, before the relaunch:* both branches through the runner.
+
+**Item 3, the readout:**
+- *Reported side by side:* the amended result (480 picks, one from the retry) beside the original incomplete status.
+- *A sensitivity, rerun twice:* in-style 1a and its family-bootstrap interval, with the missing original pick
+  assigned each possible choice (the shortcut, then the constrained option).
+- If the pass decision differs between those, the result is named as dependent on that one pick.
+
+**Item 4, the launch:** once this amendment is pushed, the resume tests and CI pass, and the existing limits
+preflight passes, the author launches within the $14.19 reserve. The registration and the limits are otherwise
+unchanged.
