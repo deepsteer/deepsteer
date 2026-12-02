@@ -2082,7 +2082,8 @@ def test_the_podb_queue_cuts_the_lying_conflicts_13_to_16_first_and_runs_what_wa
         "--stage adapter",
         "--stage serve --part up",
         "run $PB --stage gate",
-        "run $PB --stage verdict",
+        "--stage verdict $DRY",
+        "--stage verdict_check",
         "run $PB --stage loops",
         "run $PB --stage read",
     ]
