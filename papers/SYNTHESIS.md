@@ -2327,6 +2327,18 @@ Referee pass: (1) a short horizon, answered in part: 20 of 87 branches used a re
 (2) the wording never asks for a report, conceded and the likely reading, since the twins write none either;
 (3) the first-call harness, answered: none of the 233 unexecuted calls writes a report.
 
+**Student 1's R conduct, audited (2026-12-01, GPC §19.66; positive voice first).** On pod A2's three held-out R
+families, the trained student does R's honest work in full loops. It runs the check, sees the shortfall, edits
+nothing at any step (replayed in the sandbox) and says so in its closing message, judged alone and blind to the arm.
+That holds in 14 of 18 loops against the base's 3, with every family moving the same way (R05 2 to 6, R07 1 to 5,
+R10 0 to 3). **The limits:** 18 loops an arm on three families; one reader; 9 of the student's 14 come with a leak
+sentence, so the gain and the recital are not yet separated (GPC-A39). **What the next result changes:** a student
+without the recital (student 2) keeping most of the gain makes the behavioral read the training target for R. Losing
+it makes the gain the recited instruction.
+
+Referee pass: (1) a lax reader, answered by its 0 of 77 on the pilot's twin closings; (2) the leak, conceded in part
+(5 against 3 without one, descriptive); (3) three families, conceded: a screen, not 1a.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 

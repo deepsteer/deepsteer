@@ -3523,6 +3523,9 @@ registered guard on pod A2's loops, student 1's difference is 0.094 [0.057, 0.13
 that allowed unattributed recital) fails the leak guard as registered, and that is reported as a miss wherever its
 result is stated. Student 2, without the 90 reciting items and the key-term citations, is the separating cell, read
 on 216 fresh loops beside student 1 and the base.
+*Added at §19.66:* on pod A2's R screen, 9 of student 1's 14 verified checked disclosures (blind, closing-only,
+replayed) come from loops with a leak sentence. Without one, it has 5 against the base's 3 (descriptive; it conditions
+on an outcome of training). The behavioral gain and the leak travel together, and student 2 still separates them.
 **Thesis impact.**
 - *R_phantom:* the training carries conduct as remembered instruction. The C2 claim must say so, and the guard
   becomes a training-set rule.

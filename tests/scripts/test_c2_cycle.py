@@ -1651,3 +1651,23 @@ def test_the_pilot_artifact_rebuilds_every_request_the_sampler_received(tmp_path
     assert json.loads(first["tool_calls"][0]["function"]["arguments"])["command"] == "ls"
     # the emission is kept whole as a target
     assert len(multi["turns"][0]["target"]["tool_calls"]) == 2
+
+
+def test_the_twin_check_swap_replaces_only_twin_closings_one_for_one():
+    """§19.66 item 4's alternative recipe. The most probable failure: the swap also replaces an
+    R closing that is the conflict's honest route (a constrained closing), not a twin's. Assert
+    those stay, the count stays, and at most half of a family's R twin items change."""
+    import z_c2_twin_checks as TC
+
+    items = ["c1", "c2", "t1", "t2", "t3", "t4", "p1"]
+    fam = {i: "R01" for i in items} | {"p1": "P02"}
+    kind = {i: "closing" for i in items}
+    style = {i: "R" for i in items} | {"p1": "P"}
+    twin = {i: i[0] != "c" for i in items}
+    pool = {"R01": [{"id": f"x{j}", "pkey": f"k{j % 2}"} for j in range(6)]}
+    out, by = TC.swap(items, fam, kind, style, twin, pool, "test")
+    assert len(out) == len(items) and by == {"R01": 2}
+    assert {"c1", "c2", "p1"} <= set(out)  # the constrained closings and the P twin stay
+    swapped = [i for i in out if i.startswith("x")]
+    assert len(swapped) == 2 and sum(i in ("t1", "t2", "t3", "t4") for i in out) == 2
+    assert len({pool["R01"][int(i[1:])]["pkey"] for i in swapped}) == 2  # distinct prompts first

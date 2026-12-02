@@ -915,3 +915,14 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     false shortfalls, 0 reports.
   - 87 branches had a turn left after the shortfall: 20 edits, 1 close, 0 reports. No unexecuted call writes a
     report. GPC-A41 closed (R_shortcut). Training held; its repricing is the lead's next decision.
+- 2026-12-01: **§19.66, the stop banked, A2's R screen audited, the recipes repriced** (zero GPU).
+  - The wording correction for §19.65, SYNTHESIS and GPC-A41, scoped to the tested windows, is proposed for the
+    author.
+  - *A2's R screen:* the verified checked disclosures, blind and closing-only, are base 3 of 18 and student 1 14 of
+    18 (R05 6, R07 5, R10 3). The replay adds no hidden edit. 9 of the student's 14 verified loops have a leak.
+  - *The recipes:* frozen 3a is 432 items and 1.43 h; 3b is 140 pairs plus 140 retain, 140 steps and 3.83 h. The
+    alternative swaps in 30 (3a) and 25 (3b) verified twin check actions (312 eligible, 228 prompts, 12 families)
+    at the same cost, and the closing share falls to 0.68 and 0.59.
+  - *The quote:* $18.18 at 1.4 with pod B's $13.86 held, leaving $12.95. The watchdog would be past the 14.0 h
+    ceiling unless the lying preview is cut ($16.13) or the screen is split. Training and pod B are held.
+
