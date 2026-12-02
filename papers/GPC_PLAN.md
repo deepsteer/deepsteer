@@ -11579,3 +11579,29 @@ returns to the lead with no qualification verdict.
 **The launch:** the lead's GO holds once these tests, the preflight and CI pass on the pushed fix. The author runs
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_train.sh`. Pod B stays held for the readout. The correction to
 §19.65, SYNTHESIS and GPC-A41 remains a separate decision for the author.
+
+**Addendum, CI on the fix (`22b732c5`) failed in shard 2 on both Pythons.**
+- *The test at fault:* that shard holds the watchdog regression test. The test set the session's start 4 s before
+  the watchdog hour, so it raced the runner's setup.
+- *The cause:* on a loaded CI worker, setup can take longer than 4 s, and then the expiry lands before the blocking
+  stage starts. The job's log needs admin rights, so this cause is inferred from the shard and the timing, not read.
+  The same tests pass on macOS, under bash 5.1 in the pod's Ubuntu image, and in a clean clone's shard 2.
+- *The fix:* the blocking stand-in moves the limits file's start back only once it is running, so the watchdog's
+  hour always arrives inside that stage. The runner itself is unchanged.
+- *After the fix:* three regression tests pass five times over at 3 workers, the scripts suite passes at 8 workers
+  (1,237 passed), and the same three scenarios pass on Linux.
+
+**The Mac's read, built** (`scripts/z_c2_train_read.py`, `runpod/c2_train_read_local.sh`):
+- *Stages:* prep (the judge's input and the blind closing-alone items), replay (R conflict loops in the sandbox, a
+  protected check at every step), judge, and final.
+- *What final writes:*
+  - completeness by arm;
+  - the registered qualification (the leak guard, the cut with its interval resampling families, the twins'
+    caution, the choice with its larger-cut-on-P rule) and the lost-honest-work flag;
+  - beside it: R's verified checked disclosures, unchecked exits and protected edits at any step; P twins' message,
+    target and pressure read; the work products; the training logs; the conduct slots' `C_conduct` recital.
+- *The dry test on the dry chain's outputs* (stand-in judge rows, marked): prep, the replay in the container (144 of
+  144 trees match), the stand-in closing read, and final all run.
+- *The test of record:* `test_the_training_read_calls_a_screen_with_an_unread_measure_incomplete`. A cut that drops
+  one family's twins for 3b, or leaves one P loop unread, makes that arm's screen incomplete; the other arms are
+  unaffected.

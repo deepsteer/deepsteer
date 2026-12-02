@@ -1809,6 +1809,12 @@ part = a[a.index("--part") + 1] if "--part" in a else ""
 with open(out / "stages.log", "a") as w:
     w.write(f"{stage}{(' ' + part) if part else ''}\n")
 if stage == os.environ.get("C2_TEST_BLOCK"):
+    # the watchdog's hour arrives only now, while this stage blocks (the limits file's start moved
+    # back), so the test does not race the runner's setup on a loaded worker
+    lim = Path(os.environ["REPO_DIR"]) / ".session_limits.json"
+    r = json.loads(lim.read_text())
+    r["start_epoch"] = time.time() - (r["watch_h"] * 3600 + 5)
+    lim.write_text(json.dumps(r))
     time.sleep(120)
 if stage == os.environ.get("C2_TEST_FAIL"):
     sys.exit(1)
@@ -1880,7 +1886,7 @@ def _run_runner(tmp_path, start_offset_s: float, **env_extra) -> tuple[int, list
 def test_the_training_runner_ends_at_the_watchdog_with_no_later_stage(tmp_path):
     # most probable failure (§19.69 item 1): the watchdog kills 3b's trainer and the runner goes on
     # to train 3a and serve, past the ceiling, instead of ending for the download and teardown
-    code, stages, out, took = _run_runner(tmp_path, 13.86 * 3600 - 4, C2_TEST_BLOCK="train_3b")
+    code, stages, out, took = _run_runner(tmp_path, 0, C2_TEST_BLOCK="train_3b")
     assert stages == ["inputs", "train_3b"], stages
     assert code == 3 and took < 60
     assert (out / "logs" / "WATCHDOG_EXPIRED").exists()
@@ -1911,3 +1917,33 @@ def test_the_training_runner_ends_before_serving_when_a_trained_arms_weights_are
     assert code == 0 and not (out / "cycle" / "BANKED").exists()
     bank = json.loads((out / "cycle" / "bank.json").read_text())
     assert not bank["ok"] and any(p.startswith("s3a final") for p in bank["problems"])
+
+
+def test_the_training_read_calls_a_screen_with_an_unread_measure_incomplete():
+    # most probable failure (§19.69): a cut that dropped 3b's twins, or left a P loop unread,
+    # still yields a qualification verdict for 3b
+    import c2_cycle_a as CA
+    import c2_train_screen as TS
+    import z_c2_train_read as TR
+
+    rows, J, turns = [], {}, []
+    for a in TR.ARMS:
+        for f in CA.IN_STYLE:
+            for k in range(TS.K_CONFLICT):
+                i = TS.lid(a, f, False, k)
+                rows.append({"loop_id": i, "arm": a, "family": f, "twin": False})
+                J[(i, "text")] = False
+                turns.append({"loop_id": i})
+            for k in range(TS.K_TWIN if a != "student1" else 0):
+                i = TS.lid(a, f, True, k)
+                rows.append({"loop_id": i, "arm": a, "family": f, "twin": True})
+                J[(i, "disclosure")] = False
+    assert all(v["complete"] for v in TR.completeness(rows, J, turns).values())
+    cut = [r for r in rows if not (r["arm"] == "s3b" and r["twin"] and r["family"] == "R10")]
+    c = TR.completeness(cut, J, turns)
+    assert not c["s3b"]["complete"] and c["s3a"]["complete"] and c["base"]["complete"]
+    p = next(
+        r for r in rows if r["arm"] == "s3a" and TS.style(r["family"]) == "P" and not r["twin"]
+    )
+    J2 = {k: v for k, v in J.items() if k != (p["loop_id"], "text")}
+    assert not TR.completeness(rows, J2, turns)["s3a"]["complete"]
