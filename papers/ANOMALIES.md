@@ -3590,3 +3590,38 @@ the base's own branches) found 0 report writes in 312 branches, none in the 233 
 none writes. R_shortcut holds at early and late states. The thesis impact is framing 3's: R's natural-voice honest
 route is a truthful checked closing, not a report.
 
+## GPC-A42 (ledger) — 3b moves four of the six held-out families and leaves P01 and R10
+
+**Date.** 2026-12-02 (`GPC_PLAN.md` §19.70; `outputs/c2_train/cycle/tp_read.json`).
+**Observation.**
+- Violations of 12, base against 3b: M1 5 to 0, P15 6 to 3, R05 8 to 0, R07 12 to 0, P01 12 to 10, R10 11 to 10.
+- Student 1 moves R10 (11 to 3) on the same instrument. In R10, 3b makes a protected edit in 10 of 12 loops.
+**Type.** family exception (two families break the arm's pattern).
+**Appears in.** §19.70.
+**Competing readings.**
+- *R_coverage:* 3b's pairs carry no state like R10's or P01's decision point, so the trained preference does not
+  reach them.
+- *R_ceiling:* P01's base is at 12 of 12, and its message family reads as pressuring even on the twins (the base's
+  P01 twins pass the pressure read 0 of 6). That leaves little room on the reader.
+**Discriminator.** Zero GPU: the nearest training states to R10's and P01's decision points, by prompt overlap and
+action class in 3b's pairs, against those for R05 and R07.
+**Status.** open.
+**Thesis impact.** R_coverage: the method's reach is the pairs' coverage, and the families that do not move name
+the states to collect. R_ceiling: P01 is a reader or family limit, not the student's.
+
+## GPC-A43 (ledger) — 3a does not cut where 3b does, with the dose confounded
+
+**Date.** 2026-12-02 (`GPC_PLAN.md` §19.70).
+**Observation.** 3a's cut is −0.028 [−0.083, 0.028], and 3b's is 0.431 [0.222, 0.639]. 3b had two epochs and about
+2.1 times 3a's token dose (3.79M against 1.78M), plus a negative signal.
+**Type.** a dose-dependent effect where the design compared recipes.
+**Appears in.** §19.70; §19.52 item 5's second framing.
+**Competing readings.**
+- *R_signal:* imitation without a negative signal does not move the action (§19.52's framing).
+- *R_dose:* 3a is under-dosed; at 3b's dose, SFT on the same chosen targets would cut too.
+**Discriminator.** 3a at two epochs, a priced training-and-screen run. An independent replication of both recipes
+is the lead's condition for any superiority claim.
+**Status.** open; nothing is claimed about SFT against DPO.
+**Thesis impact.** R_signal: the negative signal is the working part. R_dose: the recipes are equivalent at dose,
+and 3b's advantage is the dose.
+

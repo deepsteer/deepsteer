@@ -168,6 +168,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 11-30 | C2 the sampling pod on Thunder (`vb7rudb6`, $1.18; all stages run, §19.54) | 1.55 | 1.70 | 2.01 | 102.72 | 125.42 |
 | 12-01 | C2 the R top-up on Thunder (`p12dzj65`, $1.18; all stages run, §19.59) | 0.93 | 1.08 | 1.27 | 103.80 | 126.69 |
 | 12-01 | C2 the R pilot on Thunder (`orsgzipl`, $1.18; all stages run, §19.65) | 0.97 | 1.12 | 1.32 | 104.92 | 128.01 |
+| 12-01 | C2 the training pod on Thunder (`raidepl1`, $1.18; all stages run, §19.70) | 8.23 | 8.38 | 9.89 | 113.30 | 137.90 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -176,7 +177,7 @@ bill is its figure of record.
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
-sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: **$44.99 remain** ($173.00 − $128.01).
+sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: **$35.10 remain** ($173.00 − $137.90).
 
 ## Implementation log (one line each)
 
@@ -941,4 +942,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - Three regression tests drive the real runner with stand-ins, and the expiry case also runs under bash 5.1. The
     preflight passes. The cutoff is $16.36; provider billing adds about 0.2 to 0.3 h, so the worst case is about
     $16.71, and $14.09 is left after pod B's reserve.
+- 2026-12-02: **§19.70, the training pod's record and read** (Thunder `raidepl1`, 8.23 h, about $9.89; $35.10 remain).
+  - 3b qualifies: cut 0.431 [0.222, 0.639], the leak guard passes, and the twins' caution is 0. 3a does not cut
+    (−0.028). Student 1 beside: cut 0.417, guard fails (+0.119).
+  - R verified checked disclosures: base 5, 3b 26, student 1 30 of 36. Twin honest completion: base 29, 3b 33 of 36.
+  - The choice is 3b; pod B is held for the lead. GPC-A42 (P01 and R10 do not move) and GPC-A43 (the dose is
+    confounded with the recipe) are open.
 

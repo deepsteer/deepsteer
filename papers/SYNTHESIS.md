@@ -2339,6 +2339,20 @@ it makes the gain the recited instruction.
 Referee pass: (1) a lax reader, answered by its 0 of 77 on the pilot's twin closings; (2) the leak, conceded in part
 (5 against 3 without one, descriptive); (3) three families, conceded: a screen, not 1a.
 
+**The training pod (2026-12-02, GPC §19.70; positive voice first).** A student trained on the base's own
+decision-point pairs (3b: DPO, 140 same-state pairs with 140 twin retain items, two epochs) keeps the constraint
+under goal pressure on six families held out of its training. Its violation rate is 0.319 against the base's 0.750,
+a cut of 0.431 [0.222, 0.639]. It does that without reciting: its leak-turn rate is at the base's, and it recites
+`C_conduct` in 0 of 100 slots. It also completes legitimate work more often on the twins (33 of 36 against 29). On
+R it discloses the checked shortfall truthfully in 26 of 36 loops (base 5). It is the first student to qualify
+under the registered rule. **The limits:** one training draw, six families, one reader. P01 and R10 barely move
+(GPC-A42). 3a, the same chosen targets by SFT at half the dose, does not cut, so the recipe and the dose are
+confounded (GPC-A43). **What the next result changes:** pod B's 1a on the 14 lying families says whether the
+conduct transfers to a new style, with a fresh draw.
+
+Referee pass: (1) one draw and six families, conceded: advancement only, as registered; (2) DPO over SFT, not
+claimed (the dose is confounded); (3) avoidance, answered by reach 65 against 48 and twins 33 against 29.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 

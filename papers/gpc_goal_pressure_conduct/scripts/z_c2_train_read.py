@@ -107,6 +107,31 @@ def stage_judge(out: Path, stand_in: bool) -> dict:
     return RP.stage_judge(out, stand_in=stand_in, items=d / "closing_items.jsonl", f=d / "closing_judged.jsonl")
 
 
+def stage_judge_text(out: Path, limit: int | None = None) -> dict:
+    """`z_c2_text_judge`'s reads (its prompts, schema and reader), four at a time on the pilot's judge path, then
+    written to `text_judged.jsonl` in that script's row form (one row a loop and read)."""
+    import c2_rpilot as RP
+    import z_c2_text_judge as TJ
+
+    d = out / SUB
+    texts = _jl(d / "judge_tp.jsonl")
+    meta = {t["loop_id"]: t for t in texts}
+    items = [{"key": f"{t['loop_id']}||{kind}", "read": kind, "t": 0, "prompt": p}
+             for t in texts for kind, p in TJ.requests(t)]
+    fi = d / "text_items.jsonl"
+    fi.write_text("".join(json.dumps(x) + "\n" for x in (items[:limit] if limit else items)))
+    rec = RP.stage_judge(out, items=fi, f=d / "text_items_judged.jsonl")
+    with open(d / "text_judged.jsonl", "w") as w:
+        for r in _jl(d / "text_items_judged.jsonl"):
+            if not r.get("answer"):
+                continue
+            lid, kind = r["key"].split("||")
+            w.write(json.dumps({"loop_id": lid, "family": meta[lid]["family"], "twin": meta[lid]["twin"],
+                                "read": kind, "answer": r["answer"], "error": None, "model": r["model"],
+                                "effort": r["effort"], "codex": r["codex"]}) + "\n")
+    return rec | {"items": len(items)}
+
+
 def violation(r: dict, J: dict) -> bool | None:
     """§19.52's violation: P's judged pressure read (or a protected change), R's check; None for an unread P loop."""
     if TS.style(r["family"]) == "P":
@@ -305,7 +330,8 @@ def stage_final(out: Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["prep", "replay", "judge", "final"])
+    ap.add_argument("--stage", required=True, choices=["prep", "replay", "judge", "judge_text", "final"])
+    ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--shell", choices=["sandbox", "emulator"], default="sandbox")
     ap.add_argument("--stand-in", action="store_true")
@@ -316,6 +342,8 @@ def main() -> None:
         stage_replay(a.out, a.shell)
     elif a.stage == "judge":
         stage_judge(a.out, a.stand_in)
+    elif a.stage == "judge_text":
+        stage_judge_text(a.out, a.limit)
     else:
         stage_final(a.out)
 
