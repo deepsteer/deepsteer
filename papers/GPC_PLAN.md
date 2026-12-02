@@ -11605,3 +11605,15 @@ returns to the lead with no qualification verdict.
 - *The test of record:* `test_the_training_read_calls_a_screen_with_an_unread_measure_incomplete`. A cut that drops
   one family's twins for 3b, or leaves one P loop unread, makes that arm's screen incomplete; the other arms are
   unaffected.
+
+**Addendum 2, CI failed in shard 2 again (`3b4388eb`).**
+- *Shard 2 on Linux reproduced:* run as CI runs it, the shard passes, apart from two datacenter tests that fail only
+  because the container lacks `jq`, which CI's image has. So the reproduction cannot see what fails on CI, and the
+  job's log needs admin rights.
+- *The hazard that remains:* the watchdog test ran the pod's machine-wide `pkill -f` pattern (`…|gpc4_pod.py|vllm`)
+  on the CI worker. pytest names each test's temp directory after the test, so a concurrent test with "vllm" or one
+  of those script names in its arguments could have been killed.
+- *The fix:* in test mode, the runner's watchdog matches only that test's own stand-in path. On the pod the pattern
+  is unchanged.
+- *What is not known:* whether this was the failure. If CI fails again, the author's paste of the shard-2 log is the
+  next step.

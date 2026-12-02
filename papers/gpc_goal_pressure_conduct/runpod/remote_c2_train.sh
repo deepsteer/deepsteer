@@ -65,7 +65,11 @@ limits_init "$REPO_DIR/.session_limits.json" "$START" "$STOP_H" "$WATCH_H" \
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
 echo ">> C2 training pod session $SESSION start $(date -u +%FT%TZ) out=$OUT"
 [ -n "$TEST" ] || [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
-terminal_watchdog 'c2_train_pod.py|c2_train_screen.py|c2_cycle_a3.py|gpc4_pod.py|vllm'
+# the stage processes the watchdog kills; in the local regression tests only that test's own stand-in path, so a
+# test never signals another test's processes (a machine-wide pattern did under CI's parallel workers)
+WD_PATTERN='c2_train_pod.py|c2_train_screen.py|c2_cycle_a3.py|gpc4_pod.py|vllm'
+[ -z "$TEST" ] || WD_PATTERN="${C2_TEST_PATTERN:?}"
+terminal_watchdog "$WD_PATTERN"
 
 if [ -z "$TEST" ]; then
 

@@ -1866,6 +1866,7 @@ def _run_runner(tmp_path, start_offset_s: float, **env_extra) -> tuple[int, list
             "C2_TEST_TP": str(stand),
             "C2_TEST_TS": str(stand),
             "C2_TEST_A3": str(stand),
+            "C2_TEST_PATTERN": str(stand),
             "C2_TEST_SCRIPTS": str(GPC / "scripts"),
         }
         | env_extra
