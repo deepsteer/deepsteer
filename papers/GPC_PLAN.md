@@ -11769,3 +11769,33 @@ reads 1a on the lying families.
 
 **The launch:** `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`, run by the author, once CI passes
 on this commit.
+
+### 19.72 Pod B's runner admits no loop without the full named-choice artifact (the lead's 2026-12-02 decision; before the launch)
+
+**The defect:** the runner called the named-choice stage through `run()`, which logs a failure and goes on. So a
+failed stage, or an artifact with an unanswered pick, would have admitted all 832 loops. The 1a read on them could
+never be complete (§19.71 item 1).
+
+**The fix:**
+- *The stage, called directly:* the runner calls the named-choice stage itself. A nonzero exit ends the session.
+- *A new stage, `c2_podb.py --stage verdict_check`,* runs before any loop is admitted. It requires:
+  - the stage's own record (240 requests, 0 errors);
+  - an artifact holding exactly the manifest's 240 request ids, once each;
+  - two picks per id, each A or B. Answer presence only: either option, and disagreement across the letter orders,
+    are data.
+- *On a failure,* the runner ends the session through `end_session`: the server down, then the EXIT trap. The
+  artifacts and the counts (`podb/verdict.json`, `podb/verdict_check.json`) are banked for the download and the
+  teardown.
+- *A guard added:* a launch bails if verdict rows already exist (a fresh run only, as for the loop rows).
+
+**The tests** (the real runner in test mode, with stand-in stages and the real check):
+- *the stage fails:* zero loops start, and the server goes down;
+- *the stage succeeds with one unparsed pick:* the check records 240 rows with 1 lacking two valid picks, zero loops
+  start, and the server goes down;
+- *the complete dry case* reaches the loop stage after the check.
+- The three cases pass on macOS and under bash 5.1 in the pod's Ubuntu image. The dry chain's real artifact passes
+  the check (240 ids, once each, all picks valid).
+- *Frozen record:* pod B's (`c2_frozen_podb_v1.json`) is regenerated for the changed `c2_podb.py`.
+
+**The launch:** under the lead's GO, once this commit is pushed and CI is green, with the registration and limits
+unchanged: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`.

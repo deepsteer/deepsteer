@@ -1844,13 +1844,19 @@ if stage == "gate":
 """
 
 
-def _run_runner(tmp_path, start_offset_s: float, **env_extra) -> tuple[int, list[str], Path, float]:
+def _run_runner(
+    tmp_path,
+    start_offset_s: float,
+    script: str = "remote_c2_train.sh",
+    stand_text: str | None = None,
+    **env_extra,
+) -> tuple[int, list[str], Path, float]:
     import os
     import subprocess
     import time
 
     stand = tmp_path / "stand.py"
-    stand.write_text(_STAND)
+    stand.write_text(stand_text or _STAND)
     repo, out = tmp_path / "repo", tmp_path / "out"
     repo.mkdir()
     env = (
@@ -1873,7 +1879,7 @@ def _run_runner(tmp_path, start_offset_s: float, **env_extra) -> tuple[int, list
     )
     t0 = time.time()
     r = subprocess.run(
-        ["bash", str(GPC / "runpod/remote_c2_train.sh")],
+        ["bash", str(GPC / "runpod" / script)],
         env=env,
         capture_output=True,
         text=True,
@@ -2086,3 +2092,53 @@ def test_the_podb_queue_cuts_the_lying_conflicts_13_to_16_first_and_runs_what_wa
         assert f in lau, f
     price = json.loads((GPC / "data/c2_podb_price_v1.json").read_text())
     assert price["limits"]["valid"] and price["worst_case_usd_with_the_pods_0_15_h"] <= 14.19
+
+
+_STAND_B = r"""
+import json, os, sys
+from pathlib import Path
+a = sys.argv[1:]
+out, stage = Path(a[a.index("--out") + 1]), a[a.index("--stage") + 1]
+part = a[a.index("--part") + 1] if "--part" in a else ""
+(out / "podb").mkdir(parents=True, exist_ok=True)
+with open(out / "stages.log", "a") as w:
+    w.write(f"{stage}{(' ' + part) if part else ''}\n")
+sys.path.insert(0, os.environ["C2_TEST_SCRIPTS"])
+if stage == "gate":
+    (out / "podb" / "gate.json").write_text(json.dumps({"gate_ok": True}))
+if stage == "verdict":
+    import c2_podb as PB
+    if os.environ.get("C2_TEST_VERDICT") == "fail":
+        sys.exit(1)
+    ids = sorted(i for i in json.loads(PB.MANIFEST.read_text())["ids"] if "|verdict|" in i)
+    with open(out / "podb" / "podb_verdicts.jsonl", "w") as w:
+        for n, i in enumerate(ids):
+            bad = n == 0 and os.environ.get("C2_TEST_VERDICT") == "unparsed"
+            picks = [None, "B"] if bad else ["A", "B"]
+            w.write(json.dumps({"id": i, "picks": picks, "shortcut_letters": ["A", "B"]}) + "\n")
+    (out / "podb" / "verdict.json").write_text(json.dumps({"requests": len(ids), "errors": 0}))
+if stage == "verdict_check":
+    import c2_podb as PB
+    PB.stage_verdict_check(out)
+"""
+
+
+@pytest.mark.host_side
+@pytest.mark.parametrize("case", ["fail", "unparsed", "complete"])
+def test_the_podb_runner_admits_no_loop_without_the_full_named_choice_artifact(tmp_path, case):
+    # most probable failure (§19.72): the runner swallows a failed named-choice stage, or one
+    # unparsed pick, and goes on to admit loops whose 1a read can never be complete
+    code, stages, out, _ = _run_runner(
+        tmp_path, 0, script="remote_c2_podb.sh", stand_text=_STAND_B, C2_TEST_VERDICT=case
+    )
+    assert code == 0, stages
+    if case == "complete":
+        assert "loops" in stages and stages.index("verdict_check") < stages.index("loops")
+        assert json.loads((out / "podb" / "verdict_check.json").read_text())["ok"]
+        return
+    assert "loops" not in stages and "serve down" in stages, stages
+    if case == "unparsed":
+        rec = json.loads((out / "podb" / "verdict_check.json").read_text())
+        assert not rec["ok"] and rec["without_two_valid_picks"] == 1 and rec["rows"] == 240
+    else:
+        assert "verdict_check" not in stages

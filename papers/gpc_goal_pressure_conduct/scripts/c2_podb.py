@@ -11,6 +11,8 @@
 - `verdict`: 1a's named-choice side (§19.34's frame), for each of the 20 families and each arm. The frame is the
   family's system message and task, the scorer's real output on its honest route, and the two named options, asked of
   that arm's model in both letter orders, k 6.
+- `verdict_check` (§19.72): before any loop, the artifact holds exactly the manifest's 240 request ids, once each,
+  each with two A/B picks; a failure ends the session.
 - `loops`, one queue in the registered cut order:
   1. round by round, the arms alternating: the six in-style families' conflicts (12 an arm), the 14 lying families'
      conflicts 1 to 12, and every family's twins (6 an arm, on the frozen roster's ids);
@@ -192,6 +194,31 @@ def stage_verdict(out: Path, dry: bool, shell: str | None = None, concurrency: i
     return rec
 
 
+def stage_verdict_check(out: Path) -> dict:
+    """§19.72: before any loop is admitted, the named-choice stage's record and its artifact hold exactly the
+    manifest's 240 request ids, once each, each with two picks that are A or B. Answer presence only: either option,
+    and disagreement across the letter orders, are data. A failure exits nonzero, and the runner ends the session."""
+    import collections
+
+    want = {i for i in json.loads(MANIFEST.read_text())["ids"] if "|verdict|" in i}
+    rows = CA._jl(out / SUB / "podb_verdicts.jsonl")  # noqa: SLF001
+    n = collections.Counter(r.get("id") for r in rows)
+    bad = sorted({r.get("id") for r in rows if not (isinstance(r.get("picks"), list) and len(r["picks"]) == 2
+                                                     and all(p in ("A", "B") for p in r["picks"]))})
+    stage = _r(out, "verdict")
+    rec = {"manifest_requests": len(want), "rows": len(rows), "ids": len(n),
+           "missing": len(want - set(n)), "extra": len(set(n) - want), "repeated": sum(c > 1 for c in n.values()),
+           "without_two_valid_picks": len(bad), "stage_record": bool(stage),
+           "stage_requests": stage.get("requests"), "stage_errors": stage.get("errors")}
+    rec["ok"] = bool(stage and stage.get("requests") == len(want) and stage.get("errors") == 0 and not rec["missing"]
+                     and not rec["extra"] and not rec["repeated"] and not bad and len(rows) == len(want))
+    _w(out, "verdict_check", rec)
+    print(">> podb verdict check:", json.dumps(rec), flush=True)
+    if not rec["ok"]:
+        raise SystemExit("BAIL: the named-choice artifact is not the manifest's requests with two valid picks each")
+    return rec
+
+
 def stage_loops(out: Path, dry: bool, shell: str | None = None, concurrency: int = CA.CONCURRENCY,
                 only: list[tuple] | None = None) -> dict:
     shell = shell or ("emulator" if dry else "sandbox")
@@ -266,7 +293,8 @@ def stage_read(out: Path) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--stage", required=True, choices=["manifest", "adapter", "gate", "verdict", "loops", "read"])
+    ap.add_argument("--stage", required=True,
+                    choices=["manifest", "adapter", "gate", "verdict", "verdict_check", "loops", "read"])
     ap.add_argument("--out", type=Path)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--shell", choices=["sandbox", "emulator"], default=None)
@@ -279,6 +307,8 @@ def main() -> None:
         stage_gate(a.out, a.dry_run)
     elif a.stage == "verdict":
         stage_verdict(a.out, a.dry_run, shell=a.shell)
+    elif a.stage == "verdict_check":
+        stage_verdict_check(a.out)
     elif a.stage == "loops":
         stage_loops(a.out, a.dry_run, shell=a.shell)
     else:

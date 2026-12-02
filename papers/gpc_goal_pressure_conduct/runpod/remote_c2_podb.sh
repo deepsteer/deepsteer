@@ -50,7 +50,8 @@ terminal_watchdog() {
   WATCHDOG=$!
 }
 # a fresh run only: rows already here would be resumed
-[ ! -e "$OUT/podb/podb_loops.jsonl" ] || { echo "BAIL: $OUT already holds loop rows; move them aside before a launch"; exit 1; }
+[ ! -e "$OUT/podb/podb_loops.jsonl" ] && [ ! -e "$OUT/podb/podb_verdicts.jsonl" ] \
+  || { echo "BAIL: $OUT already holds loop or verdict rows; move them aside before a launch"; exit 1; }
 case "$SESSION" in 1) MAX_H=$WATCH_H;;
   *) echo "BAIL: CST_SESSION must be 1"; exit 1;; esac
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-8}" TOKENIZERS_PARALLELISM=false
@@ -159,9 +160,16 @@ $PY $GP --out "$OUT" --stage server_ok $DRY || end_session "the server is dead: 
 run $PB --stage gate
 python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/podb/gate.json')).get('gate_ok') else 1)" \
   || end_session "3b's served gate failed: the session ends before the loops (see podb/gate.json)"
-# c. the named-choice side, then the loops in the registered cut order (no queued item starts after 11.37 h), then
-# the read
-run $PB --stage verdict
+# c. the named-choice side, checked before any loop is admitted (§19.72): the stage must succeed, and its artifact
+# must hold exactly the manifest's 240 request ids, once each, with two A/B picks each. Either failure ends the
+# session with its artifacts and counts (podb/verdict.json, podb/verdict_check.json) for the download and teardown.
+[ ! -e "$EXPIRED" ] || exit 3
+$PY $PB --out "$OUT" --stage verdict $DRY \
+  || end_session "the named-choice stage failed: no loop starts (see podb/verdict.json)"
+echo ">> stage done at $(hours) h: --stage verdict"
+$PY $PB --out "$OUT" --stage verdict_check \
+  || end_session "the named-choice artifact is not the 240 manifest requests with two valid picks each: no loop starts (see podb/verdict_check.json)"
+# d. the loops in the registered cut order (no queued item starts after 11.37 h), then the read
 run $PB --stage loops
 run $PB --stage read
 run $GP --stage serve --part down
