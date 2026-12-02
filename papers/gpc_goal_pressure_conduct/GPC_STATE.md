@@ -933,4 +933,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     and the pod gate gives 115 passed. Cut 10.8 h, watchdog 13.86 h (real initializer); worst case $16.53.
   - *Pod B:* 6 lying twins built in a new module, and all 14 work. 20 families and 240 twin ids are frozen; the
     reserve is $14.19. $14.27 is left after both.
+- 2026-12-01: **§19.69, two runner failures fixed** (the lead approved the recipe and held the launch for them).
+  - The watchdog's expiry is terminal: it kills the running stage and the runner, and exits through the download
+    path. A failed 3b before expiry still leaves 3a.
+  - The bank fails closed: every trained arm's checkpoints are validated and hashed before BANKED, and a failure
+    ends the run before serving. The Mac re-verifies the hashes. The memory step uses the longest single side.
+  - Three regression tests drive the real runner with stand-ins, and the expiry case also runs under bash 5.1. The
+    preflight passes. The cutoff is $16.36; provider billing adds about 0.2 to 0.3 h, so the worst case is about
+    $16.71, and $14.09 is left after pod B's reserve.
 

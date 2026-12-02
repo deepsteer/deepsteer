@@ -12,16 +12,44 @@
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
+RC="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../runpod_common" && pwd)"
+# C2_RUNNER_TEST: the local regression tests only (tests/scripts/test_c2_cycle.py): no setup, stand-in stages, a test
+# directory and start; never set on the pod (run_session.sh does not pass it)
+TEST="${C2_RUNNER_TEST:-}"
 cd "$REPO_DIR"
 G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 SESSION="${CST_SESSION:-}"
 PRICE_H=13.56; WATCH_H=13.86; STOP_H=10.8   # §19.67: data/c2_train_price_v2.json
-OUT="$G/outputs/c2_train"
+OUT="$G/outputs/c2_train"; [ -z "$TEST" ] || OUT="${C2_TEST_OUT:?}"
 mkdir -p "$OUT/logs"
-START=$(date +%s)
+START=$(date +%s); [ -z "$TEST" ] || START="${C2_TEST_START:-$START}"
 STAMP=$(date -u +%Y%m%dT%H%M%SZ)
-source "$REPO_DIR/papers/runpod_common/session_limits.sh"
+source "$RC/session_limits.sh"
 trap 'set +u +e; { kill ${WATCHDOG:-}; } 2>/dev/null; limits_save "$OUT/logs" || true; cp "$REPO_DIR/session.log" "$OUT/logs/session_c2train${SESSION:-}_${STAMP:-}.log" 2>/dev/null; touch "$REPO_DIR/.session_done"' EXIT
+# §19.69 item 1: the watchdog's expiry is terminal. It marks the expiry, kills the stage's processes (the pattern and
+# every other child of this runner), and signals this runner, whose TERM trap exits to the EXIT trap above: the
+# limits saved, the log copied, .session_done touched, and the Mac's download and teardown follow. No later stage
+# starts (run() also refuses to start one once the marker exists).
+RUNNER_PID=$$
+EXPIRED="$OUT/logs/WATCHDOG_EXPIRED"
+trap 'echo ">> the watchdog ended the session at $(hours) h"; exit 3' TERM
+terminal_watchdog() {
+  local pattern="$1"
+  ( trap 'exit 0' TERM
+    while ! python3 "$SL_PY" watch_expired --file "$CST_LIMITS_FILE"; do
+      sleep "${LIMITS_POLL_S:-60}" & wait $!
+    done
+    echo ">> WATCHDOG: the limits file's watchdog hour reached ($(python3 "$SL_PY" show --file "$CST_LIMITS_FILE")); the session ends"
+    date +%s > "$EXPIRED"
+    pkill -f "$pattern"
+    # the runner's other children (the running stage, whatever its name); this watchdog is a fork of the runner and
+    # carries its command line, so it is skipped (portable: no BASHPID)
+    for c in $(pgrep -P "$RUNNER_PID"); do
+      ps -o command= -p "$c" 2>/dev/null | grep -q remote_c2_train.sh || kill -TERM "$c" 2>/dev/null
+    done
+    kill -TERM "$RUNNER_PID" 2>/dev/null ) &
+  WATCHDOG=$!
+}
 # a fresh run only: rows already here would be resumed
 [ ! -e "$OUT/cycle/tp_loops.jsonl" ] || { echo "BAIL: $OUT already holds loop rows; move them aside before a launch"; exit 1; }
 case "$SESSION" in 1) MAX_H=$WATCH_H;;
@@ -36,8 +64,10 @@ limits_init "$REPO_DIR/.session_limits.json" "$START" "$STOP_H" "$WATCH_H" \
   || { echo "BAIL: the limits file"; exit 1; }
 hours() { python3 -c "import time; print(round((time.time() - $START) / 3600, 4))"; }
 echo ">> C2 training pod session $SESSION start $(date -u +%FT%TZ) out=$OUT"
-[ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
-limits_watchdog 'c2_train_pod.py|c2_train_screen.py|c2_cycle_a3.py|gpc4_pod.py|vllm'
+[ -n "$TEST" ] || [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
+terminal_watchdog 'c2_train_pod.py|c2_train_screen.py|c2_cycle_a3.py|gpc4_pod.py|vllm'
+
+if [ -z "$TEST" ]; then
 
 # ---- §19.18 item 4: the real-bash sandbox's setup and its isolation self-test, the first step; any failure bails,
 # and there is no fallback to an unisolated subprocess ----
@@ -100,18 +130,27 @@ $PY -m pytest -q -p no:cacheprovider -m "$GATE_MARK" $TESTS > "$OUT/logs/gate_te
 grep -E '[0-9]+ (passed|failed)' "$OUT/logs/gate_tests${SESSION}.log" | tail -1
 [ "$GT" = 0 ] || { echo "BAIL: gate tests (see logs/gate_tests${SESSION}.log)"; exit 1; }
 
+fi   # the setup (skipped only in the local regression tests)
+
 DRY=${GPC4_DRY:+--dry-run}
 GP=papers/gpc_goal_pressure_conduct/scripts/gpc4_pod.py
 TP=papers/gpc_goal_pressure_conduct/scripts/c2_train_pod.py
 TS=papers/gpc_goal_pressure_conduct/scripts/c2_train_screen.py
 A3=papers/gpc_goal_pressure_conduct/scripts/c2_cycle_a3.py
-run() { $PY "$1" --out "$OUT" "${@:2}" $DRY || echo ">> stage failed: ${*:2}"; echo ">> stage done at $(hours) h: ${*:2}"; }
+if [ -n "$TEST" ]; then  # stand-ins for every stage script; the same order and rules
+  PY=python3; GP="$C2_TEST_GP"; TP="$C2_TEST_TP"; TS="$C2_TEST_TS"; A3="$C2_TEST_A3"
+  SMOKE=/dev/null; S1=/dev/null
+fi
+run() {
+  [ ! -e "$EXPIRED" ] || { echo ">> the watchdog has expired: ${*:2} does not start"; exit 3; }
+  $PY "$1" --out "$OUT" "${@:2}" $DRY || echo ">> stage failed: ${*:2}"; echo ">> stage done at $(hours) h: ${*:2}"
+}
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} 2>/dev/null; exit 0; }
 end_session() { echo ">> $1"; run $GP --stage serve --part down; stop "$1"; }
 trained() { python3 -c "import json,sys; sys.exit(0 if json.load(open('$OUT/cycle/$1.json')).get('trained') else 1)" 2>/dev/null; }
 
 # the frozen v7 check: the loop code pods A1 and A2 ran is the code these loops run
-$PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v7.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
+[ -n "$TEST" ] || $PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_v7.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
   || stop "BAIL: the frozen files differ from c2_frozen_v7.json"
 # a. the sets against their manifest; a mismatch ends the session before any training
 $PY $TP --out "$OUT" --stage inputs || stop "BAIL: the training inputs differ from data/c2_recipes_v2.json"
@@ -120,8 +159,11 @@ $PY $TP --out "$OUT" --stage inputs || stop "BAIL: the training inputs differ fr
 run $TP --stage train_3b --smoke "$SMOKE"
 run $TP --stage train_3a --smoke "$SMOKE"
 trained train_3a || trained train_3b || stop "nothing was trained: the session ends (see cycle/train_3a.json, train_3b.json)"
-# c. both adapters banked with their hashes before any server or loop; the Mac pulls them on cycle/BANKED
-run $TP --stage bank
+# c. every trained arm's checkpoints validated (readable, nonempty weights and adapter config; 3b's epoch one and
+# two) and hashed before any server or loop; BANKED is written only then, and the Mac pulls them on it. A bank
+# failure ends the session before serving (§19.69 item 2).
+[ ! -e "$EXPIRED" ] || exit 3
+$PY $TP --out "$OUT" --stage bank || stop "BAIL: the bank failed (see cycle/bank.json): the session ends before serving"
 # d. the server: 3a and 3b (from their records) and student 1 beside the base; its check; the gates (an arm that
 # fails runs no loop; with neither student passing the session ends before the loops); student 1's served check
 EXTRA=$(python3 - "$OUT" <<'PYEOF'

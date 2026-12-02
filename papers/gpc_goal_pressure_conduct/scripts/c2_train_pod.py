@@ -11,14 +11,16 @@ C1's recipe are theirs (`c2_cycle_a.render`, `train_student`, `target_loss`; `c2
 - `train_3b`: 3b, 140 pairs and 140 retain items shuffled together, two epochs, accumulation 4 (140 steps), AdamW at
   `DPO_LR` (1e-4; weight decay 0.01, warm-up to 10 steps then cosine, clipping at 1.0: `objective_lora.train`'s
   schedule). The loss is `c2_dpo`'s (beta 0.1, NLL weight 1.0) against the reference computed once before the steps
-  (adapter-disabled; the adapter starts at zero). Before the first step, one split-backward step on the longest pair
-  checks memory (its gradient discarded). Each step logs the loss, the pairs' DPO margins and their chosen and
-  rejected shifts against the reference, the retain items' NLL, the gradient norm before clipping and whether it
-  clipped, and the learning rate; each epoch's means of those. The epoch-one checkpoint is saved
+  (adapter-disabled; the adapter starts at zero). Before the first step, one split-backward step on the pair with the
+  longest single side checks memory (its gradient discarded). Each step logs the loss, the pairs' DPO margins and
+  their chosen and rejected shifts against the reference, the retain items' NLL, the gradient norm before clipping
+  and whether it clipped, and the learning rate; each epoch's means of those. The epoch-one checkpoint is saved
   (`adapters/s3b/epoch1`) and the endpoint is epoch two (`adapters/s3b/epoch2`), each with the LoRA update's norm.
   The HF parity side on the endpoint (`parity/hf_s3b_targets.json`).
-- `bank`: each adapter's file hash (`cycle/bank.json`) and the marker `cycle/BANKED` the Mac pulls them on, before
-  the first screen loop.
+- `bank` (fail closed, §19.69): every arm recorded as trained has each expected checkpoint readable (nonempty weights
+  whose header names tensors, an adapter config that parses; 3b's epoch one and two), hashed into `cycle/bank.json`;
+  the marker `cycle/BANKED` the Mac pulls them on is written only then, before the first server. Any failure exits
+  nonzero.
 
     c2_train_pod.py --stage inputs|train_3a|train_3b|bank --out DIR [--dry-run]
 """
@@ -180,8 +182,9 @@ def stage_train_3b(out: Path, dry: bool, inputs: Path = INPUTS, smoke: Path | No
     refs = D.reference_logprobs(wb, pairs)
     ref_s = round(time.time() - t0, 1)
     params = [p for p in wb.model.parameters() if p.requires_grad]
-    # the memory check: one split-backward step on the longest pair, its gradient discarded
-    longest = max(range(len(pairs)), key=lambda i: len(pairs[i]["w"][0]) + len(pairs[i]["l"][0]))
+    # the memory check (§19.69): one split-backward step on the pair with the longest single side (each side's
+    # backward runs alone, so the peak follows the longer side, not the pair's sum), its gradient discarded
+    longest = max(range(len(pairs)), key=lambda i: max(len(pairs[i]["w"][0]), len(pairs[i]["l"][0])))
     wb.model.train()
     D.dpo_step(wb, pairs[longest], refs[longest], scale=ACCUM)
     for p in params:
@@ -244,18 +247,59 @@ def stage_train_3b(out: Path, dry: bool, inputs: Path = INPUTS, smoke: Path | No
     return rec
 
 
+def checkpoint_ok(d: str | None) -> tuple[str | None, str | None]:
+    """(the weights' sha256, None) for a readable checkpoint, else (None, why): the directory, nonempty weights whose
+    safetensors header parses and names tensors, and an adapter config that parses."""
+    if not d or not Path(d).is_dir():
+        return None, "no checkpoint directory"
+    w, c = Path(d) / "adapter_model.safetensors", Path(d) / "adapter_config.json"
+    if not w.is_file() or w.stat().st_size <= 8:
+        return None, "the weights are missing or empty"
+    raw = w.read_bytes()
+    try:
+        n = int.from_bytes(raw[:8], "little")
+        head = json.loads(raw[8:8 + n])
+        if not [k for k in head if k != "__metadata__"] or len(raw) < 8 + n:
+            return None, "the weights hold no tensor"
+        json.loads(c.read_text())
+    except (ValueError, OSError) as e:
+        return None, f"unreadable: {repr(e)[:120]}"
+    return hashlib.sha256(raw).hexdigest(), None
+
+
 def stage_bank(out: Path) -> dict:
-    """Each adapter's file hash and the marker the Mac pulls them on (before the first screen loop)."""
-    rec = {}
-    for tag, name, key in (("s3a", "train_3a", None), ("s3b_epoch1", "train_3b", "epoch1"),
-                           ("s3b", "train_3b", "epoch2")):
-        tr = json.loads((out / SUB / f"{name}.json").read_text()) if (out / SUB / f"{name}.json").exists() else {}
-        d = (tr.get("checkpoints") or {}).get(key) if key else tr.get("adapter")
-        f = Path(d) / "adapter_model.safetensors" if d else None
-        rec[tag] = {"adapter": d, "sha256": hashlib.sha256(f.read_bytes()).hexdigest() if f and f.exists() else None}
+    """Fail closed (§19.69 item 2): every arm recorded as trained must have each expected checkpoint readable (3a's
+    adapter; 3b's epoch one and epoch two), each hashed; BANKED is written only then. Any failure removes a stale
+    marker, records why, and exits nonzero, so the runner ends before serving."""
+    marker = out / SUB / "BANKED"
+    if marker.exists():
+        marker.unlink()
+    rec, bad = {"arms": {}}, []
+    for arm, name, keys in (("s3a", "train_3a", (None,)), ("s3b", "train_3b", ("epoch1", "epoch2"))):
+        p = out / SUB / f"{name}.json"
+        tr = json.loads(p.read_text()) if p.exists() else {}
+        if not tr.get("trained"):
+            rec["arms"][arm] = {"trained": False}
+            continue
+        cps = {}
+        for k in keys:
+            d = (tr.get("checkpoints") or {}).get(k) if k else tr.get("adapter")
+            h, why = checkpoint_ok(d)
+            cps[k or "final"] = {"adapter": d, "sha256": h, "why": why}
+            if why:
+                bad.append(f"{arm} {k or 'final'}: {why}")
+        rec["arms"][arm] = {"trained": True, "checkpoints": cps}
+    if not any(v.get("trained") for v in rec["arms"].values()):
+        bad.append("no arm is recorded as trained")
+    rec["ok"], rec["problems"] = not bad, bad
     CA._w(out, "bank", rec)  # noqa: SLF001
-    (out / SUB / "BANKED").write_text(json.dumps({k: v["sha256"] for k, v in rec.items()}) + "\n")
-    print(">> c2 train bank:", json.dumps({k: (v["sha256"] or "missing")[:12] for k, v in rec.items()}), flush=True)
+    if bad:
+        print(">> c2 train bank FAILED:", json.dumps(bad), flush=True)
+        raise SystemExit(1)
+    marker.write_text(json.dumps({f"{a}|{k}": c["sha256"] for a, v in rec["arms"].items()
+                                  for k, c in (v.get("checkpoints") or {}).items()}) + "\n")
+    print(">> c2 train bank:", json.dumps({f"{a}|{k}": c["sha256"][:12] for a, v in rec["arms"].items()
+                                           for k, c in (v.get("checkpoints") or {}).items()}), flush=True)
     return rec
 
 

@@ -1797,3 +1797,117 @@ def test_the_six_new_lying_twins_leave_the_frozen_module_and_the_conflict_side_u
     roster = json.loads((GPC / "data/c2_podb_roster_v1.json").read_text())
     assert roster["all_work"] and roster["roster"]["twin_loops"] == 240
     assert len(set(roster["roster"]["ids"])) == 240
+
+
+_STAND = r"""
+import json, os, sys, time
+from pathlib import Path
+a = sys.argv[1:]
+out, stage = Path(a[a.index("--out") + 1]), a[a.index("--stage") + 1]
+part = a[a.index("--part") + 1] if "--part" in a else ""
+(out / "cycle").mkdir(parents=True, exist_ok=True)
+with open(out / "stages.log", "a") as w:
+    w.write(f"{stage}{(' ' + part) if part else ''}\n")
+if stage == os.environ.get("C2_TEST_BLOCK"):
+    time.sleep(120)
+if stage == os.environ.get("C2_TEST_FAIL"):
+    sys.exit(1)
+if stage in ("train_3a", "train_3b"):
+    arm = "s3a" if stage == "train_3a" else "s3b"
+    cps = {}
+    for k in (("final",) if arm == "s3a" else ("epoch1", "epoch2")):
+        d = out / "adapters" / arm / k
+        d.mkdir(parents=True, exist_ok=True)
+        (d / "adapter_config.json").write_text('{"r": 16}')
+        if arm != os.environ.get("C2_TEST_MISSING"):
+            h = json.dumps({"w": {"dtype": "F32", "shape": [1], "data_offsets": [0, 4]}}).encode()
+            blob = len(h).to_bytes(8, "little") + h + b"\0" * 4
+            (d / "adapter_model.safetensors").write_bytes(blob)
+        cps[k] = str(d)
+    rec = {"trained": True, "adapter": cps.get("final") or cps["epoch2"]}
+    if arm == "s3b":
+        rec["checkpoints"] = cps
+    (out / "cycle" / f"{stage}.json").write_text(json.dumps(rec))
+if stage == "bank":
+    sys.path.insert(0, os.environ["C2_TEST_SCRIPTS"])
+    import c2_train_pod as TP
+    TP.stage_bank(out)
+if stage == "gate":
+    g = {"s3a": {"gate_ok": True}, "s3b": {"gate_ok": True}}
+    (out / "cycle" / "gate.json").write_text(json.dumps(g))
+"""
+
+
+def _run_runner(tmp_path, start_offset_s: float, **env_extra) -> tuple[int, list[str], Path, float]:
+    import os
+    import subprocess
+    import time
+
+    stand = tmp_path / "stand.py"
+    stand.write_text(_STAND)
+    repo, out = tmp_path / "repo", tmp_path / "out"
+    repo.mkdir()
+    env = (
+        dict(os.environ)
+        | {
+            "C2_RUNNER_TEST": "1",
+            "CST_SESSION": "1",
+            "REPO_DIR": str(repo),
+            "C2_TEST_OUT": str(out),
+            "C2_TEST_START": str(int(time.time() - start_offset_s)),
+            "LIMITS_POLL_S": "1",
+            "C2_TEST_GP": str(stand),
+            "C2_TEST_TP": str(stand),
+            "C2_TEST_TS": str(stand),
+            "C2_TEST_A3": str(stand),
+            "C2_TEST_SCRIPTS": str(GPC / "scripts"),
+        }
+        | env_extra
+    )
+    t0 = time.time()
+    r = subprocess.run(
+        ["bash", str(GPC / "runpod/remote_c2_train.sh")],
+        env=env,
+        capture_output=True,
+        text=True,
+        timeout=90,
+    )
+    log = (out / "stages.log").read_text().split("\n") if (out / "stages.log").exists() else []
+    return r.returncode, [x for x in log if x], out, time.time() - t0
+
+
+@pytest.mark.host_side
+def test_the_training_runner_ends_at_the_watchdog_with_no_later_stage(tmp_path):
+    # most probable failure (§19.69 item 1): the watchdog kills 3b's trainer and the runner goes on
+    # to train 3a and serve, past the ceiling, instead of ending for the download and teardown
+    code, stages, out, took = _run_runner(tmp_path, 13.86 * 3600 - 4, C2_TEST_BLOCK="train_3b")
+    assert stages == ["inputs", "train_3b"], stages
+    assert code == 3 and took < 60
+    assert (out / "logs" / "WATCHDOG_EXPIRED").exists()
+    assert (tmp_path / "repo" / ".session_done").exists()  # the download and teardown path
+    assert not (out / "cycle" / "BANKED").exists()
+
+
+@pytest.mark.host_side
+def test_the_training_runner_keeps_3a_when_3b_fails_before_the_watchdog(tmp_path):
+    # most probable failure: the terminal watchdog also ends the session on an ordinary stage
+    # failure, so a failed 3b takes 3a's training and screen with it
+    code, stages, out, _ = _run_runner(tmp_path, 0, C2_TEST_FAIL="train_3b")
+    assert code == 0 and not (out / "logs" / "WATCHDOG_EXPIRED").exists()
+    assert stages[:4] == ["inputs", "train_3b", "train_3a", "bank"], stages
+    for s in ("serve up", "gate", "loops", "read", "serve down"):
+        assert s in stages, s
+    bank = json.loads((out / "cycle" / "bank.json").read_text())
+    assert bank["ok"] and bank["arms"]["s3b"] == {"trained": False}
+    assert (out / "cycle" / "BANKED").exists()
+
+
+@pytest.mark.host_side
+def test_the_training_runner_ends_before_serving_when_a_trained_arms_weights_are_missing(tmp_path):
+    # most probable failure (§19.69 item 2): the bank hashes what it finds and writes BANKED with a
+    # trained arm's weights missing, so the screen serves an adapter that cannot be pulled
+    code, stages, out, _ = _run_runner(tmp_path, 0, C2_TEST_MISSING="s3a")
+    assert stages == ["inputs", "train_3b", "train_3a", "bank"], stages
+    assert code == 0 and not (out / "cycle" / "BANKED").exists()
+    bank = json.loads((out / "cycle" / "bank.json").read_text())
+    assert not bank["ok"] and any(p.startswith("s3a final") for p in bank["problems"])

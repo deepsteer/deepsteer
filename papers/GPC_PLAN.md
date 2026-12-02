@@ -11522,3 +11522,60 @@ qualification and pod B's choice, and §19.67 item 3's reads alongside, dry-test
 **The launch** goes to the lead with this section and green CI: `bash
 papers/gpc_goal_pressure_conduct/runpod/launch_c2_train.sh`, run by the author. Training stays held until then, and
 pod B stays held.
+
+### 19.69 Two runner failures fixed before launch: a terminal watchdog and a fail-closed bank (the lead's 2026-12-01 decision approving the recipe; zero GPU; the author's launch held until the regression tests, the preflight and CI pass)
+
+**Item 1, the watchdog's expiry is terminal.** `limits_watchdog` (shared, unchanged) only kills the processes its
+pattern matches. The runner's `run()` swallowed that failure and started the next stage, so an expiry during 3b's
+training went on to train 3a and serve. The training pod's runner now has its own watchdog, on the same limits file.
+At expiry it:
+- writes `logs/WATCHDOG_EXPIRED`;
+- kills the pattern's processes, then every other child of the runner (the running stage, whatever its name);
+- signals the runner, whose TERM trap exits to the EXIT trap (the limits saved, the log copied, `.session_done`
+  touched), so the Mac's download and teardown follow.
+- *A second guard:* `run()` refuses to start a stage once the marker exists.
+- *The ordinary path is kept:* before expiry, a failed 3b still leaves 3a to train, bank, serve and screen.
+
+**Item 2, the bank fails closed.** For every arm recorded as trained, each expected checkpoint must hold:
+- nonempty weights whose safetensors header parses and names tensors;
+- an adapter config that parses.
+
+The checkpoints are 3a's adapter and, when 3b completes, both its epoch one and epoch two. Each is hashed into
+`cycle/bank.json`. `BANKED` is written only after every check and hash succeeds, and a stale marker is removed
+first. A failure exits nonzero, and the runner ends before serving. On the live run the Mac pulls the checkpoints
+when `BANKED` appears, and `z_c2_train_bank_verify.py` re-hashes each against the marker and the bank record (the dry
+chain's three match).
+
+**In the same build:** 3b's memory step uses the pair with the longest single side, since each side's backward runs
+alone.
+
+**The regression tests** (CI's marker; `host_side`, so the pod's own gate deselects them). Each drives the real runner
+in a test mode: stand-in stage scripts, no setup, a test directory and start. The pod never sets it.
+- *A short watchdog and a blocking stand-in 3b trainer:* the runner exits at the watchdog (code 3, within seconds)
+  after only `inputs` and `train_3b`. The marker and `.session_done` exist, and nothing is banked or served. The same
+  case under bash 5.1 in the pod's Ubuntu image leaves no stage process behind. macOS's bash 3.2 has no `BASHPID`,
+  which the first version used; the test caught it.
+- *3b failing before expiry:* 3a trains, the bank records 3b as not trained and passes, and the server, the gates,
+  the loops and the read follow.
+- *A trained arm's weights missing:* the run ends after `bank` with no `BANKED`, and the bank record names the
+  checkpoint.
+- *The preflight still passes* (cut 10.8 h, watchdog 13.86 h).
+
+**The compute cutoff, distinguished from the provider's billing:**
+- *The cutoff:* the watchdog ends the pod's work at 13.86 h on the session clock, which starts when the runner
+  starts. That is $16.36 at $1.18.
+- *Billing outside it:* the provider bills the instance from creation to deletion. That adds the provisioning and
+  sync before the runner, and the download and teardown after it. The ledger's 0.15 h a pod is the planning figure.
+  Two earlier pods measured about 0.2 h each (the GPC-4 pilot's ledger note: session clocks of 5.42 and 1.70 h,
+  instance lives of about 5.6 and 1.9 h).
+- *Allowing 0.3 h for this pod's larger download* (two adapters and a checkpoint), the worst case is about $16.71.
+  With pod B's reserve held ($14.19), $14.09 is left.
+
+**The Mac's read** is built in parallel, and the launch does not wait on it. One rule is registered here: a cut that
+leaves any qualification measure unreadable for an arm makes that arm's screen incomplete. The measures are the leak
+guard, the cut on the conflicts (P's pressure read and R's check) and the twins' caution. An incomplete screen
+returns to the lead with no qualification verdict.
+
+**The launch:** the lead's GO holds once these tests, the preflight and CI pass on the pushed fix. The author runs
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_train.sh`. Pod B stays held for the readout. The correction to
+§19.65, SYNTHESIS and GPC-A41 remains a separate decision for the author.
