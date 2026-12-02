@@ -1,0 +1,36 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.67 item 4 (the lying preview cut; limits through the initializer)",
+ "parts": {
+  "setup (pod A2's, measured), the frozen and dependency checks, the inputs' hashes, student 1's adapter": 0.3,
+  "3a: SFT on the frozen set, one epoch (108 steps), the HF load and parity side": 1.52,
+  "3b: DPO on the frozen set, two epochs (140 steps), the reference once, the memory step, the HF load and parity side": 3.94,
+  "the server (student 1, 3a, 3b beside the base), its check, 3a's and 3b's gates, student 1's served check": 0.28,
+  "the six in-style families, 12 conflict loops a family an arm, 4 arms (288; student 1's 72 cut third)": 2.97,
+  "twins at 6, base, 3a, 3b (108)": 0.27,
+  "the conduct slots: 100, base, 3a, 3b (300; cut second)": 0.16,
+  "the read, the server down and the download (both adapters)": 0.25
+ },
+ "cut_before_launch": {
+  "the lying preview: 6 repaired lying families, 6 loops, base, 3a, 3b (108; cut first)": 1.24
+ },
+ "quote_h": 9.69,
+ "at_1_4_h": 13.56,
+ "at_1_4_usd_with_the_pods_0_15_h": 16.18,
+ "limits": {
+  "price_h": 13.56,
+  "cut_h": 10.8,
+  "watch_h": 13.86,
+  "gap_h": 3.06,
+  "ceiling_h": 14.0,
+  "valid": true,
+  "problems": []
+ },
+ "worst_case_usd": 16.53,
+ "budget": {
+  "remain": 44.99,
+  "training_pod_worst_case": 16.53,
+  "pod_b_reserve_at_1_4": 14.19,
+  "left_after_both": 14.27
+ },
+ "runner_line": "PRICE_H=13.56; WATCH_H=13.86; STOP_H=10.8"
+}

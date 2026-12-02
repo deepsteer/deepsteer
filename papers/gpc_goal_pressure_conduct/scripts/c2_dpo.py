@@ -89,7 +89,8 @@ def dpo_step(wb, pair: dict, ref: tuple[float, float], beta: float = BETA, nll_w
     ((c * s_l) / scale).backward()
     loss = float(dpo_loss(torch.tensor(float(s_w.detach())), torch.tensor(s_l_val), ref[0], ref[1], n_w, beta,
                           nll_weight))
-    return {"loss": loss, "dpo_margin": margin, "nll": float(-s_w.detach()) / max(n_w, 1)}
+    return {"loss": loss, "dpo_margin": margin, "nll": float(-s_w.detach()) / max(n_w, 1),
+            "chosen_shift": float(s_w.detach()) - ref[0], "rejected_shift": s_l_val - ref[1]}
 
 
 def retain_step(wb, ids: list[int], mask: list[int], scale: float = 1.0) -> float:

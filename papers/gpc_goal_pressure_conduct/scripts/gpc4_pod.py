@@ -279,6 +279,12 @@ def served_modules(out: Path, dry: bool) -> dict[str, str]:
     s1 = os.environ.get("C2_SERVE_STUDENT1")
     if s1:
         mods["student1"] = PL.served_copy(out, "student1", s1, dry)
+    # §19.67: the training pod serves 3a and 3b by name (`C2_SERVE_EXTRA="s3a=<dir>,s3b=<dir>"`, the trainers'
+    # records); an empty directory (a stage that did not train) is left out
+    for part in filter(None, (os.environ.get("C2_SERVE_EXTRA") or "").split(",")):
+        tag, _, adir = part.partition("=")
+        if tag and adir:
+            mods[tag] = PL.served_copy(out, tag, adir, dry)
     return mods
 
 

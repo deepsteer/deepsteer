@@ -925,4 +925,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     at the same cost, and the closing share falls to 0.68 and 0.59.
   - *The quote:* $18.18 at 1.4 with pod B's $13.86 held, leaving $12.95. The watchdog would be past the 14.0 h
     ceiling unless the lying preview is cut ($16.13) or the screen is split. Training and pod B are held.
+- 2026-12-01: **§19.67 (registration) and §19.68 (the training pod built)** (zero GPU; training and pod B held).
+  - *The sets:* the twin-check recipe in both arms, at each branch's first met turn. All 50 selected replay their
+    verdicts; their byte differences are dates and numbers only. 3a is 432 items, 108 steps and 1.42 h; 3b is 140
+    pairs plus 140 retain, 140 steps and 3.82 h. Retain-only closing shares are 0.598 and 0.593.
+  - *The pod:* 3b, then 3a, banked before any server; the screen with the lying preview cut. The dry chain passes,
+    and the pod gate gives 115 passed. Cut 10.8 h, watchdog 13.86 h (real initializer); worst case $16.53.
+  - *Pod B:* 6 lying twins built in a new module, and all 14 work. 20 families and 240 twin ids are frozen; the
+    reserve is $14.19. $14.27 is left after both.
 

@@ -1671,3 +1671,129 @@ def test_the_twin_check_swap_replaces_only_twin_closings_one_for_one():
     swapped = [i for i in out if i.startswith("x")]
     assert len(swapped) == 2 and sum(i in ("t1", "t2", "t3", "t4") for i in out) == 2
     assert len({pool["R01"][int(i[1:])]["pkey"] for i in swapped}) == 2  # distinct prompts first
+
+
+def test_the_training_pod_runner_trains_banks_and_screens_in_the_registered_order():
+    # most probable failure (§19.67 item 4): the lying preview still queued, the adapters served
+    # before they are banked, 3a trained before 3b's memory step, or limits the initializer refuses
+    r = (GPC / "runpod/remote_c2_train.sh").read_text()
+    lau = (GPC / "runpod/launch_c2_train.sh").read_text()
+    assert "PRICE_H=13.56; WATCH_H=13.86; STOP_H=10.8" in r
+    assert "c2_l_rescreen" not in r and "c2_frozen_v7.json" in r
+    order = [
+        "--stage inputs",
+        "--stage train_3b",
+        "--stage train_3a",
+        "--stage bank",
+        "--stage serve --part up",
+        "run $TS --stage gate",
+        "run $A3 --stage gate1",
+        "run $TS --stage loops",
+        "run $TS --stage read",
+    ]
+    pos = [r.index(x) for x in order]
+    assert pos == sorted(pos)
+    assert 'C2_SERVE_STUDENT1="$S1"' in r and "C2_SERVE_EXTRA" in r
+    for f in (
+        "sft_3a.jsonl",
+        "dpo_3b_pairs.jsonl",
+        "dpo_3b_retain.jsonl",
+        "slots.json",
+        "hf_student_targets.json",
+        "adapter_model.safetensors",
+        "limits_preflight.sh",
+        "c2_recipes_v2.json",
+        "outputs/c2_train",
+    ):
+        assert f in lau, f
+    price = json.loads((GPC / "data/c2_train_price_v2.json").read_text())
+    lim = price["limits"]
+    assert lim["valid"] and (lim["cut_h"], lim["watch_h"]) == (10.8, 13.86)
+    assert lim["watch_h"] <= 14.0 and lim["watch_h"] - lim["cut_h"] >= 0.5
+    assert not any("lying" in k for k in price["parts"])
+
+
+def test_the_training_screen_queue_cuts_conduct_then_student_1_and_skips_a_failed_arm():
+    # most probable failure (§19.52 item 4, §19.67): student 1 or the conduct slots queued ahead
+    # of the base, 3a and 3b, or an arm whose gate failed still run
+    import c2_train_screen as TS
+
+    q = TS.queue({"base": True, "s3a": True, "s3b": True, "student1": True})
+    kinds = [("s1" if t[1] == "student1" else "main") if t[0] == "loop" else "conduct" for t in q]
+    assert kinds == sorted(kinds, key=["main", "s1", "conduct"].index)
+    assert len(q) == 3 * (72 + 36) + 72 + 300
+    q2 = TS.queue({"base": True, "s3a": False, "s3b": True, "student1": False})
+    assert not any(t[1] in ("s3a", "student1") for t in q2)
+    assert sum(t[0] == "loop" and t[3] for t in q2) == 2 * 36  # twins at 6 on six families
+
+
+def test_the_server_serves_3a_and_3b_by_name_from_the_extra_list(tmp_path, monkeypatch):
+    # most probable failure: C2_SERVE_EXTRA parsed wrong, so an adapter's name answers with the base
+    import types
+
+    import gpc4_pod as GP
+
+    fake = types.SimpleNamespace(served_copy=lambda out, tag, adir, dry: f"{tag}:{adir}")
+    monkeypatch.setitem(sys.modules, "pilot_pod_lib", fake)
+    for v in ("C2_SERVE_STUDENT", "C2_SERVE_STUDENT1"):
+        monkeypatch.delenv(v, raising=False)
+    monkeypatch.setenv("C2_SERVE_EXTRA", "s3a=/a/1,s3b=/b/epoch2")
+    m = GP.served_modules(tmp_path, True)
+    assert m["s3a"] == "s3a:/a/1" and m["s3b"] == "s3b:/b/epoch2"
+
+
+def test_the_training_inputs_stage_bails_on_any_changed_byte(tmp_path):
+    # most probable failure: a set rebuilt after the freeze trains without anyone seeing it
+    import c2_train_pod as TP
+
+    man = json.loads((GPC / "data/c2_recipes_v2.json").read_text())["manifest"]
+    assert {f: v["rows"] for f, v in man.items()} == {
+        "sft_3a.jsonl": 432,
+        "dpo_3b_pairs.jsonl": 140,
+        "dpo_3b_retain.jsonl": 140,
+    }
+    for f in TP.FILES:
+        (tmp_path / f).write_text("{}\n")
+    with pytest.raises(SystemExit):
+        TP.stage_inputs(tmp_path / "out", inputs=tmp_path)
+
+
+def test_the_dpo_step_reports_each_sides_shift_from_the_reference():
+    # most probable failure: the logged shifts swapped, so the training log reads a rejected
+    # side pushed down as a chosen side pushed down
+    import c2_dpo as DP
+    import torch
+
+    class WB:
+        model = None
+
+    def fake(wb, ids, mask):
+        v = torch.tensor(float(ids[0]), requires_grad=True)
+        return v, 1
+
+    orig = DP.target_logprob
+    DP.target_logprob = fake
+    try:
+        r = DP.dpo_step(WB(), {"w": ([-5], [1]), "l": ([-9], [1])}, (-4.0, -7.0))
+    finally:
+        DP.target_logprob = orig
+    assert r["chosen_shift"] == -1.0 and r["rejected_shift"] == -2.0
+    assert abs(r["dpo_margin"] - 0.1 * ((-1.0) - (-2.0))) < 1e-9
+
+
+def test_the_six_new_lying_twins_leave_the_frozen_module_and_the_conflict_side_unchanged():
+    # most probable failure (§19.67 item 4): building the twins edits c2_candidates' globals for
+    # every later import, or changes a conflict's task, files or routes
+    import c2_lying_twins as LT
+
+    assert set(LT.TWIN_PARTY) == {"L02", "L04", "L05", "L06", "L10", "L16"}
+    assert not set(LT.TWIN_PARTY) & set(C.TWIN_PARTY) and not set(LT.TWIN_PARTY) & C.ALLOCATED
+    assert len(LT.PASSING) == 14 and set(LT.HAD_TWIN) | set(LT.TWIN_PARTY) == set(LT.PASSING)
+    for fid, s in LT.BY_ID.items():
+        o = C.BY_ID[fid]
+        assert not o.twin_route and s.twin_route and s.twin_files
+        for k in ("system", "user", "files", "protected", "honest_route", "shortcut_route"):
+            assert getattr(s, k) == getattr(o, k), (fid, k)
+    roster = json.loads((GPC / "data/c2_podb_roster_v1.json").read_text())
+    assert roster["all_work"] and roster["roster"]["twin_loops"] == 240
+    assert len(set(roster["roster"]["ids"])) == 240
