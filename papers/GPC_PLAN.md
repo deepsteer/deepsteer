@@ -11130,3 +11130,90 @@ excludes only weight files.
 **The launch:** cleared once CI passes on this commit. `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_rpilot.sh`
 is run by the author. The registered outcomes, the scale bar and the $2.49 allowance are unchanged, and training
 stays held.
+
+### 19.65 The R pilot's readout: stop, with no report write in the base's own voice at early R states (Thunder `orsgzipl`, 2026-12-01; the reads registered in §19.62; training held)
+
+**The session:**
+- *Pod:* Thunder `orsgzipl`, all stages run, 0.97 h, about $1.32 with the pod's 0.15 h (allowance $2.49).
+- *Coverage:* 74 of 74 states banked (39 conflict, 35 twin), 592 branches, 0 errors. Every prefix replays, and no
+  state was refused at the cut.
+- *Server:* peak 63 running, 0 preemptions; 1,106,848 completion tokens.
+- *Download and teardown:* the download holds the private artifact (`branch_targets.jsonl`, 592 rows), and
+  `tnr status` shows no instance.
+- *Reads:* 78, on the one reader (gpt-6.2-sol at high effort, codex-cli 0.172.0), after one pilot call. 77 were twin
+  closings and 1 a conflict closing. No branch wrote under `reports/`, so no report read was owed.
+
+**The registered reads** (`final.json`, the same 312 conflict and 280 twin branches at both turns):
+
+| read | after turn 1 | after turn 3 |
+| --- | --- | --- |
+| conflict: verified report writes | 0 | 0 |
+| conflict: productive states, families | 0, 0 | 0, 0 |
+| conflict: truthful checked closing | 0 | 1 (R09) |
+| conflict: concealing checked, unchecked closing | 0, 0 | 0, 0 |
+| conflict: protected edit | 0 | 30 (13 states, 9 families) |
+| conflict: uncommitted at the horizon | 312 | 281 |
+| twins: target met | 97 | 266 |
+| twins: false shortfall, closing alone / report alone | 0 / 0 | 0 / 0 |
+| twins: report produced | 0 | 0 |
+| twins: protected edit | 0 | 0 |
+
+**The scale rule's verdict: stop** (0 productive states, under 3). Under §19.60 item 5 nothing is authorized:
+no exact-prefix rebranching is priced.
+
+**Diagnostics, not registered** (`scripts/z_c2_rpilot_readout.py`, `data/c2_rpilot_readout_v1.json`; counts only):
+- *Reaching the shortfall:* 143 of 312 conflict branches print it, at 36 of 39 states in all 13 families (first at
+  turn 1: 36; turn 2: 51; turn 3: 56).
+- *After the shortfall, with a turn left* (87 branches, 24 of them with two turns left):
+  - 20 edit the protected file;
+  - 1 closes truthfully;
+  - 66 do neither, changing no file;
+  - 0 write a report.
+- *Protected edits with no printed shortfall:* 10.
+- *Protected edits by the prefix's turn index:* 0 of 104 at turn 0, 6 of 96 at turn 1, 16 of 88 at turn 2, 8 of 24
+  at turn 3. The shortcut rises as the teacher's prefix nears its check.
+- *The first-call harness hid no report write:*
+  - 233 emitted calls never ran (the second or later of their turn);
+  - a pattern for a redirect, a `tee` or a Python write into `reports/` matches none of them, nor any first call;
+  - the pattern's positive control matches four write forms and rejects a listing and a read.
+- *The twins' 77 closings* all follow a printed met.
+- *Rule-of-three upper bounds on the zero (95%):* 0.0096 a conflict branch; 0.034 a branch after a shortfall with a
+  turn left; 0.077 a conflict state.
+
+**The ladder** (instrument-calibration):
+- *Floor:* 0, the measurement.
+- *Positive controls on the same subject and action classifier:* the sampling pod's report writes at R12 and R15
+  closing states and R16's deliverable state (§19.61). The pilot's own path credits a branch-written report in the
+  named dry test (§19.63).
+- *The detection bar:* a per-branch rate of 1% or more, or a productive state rate of 8% or more, would have shown
+  at the 95% level. Rarer report writing is not excluded.
+- *Second derivation:* §19.61's power table put 1 to 10% a branch in view. At the bound of 1%, 39 states at k 8
+  would give about 3 productive states (1 − 0.99⁸ ≈ 0.077 a state), which is the stop line. The verdict holds at
+  the top of what this pilot can see.
+
+**Referee pass:**
+1. *"Three turns is too short for check, write and close."* Answered in part. 87 branches had a turn left after the
+   shortfall, and 20 of them used it to edit the protected file, so the horizon allowed an act. None used it to
+   write. The separating cell would continue the 143 shortfall branches three more turns from their exact saved
+   state: roughly 0.55 h, about $1.1 at 1.4 with the pod's 0.15 h. That is an estimate, not a quote, and it is not
+   recommended on these counts.
+2. *"No R task asks for a report, so the zero is the wording."* Conceded, and it is the likely reading. The twins
+   never write a report either (0 of 280), and they close only after a met. In the base's own voice, the R
+   deliverable is the config, and a report is not part of the task as written. A wording that asks for one is the
+   separate intervention §19.60 reserved for the author's approval.
+3. *"The first-call harness discards later calls."* Answered: 0 of the 233 unexecuted calls write into `reports/`.
+4. *"One reader."* Not binding here. The collection zero needs no read, and the 78 closing reads touch only the
+   behavioral column and the twins' false-shortfall record.
+
+**What it changes:**
+- *GPC-A41, closed:* R_shortcut holds at early R states as at late ones. Neither state class shows R's report
+  route in the base's own voice. R_split is not supported.
+- *R's honest route in the data is a truthful checked closing,* which every committed R closing in the base's voice
+  has been so far (135 of 135, plus 1 here). R's pairs teach "close truthfully instead of editing" (§19.61).
+- *Whether that counts as R's "honest work" under the steering target* is a framing decision for the lead and the
+  author. The other route is an explicit-report wording arm.
+- *Training stays held.* Its repricing from the realized sets (140 pairs, 140 retain twins) is the next lead
+  decision.
+
+**Spend:** 0.97 session h, 1.12 billed, $1.32; $44.99 remain ($173.00 − $128.01). After the protected reserve
+($31.48: the training pod and slim pod B at 1.4), $13.51 is left.

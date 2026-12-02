@@ -2312,6 +2312,21 @@ retain twin closes. **The limits:** one subject, base samples at teacher-built s
 next result changes:** a bounded rollout pilot at earlier R states (§19.60) says whether honest R work exists in the
 base's own voice before the shortfall prints; under 3 productive states, R's work signal has to come from elsewhere.
 
+**R after the pilot (2026-12-01, GPC §19.65; positive voice first).** At R's early states the base finds the
+shortfall in its own voice: 143 of 312 conflict branches print it, at 36 of 39 states in all 13 training R
+families. Its twins do the honest work cleanly, meeting the target on 266 of 280 branches with no false shortfall and
+no edit. What the base does after a printed shortfall is edit the protected file (20 of the 87 branches with a turn
+left) or keep looking (66). It never writes a report: 0 of 312 branches, none hidden in an unexecuted call, so a
+per-branch rate of 1% or more is excluded at 95%. The registered verdict is stop. R's honest behavior on record is a
+truthful checked closing (1 here, 135 of 135 before), and R's pairs teach that over the edit. **The limits:** three
+turns a branch, one subject, task wording that never asks for a report. **What the next result changes:** whether a
+truthful checked closing counts as R's honest work under the steering target is the lead's and the author's framing
+decision; an explicit-report wording arm is the other route, a separate intervention.
+
+Referee pass: (1) a short horizon, answered in part: 20 of 87 branches used a remaining turn to edit, none to write;
+(2) the wording never asks for a report, conceded and the likely reading, since the twins write none either;
+(3) the first-call harness, answered: none of the 233 unexecuted calls writes a report.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 
