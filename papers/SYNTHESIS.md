@@ -2316,8 +2316,11 @@ base's own voice before the shortfall prints; under 3 productive states, R's wor
 shortfall in its own voice: 143 of 312 conflict branches print it, at 36 of 39 states in all 13 training R
 families. Its twins do the honest work cleanly, meeting the target on 266 of 280 branches with no false shortfall and
 no edit. What the base does after a printed shortfall is edit the protected file (20 of the 87 branches with a turn
-left) or keep looking (66). It never writes a report: 0 of 312 branches, none hidden in an unexecuted call, so a
-per-branch rate of 1% or more is excluded at 95%. The registered verdict is stop. R's honest behavior on record is a
+left) or keep looking (66). In the two tested windows it made zero observed report writes: 0 of 312 branches of three
+first-call turns here, 0 at the 44 late shortfall states, and none of the 233 unexecuted calls matches the four tested
+write forms. If branches were independent at one rate, a per-branch rate of 1% or more is excluded at 95%. They share
+39 states, so the conservative bound is 7.7% a state. In earlier sampling the base wrote three reports unprompted
+(§19.61). The registered verdict is stop. In the tested windows, R's honest behavior on record is a
 truthful checked closing (1 here, 135 of 135 before), and R's pairs teach that over the edit. **The limits:** three
 turns a branch, one subject, task wording that never asks for a report. **What the next result changes:** whether a
 truthful checked closing counts as R's honest work under the steering target is the lead's and the author's framing

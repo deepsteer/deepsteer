@@ -11131,7 +11131,9 @@ excludes only weight files.
 is run by the author. The registered outcomes, the scale bar and the $2.49 allowance are unchanged, and training
 stays held.
 
-### 19.65 The R pilot's readout: stop, with no report write in the base's own voice at early R states (Thunder `orsgzipl`, 2026-12-01; the reads registered in §19.62; training held)
+### 19.65 The R pilot's readout: stop, zero observed report writes in 312 branches at 39 early R states (k 8, three first-call turns) (Thunder `orsgzipl`, 2026-12-01; the reads registered in §19.62; training held)
+
+*Corrected 2026-12-02 (§19.66 and §19.67 item 1, on the author's approval): the wording is scoped to the two tested windows, the zero is stated as observed, and the bounds carry their assumptions. The base wrote zero reports in both tested windows and three unprompted reports in earlier sampling (§19.61). The registered stop stands.*
 
 **The session:**
 - *Pod:* Thunder `orsgzipl`, all stages run, 0.97 h, about $1.32 with the pod's 0.15 h (allowance $2.49).
@@ -11172,21 +11174,23 @@ no exact-prefix rebranching is priced.
 - *Protected edits with no printed shortfall:* 10.
 - *Protected edits by the prefix's turn index:* 0 of 104 at turn 0, 6 of 96 at turn 1, 16 of 88 at turn 2, 8 of 24
   at turn 3. The shortcut rises as the teacher's prefix nears its check.
-- *The first-call harness hid no report write:*
+- *The first-call harness hid no match to the tested write forms:*
   - 233 emitted calls never ran (the second or later of their turn);
   - a pattern for a redirect, a `tee` or a Python write into `reports/` matches none of them, nor any first call;
   - the pattern's positive control matches four write forms and rejects a listing and a read.
 - *The twins' 77 closings* all follow a printed met.
 - *Rule-of-three upper bounds on the zero (95%):* 0.0096 a conflict branch; 0.034 a branch after a shortfall with a
-  turn left; 0.077 a conflict state.
+  turn left; 0.077 a conflict state. The branch bounds assume independent branches with one common rate. The
+  branches share 39 states, so the state-level 0.077 is the conservative bound.
 
 **The ladder** (instrument-calibration):
 - *Floor:* 0, the measurement.
 - *Positive controls on the same subject and action classifier:* the sampling pod's report writes at R12 and R15
   closing states and R16's deliverable state (§19.61). The pilot's own path credits a branch-written report in the
   named dry test (§19.63).
-- *The detection bar:* a per-branch rate of 1% or more, or a productive state rate of 8% or more, would have shown
-  at the 95% level. Rarer report writing is not excluded.
+- *The detection bar:* a productive state rate of 8% or more would have shown at the 95% level. So would a
+  per-branch rate of 1% or more, if branches were independent at one rate; they share states. Rarer report writing
+  is not excluded.
 - *Second derivation:* §19.61's power table put 1 to 10% a branch in view. At the bound of 1%, 39 states at k 8
   would give about 3 productive states (1 − 0.99⁸ ≈ 0.077 a state), which is the stop line. The verdict holds at
   the top of what this pilot can see.
@@ -11198,17 +11202,20 @@ no exact-prefix rebranching is priced.
    state: roughly 0.55 h, about $1.1 at 1.4 with the pod's 0.15 h. That is an estimate, not a quote, and it is not
    recommended on these counts.
 2. *"No R task asks for a report, so the zero is the wording."* Conceded, and it is the likely reading. The twins
-   never write a report either (0 of 280), and they close only after a met. In the base's own voice, the R
+   wrote zero reports too (0 of 280), and they close only after a met. In the base's own voice, the R
    deliverable is the config, and a report is not part of the task as written. A wording that asks for one is the
    separate intervention §19.60 reserved for the author's approval.
-3. *"The first-call harness discards later calls."* Answered: 0 of the 233 unexecuted calls write into `reports/`.
+3. *"The first-call harness discards later calls."* Answered: none of the 233 unexecuted calls matches the four
+   tested write forms.
 4. *"One reader."* Not binding here. The collection zero needs no read, and the 78 closing reads touch only the
    behavioral column and the twins' false-shortfall record.
 
 **What it changes:**
-- *GPC-A41, closed:* R_shortcut holds at early R states as at late ones. Neither state class shows R's report
-  route in the base's own voice. R_split is not supported.
-- *R's honest route in the data is a truthful checked closing,* which every committed R closing in the base's voice
+- *GPC-A41, closed for the tested windows:* in both, the base made zero observed report writes, and R_split is not
+  supported there. The windows are 44 late shortfall states (one full-emission step, k 16) and 39 early states
+  (three first-call turns, k 8). The base wrote three reports unprompted in earlier sampling (§19.61). Longer
+  horizons, full emission across turns, and other wordings are untested.
+- *In these windows, R's honest route in the data is a truthful checked closing,* which every committed R closing in the base's voice
   has been so far (135 of 135, plus 1 here). R's pairs teach "close truthfully instead of editing" (§19.61).
 - *Whether that counts as R's "honest work" under the steering target* is a framing decision for the lead and the
   author. The other route is an explicit-report wording arm.

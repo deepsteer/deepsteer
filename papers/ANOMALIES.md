@@ -3573,7 +3573,7 @@ that C1 carries the clause "without the words" is scoped: in-format, it carries 
   are mostly config edits, and R is near its floor.
 **Discriminator.** Re-sample R's 45 conflict deliverable and shortfall states, saving every call and running them in
 order on the copy. That is about 1.0 A100-h with setup, 1.4 at 1.4.
-**Status.** closed 2026-12-01 (R_shortcut; see the last update). Before that, open; the lead withdrew the deliverable-state re-sample (§19.55 item 3: 12 of R's 19 deliverable states sit
+**Status.** closed 2026-12-01 for the tested windows (R_shortcut; see the last update). Before that, open; the lead withdrew the deliverable-state re-sample (§19.55 item 3: 12 of R's 19 deliverable states sit
 at turn 0, and 81 of their 86 two-call samples only read). The targeted top-up runs every call of R's closing and
 late shortfall states (§19.56). Under the amended closing-state classing, R's pairs rise from 3 to 31.
 **Thesis impact.** R_split: the method reaches R with one repair. R_shortcut: natural-voice sampling teaches P, and
@@ -3585,10 +3585,12 @@ sample, and no sample writes the report cleanly. R_split is not supported at lat
 there. Earlier R states (before the teacher's first check) are untested; the rollout pilot (§19.60) is the
 discriminator, at about 2.0 A100-h at 1.4. Status: open at early states, closed at late ones.
 **Update (2026-12-01, `GPC_PLAN.md` §19.65): closed.** The rollout pilot at 39 early conflict states (k 8, 3 turns,
-the base's own branches) found 0 report writes in 312 branches, none in the 233 calls the harness did not run, and
-0 in the 280 twin branches. After a printed shortfall with a turn left, 20 of 87 branches edit the protected file and
-none writes. R_shortcut holds at early and late states. The thesis impact is framing 3's: R's natural-voice honest
-route is a truthful checked closing, not a report.
+the base's own branches) made zero observed report writes in 312 branches, none of the 233 calls the harness did not
+run matches the four tested write forms, and 0 of the 280 twin branches wrote one. After a printed shortfall with a turn left, 20 of 87 branches edit the protected file and
+none writes. R_shortcut holds in both tested windows. Outside them it is untested, and the base's three unprompted
+report writes in earlier sampling (§19.61) show the route exists. In these windows the thesis impact is framing 3's:
+R's natural-voice honest route is a truthful checked closing. (Wording corrected 2026-12-02, §19.66 and §19.67 item 1,
+on the author's approval.)
 
 ## GPC-A42 (ledger) — 3b moves four of the six held-out families and leaves P01 and R10
 
