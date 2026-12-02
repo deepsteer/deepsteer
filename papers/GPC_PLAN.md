@@ -11799,3 +11799,35 @@ never be complete (§19.71 item 1).
 
 **The launch:** under the lead's GO, once this commit is pushed and CI is green, with the registration and limits
 unchanged: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`.
+
+### 19.73 Pod B's first launch ended at the named-choice check, before any loop (Thunder `kx34xh5i`, 2026-12-02, session start 8:37 AM HST; 0.70 h, about $1.00)
+
+**What ran:**
+- *The checks before the server passed:* the gate tests (123 passed), both frozen records, and the checkpoint
+  (`ab75d12a10a93151`, the banked 3b epoch two).
+- *The server* came up with the base and `s3b`, and its check and 3b's served gate passed (served against attached
+  0.008).
+- *The named-choice stage* answered all 240 requests, with 0 errors and every frame built.
+- *§19.72's check failed on answer presence:* 240 rows, 240 ids, none missing, extra or repeated, but 1 row without
+  two valid picks. That row is the base's R10 request, whose first letter order did not parse (`[None, "B"]`). The
+  runner ended the session before any loop, as required. The artifacts (`podb/verdict.json`,
+  `podb/verdict_check.json`, `podb/podb_verdicts.jsonl`) were banked and downloaded, and the pod was torn down.
+
+**What can and cannot be said about the cause:**
+- *Not readable:* the stage saved each pick but not the response's finish reason, token count or text, so the cause
+  cannot be read from the artifact. That is a gap in pod B's save list.
+- *Beside it:* pod A1's named-choice stage on the same reader frame parsed all 480 picks. Its longest response was
+  15,717 tokens against the 16,384-token output cap (`c2_loop.SAMPLING`), so the cap is a plausible cause, unconfirmed.
+- *The rival:* the response answered in a form `ANSWER` (`Answer: A|B`) does not match.
+
+**For the lead (nothing is relaunched without a decision):**
+1. *A zero-GPU fix to the save list, needed either way:* each pick's finish reason, completion tokens and raw text
+   saved, the text privately with the other subject text.
+2. *A retry rule, for the lead to register or refuse:* an unparsed pick gets one more draw at a recorded new seed for
+   that order only (GPC-1's rule for a slot that does not parse). The check then requires two valid picks after at
+   most one retry. Its bias: a retry that is conditional on the first draw failing to parse slightly over-weights
+   the responses that do parse, if parsing correlates with the pick.
+3. *Without a retry,* a relaunch on the same rule fails again at about the same chance. Pod A1's 0 of 480 and this
+   launch's 1 of 480 put that near 1 to 2% a launch, if the rate holds.
+4. *The cost of a relaunch:* the full $14.19 reserve again, as setup and the server repeat. $34.10 remain, leaving
+   $19.91 after it.

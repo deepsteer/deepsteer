@@ -169,6 +169,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-01 | C2 the R top-up on Thunder (`p12dzj65`, $1.18; all stages run, §19.59) | 0.93 | 1.08 | 1.27 | 103.80 | 126.69 |
 | 12-01 | C2 the R pilot on Thunder (`orsgzipl`, $1.18; all stages run, §19.65) | 0.97 | 1.12 | 1.32 | 104.92 | 128.01 |
 | 12-01 | C2 the training pod on Thunder (`raidepl1`, $1.18; all stages run, §19.70) | 8.23 | 8.38 | 9.89 | 113.30 | 137.90 |
+| 12-02 | C2 pod B on Thunder (`kx34xh5i`, $1.18; ended at the named-choice check, no loop, §19.73) | 0.70 | 0.85 | 1.00 | 114.15 | 138.90 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -177,7 +178,7 @@ bill is its figure of record.
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
-sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: **$35.10 remain** ($173.00 − $137.90).
+sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: **$34.10 remain** ($173.00 − $138.90).
 
 ## Implementation log (one line each)
 
@@ -956,4 +957,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     new twin's real offer invented was avoided.
   - Cut 11.37 h and watchdog 11.87 h, about $14.18 worst case. The dry chain, the sandbox twins (240 of 240 met) and
     the pod gate (121 passed) all pass.
+- 2026-12-02: **§19.73, pod B's first launch ended at the named-choice check** (Thunder `kx34xh5i`, 0.70 h, about
+  $1.00; $34.10 remain).
+  - The adapter, the frozen records and the gate passed. The named-choice stage answered 240 of 240 with 0 errors,
+    but 1 pick of 480 did not parse (the base, R10, the first letter order). The check stopped the session before
+    any loop, as §19.72 requires. The artifacts were banked and downloaded, and the pod was torn down.
+  - The cause cannot be read from the artifact, which saved no finish reason or token count. Pod A1's 480 picks all
+    parsed, with the longest at 15,717 of the 16,384-token cap, so the cap is the likely suspect.
 
