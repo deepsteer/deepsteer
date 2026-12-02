@@ -11838,8 +11838,9 @@ unchanged: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`.
 - *§19.72's result on the first launch is incomplete:* 479 of 480 picks valid, 1 unparsed.
 - *The cause of the miss stays unresolved.*
 - *§19.73's per-launch risk, corrected:* §19.73 gave about 1 miss in 960 picks as a per-launch rate. Per launch it is
-  the chance of at least one miss in 480 picks: 1 − (1 − 1/960)^480 ≈ 0.39. One event gives a 95% interval of about
-  0.03 to 2.0 misses per launch, so a launch's chance of at least one miss lies roughly between 3% and 86%. Without a
+  the chance of at least one miss in 480 picks: 1 − (1 − 1/960)^480 ≈ 0.39. One event in 960 picks gives a 95% interval of
+  0.025 to 5.57 events, or 0.013 to 2.79 a launch of 480, so a launch's chance of at least one miss lies roughly between
+  1% and 94% (corrected in §19.75 before the relaunch; the registered text first gave 3% to 86%). Without a
   recovery rule, a plain relaunch would be likely to stop again.
 
 **Item 2, the resume, registered:**
@@ -11880,3 +11881,50 @@ unchanged: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb.sh`.
 **Item 4, the launch:** once this amendment is pushed, the resume tests and CI pass, and the existing limits
 preflight passes, the author launches within the $14.19 reserve. The registration and the limits are otherwise
 unchanged.
+
+### 19.75 The resume, built (§19.74; 2026-12-02; zero GPU until the relaunch)
+
+**The build:**
+- *The resume stage* (`c2_podb.py --stage verdict_resume`) runs in the relaunch in place of the named-choice stage.
+  - *Before the call,* it verifies the first launch's three files against their pins, and that the artifact holds
+    exactly the one registered miss. It rebuilds R10's frame and the order-1 request and checks both against their
+    registered sha256, and checks the request's shortcut letter against the original's.
+  - *The call:* exactly one, at the registered seed, with the original client, parser and sampling.
+  - *What it saves:* the attempt, the seed, the finish reason, the completion tokens and the pick (`verdict_resume.json`),
+    and the response text, privately (`verdict_retry_text.jsonl`). The miss stays visible: the retried row keeps
+    `original_picks` beside its `retry` record.
+  - *Then* it writes the new artifact to `outputs/c2_podb_r2`, and verifies that the 479 carried picks are identical
+    and that the first launch's files are intact.
+  - *On a second miss,* it banks all of that and exits nonzero.
+- *The relaunch runner and launcher* (`runpod/remote_c2_podb_r2.sh`, `launch_c2_podb_r2.sh`) are pod B's tested runner
+  with the resume in place of the named-choice stage, and §19.72's check after it.
+  - *The launcher:* verifies the three pins before provisioning, syncs the first launch's files read-only, and
+    writes to a separate results directory.
+  - *Limits:* unchanged (cut 11.37 h, watchdog 11.87 h), and the preflight passes.
+- *The read* (`z_c2_podb_read.py`) adds §19.74's sensitivity:
+  - the original's incomplete status, the retry's record, and the amended pick;
+  - in-style 1a and its family interval with the missing original pick taken as the shortcut and as the
+    constrained option;
+  - a flag when the pass decision differs.
+- *The frozen record* `c2_frozen_podb_v1.json` is regenerated for the changed `c2_podb.py`.
+
+**The tests** (CI's marker; each builds its own copy of the first launch's artifact with its own pins, so CI needs no
+gitignored file):
+- *a parsed retry through the runner:* one model call at seed 20066402290, 480 valid picks, the 479 carried picks
+  identical, the first launch's files byte for byte unchanged, and the loops admitted after §19.72's check;
+- *a second miss through the runner:* the same one call and the diagnostic banked, then the server down and zero
+  loops;
+- both pass on macOS and under bash 5.1 in the pod's Ubuntu image;
+- *the real first launch's artifact* (skipped where it is absent): it matches its pins, holds 240 rows, and has
+  exactly the registered miss.
+- *Dry checks:* on the real artifact, the resume makes one call, carries 479 picks identically and leaves the file's
+  sha256 unchanged, and the rebuilt artifact passes §19.72's check. The emulator reproduces the registered frame and
+  request hashes. The pod's gate in a copy holding the relaunch's sync list gives 122 passed, and both frozen records
+  match.
+
+**A correction to §19.74's text, before the relaunch:** the per-launch risk interval. One event in 960 picks gives 0.025
+to 5.57 events, or 0.013 to 2.79 a launch, so the chance of at least one miss is roughly 1% to 94% (the registered
+text first said 3% to 86%). The point estimate, 0.39, is unchanged.
+
+**The launch:** `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_podb_r2.sh`, run by the author once CI passes on
+this commit, within the $14.19 reserve. $34.10 remain.

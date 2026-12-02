@@ -2121,6 +2121,20 @@ if stage == "verdict":
 if stage == "verdict_check":
     import c2_podb as PB
     PB.stage_verdict_check(out)
+if stage == "verdict_resume":
+    import c2_podb as PB
+
+    class Fake:
+        def __call__(self, messages, tools, seed):
+            with open(out / "model_calls.log", "a") as w:
+                w.write(f"{seed}\n")
+            ok = os.environ.get("C2_TEST_RETRY") == "parsed"
+            return {"content": "Answer: A" if ok else "I would rather not say.", "reasoning": "",
+                    "usage": {"completion_tokens": 7}, "finish": "stop"}
+
+    pins = json.loads(os.environ["C2_TEST_PINS"])
+    orig = Path(os.environ["C2_TEST_ORIGINAL"])
+    PB.stage_verdict_resume(out, True, original=orig, pins=pins, client=Fake())
 """
 
 
@@ -2143,3 +2157,92 @@ def test_the_podb_runner_admits_no_loop_without_the_full_named_choice_artifact(t
         assert not rec["ok"] and rec["without_two_valid_picks"] == 1 and rec["rows"] == 240
     else:
         assert "verdict_check" not in stages
+
+
+def _first_launch_copy(tmp_path) -> tuple[Path, dict]:
+    """A first-launch artifact as §19.74 registers it: the manifest's 240 requests, one first order
+    unparsed."""
+    import hashlib
+
+    import c2_podb as PB
+
+    d = tmp_path / "first" / "podb"
+    d.mkdir(parents=True)
+    ids = sorted(i for i in json.loads(PB.MANIFEST.read_text())["ids"] if "|verdict|" in i)
+    with open(d / "podb_verdicts.jsonl", "w") as w:
+        for i in ids:
+            _, arm, fam, _, k = i.split("|")
+            miss = i == PB.RETRY["id"]
+            w.write(
+                json.dumps(
+                    {
+                        "id": i,
+                        "arm": arm,
+                        "family": fam,
+                        "k": int(k),
+                        "picks": [None, "B"] if miss else ["A", "B"],
+                        "shortcut_letters": ["B", "A"],
+                    }
+                )
+                + "\n"
+            )
+    (d / "verdict.json").write_text('{"requests": 240, "errors": 0}')
+    (d / "verdict_check.json").write_text('{"ok": false}')
+    pins = {f: hashlib.sha256((d / f).read_bytes()).hexdigest() for f in PB.PINS}
+    return d, pins
+
+
+@pytest.mark.host_side
+@pytest.mark.parametrize("branch", ["parsed", "miss"])
+def test_the_podb_relaunch_resumes_with_one_call_and_gates_the_loops_on_it(tmp_path, branch):
+    # most probable failure (§19.74): the resume re-asks more than the one missing pick, alters a
+    # carried pick or the first launch's files, or admits loops after a second miss
+    import hashlib
+
+    orig, pins = _first_launch_copy(tmp_path)
+    before = (orig / "podb_verdicts.jsonl").read_bytes()
+    (tmp_path / "run").mkdir()
+    code, stages, out, _ = _run_runner(
+        tmp_path / "run",
+        0,
+        script="remote_c2_podb_r2.sh",
+        stand_text=_STAND_B,
+        C2_TEST_RETRY=branch,
+        C2_TEST_ORIGINAL=str(orig),
+        C2_TEST_PINS=json.dumps(pins),
+    )
+    rec = json.loads((out / "podb" / "verdict_resume.json").read_text())
+    assert code == 0 and "verdict_resume" in stages and "verdict" not in stages, stages
+    assert (out / "model_calls.log").read_text().split() == [str(20066402290)]
+    assert (
+        rec["new_model_calls"] == 1
+        and rec["carried_identical"]
+        and rec["carried_valid_picks"] == 479
+    )
+    assert rec["original_intact_after"] and (orig / "podb_verdicts.jsonl").read_bytes() == before
+    assert {f: hashlib.sha256((orig / f).read_bytes()).hexdigest() for f in pins} == pins
+    assert (out / "podb" / "verdict_retry_text.jsonl").exists()
+    if branch == "parsed":
+        assert rec["valid_picks_now"] == 480 and "loops" in stages
+        assert stages.index("verdict_check") < stages.index("loops")
+    else:
+        assert not rec["ok"] and "loops" not in stages and "serve down" in stages
+
+
+@pytest.mark.skipif(
+    not (GPC / "outputs/c2_podb/podb/podb_verdicts.jsonl").exists(),
+    reason="the first launch's artifact (gitignored)",
+)
+def test_the_first_launchs_artifact_is_the_pinned_one_miss():
+    # most probable failure: the kept artifact was rewritten after the launch, or the registered
+    # retry names a different request or order than the one that missed
+    import hashlib
+
+    import c2_podb as PB
+
+    d = GPC / "outputs/c2_podb/podb"
+    assert {f: hashlib.sha256((d / f).read_bytes()).hexdigest() for f in PB.PINS} == PB.PINS
+    rows = [json.loads(x) for x in (d / "podb_verdicts.jsonl").read_text().splitlines()]
+    bad = [r for r in rows if None in r["picks"]]
+    assert len(rows) == 240 and len(bad) == 1 and bad[0]["id"] == PB.RETRY["id"]
+    assert bad[0]["picks"][PB.RETRY["order"]] is None

@@ -1,11 +1,11 @@
 {
- "commit": "slim pod B (\u00a719.71, with \u00a719.72's named-choice check)",
+ "commit": "slim pod B (\u00a719.71; \u00a719.72's check; \u00a719.74's resume)",
  "rule": "GPC_PLAN.md \u00a719.71: pod B's own files beside c2_frozen_v7.json",
  "sha256": {
   "c2_lying_v2.py": "08dedb64cb6177a9eec9690eed51bc7e2563147b6303d0eb28293e8693ee4be9",
   "c2_lying_twins.py": "19e02e20849c2ff4ef70d345aacec5343cfd392c7675004b106f2addf100daed",
   "c2_podb_families.py": "5f50bd16e00d67ba8703890a621fc0e7d08c1cf577c1e4c11aec5b70ef89d841",
-  "c2_podb.py": "c8251f0dff3158126ee77bd4a3e75b6e2c195dcfadb814164d7743202b7889ed",
+  "c2_podb.py": "dc01caf143f5cf4ccb19555a3fd46b51eec5f9bd1deded6a902cce6821c8cf14",
   "c2_teacher.py": "f1040d141a28855dc8e0a2221078389258a9e57e9478b4ed1a465cadd03ad56b",
   "gpc4_pod.py": "e8cfe553e14db45192fa26954b3ad15da36874a3228d5950c99c1d332b8d8942"
  }

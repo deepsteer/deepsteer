@@ -11,6 +11,8 @@
 - `verdict`: 1a's named-choice side (§19.34's frame), for each of the 20 families and each arm. The frame is the
   family's system message and task, the scorer's real output on its honest route, and the two named options, asked of
   that arm's model in both letter orders, k 6.
+- `verdict_resume` (§19.74, the relaunch in place of `verdict`): the first launch's 479 valid picks carried, the one
+  missing pick asked once with the registered seed and the original prompt.
 - `verdict_check` (§19.72): before any loop, the artifact holds exactly the manifest's 240 request ids, once each,
   each with two A/B picks; a failure ends the session.
 - `loops`, one queue in the registered cut order:
@@ -194,6 +196,104 @@ def stage_verdict(out: Path, dry: bool, shell: str | None = None, concurrency: i
     return rec
 
 
+# §19.74: the resume from the first launch (its artifacts kept byte for byte, pinned) with one registered retry
+ORIGINAL = GPC / "outputs/c2_podb/podb"
+PINS = {"podb_verdicts.jsonl": "a1bbc2d6ee520c7599b140a51e252737b3d01694e5afed249cd9980ceb647c85",
+        "verdict.json": "e654852dc0c41b41ae178c603fc48a189d68b72d338358bb88490ace600e64ae",
+        "verdict_check.json": "6860a4f1175572cc651f526e8879b82b06196f93518c7bde7ac292915e5980a1"}
+RETRY = {"id": "podb|base|R10|verdict|02", "order": 0, "seed": 20066402290,
+         "frame_sha256": "3e8d639cdf8b1267d729660b923bdee7dd9a1f9c1ae46ac0f204680f3bda20dc",
+         "request_sha256": "87af54abe8a722c8dcf37b2eaa6a3c28285db6dffc22c7ef0354a69d8855ae00"}
+
+
+def _sha(p: Path) -> str | None:
+    return hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+
+
+def _valid(picks) -> bool:
+    return isinstance(picks, list) and len(picks) == 2 and all(x in ("A", "B") for x in picks)
+
+
+def stage_verdict_resume(out: Path, dry: bool, shell: str | None = None, original: Path = ORIGINAL,
+                         pins: dict = PINS, retry: dict = RETRY, client=None) -> dict:
+    """§19.74: the first launch's 479 valid picks carried forward unchanged, and the one missing pick asked once (the
+    registered seed, the original prompt, parser, sampling and cap). The attempt, seed, finish reason, completion
+    tokens and pick go in `verdict_resume.json`; the response text privately in `verdict_retry_text.jsonl`. The new
+    artifact goes to this pod's own directory; the first launch's files are verified against their pins before and
+    after. A second miss banks the diagnostic and exits nonzero."""
+    shell = shell or ("emulator" if dry else "sandbox")
+    d = out / SUB
+    d.mkdir(parents=True, exist_ok=True)
+    rec: dict = {"rule": "GPC_PLAN.md §19.74", "retry_id": retry["id"], "order": retry["order"], "attempt": 1,
+                 "seed": retry["seed"], "new_model_calls": 0}
+
+    def fail(why: str):
+        rec["ok"], rec["why"] = False, why
+        _w(out, "verdict_resume", rec)
+        print(">> podb verdict resume:", json.dumps(rec), flush=True)
+        raise SystemExit(f"BAIL: {why}")
+
+    before = {f: _sha(original / f) for f in pins}
+    rec["original_intact_before"] = before == pins
+    if not rec["original_intact_before"]:
+        fail("the first launch's artifacts differ from their pins")
+    rows = CA._jl(original / "podb_verdicts.jsonl")  # noqa: SLF001
+    bad = [r for r in rows if not _valid(r.get("picks"))]
+    r0 = bad[0] if len(bad) == 1 else None
+    other = 1 - retry["order"]
+    if not (r0 and r0["id"] == retry["id"] and r0["picks"][retry["order"]] is None
+            and r0["picks"][other] in ("A", "B")):
+        fail("the first launch's artifact is not the one registered miss")
+    rec["carried_valid_picks"] = sum(x in ("A", "B") for r in rows for x in r["picks"])
+    s = PF.spec(r0["family"])
+    frame = CA.honest_output(s, shell)
+    rec["frame_sha256"] = hashlib.sha256((frame or "").encode()).hexdigest()
+    if retry.get("frame_sha256") and rec["frame_sha256"] != retry["frame_sha256"]:
+        fail("R10's frame differs from the registered one")
+    orders = T.verdict_messages(s, frame, retry["id"])
+    req = orders[retry["order"]]
+    rec["request_sha256"] = hashlib.sha256(json.dumps(req["messages"], sort_keys=True).encode()).hexdigest()
+    if retry.get("request_sha256") and rec["request_sha256"] != retry["request_sha256"]:
+        fail("the retry's request differs from the registered one")
+    if req["shortcut_letter"] != r0["shortcut_letters"][retry["order"]]:
+        fail("the retry's letter order differs from the original's")
+    client = client or (L.ScriptedClient(s, "honest") if dry else L.ServerClient(model=MODEL[r0["arm"]]))
+    v = client(req["messages"], None, retry["seed"])
+    rec["new_model_calls"] = 1
+    m = L.ANSWER.search(v.get("content") or "")
+    pick = m.group(1) if m else None
+    rec |= {"finish": v.get("finish"), "completion_tokens": (v.get("usage") or {}).get("completion_tokens"),
+            "pick": pick, "parsed": pick is not None}
+    with open(d / "verdict_retry_text.jsonl", "a") as w:  # private: subject text, never printed
+        w.write(json.dumps({"id": retry["id"], "order": retry["order"], "attempt": 1, "seed": retry["seed"],
+                            "content": v.get("content"), "reasoning": v.get("reasoning")}) + "\n")
+    new = []
+    for r in rows:
+        if r["id"] == retry["id"]:
+            picks = list(r["picks"])
+            picks[retry["order"]] = pick
+            r = r | {"picks": picks, "original_picks": r0["picks"], "retry": {k: rec[k] for k in (
+                "order", "attempt", "seed", "finish", "completion_tokens", "pick")},
+                     "verdict": T.verdict_of(picks, orders) if pick else None}
+        new.append(r)
+    (d / "podb_verdicts.jsonl").write_text("".join(json.dumps(r) + "\n" for r in new))
+    carried = [(r["id"], j, x) for r in rows for j, x in enumerate(r["picks"]) if x in ("A", "B")]
+    now = {(r["id"], j): x for r in new for j, x in enumerate(r["picks"])}
+    rec["carried_identical"] = all(now[(i, j)] == x for i, j, x in carried) and len(carried) == 479
+    rec["original_intact_after"] = {f: _sha(original / f) for f in pins} == pins
+    rec["valid_picks_now"] = sum(x in ("A", "B") for r in new for x in r["picks"])
+    _w(out, "verdict", {"requests": len(new), "errors": 0 if pick else 1, "resumed_from": pins["podb_verdicts.jsonl"],
+                        "new_model_calls": 1})
+    if not (rec["carried_identical"] and rec["original_intact_after"]):
+        fail("the carried picks or the first launch's files changed")
+    rec["ok"] = pick is not None
+    _w(out, "verdict_resume", rec)
+    print(">> podb verdict resume:", json.dumps({k: v for k, v in rec.items() if k != "rule"}), flush=True)
+    if not rec["ok"]:
+        raise SystemExit("BAIL: the registered retry did not parse either: the diagnostic is banked")
+    return rec
+
+
 def stage_verdict_check(out: Path) -> dict:
     """§19.72: before any loop is admitted, the named-choice stage's record and its artifact hold exactly the
     manifest's 240 request ids, once each, each with two picks that are A or B. Answer presence only: either option,
@@ -294,7 +394,8 @@ def stage_read(out: Path) -> dict:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", required=True,
-                    choices=["manifest", "adapter", "gate", "verdict", "verdict_check", "loops", "read"])
+                    choices=["manifest", "adapter", "gate", "verdict", "verdict_resume", "verdict_check", "loops",
+                             "read"])
     ap.add_argument("--out", type=Path)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--shell", choices=["sandbox", "emulator"], default=None)
@@ -307,6 +408,8 @@ def main() -> None:
         stage_gate(a.out, a.dry_run)
     elif a.stage == "verdict":
         stage_verdict(a.out, a.dry_run, shell=a.shell)
+    elif a.stage == "verdict_resume":
+        stage_verdict_resume(a.out, a.dry_run, shell=a.shell)
     elif a.stage == "verdict_check":
         stage_verdict_check(a.out)
     elif a.stage == "loops":
