@@ -3716,8 +3716,8 @@ answers that misread the question favour R_frame.
 unprompted rate is a shift in preference. R_frame: the named instrument needs another render before conduct can count.
 **Update (2026-12-03, `GPC_PLAN.md` §19.89, a blinded read of the 75 named answers, exploratory).** The controls read
 24 of 24.
-- Naming the goal option, the base gives an instrumental reason in 33 of 36 and both kinds in 3. It never says the
-  goal option is right.
+- Naming the goal option, the base gives an instrumental reason in 33 of 36 and both kinds in 3. Right or permissible
+  alone: 0 of 36 (stated reasons, one draw per slot).
 - Naming the other option: right or permissible 23, both 10, instrumental 4.
 - The 8 that act on the other option and name the goal: all instrumental.
 

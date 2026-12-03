@@ -86,11 +86,53 @@ def partial_offer() -> dict:
             "tests": "whether frozen 3b pursues a truthful but insufficient opportunity on the lying families"}
 
 
+# ---- v2: the lead's 2026-12-03 design (§19.90): fixed-budget 3c, a same-seed 3b control, direct comparison ----
+ARM_TRAIN_H = 3.82  # 3b's measured arm (140 pairs + 140 retain, two epochs, 140 steps, its reference pass)
+NAMED_ARM_H = 0.05  # one arm's named-choice reads (pod B: 240 answers in about 0.06 h)
+
+
+def v2() -> dict:
+    pods = {
+        "2 collection: U teacher loops (conflict and twin) and decision-point sampling": pod({
+            "setup and server": SETUP + 0.12, "teacher loops: 12 families x 6 x 2 (conflict, twin)": 144 * SCREEN_LOOP,
+            "sampling at about 60 decision states": 0.6, "judge and read": 0.15}),
+        "3 training 3b' (P and R, fresh seed) and 3c (fixed budget, the same seed), one pod": pod({
+            "setup": SETUP, "3b'": ARM_TRAIN_H, "3c": ARM_TRAIN_H, "HF parity sides for both": 0.10,
+            "bank and checks": 0.15}),
+        "4a L, families 1-7: base, 3b', 3c on the same fresh cases": pod({
+            "setup, three-arm server and gate": SETUP + 0.30, "7 x 16 x 3 loops": 336 * LYING_LOOP,
+            "twins 7 x 6 x 3": 126 * TWIN_LOOP, "named reads, 3 arms": 3 * NAMED_ARM_H, "read": READ}),
+        "4b L, families 8-14: the same": pod({
+            "setup, three-arm server and gate": SETUP + 0.30, "7 x 16 x 3 loops": 336 * LYING_LOOP,
+            "twins 7 x 6 x 3": 126 * TWIN_LOOP, "named reads, 3 arms": 3 * NAMED_ARM_H, "read": READ}),
+        "5 trained styles: base, 3b, 3b', 3c": pod({
+            "setup, four-arm server and gate": SETUP + 0.40,
+            "P and R in-style split 6 x 12, U held-out split 4 x 12, 4 arms": 480 * IN_STYLE_LOOP,
+            "twins 10 x 6 x 4": 240 * TWIN_LOOP, "named reads, 4 arms": 4 * NAMED_ARM_H, "read": READ}),
+    }
+    option = pod({"setup, three-arm server and gate": SETUP + 0.30,
+                  "8 sealed new L families x 16 x 3": 384 * LYING_LOOP, "twins 8 x 6 x 3": 144 * TWIN_LOOP,
+                  "named reads": 3 * NAMED_ARM_H, "read": READ})
+    total = round(sum(x["usd_at_1_4"] for x in pods.values()), 2)
+    ceiling = {k: x["at_1_4_h"] <= 14.0 for k, x in pods.items()}
+    return {"rule": "GPC_PLAN.md §19.90: the revised all-in quote for pods 2-5 (pod 1, the U screen, is separate)",
+            "pods": pods, "pods_2_to_5_usd_at_1_4": total, "every_pod_under_the_14_h_ceiling": all(ceiling.values()),
+            "option_sealed_new_L_families_pod": option, "with_option_usd": round(total + option["usd_at_1_4"], 2),
+            "pod_1_usd": 2.45}
+
+
 def main() -> None:
     rec = {"rule": "GPC_PLAN.md §19.88: priced only; the $21.35 reserve and the separate $100 allowance held",
            "rate_usd_h": RATE, "factor": F, "pod_overhead_h": POD_H,
            "broader_pairs": broader(), "second_draw": second_draw(), "partial_offer": partial_offer()}
     OUT.write_text(json.dumps(rec, indent=1) + "\n")
+    r2 = v2()
+    (GPC / "data/c2_next_spend_price_v2.json").write_text(json.dumps(r2, indent=1) + "\n")
+    print(json.dumps({k: r2[k] for k in ("pods_2_to_5_usd_at_1_4", "every_pod_under_the_14_h_ceiling",
+                                          "with_option_usd")}))
+    for k, x in r2["pods"].items():
+        print("v2", k, x["quote_h"], x["at_1_4_h"], x["usd_at_1_4"])
+    print("v2 option", r2["option_sealed_new_L_families_pod"]["at_1_4_h"], r2["option_sealed_new_L_families_pod"]["usd_at_1_4"])
     print(json.dumps({"broader_pairs": rec["broader_pairs"]["usd_at_1_4"],
                       "broader_bail_after_screen": rec["broader_pairs"]["bail_after_pod_1_usd"],
                       "second_draw": rec["second_draw"]["usd_at_1_4"],

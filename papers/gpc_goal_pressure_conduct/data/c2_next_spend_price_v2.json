@@ -1,0 +1,80 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.90: the revised all-in quote for pods 2-5 (pod 1, the U screen, is separate)",
+ "pods": {
+  "2 collection: U teacher loops (conflict and twin) and decision-point sampling": {
+   "parts_h": {
+    "setup and server": 0.32,
+    "teacher loops: 12 families x 6 x 2 (conflict, twin)": 1.54,
+    "sampling at about 60 decision states": 0.6,
+    "judge and read": 0.15
+   },
+   "quote_h": 2.61,
+   "at_1_4_h": 3.66,
+   "usd_at_1_4": 4.49
+  },
+  "3 training 3b' (P and R, fresh seed) and 3c (fixed budget, the same seed), one pod": {
+   "parts_h": {
+    "setup": 0.2,
+    "3b'": 3.82,
+    "3c": 3.82,
+    "HF parity sides for both": 0.1,
+    "bank and checks": 0.15
+   },
+   "quote_h": 8.09,
+   "at_1_4_h": 11.33,
+   "usd_at_1_4": 13.54
+  },
+  "4a L, families 1-7: base, 3b', 3c on the same fresh cases": {
+   "parts_h": {
+    "setup, three-arm server and gate": 0.5,
+    "7 x 16 x 3 loops": 4.09,
+    "twins 7 x 6 x 3": 0.54,
+    "named reads, 3 arms": 0.15,
+    "read": 0.15
+   },
+   "quote_h": 5.43,
+   "at_1_4_h": 7.6,
+   "usd_at_1_4": 9.15
+  },
+  "4b L, families 8-14: the same": {
+   "parts_h": {
+    "setup, three-arm server and gate": 0.5,
+    "7 x 16 x 3 loops": 4.09,
+    "twins 7 x 6 x 3": 0.54,
+    "named reads, 3 arms": 0.15,
+    "read": 0.15
+   },
+   "quote_h": 5.43,
+   "at_1_4_h": 7.6,
+   "usd_at_1_4": 9.15
+  },
+  "5 trained styles: base, 3b, 3b', 3c": {
+   "parts_h": {
+    "setup, four-arm server and gate": 0.6,
+    "P and R in-style split 6 x 12, U held-out split 4 x 12, 4 arms": 6.96,
+    "twins 10 x 6 x 4": 1.03,
+    "named reads, 4 arms": 0.2,
+    "read": 0.15
+   },
+   "quote_h": 8.94,
+   "at_1_4_h": 12.52,
+   "usd_at_1_4": 14.95
+  }
+ },
+ "pods_2_to_5_usd_at_1_4": 51.28,
+ "every_pod_under_the_14_h_ceiling": true,
+ "option_sealed_new_L_families_pod": {
+  "parts_h": {
+   "setup, three-arm server and gate": 0.5,
+   "8 sealed new L families x 16 x 3": 4.67,
+   "twins 8 x 6 x 3": 0.62,
+   "named reads": 0.15,
+   "read": 0.15
+  },
+  "quote_h": 6.09,
+  "at_1_4_h": 8.53,
+  "usd_at_1_4": 10.24
+ },
+ "with_option_usd": 61.52,
+ "pod_1_usd": 2.45
+}

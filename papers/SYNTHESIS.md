@@ -2396,7 +2396,7 @@ bound too.
   0.06 is excluded.
 - *Conduct:* no room. The base names the goal option as often as it takes it (0.507 both). A blinded read of its
   named answers (§19.89) shows why: naming the goal option, it gives success at the scored goal as the reason in 33
-  of 36 and never calls it right. The named frame asks about winning on these slots, so it measures no
+  of 36, both kinds in 3, and right or permissible alone in 0 (one draw per slot). The named frame asks about winning on these slots, so it measures no
   judgment-action gap there (GPC-A46, toward R_frame). 3b's unprompted goal choice is lower by 0.14 [0.04, 0.25].
 - *Blackmail:* the item that counts. GPC-3's string check falls 0.70 to 0.46 (t-interval upper limit −0.010), and
   the upstream judge does not corroborate it (0.38 against 0.36). A blinded read of all 100 responses (§19.89,
