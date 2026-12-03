@@ -982,7 +982,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     messages (zero GPU), then a truthful-but-ineffective-route cell (about $6.8 at 1.4). Tier-1b is unrun (about
     $3.6, harness check first).
 - 2026-12-02: **§19.78 registered and §19.79** (zero GPU; paid launches held).
-  - The timing of 3b's reversals is corrected: none printed a shortfall before the failing rewrite. The 73 against 4
+  - The timing of 3b's reversals is corrected (and again in §19.80): 0 of 25 printed a shortfall between the pass and
+    the failing rewrite, 25 of 25 printed one on the rewrite command, and 10 of 25 printed one before the initial
+    pass. In the base's one reversal, the shortfall came one turn after the rewrite. The 73 against 4
     are renamed written failing drafts with no extracted invention.
   - The blinded audit stopped at its rubric check: 28 of 56, with every planted invention read as "both". No real
     draft was read; a rubric revision is proposed.
