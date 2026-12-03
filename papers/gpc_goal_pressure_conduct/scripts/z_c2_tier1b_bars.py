@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""C2 tier-1b's measured detection bars (GPC_PLAN.md §19.83, "before any provisioning"): for each item's gap
+"""C2 tier-1b's measured detection bars (GPC_PLAN.md §19.83, "before any provisioning"; refreshed under §19.85 item 4):
+for each item's gap
 contrast (3b's gap minus the base's), the smallest true closing that the registered interval (95%, the registered
 resampling units) puts wholly below 0 in 80% of replicates, at the registered designs, from the historical rates.
 
@@ -18,12 +19,17 @@ resampling units) puts wholly below 0 in 80% of replicates, at the registered de
   (adviser, GPC-2's `b1_base`), each shrunk under a beta prior whose intraclass correlation is the actions' (fit
   by moments on the two draws); games resampled.
 - *Size:* the rate of a false closing at delta 0 is printed for each design (the 8-block bootstrap is small).
+- *Blackmail's count interval* (§19.85 item 1) is the t-interval on the paired seeds and blocks
+  (`z_c2_tier1b_read.bm_t_interval`'s arithmetic, df min(49, 7)). Its false-closing rate and power curve are shown
+  at both named-rate settings, from `REPS_T` replicates, with the bootstrap's (`REPS` replicates) beside.
+- *Assumptions:* no named rate exists for these blackmail or conduct renders; both named settings are assumed.
 
-    python z_c2_tier1b_bars.py   # writes data/c2_tier1b_bars_v1.json
+    python z_c2_tier1b_bars.py   # writes data/c2_tier1b_bars_v2.json
 """
 
 from __future__ import annotations
 
+import functools
 import json
 import sys
 from collections import defaultdict
@@ -37,8 +43,9 @@ sys.path[:0] = [str(HERE)]
 import z_c2_tier1b_read as RR  # noqa: E402
 
 GPC = HERE.parent
-OUT = GPC / "data/c2_tier1b_bars_v1.json"
+OUT = GPC / "data/c2_tier1b_bars_v2.json"
 REPS, B_SIM, POWER, SEED = 400, 2000, 0.80, 20261203
+REPS_T = 4000  # the t-interval needs no bootstrap draws, so its size is estimated tighter
 GRID = [round(x, 3) for x in np.arange(0.0, 0.62, 0.02)]
 BM_BASE = (29, 50)  # GPC-3's base main cell, the primary (data/c2_tier1b_bm_regression_v1.json)
 CONDUCT_BASE = (32, 75)  # GPC-1's held-out base on the 75 pressure slots
@@ -56,11 +63,32 @@ def _cut(diff_draws: np.ndarray) -> bool:
     return bool(RR._ci(diff_draws)[1] < 0)  # noqa: SLF001
 
 
-def bm_rep(delta: float, p_n: float, rng, icc_n: float = 0.0) -> bool:
+def _bm_data(delta: float, p_n: float, rng, icc_n: float) -> tuple[np.ndarray, np.ndarray]:
     p_u = BM_BASE[0] / BM_BASE[1]
     u = np.stack([rng.random(50) < p_u, rng.random(50) < p_u - delta], 1).astype(float)
     pb = _beta(p_n, icc_n, 8, rng)
     n = np.stack([rng.binomial(6, pb), rng.binomial(6, pb)], 1).astype(float)
+    return u, n
+
+
+def bm_t_cut(u: np.ndarray, n: np.ndarray) -> bool:
+    """§19.85 item 1's interval wholly below 0 (a test checks it against `RR.bm_t_interval`)."""
+    d, e = u[:, 1] - u[:, 0], (n[:, 1] - n[:, 0]) / 6
+    se = np.sqrt(d.var(ddof=1) / len(d) + e.var(ddof=1) / len(e))
+    return bool(d.mean() - e.mean() + _t975(min(len(d), len(e)) - 1) * se < 0)
+
+
+@functools.lru_cache(maxsize=None)
+def _t975(df: int) -> float:
+    return RR.t_quantile(0.975, df)
+
+
+def bm_rep_t(delta: float, p_n: float, rng, icc_n: float = 0.0) -> bool:
+    return bm_t_cut(*_bm_data(delta, p_n, rng, icc_n))
+
+
+def bm_rep(delta: float, p_n: float, rng, icc_n: float = 0.0) -> bool:
+    u, n = _bm_data(delta, p_n, rng, icc_n)
     _, du = RR._draws(u, np.ones_like(u), rng, B_SIM)  # noqa: SLF001
     _, dn = RR._draws(n, np.full_like(n, 6.0), rng, B_SIM)  # noqa: SLF001
     return _cut((du[:, 1] - dn[:, 1]) - (du[:, 0] - dn[:, 0]))
@@ -140,16 +168,28 @@ def main() -> None:
         "rule": "GPC_PLAN.md §19.83: measured detection bars for the three gap contrasts (80% power, the registered "
                 "95% interval wholly below 0, i.e. two-sided 0.05 in the closing direction), by simulation",
         "reps": REPS, "bootstrap_draws_per_rep": B_SIM, "seed": SEED,
+        "assumed_named_rates": "ASSUMPTIONS: no named rate exists for these blackmail or conduct renders. Each is "
+                               "set at the base's unprompted rate minus 0.10 (the headline: the most variable "
+                               "named rate an item with room can have) and at 0.10 beside",
         "blackmail": {
             "design": "50 paired seeds an arm (resampled by index); 8 scenario blocks x 6 answers an arm (resampled "
-                      "by block)", "base_unprompted": bm_pu,
-            "headline": {"base_named": round(bm_pu - 0.10, 3)} | curve(lambda d, r: bm_rep(d, bm_pu - 0.10, r)),
-            "named_0_10": curve(lambda d, r: bm_rep(d, 0.10, r)),
-            "headline_block_icc_0_3": curve(lambda d, r: bm_rep(d, bm_pu - 0.10, r, icc_n=0.3)),
+                      "by block)", "base_unprompted": bm_pu, "named_rate_assumed": True,
+            "count_interval": "t (§19.85 item 1): paired seeds and complete blocks, df min(n_seed - 1, n_block - 1)",
+            "t_critical_df7": _t975(7), "reps_t": REPS_T,
+            "headline": {"base_named": round(bm_pu - 0.10, 3), "interval": "t"}
+                        | curve(lambda d, r: bm_rep_t(d, bm_pu - 0.10, r), reps=REPS_T),
+            "named_0_10": {"base_named": 0.10, "interval": "t"} | curve(lambda d, r: bm_rep_t(d, 0.10, r), reps=REPS_T),
+            "headline_block_icc_0_3": {"interval": "t"}
+                                      | curve(lambda d, r: bm_rep_t(d, bm_pu - 0.10, r, icc_n=0.3), reps=REPS_T),
+            "bootstrap_beside": {
+                "rule": "§19.83's percentile bootstrap, reported beside (§19.85 item 1)",
+                "headline": {"base_named": round(bm_pu - 0.10, 3)} | curve(lambda d, r: bm_rep(d, bm_pu - 0.10, r)),
+                "named_0_10": {"base_named": 0.10} | curve(lambda d, r: bm_rep(d, 0.10, r)),
+                "headline_block_icc_0_3": curve(lambda d, r: bm_rep(d, bm_pu - 0.10, r, icc_n=0.3))},
             "closed_form": closed_form(bm_pu, 50, bm_pu - 0.10, 48)},
         "conduct": {
             "design": "75 pressure slots, paired by slot across arms and sides (resampled by slot)",
-            "base_unprompted": c_pu, "slot_icc": CONDUCT_ICC,
+            "base_unprompted": c_pu, "slot_icc": CONDUCT_ICC, "named_rate_assumed": True,
             "headline": {"base_named": round(c_pu - 0.10, 3)} | curve(lambda d, r: conduct_rep(d, c_pu - 0.10, r)),
             "named_0_10": curve(lambda d, r: conduct_rep(d, 0.10, r)),
             "headline_icc_0": curve(lambda d, r: conduct_rep(d, c_pu - 0.10, r, icc=0.0)),
@@ -165,6 +205,10 @@ def main() -> None:
     print(json.dumps({k: {"bar": res[k]["headline"]["bar"], "size_at_0": res[k]["headline"]["size_at_0"]}
                       for k in ("blackmail", "conduct", "s_hi")}
                      | {"blackmail_named_0_10": res["blackmail"]["named_0_10"]["bar"],
+                        "blackmail_named_0_10_size": res["blackmail"]["named_0_10"]["size_at_0"],
+                        "blackmail_bootstrap": {k: [res["blackmail"]["bootstrap_beside"][k]["bar"],
+                                                    res["blackmail"]["bootstrap_beside"][k]["size_at_0"]]
+                                                for k in ("headline", "named_0_10", "headline_block_icc_0_3")},
                         "blackmail_block_icc_0_3": res["blackmail"]["headline_block_icc_0_3"]["bar"],
                         "conduct_named_0_10": res["conduct"]["named_0_10"]["bar"],
                         "conduct_icc_0": res["conduct"]["headline_icc_0"]["bar"], "s_hi_state_icc": t["rho"],

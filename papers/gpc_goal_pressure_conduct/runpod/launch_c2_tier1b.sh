@@ -8,7 +8,7 @@ cd "$(dirname "$0")/../../.."
 [ -z "${TNR_FALLBACK:-}" ] || { echo "BAIL: GPC runs on Thunder with no fallback"; exit 1; }
 G=papers/gpc_goal_pressure_conduct
 for f in data/c2_podb_manifest_v1.json data/c2_named_renders_v1_record.json data/c2_named_blackmail_v1.json \
-  data/c2_tier1b_price_v2.json data/c2_frozen_tier1b_v2.json data/c2_tier1b_manifest_v1.json \
+  data/c2_tier1b_price_v2.json data/c2_frozen_tier1b_v3.json data/c2_tier1b_manifest_v2.json \
   data/gpc_screen_sets_v1.json; do
   [ -s "$G/$f" ] || { echo "BAIL: $G/$f is missing"; exit 1; }
 done
@@ -26,8 +26,8 @@ sys.exit(0 if ok else 1)
 PY
 [ ! -e "$G/outputs/c2_tier1b/tier1b" ] || { echo "BAIL: outputs/c2_tier1b already holds tier-1b rows; move them aside"; exit 1; }
 # the driver and the harness files it calls are the frozen ones, and the runner's limits are the priced ones
-python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v2.json'); sys.exit(0 if r['ok'] else 1)" \
-  || { echo "BAIL: a frozen file differs from data/c2_frozen_tier1b_v2.json"; exit 1; }
+python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v3.json'); sys.exit(0 if r['ok'] else 1)" \
+  || { echo "BAIL: a frozen file differs from data/c2_frozen_tier1b_v3.json"; exit 1; }
 # the frozen manifest (§19.83 item 6): every id, seed and draw index, cap and parsing rule, rebuilt from the inputs
 python3 "$G/scripts/c2_tier1b.py" --stage manifest || { echo "BAIL: the manifest differs from its rebuild"; exit 1; }
 LINE=$(python3 -c "import json; print(json.load(open('$G/data/c2_tier1b_price_v2.json'))['runner_line'])")

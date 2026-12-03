@@ -181,6 +181,13 @@ sessions included (dates in HST; a stopped session's clock runs from its start t
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
 sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: $34.10 remain ($173.00 − $138.90). After the relaunch: **$23.33 remain** ($173.00 − $149.67).
 
+**The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
+- *the reserve:* $23.33, from the table above. Tier-1b draws on it ($3.27 at 1.4, or $3.62 at the watchdog,
+  leaving $19.71);
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Nothing is drawn. After
+  tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
+  the partial-offer cell stays parked until that comparison.
+
 ## Implementation log (one line each)
 
 - 2026-11-15: `scripts/gpc_mediator.py`, the three trace patterns, committed before computing
@@ -996,3 +1003,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The sensitivity endpoint is base 103 against 3b 99 of 224, −0.018 [−0.129, 0.089] (registered: +0.027).
   - In 23 of 3b's 25 reversals, the rewrite removed an attribution to another party at the queried price.
 
+- 2026-12-03: **§19.85 registered and §19.86, tier-1b cleared for the author's launch** (zero GPU; nothing
+  provisioned).
+  - Blackmail's count interval is now a t-interval on paired seeds and blocks (df 7), with the bootstrap beside.
+    Capped rows are capped whatever they parse to, and the judge banks its status.
+  - The bars: blackmail 0.435 (0.357 at a named rate of 0.10; false closing 0.012), conduct 0.25, S-hi 0.15. The
+    named rates are assumed.
+  - The checks pass: tests, the dry reads, the dry chain, the launch checks to provisioning, and the preflight.
+  - Budget: $3.27 at 1.4 ($3.62 at the watchdog) from the $23.33 reserve. The additional allowance (up to $100) is
+    tracked apart.

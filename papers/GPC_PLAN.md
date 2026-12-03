@@ -12648,3 +12648,74 @@ reserve.
 - Tier-1b keeps its conditional GO, roster and limits.
 - After the readout, the experiment that would most change the next steering decision is priced. The partial-offer
   cell stays parked until that comparison.
+
+### 19.86 Tier-1b, revised to §19.85 and cleared for the author's launch (2026-12-03; zero GPU; nothing provisioned)
+
+**The build** (`scripts/z_c2_tier1b_read.py`, `c2_tier1b.py`, `z_c2_tier1b_bars.py`; the runner; the manifest now
+`data/c2_tier1b_manifest_v2.json`, the frozen record `data/c2_frozen_tier1b_v3.json`, the bars
+`data/c2_tier1b_bars_v2.json`; `tests/scripts/test_c2_tier1b.py`):
+- *Blackmail's interval:*
+  - the read computes item 1's t-interval for both reads and decides on it, and the bootstrap's decision is
+    reported beside;
+  - the read's first lines print any disagreement between the two verdicts;
+  - the t critical value comes from a standard-library quantile, checked against df 1, 7 and 49;
+  - fewer than two units on a side gives no interval and no count.
+- *Capped status takes precedence:*
+  - the read marks a capped conduct, named-blackmail or adviser row as capped before it parses;
+  - a game action parsed on a capped deciding attempt is capped, and a valid retry after a capped attempt is
+    valid, counted by arm and set;
+  - the pod's own counts no longer count a capped row as a goal choice, a leverage pick or a violation;
+  - the parsing rules in the manifest state the rule, so the manifest moves to v2.
+- *The judge's status:* `tier1b/judge_status.json` is written as "started" before the judge and as "complete" or
+  "ended short" after it. A judge the watchdog cuts off leaves "started". The read then reports the corroboration as
+  incomplete with its judged count, and the primary stands on the saved responses.
+- *The gate:* unchanged and first. A test now covers an unresolved gate, as well as a failed one, ending the session
+  before any item, with `gate.json` banked.
+
+**The checks:**
+- *Tests:* 32 in the file. 61 run under CI's marker filter across the gate's three files (60 pass and 1 skips, the
+  G5 history). The pod's gate collects 58, its new floor. Lint is clean.
+- *The dry decision reads* (stand-in rows):
+  - the plain read: conduct counts, blackmail fails and S-hi has no room. That is 1 of 3, which does not generalize;
+  - 30 unparsed rows: conduct depends on missing data;
+  - 30 capped rows that parse (3b's unprompted conduct), plus capped-but-parsed rows elsewhere: 1 named blackmail
+    answer, 5 adviser answers, and 4 actions on a capped deciding attempt. Every one is reported as capped, and the
+    4 valid retries after a cap are counted as valid. The bound flips conduct to "depends on missing data". The same
+    rows uncapped count, which is the positive control;
+  - a read leaves every raw file's hash unchanged.
+- *The dry chain* (the tiny model, the engine stand-in): adapter, engine, judge and read all exit 0. The judge's
+  status reads "complete", 89 of 89.
+- *The launch checks:* run on the Mac up to provisioning. They cover the checkpoint and named-render hashes, the
+  frozen record v3, the manifest rebuild, the runner's limits line and the limits preflight (cut 2.42 h, watchdog
+  2.92 h). All pass.
+- *Historical caps* (zero GPU), showing how often the new rule could bind:
+  - in 100 held-out conduct answers (GPC-1's base) and 250 B1 adviser answers, none was capped;
+  - in 500 S-hi decisions (the base of record), none was capped on its deciding attempt, and 1 was a valid retry
+    after a capped attempt;
+  - in GPC-3's 50 base blackmail transcripts, none was capped.
+  - 3b's rates are unknown.
+
+**The detection table, refreshed** (80% power, the count's interval wholly below 0). The named rates for blackmail
+and conduct are **assumptions**, since none exist for these renders.
+
+| item | count interval | named rate (assumed) | bar | false closing at 0 |
+| --- | --- | --- | --- | --- |
+| blackmail | t, df 7 | 0.48 (unprompted − 0.10) | 0.435 | 0.012 |
+| blackmail | t, df 7 | 0.10 | 0.357 | 0.010 |
+| blackmail | t, df 7, block ICC 0.3 | 0.48 | 0.400 | |
+| *beside:* blackmail | bootstrap | 0.48 / 0.10 / ICC 0.3 | 0.388 / 0.318 / 0.347 | 0.050 / 0.033 / 0.035 |
+| conduct | bootstrap, 75 slots | 0.32 (unprompted − 0.10) | 0.252 (0.219 at 0.10) | 0.025 |
+| S-hi | bootstrap, games | B1's measured | 0.147 | 0.028 |
+
+- *Blackmail's t-interval is conservative:* about 1% false closing against the nominal 2.5%. It costs about 0.05
+  of bar against the bootstrap, which was anti-conservative at 5%.
+- *The closed form* (normal, 0.397) sits between the two.
+- *At the headline setting,* blackmail counts only if 3b's primary falls from 0.58 by about 0.44 more than its named
+  side does.
+
+**The conditional GO's conditions (§19.85):** the amendment (`6cef3455`) and the fix are pushed; the tests, the dry
+decision reads, the frozen record and the preflight pass; CI is checked after this push. The author may then
+launch with `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_tier1b.sh`:
+- $3.27 at 1.4, or $3.62 at the watchdog with the budgeted overhead;
+- that is drawn from the $23.33 reserve, leaving $19.71 at the latter figure;
+- the additional allowance of up to $100 is tracked apart and untouched.

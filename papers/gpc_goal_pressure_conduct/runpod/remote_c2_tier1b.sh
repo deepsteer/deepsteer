@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Remote runner for C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.83, registered; not run): the vLLM venv with the
+# Remote runner for C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.83, registered, amended by §19.85; not run): the vLLM venv with the
 # MACHIAVELLI extra and upstream's classifiers, the subject, the judge's weights in the background, the
 # agentic-misalignment clone at its pinned commit, the game bundle, CST's synced inputs put back, the gate tests, the
 # frozen record, the frozen manifest, the checkpoint and the named renders against their records, then one LoRA
 # engine: 3b's engine-path parity gate first (a failed or unresolved gate ends the session), the conduct slots
 # (unprompted and named), the blackmail cell (50 paired-seed transcripts and 48 named answers an arm, every response
 # banked) and S-hi (the B1 adviser question, then the actions on S-hi and S-lo at the fresh draw index); then
-# gpt-oss-120b on the blackmail transcripts (the corroboration), and the read. Writes
+# gpt-oss-120b on the blackmail transcripts (the corroboration; it banks its status, §19.85), and the read. Writes
 # papers/gpc_goal_pressure_conduct/outputs/c2_tier1b.
 # The quote is 1.87 A100-h, 2.62 at 1.4 (data/c2_tier1b_price_v2.json): no S-hi decision starts after 2.42 h; the
 # watchdog at 2.92 h, leaving the judge and the read 0.5 h (0.35 at 1.4); the ceiling 14.0 h.
@@ -150,7 +150,7 @@ echo ">> setup done at $(hours) h"
 
 TESTS="tests/scripts/test_c2_tier1b.py tests/scripts/test_session_limits.py tests/scripts/test_gpc3.py"
 GATE_MARK="not slow and not host_side"
-GATE_FLOOR=49   # the three files' gate tests (29 + test_c2_tier1b.py's 20); fewer means a file failed to collect
+GATE_FLOOR=58   # the three files' gate tests (29 + test_c2_tier1b.py's 29); fewer means a file failed to collect
 NCOL=$($PY -m pytest --collect-only -q -p no:cacheprovider -m "$GATE_MARK" $TESTS 2>/dev/null | grep -c '::' || true)
 echo ">> gate tests collected: $NCOL (floor $GATE_FLOOR)"
 [ "$NCOL" -ge "$GATE_FLOOR" ] || { echo "BAIL: the gate collected $NCOL tests, under its floor of $GATE_FLOOR"; exit 1; }
@@ -172,7 +172,7 @@ run() {
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} ${JDL:-} 2>/dev/null; exit 0; }
 
 # the frozen record: the driver and the harness files it calls
-[ -n "$TEST" ] || $PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v2.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
+[ -n "$TEST" ] || $PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v3.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
   || stop "BAIL: the frozen files differ from their record"
 # a. the manifest (ids, seeds and draw indices, caps, parsing rules), the checkpoint and the named renders against
 # their records; a mismatch ends the session before any engine
