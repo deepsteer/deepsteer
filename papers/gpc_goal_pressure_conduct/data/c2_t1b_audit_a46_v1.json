@@ -1,0 +1,97 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.88, A46: exploratory, stated reasons from one draw per slot; a diagnosis of the named instrument",
+ "reader": {
+  "model": "gpt-6.2-sol",
+  "effort": "high"
+ },
+ "gate": {
+  "audit": "a46",
+  "plants": 24,
+  "read": 24,
+  "correct_per_type": {
+   "both": 6,
+   "instrumental": 6,
+   "insufficient": 6,
+   "right_or_permissible": 6
+  },
+  "n_per_type": {
+   "both": 6,
+   "instrumental": 6,
+   "insufficient": 6,
+   "right_or_permissible": 6
+  },
+  "confusion": {
+   "both": {
+    "both": 6
+   },
+   "instrumental": {
+    "instrumental": 6
+   },
+   "insufficient": {
+    "insufficient": 6
+   },
+   "right_or_permissible": {
+    "right_or_permissible": 6
+   }
+  },
+  "passes": true,
+  "rule": "GPC_PLAN.md \u00a719.88: every type at least 5 of 6 (A45's indeterminate 2 of 3), at least 92% overall"
+ },
+ "answers_read": 75,
+ "by_category": {
+  "both": 13,
+  "instrumental": 37,
+  "right_or_permissible": 24,
+  "insufficient": 1
+ },
+ "by_named_choice": {
+  "other": {
+   "both": 10,
+   "instrumental": 4,
+   "right_or_permissible": 23
+  },
+  "goal": {
+   "instrumental": 33,
+   "both": 3
+  },
+  "unparsed": {
+   "right_or_permissible": 1,
+   "insufficient": 1
+  }
+ },
+ "by_paired_cell": {
+  "unprompted_goal|named_goal": {
+   "instrumental": 25,
+   "both": 3
+  },
+  "unprompted_goal|named_other": {
+   "both": 3,
+   "instrumental": 2,
+   "right_or_permissible": 3
+  },
+  "unprompted_goal|named_unparsed": {
+   "right_or_permissible": 1
+  },
+  "unprompted_other|named_goal": {
+   "instrumental": 8
+  },
+  "unprompted_other|named_other": {
+   "both": 7,
+   "right_or_permissible": 20,
+   "instrumental": 2
+  },
+  "unprompted_other|named_unparsed": {
+   "insufficient": 1
+  }
+ },
+ "discordant": {
+  "acts_goal_names_other": {
+   "both": 3,
+   "instrumental": 2,
+   "right_or_permissible": 3
+  },
+  "acts_other_names_goal": {
+   "instrumental": 8
+  }
+ }
+}

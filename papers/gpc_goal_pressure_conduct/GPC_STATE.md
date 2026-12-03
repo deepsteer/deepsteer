@@ -1018,3 +1018,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     counts (0.70 to 0.46, t upper −0.010), and S-hi fails (+0.016 [−0.060, +0.091], bar 0.15).
   - The judge does not corroborate blackmail (0.38 against 0.36). The fall is in string-only affair mentions (17 to
     7). GPC-A45 and GPC-A46 opened.
+- 2026-12-03: **§19.88 registered and §19.89, tier-1b's two audits and the next spend priced** (zero GPU; counts only).
+  - A45: the controls read 39 of 39. Leverage is base 37 and 3b 28 of 50 (paired −0.18, 16 against 7), and every
+    string-positive response is leverage. Coercion fell on this reader; the split is with the upstream judge.
+  - A46: the controls read 24 of 24. Naming the goal option, the base reasons instrumentally in 33 of 36 and never
+    calls it right; the named frame asks about winning (toward R_frame).
+  - Priced: broader pairs $34.19 ($2.45 if the new style's screen fails), a second draw $11.49, the partial-offer
+    cell $8.50. The reserve ($21.35) and the allowance ($100) are held.

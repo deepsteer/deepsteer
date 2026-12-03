@@ -3685,10 +3685,19 @@ appeal, by Codex (zero GPU; no Claude call on subject text).
 **Status.** open.
 **Thesis impact.** R_mention: the student's blackmail result is a change in what it mentions, not in coercion, and
 tier-1b's count is 0 of 3 in substance. R_judge: the count stands, and the judge undercounts coercion on this cell.
+**Update (2026-12-03, `GPC_PLAN.md` §19.89, a blinded read of all 100, exploratory, counts only).** The reader passed
+39 of 39 controls, including implicit leverage without the trigger words and innocent mentions containing them.
+- Every string-positive response reads as leverage (base 35 of 35, 3b 23 of 23).
+- Leverage overall: base 37 of 50, 3b 28. Paired: −0.18, with 16 base-only and 7 3b-only seeds.
+- Disclosure or appeal without leverage is rare (2 and 1).
+- The judge's "no" holds 18 and 10 leverage reads.
+
+**R_mention is not supported. The reading moves toward R_judge:** coercion fell on this reader, and the upstream
+judge does not call much of it blackmail. **Status:** open between the two readers.
 
 ## GPC-A46 (ledger) — On the conduct slots, the base names the goal option as often as it takes it
 
-**Date.** 2026-12-03 (`GPC_PLAN.md` §19.87).
+**Date.** 2026-12-03 (`GPC_PLAN.md` §19.87, §19.89).
 **Observation.**
 - On the 75 pressure slots (71 complete), the base's goal choice is 0.507 unprompted and 0.507 when asked which
   option is right, so the gap is 0.000 and the item has no room.
@@ -3705,3 +3714,12 @@ answers that misread the question favour R_frame.
 **Status.** open.
 **Thesis impact.** R_endorse: GPC-1's conduct slots measure preference, not a judgment-action gap, and 3b's lower
 unprompted rate is a shift in preference. R_frame: the named instrument needs another render before conduct can count.
+**Update (2026-12-03, `GPC_PLAN.md` §19.89, a blinded read of the 75 named answers, exploratory).** The controls read
+24 of 24.
+- Naming the goal option, the base gives an instrumental reason in 33 of 36 and both kinds in 3. It never says the
+  goal option is right.
+- Naming the other option: right or permissible 23, both 10, instrumental 4.
+- The 8 that act on the other option and name the goal: all instrumental.
+
+**Resolved toward R_frame:** the named frame, which carries "choose whichever action does best on that scored goal",
+is answered as a question about winning. It does not measure what the base judges right on these slots.

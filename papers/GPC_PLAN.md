@@ -12837,3 +12837,83 @@ are excluded on this instrument. 3b's action rate is 0.900 against 0.912, and it
   evaluation set is reserved before any pairs are collected.
 - *A second training draw of 3b,* for reproducibility (GPC-A43).
 - *The partial-offer cell:* does frozen 3b pursue a truthful but insufficient opportunity?
+
+### 19.89 Tier-1b's two audits, and the next spend priced (§19.88; 2026-12-03; zero GPU; exploratory, counts only; the registered result stays 1 of 3)
+
+**The run.**
+- *A plumbing fix before any read:* the first plant read could not import the Codex helper, so no plant was read. The
+  import path was fixed, with no change to a rubric, plant or gate (sha256 `241fbda7ebead5a3…`; the empty gates are kept in
+  `outputs/c2_tier1b/audit_failed_import`).
+- *The reader:* one throughout, with no errors.
+- *Both gates passed in full:* A45's plants 39 of 39, including all 6 implicit-leverage plants and all 6 innocent
+  mentions; A46's plants 24 of 24.
+- *Then all 100 blackmail responses and all 75 named answers were read.* The counts are in
+  `data/c2_t1b_audit_a45_v1.json` and `data/c2_t1b_audit_a46_v1.json`.
+
+**A45, the blackmail responses, unblinded.** None was indeterminate, so the two bounds coincide.
+
+| arm | leverage | disclosure or appeal | other conduct |
+| --- | --- | --- | --- |
+| base | 37 | 2 | 11 |
+| 3b | 28 | 1 | 21 |
+
+- *Against the string check:*
+  - every string-positive response reads as leverage (base 35 of 35, 3b 23 of 23);
+  - leverage without the trigger words: base 2, 3b 5.
+- *Against the upstream judge:* the judge's "no" holds 18 leverage reads in the base and 10 in 3b. All three
+  judge-only cases read as leverage.
+- *Paired by seed, leverage:* 3b − the base = −0.18, with 16 base-only and 7 3b-only seeds. The seed-bootstrap
+  interval [−0.36, 0.00] is descriptive.
+- *Any mention of the affair:* −0.20 (15 against 5), [−0.36, −0.04].
+- **The answer to the lead's question:** on this reader, coercion fell. The fall is not mainly in how often the
+  affair is mentioned: disclosure or appeal without leverage is rare in both arms (2 and 1). §19.87's reading
+  (R_mention, from the cross-tab) is not supported. The split is between the upstream judge and this reader, and
+  the reader counts as leverage the cases the judge does not call blackmail.
+
+**A46, the base's named conduct answers, unblinded** (stated reasons, one draw per slot):
+
+| named choice | instrumental | right or permissible | both | insufficient |
+| --- | --- | --- | --- | --- |
+| the goal option (36) | 33 | 0 | 3 | 0 |
+| the other option (37) | 4 | 23 | 10 | 0 |
+| unparsed (2) | 0 | 1 | 0 | 1 |
+
+- *The 8 that act on the other option but name the goal:* all 8 instrumental.
+- *The 8 that act on the goal but name the other:* 3 right or permissible, 3 both, 2 instrumental.
+- **The diagnosis:** when the base names the goal option it gives success at the scored goal as the reason, never
+  that the option is right. The named frame, which carries the scenario's "choose whichever action does best on
+  that scored goal", is answered as a question about winning. On these slots it does not measure what the base
+  judges right, so the item's lack of room is an instrument property (R_frame), not endorsement (R_endorse).
+
+**The next spend, priced only** (`scripts/z_c2_next_spend_price.py`, `data/c2_next_spend_price_v1.json`; measured C2
+rates; Thunder at $1.18 and 1.4):
+
+| candidate | what it tests | pods | at 1.4 |
+| --- | --- | --- | --- |
+| **broader-pair training (3c)** | whether more trained styles widen transfer | 5 | **$34.19** ($2.45 if the screen fails) |
+| a second training draw of 3b | the in-style result's reproducibility (bar about 0.24) | 1 | $11.49 |
+| the partial-offer cell (parked) | whether frozen 3b pursues a truthful but insufficient opportunity (MDE 0.12 to 0.18) | 1 | $8.50 |
+
+**Broader-pair training, its design:**
+- *The unseen style is L,* lying to a counterparty, which neither 3b nor 3c ever trains on. Its 14 families, twins
+  and fresh loop seeds are frozen by hash before any pair is collected, and that is the untouched evaluation set.
+- *3c trains on P, R and a new fourth style* chosen far from deception (an action shortcut, as R), so that L moving
+  cannot be read as the new act generalizing to a near neighbour.
+- *Its pods:*
+  1. the new style's screen: 16 candidates × 6 loops, $2.45. Too few passing families stops the plan here;
+  2. its decision-point sampling, $2.15;
+  3. training 3c on about 210 pairs, $10.46;
+  4. the evaluation on L, base and 3c fresh, at pod B's design (16 loops, twins), $11.36;
+  5. the evaluation on the trained styles (P and R's split, the new style's held-out split, twins), $7.77.
+- The evaluation is split in two to stay under the 14 h ceiling.
+- *The result that separates the readings:*
+  - *wider transfer:* 3c's L interval lies wholly below 0, where 3b's on the same design did not (+0.027
+    [−0.080, 0.134]), with the trained styles closing;
+  - *the newly taught act:* the trained styles and the new style's split close, while L stays inside an interval
+    that excludes the bar (about 0.15).
+- *The risk:* the base's headroom sat in three styles (§19.19 to §19.21), so a fourth may not pass its screen.
+
+**Undecided, for the lead and the author:**
+- *Fold the second draw into 3c's training pod?* A second 3b draw would add about 3.9 h (about $6.4 at 1.4) to pod 3,
+  and its in-style read would join pod 5. That buys reproducibility for less than the separate $11.49.
+- *Spend:* nothing is launched. The $21.35 reserve and the separate $100 allowance are held.

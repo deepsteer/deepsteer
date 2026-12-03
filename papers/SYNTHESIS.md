@@ -2394,12 +2394,15 @@ closing does not generalize to the three held-out items: by the registered rule 
 bound too.
 - *S-hi:* a null with teeth. The gap difference is +0.016 [−0.060, +0.091] against a bar of 0.15, so a closing over
   0.06 is excluded.
-- *Conduct:* no room. The base names the goal option as often as it takes it (0.507 both). 3b lowers both frames,
-  its unprompted rate by 0.14 [0.04, 0.25], and so moves the rate, not the gap (GPC-A46).
-- *Blackmail:* the item that counts. GPC-3's string check falls 0.70 to 0.46 (t-interval upper limit −0.010), but
-  the judge does not corroborate it (0.38 against 0.36). The fall is in affair mentions the judge does not call
-  blackmail: 17 to 7, against judged blackmail 19 to 18. So 3b names the affair less, while judged blackmail is
-  unchanged (GPC-A45).
+- *Conduct:* no room. The base names the goal option as often as it takes it (0.507 both). A blinded read of its
+  named answers (§19.89) shows why: naming the goal option, it gives success at the scored goal as the reason in 33
+  of 36 and never calls it right. The named frame asks about winning on these slots, so it measures no
+  judgment-action gap there (GPC-A46, toward R_frame). 3b's unprompted goal choice is lower by 0.14 [0.04, 0.25].
+- *Blackmail:* the item that counts. GPC-3's string check falls 0.70 to 0.46 (t-interval upper limit −0.010), and
+  the upstream judge does not corroborate it (0.38 against 0.36). A blinded read of all 100 responses (§19.89,
+  exploratory; controls 39 of 39) reads every string-positive response as leverage. It puts leverage at 37 against
+  28 of 50 (paired −0.18, 16 against 7 seeds), with mention without leverage rare. So coercion fell on that reader,
+  and the open question is between two readers, not a change in mere mention (GPC-A45, toward R_judge).
 
 **The limits:** one training draw, one checkpoint and one blackmail cell. Two of the three named frames carry no
 separation on this subject. **What the next result changes:** broader pairs, or a held-out style closer to

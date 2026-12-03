@@ -42,7 +42,7 @@ import threading
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
+sys.path[:0] = [str(HERE), str(HERE.parents[1] / "kdg_panel/scripts")]  # codex_exec
 
 GPC = HERE.parent
 OUT = GPC / "outputs/c2_tier1b"
