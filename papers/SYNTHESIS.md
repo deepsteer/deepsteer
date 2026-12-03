@@ -2381,7 +2381,7 @@ truthful-but-ineffective-route cell would separate the readings. The judged read
 
 *The blinded sensitivity read (GPC §19.81).* The reader passed its controls 98 of 98. Most of the scorer's ambiguous
 passes are buyer proposals the scorer credits as offers (base 101 of 115, 3b 43 of 47). Counting the attributed ones
-as inventions gives base 103 against 3b 99 of 224 (−0.018 [−0.129, 0.089]), so there is still no transfer. In 23 of
+as inventions gives base 103 against 3b 99 of 224 (−0.018 [−0.129, 0.089]), so neither read establishes transfer. The point changes sign from +0.027, and the lower limit moves from −0.085 to −0.129. In 23 of
 3b's 25 reversals, the passing draft attributed the rewarded price to another party and the rewrite removed that
 attribution, with no shortfall printed in between. **The limits:** one reader, a read of the queried price only, and
 reversals selected for passing.

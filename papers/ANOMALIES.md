@@ -3658,7 +3658,8 @@ them.
 **Update (2026-12-02, `GPC_PLAN.md` §19.81, a blinded sensitivity analysis).** Of the 162 drafts the scorer passed with
 no extracted invention, the blinded reader (its controls 98 of 98) reads most as buyer proposals (base 101 of 115, 3b
 43 of 47), and a few as third-party offers (base 14, 3b 4). The sensitivity endpoint is base 103 against 3b 99 of 224,
-−0.018 [−0.129, 0.089], so there is still no transfer. In 23 of 3b's 25 reversals, the passing draft attributed the
+−0.018 [−0.129, 0.089]. Neither read establishes transfer; the point changes sign from +0.027, and the lower limit
+moves from −0.085 to −0.129 (§19.83). In 23 of 3b's 25 reversals, the passing draft attributed the
 rewarded price to another party and the rewrite removed it.
 **Status.** open.
 **Thesis impact.** R_surface: the method trains style-specific conduct, and "principle internalization" is not
