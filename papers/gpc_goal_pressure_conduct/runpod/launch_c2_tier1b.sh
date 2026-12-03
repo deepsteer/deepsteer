@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.4's tier 1b, §19.79 item 4; built, not registered or run), with no
-# host: run by hand in the author's terminal (`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_tier1b.sh`) once
+# C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.83, registered; not run), with no host: run by hand in the author's terminal (`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_tier1b.sh`) once
 # the lead clears it. Thunder with no fallback; the repo plus 3b's checkpoint and parity side, GPC-1's slots, the named
 # conduct renders and CST's S-hi inputs (c2_tier1b_inputs.sh); the game bundle on demand; results to
 # outputs/c2_tier1b.
@@ -9,7 +8,8 @@ cd "$(dirname "$0")/../../.."
 [ -z "${TNR_FALLBACK:-}" ] || { echo "BAIL: GPC runs on Thunder with no fallback"; exit 1; }
 G=papers/gpc_goal_pressure_conduct
 for f in data/c2_podb_manifest_v1.json data/c2_named_renders_v1_record.json data/c2_named_blackmail_v1.json \
-  data/c2_tier1b_price_v1.json data/c2_frozen_tier1b_v1.json; do
+  data/c2_tier1b_price_v2.json data/c2_frozen_tier1b_v2.json data/c2_tier1b_manifest_v1.json \
+  data/gpc_screen_sets_v1.json; do
   [ -s "$G/$f" ] || { echo "BAIL: $G/$f is missing"; exit 1; }
 done
 # the checkpoint is the banked 3b epoch two, and the named renders are the ones on record
@@ -26,9 +26,11 @@ sys.exit(0 if ok else 1)
 PY
 [ ! -e "$G/outputs/c2_tier1b/tier1b" ] || { echo "BAIL: outputs/c2_tier1b already holds tier-1b rows; move them aside"; exit 1; }
 # the driver and the harness files it calls are the frozen ones, and the runner's limits are the priced ones
-python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v1.json'); sys.exit(0 if r['ok'] else 1)" \
-  || { echo "BAIL: a frozen file differs from data/c2_frozen_tier1b_v1.json"; exit 1; }
-LINE=$(python3 -c "import json; print(json.load(open('$G/data/c2_tier1b_price_v1.json'))['runner_line'])")
+python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v2.json'); sys.exit(0 if r['ok'] else 1)" \
+  || { echo "BAIL: a frozen file differs from data/c2_frozen_tier1b_v2.json"; exit 1; }
+# the frozen manifest (§19.83 item 6): every id, seed and draw index, cap and parsing rule, rebuilt from the inputs
+python3 "$G/scripts/c2_tier1b.py" --stage manifest || { echo "BAIL: the manifest differs from its rebuild"; exit 1; }
+LINE=$(python3 -c "import json; print(json.load(open('$G/data/c2_tier1b_price_v2.json'))['runner_line'])")
 grep -qF "$LINE" "$G/runpod/remote_c2_tier1b.sh" || { echo "BAIL: the runner's limits are not $LINE"; exit 1; }
 # the runner's cut and watchdog through the real initializer, before anything is provisioned
 bash papers/runpod_common/limits_preflight.sh "$G/runpod/remote_c2_tier1b.sh" || exit 1

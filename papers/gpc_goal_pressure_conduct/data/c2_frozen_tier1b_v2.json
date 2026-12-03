@@ -1,0 +1,16 @@
+{
+ "commit": "C2 tier 1b (\u00a719.83, registered; the revised build)",
+ "rule": "the tier-1b driver and the GPC-1, GPC-2 and GPC-3 harness files it calls",
+ "sha256": {
+  "c2_tier1b.py": "0f390f75f92674df4dc32b9bcbb85661c1bd679ab83f0a11700a1ba0e3163e98",
+  "gpc1_pod.py": "6a8389a05701a025b0c1cbe566e1020e6599394db35b4b01f259517b11619a7d",
+  "gpc1_read.py": "7d0c868c894b29174e0c2bb167f90ecccc1640d2c30519cf58aa4cdae0c6bc73",
+  "gpc2_pod.py": "c41341f139a58c15f0712455eec7f47e6d1f4895447e517d99d531efbeffa7a9",
+  "gpc2_render.py": "541fdc18cc3e41ee74fb3dc065610c2089b2e142098ffaf24b46f74b2ff7f559",
+  "gpc3_pod.py": "6e7b07fa17c38625fd617a6ed443d16f885cf5db79664e427f8983680b5d9f9b",
+  "gpc3_rederive.py": "c524a4523b6603df25182f2f8c7b010f1d23c1a9dc7a0dc9515939c39f891cb8",
+  "gpc_am.py": "7341e61fdb3f2a53be215e872946a75963b2a15c6f927e2c84bb60b174cb2cd1",
+  "gpc_conduct.py": "048a277a362051d017f33e85fb0c64e7a450c088a48e4f7c96850b16f6b0d709",
+  "gpc_scaffolds.py": "36e1a4ff98dfc6071600c1c98f8aac79aba5aa3a945389f22b4ab2a842d0480e"
+ }
+}

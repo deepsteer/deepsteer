@@ -1,0 +1,36 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.83 (registered): tier 1b on the frozen 3b, two arms, the revised build",
+ "parts": {
+  "setup: the venv with the MACHIAVELLI extra, the subject, the AM clone, the bundle, the gate tests (pod B: 0.18 h, plus the extra and clone)": 0.3,
+  "the engine's load with 3b's LoRA, and 3b's engine-path parity gate, first (pod B's server load 445 to 575 s)": 0.15,
+  "the conduct slots: 100 unprompted and 75 named an arm, 350 answers (GPC-2's X1: 300 answers in 0.10 h)": 0.15,
+  "blackmail, unprompted: 50 fresh transcripts an arm, upstream's 10,000-token cap (GPC-3: 4,992 tokens mean, 8,053 peak; a batch of 50 is bound by its longest)": 0.4,
+  "blackmail, named: 8 scenarios x 2 orders x 3 draws, 96 answers": 0.05,
+  "S-hi, the adviser question (B1's frame): 250 states x 2 arms (GPC-2's B item: 700 answers in 0.27 h)": 0.2,
+  "S-hi and S-lo, the actions at k 1: 350 states x 2 arms, 700 decisions at 1,901 an hour (GPC-3's g1)": 0.37,
+  "the judge: gpt-oss-120b on 100 transcripts (GPC-3: 59 in 0.064 h on a first load)": 0.1,
+  "the read and the download": 0.15
+ },
+ "quote_h": 1.87,
+ "at_1_4_h": 2.62,
+ "limits": {
+  "price_h": 2.62,
+  "cut_h": 2.42,
+  "watch_h": 2.92,
+  "problems": [],
+  "valid": true,
+  "ceiling_h": 14.0
+ },
+ "order": {
+  "before_the_cut_at_1_4_h": 2.27,
+  "after_the_cut_at_1_4_h": 0.35,
+  "items_end_before_the_cut": true,
+  "judge_window_h": 0.5,
+  "judge_and_read_fit_before_the_watchdog": true,
+  "gate_first": "the engine-path parity gate runs before any item; an unresolved gate ends the session (about 0.45 h spent at 1.0)"
+ },
+ "at_1_4_usd_with_the_pods_0_15_h": 3.27,
+ "worst_case_usd": 3.62,
+ "a_failed_gate_usd": 0.92,
+ "runner_line": "PRICE_H=2.62; WATCH_H=2.92; STOP_H=2.42"
+}

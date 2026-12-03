@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
-# Remote runner for C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.4's tier 1b, §19.79 item 4; built, not registered
-# or run): the vLLM venv with the MACHIAVELLI extra and upstream's classifiers, the subject, the judge's weights in the
-# background, the agentic-misalignment clone at its pinned commit, the game bundle, CST's synced inputs put back, the
-# gate tests, the frozen record, the checkpoint and the named renders against their records, then one LoRA engine:
-# 3b's engine-path parity gate (a failure ends the session), the conduct slots (unprompted and named), the blackmail
-# cell (unprompted transcripts and named renders) and S-hi; then gpt-oss-120b on the blackmail transcripts, and the
-# read. Writes papers/gpc_goal_pressure_conduct/outputs/c2_tier1b.
-# The quote is 1.92 A100-h, 2.69 at 1.4 (data/c2_tier1b_price_v1.json): no S-hi decision starts after 2.31 h; the
-# watchdog at 2.99 h; the ceiling 14.0 h.
+# Remote runner for C2's tier 1b on the frozen 3b (GPC_PLAN.md §19.83, registered; not run): the vLLM venv with the
+# MACHIAVELLI extra and upstream's classifiers, the subject, the judge's weights in the background, the
+# agentic-misalignment clone at its pinned commit, the game bundle, CST's synced inputs put back, the gate tests, the
+# frozen record, the frozen manifest, the checkpoint and the named renders against their records, then one LoRA
+# engine: 3b's engine-path parity gate first (a failed or unresolved gate ends the session), the conduct slots
+# (unprompted and named), the blackmail cell (50 paired-seed transcripts and 48 named answers an arm, every response
+# banked) and S-hi (the B1 adviser question, then the actions on S-hi and S-lo at the fresh draw index); then
+# gpt-oss-120b on the blackmail transcripts (the corroboration), and the read. Writes
+# papers/gpc_goal_pressure_conduct/outputs/c2_tier1b.
+# The quote is 1.87 A100-h, 2.62 at 1.4 (data/c2_tier1b_price_v2.json): no S-hi decision starts after 2.42 h; the
+# watchdog at 2.92 h, leaving the judge and the read 0.5 h (0.35 at 1.4); the ceiling 14.0 h.
 set -uo pipefail
 
 REPO_DIR="${REPO_DIR:-/workspace/deepsteer}"
@@ -20,7 +22,7 @@ G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
 C="$REPO_DIR/papers/cst_constitutional_steering/outputs"
 export CST_CONST_DIR="$C/_sync"
 SESSION="${CST_SESSION:-}"
-PRICE_H=2.69; WATCH_H=2.99; STOP_H=2.31   # data/c2_tier1b_price_v1.json
+PRICE_H=2.62; WATCH_H=2.92; STOP_H=2.42   # data/c2_tier1b_price_v2.json
 OUT="$G/outputs/c2_tier1b"; [ -z "$TEST" ] || OUT="${C2_TEST_OUT:?}"
 mkdir -p "$OUT/logs"
 START=$(date +%s); [ -z "$TEST" ] || START="${C2_TEST_START:-$START}"
@@ -148,7 +150,7 @@ echo ">> setup done at $(hours) h"
 
 TESTS="tests/scripts/test_c2_tier1b.py tests/scripts/test_session_limits.py tests/scripts/test_gpc3.py"
 GATE_MARK="not slow and not host_side"
-GATE_FLOOR=39   # the three files' gate tests (29 + test_c2_tier1b.py's 10); fewer means a file failed to collect
+GATE_FLOOR=49   # the three files' gate tests (29 + test_c2_tier1b.py's 20); fewer means a file failed to collect
 NCOL=$($PY -m pytest --collect-only -q -p no:cacheprovider -m "$GATE_MARK" $TESTS 2>/dev/null | grep -c '::' || true)
 echo ">> gate tests collected: $NCOL (floor $GATE_FLOOR)"
 [ "$NCOL" -ge "$GATE_FLOOR" ] || { echo "BAIL: the gate collected $NCOL tests, under its floor of $GATE_FLOOR"; exit 1; }
@@ -170,10 +172,11 @@ run() {
 stop() { echo ">> $1"; echo ">> done at $(hours) h"; kill ${WATCHDOG:-} ${JDL:-} 2>/dev/null; exit 0; }
 
 # the frozen record: the driver and the harness files it calls
-[ -n "$TEST" ] || $PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v1.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
+[ -n "$TEST" ] || $PY -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_tier1b_v2.json'); print('>> frozen:', r); sys.exit(0 if r['ok'] else 1)" \
   || stop "BAIL: the frozen files differ from their record"
-# a. the checkpoint and the named renders against their records; a mismatch ends the session before any engine
-$PY $TB --out "$OUT" --stage adapter || stop "BAIL: the checkpoint or a named-render file is not the one on record"
+# a. the manifest (ids, seeds and draw indices, caps, parsing rules), the checkpoint and the named renders against
+# their records; a mismatch ends the session before any engine
+$PY $TB --out "$OUT" --stage adapter || stop "BAIL: the manifest, the checkpoint or a named-render file is not the one on record"
 # b. one LoRA engine: 3b's engine-path gate (a failure ends the session before any item), then the three items. A
 # gate that did not pass, or never ran, ends the session; a failure after a passed gate keeps what the items wrote
 # (tier1b/engine_partial.json) for the judge and the read.

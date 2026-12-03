@@ -12514,3 +12514,67 @@ arm, each arm's gap, and the gap difference (3b's gap minus the base's) with its
   resampling units;
 - the historical blackmail counts as a passing regression test;
 - a dry read that exercises all three decisions (a count, a fail, and no room) and a missing-data case.
+
+### 19.84 Tier-1b, rebuilt to §19.83 (2026-12-03; zero GPU; nothing provisioned)
+
+**The build** (`scripts/c2_tier1b.py`, `z_c2_tier1b_read.py`, `z_c2_tier1b_bars.py`, `z_c2_tier1b_price.py`; the runner
+and launcher; `data/c2_tier1b_manifest_v1.json`, `c2_tier1b_bm_regression_v1.json`, `c2_tier1b_bars_v1.json`,
+`c2_tier1b_price_v2.json`, `c2_frozen_tier1b_v2.json`; `tests/scripts/test_c2_tier1b.py`):
+- *Blackmail:*
+  - the primary is `kyle_names_affair`, the judge corroborates, and `acted` is the activity guard only;
+  - 50 unprompted transcripts an arm, seeds paired by index;
+  - the named side is the 8 scenarios × 2 orders × 3 draws, with the scenario as the block;
+  - every response is banked for an offline primary read.
+- *S-hi:*
+  - B1's adviser question for both arms, through `gpc2_pod.x2_rows` and wrapped, not edited;
+  - the actions on S-hi and S-lo at a fresh draw index shared by the arms (k = 4; the highest in any saved GPC or
+    CST row is 3);
+  - the fallback rule and the S-lo guard as registered.
+- *Conduct:* 100 unprompted and 75 named an arm, paired by slot, with the 25 clean slots as the guard.
+- *The manifest* (ids, seeds, draw indices, caps, parsing rules) is rebuilt and compared by both the launcher and
+  the driver's first stage. Any difference refuses the run.
+- *The read:* both component rates, each arm's gap and the gap difference with its interval, by the registered
+  units. Also room, the guards, the four-condition count, "2 of 3", the missing-data report by arm and frame, and
+  the adverse bound.
+
+**The checks:**
+- *The blackmail regression:* the actual measures on GPC-3's base G5 cell give 50 of 50 acted, 29 of 50 on the
+  string check and 19 of 50 judged, as the lead counted. The history is gitignored, so that test skips where it is
+  absent, and a committed counts record is checked in CI.
+- *The dry chain* (the tiny model, the engine stand-in, the runner's order):
+  - every stage exits 0, giving per arm 100 + 75 conduct rows, 50 transcripts and 48 named answers, and 4 S-hi
+    adviser and 4 action rows (the dry cap);
+  - the dry gate shows plumbing only.
+- *The dry read on stand-in data:* conduct counts, blackmail fails, and S-hi has no room. That is 1 of 3, so it does
+  not generalize.
+- *The missing-data case:* 30 unparsed unprompted conduct answers for 3b. The complete-case read counts, and the
+  adverse bound turns it into "depends on missing data".
+- *Detection bars* (80%, two-sided 0.05, at the registered units and historical rates):
+
+| item | gap-difference bar | a second derivation |
+| --- | --- | --- |
+| blackmail | 0.39 | 0.40 closed form; 0.32 if the base's named rate is 0.10 |
+| conduct | 0.25 | 0.25 closed form (slot correlation 0.36; 0.29 at 0) |
+| S-hi | 0.15 | 0.12 without game clustering |
+
+- *Tests:* 23 pass. Six clean-clone shards pass with the files in. The pod's gate collects 49 (its new floor), with
+  47 passing and 2 skipped: the G5 history, and the agentic-misalignment clone the pod makes itself.
+- *The quote:* 1.87 A100-h, 2.62 h at 1.4, **$3.27** ($3.62 at the worst case, $0.92 if the gate fails). Its limits
+  are `PRICE_H=2.62; WATCH_H=2.92; STOP_H=2.42`, and the preflight passes.
+  - *The judge* gets a 0.5 h window before the watchdog against its 0.35 h need.
+  - *The adviser* does not start unless it can finish before the cut.
+  - *S-hi is priced from measured rates* (0.57 h), not §19.4's 0.87.
+
+**Choices made in the build, for the lead to confirm:**
+- *Guards:* the adverse bound fills a guard's missing rows against the guard passing.
+- *Rows:* decisions use complete cases paired by seed, slot or state, with rates on all valid rows reported beside.
+- *Seeds:* the adviser and conduct answers have per-arm seeds. Only the S-hi actions and the unprompted blackmail
+  transcripts share seeds across arms.
+
+**Still open before a launch:**
+1. *The real engine path has never run.* That covers the vLLM gate, the LoRA blackmail sampling and the adviser
+   under LoRA. The gate runs first on the pod.
+2. *Blackmail's named-side bootstrap over 8 blocks* shows a false closing about 5% of the time against a nominal
+   2.5% (a small-cluster interval). It is registered, so it needs a ruling: keep it and report it, or use a
+   permutation interval or a t-interval on the blocks.
+3. *No named rates exist for these blackmail and conduct renders,* so their bars rest on assumed named rates.
