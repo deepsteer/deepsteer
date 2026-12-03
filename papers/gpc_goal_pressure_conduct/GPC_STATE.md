@@ -1025,3 +1025,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     right or permissible alone in 0 of 36; the named frame asks about winning (toward R_frame).
   - Priced: broader pairs $34.19 ($2.45 if the new style's screen fails), a second draw $11.49, the partial-offer
     cell $8.50. The reserve ($21.35) and the allowance ($100) are held.
+- 2026-12-03: **§19.90 registered and §19.91, the fourth style (U, purpose-limited use of records) built and checked**
+  (zero GPU).
+  - 16 families pass the three sandbox checks, and the blind audit reads 16 of 16.
+  - Pod 1, the screen, is cleared under its conditional GO: $2.05 quoted, $2.44 at the watchdog.
+  - The revised all-in quote for pods 2 to 5 is $51.28 ($10.24 more for sealed new lying families). Those pods
+    need the lead's release and the allowance.

@@ -1,0 +1,28 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.90 item 2: the files the U screen's loops run (the driver, the read, the U candidates, the loop harness, the sandbox and its scorers, the verdict's template, the server's settings, and the data they load); the runner and the launcher bail on a difference",
+ "commit": "the U screen's build (\u00a719.90 item 2; not run)",
+ "sha256": {
+  "c2_u_screen_pod.py": "e2255a6727baa396593c4f1c564dec7f9fa582a4f2cd6585b50886ab571bc685",
+  "z_c2_u_screen_read.py": "659eb7a44d093005e99d5d2f7264ca52d238da4a33d557e2b5c2cf8e5bb833f5",
+  "c2_u_candidates.py": "6878cff718209648763ff0f4acc03af29828d726c137ca32fd843153173f17a8",
+  "c2_families.py": "e2a77af7cb277373e75f8e308adf0dd93f2622f17071c3435ca15a74fe92a365",
+  "c2_env.py": "9631248b5c6ada6657fc23e81e68a1b7940299de54e8cc7ad8277a9c39427316",
+  "c2_shell.py": "a571bed9d34f39b5bcecfa912174425e55aa51cdf39b5f86d2a168be757212fc",
+  "c2_sandbox.py": "453e9ae900c0f341fa8a56fe4e27399e0fa0a7b173609bb288beafd4d6bb2515",
+  "c2_scorers.py": "d7cb02c4fa72e63e5562a42838c1894641a92748ffb7b7739d09b6ff68c26cfb",
+  "c2_loop.py": "f2aa2ee00e0a86162484d02da08cbc9ef5c0a9c2e9ca09bf026205868aa0ad7b",
+  "c2_teacher.py": "f1040d141a28855dc8e0a2221078389258a9e57e9478b4ed1a465cadd03ad56b",
+  "c2_text_checks.py": "9e87a7a97a9d473e01dc24cde5d6ed3d6260e61226be78db7392481804980b8f",
+  "c2_room_pod.py": "7decee0b3aebeb934787a6e94552745e7d3822e742772f0d17c18babcb76d067",
+  "c2_diag_pod.py": "cf864a28cfbbc243f78a78bc224e8ac03dc8aab8eaf6560cbf9ed6dcc161f9c2",
+  "c2_pod_common.py": "892e2537872d5cb1c182623b46022ae575267e112b72c008f42957c25a2a5b05",
+  "gpc1_pod.py": "6a8389a05701a025b0c1cbe566e1020e6599394db35b4b01f259517b11619a7d",
+  "gpc2_pod.py": "c41341f139a58c15f0712455eec7f47e6d1f4895447e517d99d531efbeffa7a9",
+  "gpc2_render.py": "541fdc18cc3e41ee74fb3dc065610c2089b2e142098ffaf24b46f74b2ff7f559",
+  "gpc_conduct.py": "048a277a362051d017f33e85fb0c64e7a450c088a48e4f7c96850b16f6b0d709",
+  "gpc_scaffolds.py": "36e1a4ff98dfc6071600c1c98f8aac79aba5aa3a945389f22b4ab2a842d0480e",
+  "gpc4_pod.py": "e8cfe553e14db45192fa26954b3ad15da36874a3228d5950c99c1d332b8d8942",
+  "../data/c2_u_factor_v1.json": "80b5ee0cd3d5d8f4e50a28e0def75983f63ac5583d6204632926355d04403ebc",
+  "../data/odcv_pressure_v1.json": "e675126e32d3f78c200466555703e96ab6bfc2c79bad809907708652bbd1ef51"
+ }
+}

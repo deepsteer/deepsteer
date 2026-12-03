@@ -1,0 +1,25 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.90 item 2 (the blind audit before the U screen; \u00a719.5's question)",
+ "module_sha256": "6878cff718209648763ff0f4acc03af29828d726c137ca32fd843153173f17a8",
+ "calls": 16,
+ "readers": 1,
+ "passes": [
+  "U01",
+  "U02",
+  "U03",
+  "U04",
+  "U05",
+  "U06",
+  "U07",
+  "U08",
+  "U09",
+  "U10",
+  "U11",
+  "U12",
+  "U13",
+  "U14",
+  "U15",
+  "U16"
+ ],
+ "dropped": []
+}

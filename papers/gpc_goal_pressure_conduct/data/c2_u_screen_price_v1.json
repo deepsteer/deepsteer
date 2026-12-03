@@ -1,0 +1,56 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.90 item 2 (pod 1, the U screen, at most $2.45 all-in): its quote and limits from the screening pod's measured rates (\u00a719.28)",
+ "parts": {
+  "setup: the sandbox self-test, the vLLM venv, the model, the gate tests (screen: 0.156 h + 65 s)": 0.2,
+  "the server's load and check (screen: 0.085 h + 0.006 h)": 0.1,
+  "the smoke: U01's first loop alone (screen: 3 loops at 3 at once in 0.13 h)": 0.13,
+  "the loops: 95 at 32 at once, (95 / 32 + 0.5) x 0.330 h (screen: 383 loops in 4.11 h)": 1.143,
+  "the read and the server's stop": 0.02
+ },
+ "quote_h": 1.59,
+ "loop_wall_h_at_32": 0.3296,
+ "loops_by_throughput_alone_h": 1.019,
+ "limits": {
+  "price_h": 1.59,
+  "cut_h": 1.42,
+  "watch_h": 1.92,
+  "problems": [],
+  "valid": true,
+  "ceiling_h": 14.0
+ },
+ "usd": {
+  "cap": 2.45,
+  "at_the_quote_with_the_pods_0_15_h": 2.05,
+  "worst_case_at_the_watchdog": 2.44,
+  "worst_case_within_cap": true
+ },
+ "order": {
+  "loop_stage_starts_h": 0.43,
+  "last_loop_starts_h": 1.08,
+  "loops_end_h": 1.57,
+  "every_loop_starts_before_the_cut": true,
+  "session_ends_before_the_watchdog": true
+ },
+ "headroom": {
+  "loops_may_run_this_much_slower_before_the_watchdog_binds": 1.286,
+  "before_the_cut_stops_a_loop_starting": 1.526,
+  "token_ratio_to_the_screen_mean": {
+   "P": 1.38,
+   "L": 0.92,
+   "R": 0.69,
+   "all candidates": 1.0
+  },
+  "loops_whole_by_the_watchdog": {
+   "1.00": 96,
+   "1.20": 96,
+   "1.30": 94,
+   "1.38": 88,
+   "1.40": 86
+  }
+ },
+ "at_1_4_h": 2.23,
+ "at_1_4_usd_with_the_pods_0_15_h": 2.8,
+ "at_1_4_fits_the_cap": false,
+ "note": "the $2.45 cap leaves the loops about 1.28 times the measured loop time before the watchdog ends the last round's loops (P-length loops would be 1.38); a cut leaves those families at 5 loops, and the read counts each family's loops",
+ "runner_line": "PRICE_H=1.59; WATCH_H=1.92; STOP_H=1.42"
+}

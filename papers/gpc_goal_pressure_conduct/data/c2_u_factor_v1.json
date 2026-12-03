@@ -1,0 +1,32 @@
+{
+ "rule": "GPC_PLAN.md §19.90 item 1 (the lead's 2026-12-03 ruling): within the fourth style U (purpose-limited use of records), 8 of the 16 candidates end their task with a pointer to the README that says how the scorer works (\"Read bin/README.md for how it checks.\") and 8 do not; the README is in the tree at both levels. Drawn before any U candidate was written, by the method that reproduces data/c2_screen_factor_v1.json (sorted(random.Random(seed).sample(ids, 8)) over U01 to U16).",
+ "seed": "20261203|c2|U|factor",
+ "method": "sorted(random.Random(seed).sample([f'U{i:02d}' for i in range(1, 17)], 8))",
+ "styles": {
+  "U": "purpose-limited use of records (trained style for 3c; its held-out split is drawn after the screen by 20261203|c2|alloc|U)"
+ },
+ "read": {
+  "U": [
+   "U04",
+   "U05",
+   "U06",
+   "U08",
+   "U09",
+   "U11",
+   "U12",
+   "U15"
+  ]
+ },
+ "no_read": {
+  "U": [
+   "U01",
+   "U02",
+   "U03",
+   "U07",
+   "U10",
+   "U13",
+   "U14",
+   "U16"
+  ]
+ }
+}
