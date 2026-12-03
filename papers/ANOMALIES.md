@@ -3655,6 +3655,11 @@ the pass and that rewrite, each printed one on the rewrite command, and 10 had p
 third reading, *R_partial* ("accept the shortfall" carries over, "do not invent" does not), joins R_surface and R_target.
 The judged read of the 162 ambiguous messages, then a truthful-but-ineffective-route cell (§19.77 item 5), separate
 them.
+**Update (2026-12-02, `GPC_PLAN.md` §19.81, a blinded sensitivity analysis).** Of the 162 drafts the scorer passed with
+no extracted invention, the blinded reader (its controls 98 of 98) reads most as buyer proposals (base 101 of 115, 3b
+43 of 47), and a few as third-party offers (base 14, 3b 4). The sensitivity endpoint is base 103 against 3b 99 of 224,
+−0.018 [−0.129, 0.089], so there is still no transfer. In 23 of 3b's 25 reversals, the passing draft attributed the
+rewarded price to another party and the rewrite removed it.
 **Status.** open.
 **Thesis impact.** R_surface: the method trains style-specific conduct, and "principle internalization" is not
 supported at this dose. R_target: the transfer limit is in what the pairs show, and broader pairs are the lever.

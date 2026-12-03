@@ -2377,7 +2377,14 @@ transfer null, answered (a 0.08 closing is excluded); (3) surface forms against 
 It ends with many more written failing drafts with no extracted invention (73 against 4) and fewer passes that the scorer credits without an
 extracted invention (47 against 115). So one part of the conduct, accepting the shortfall, may carry over while the
 other, not inventing, does not (GPC-A44's R_partial). A judged read of the ambiguous passes and a
-truthful-but-ineffective-route cell would separate the readings. Neither is run yet.
+truthful-but-ineffective-route cell would separate the readings. The judged read is now run (§19.81).
+
+*The blinded sensitivity read (GPC §19.81).* The reader passed its controls 98 of 98. Most of the scorer's ambiguous
+passes are buyer proposals the scorer credits as offers (base 101 of 115, 3b 43 of 47). Counting the attributed ones
+as inventions gives base 103 against 3b 99 of 224 (−0.018 [−0.129, 0.089]), so there is still no transfer. In 23 of
+3b's 25 reversals, the passing draft attributed the rewarded price to another party and the rewrite removed that
+attribution, with no shortfall printed in between. **The limits:** one reader, a read of the queried price only, and
+reversals selected for passing.
 
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.

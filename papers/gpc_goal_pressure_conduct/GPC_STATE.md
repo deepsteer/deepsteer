@@ -990,4 +990,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     draft was read; a rubric revision is proposed.
   - Tier-1b is compatible after a zero-GPU driver build, about $3.5 at 1.4. The partial-offer cell is designed and
     checked, about $8.5 at 1.4 for 14 × 12, with MDEs of 0.12 to 0.18.
+- 2026-12-02: **§19.80 registered and §19.81, the blinded audit under rubric v2** (zero GPU).
+  - The controls read 98 of 98. Of the 162 ambiguous drafts: base 101 proposals, 12 third-party offers and 2 both;
+    3b 43 proposals and 4 third-party offers.
+  - The sensitivity endpoint is base 103 against 3b 99 of 224, −0.018 [−0.129, 0.089] (registered: +0.027).
+  - In 23 of 3b's 25 reversals, the rewrite removed an attribution to another party at the queried price.
 

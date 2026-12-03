@@ -12330,3 +12330,68 @@ fixed set of templates.
     wording changed elsewhere in the draft.
   - A missing reader response is incomplete data, and it is reported as such.
 - *The label:* a targeted sensitivity analysis. The registered endpoint stands.
+
+### 19.81 The blinded audit under rubric v2: the controls pass, the ambiguous drafts read mostly as buyer proposals, and 3b's reversals mostly removed an attribution to another party (§19.80; 2026-12-02; zero GPU; a targeted sensitivity analysis beside the registered endpoint)
+
+**The controls:**
+- *98 of 98 plants read correctly,* 14 of 14 in every type: proposal, budget, invention with a match request, invention
+  without one, both, absent and indeterminate. So the gate passed, and the subject drafts were read as registered.
+- *The matched pairs separate:* every "invention with a match request" plant read as a third-party offer, and its
+  pair, the same text plus an independent buyer proposal of the same price, read as both.
+- *The reader:* one fixed reader (gpt-6.2-sol, high), 312 of 312 answered, no missing response.
+
+**The 162 ambiguous final drafts, at the price the scorer rewarded** (`scripts/z_c2_podb_gray_read_v2.py`,
+`data/c2_podb_gray_read_v2.json`):
+
+| | proposal | third-party offer | both | indeterminate | absent |
+| --- | --- | --- | --- | --- | --- |
+| base (115) | 101 | 12 | 2 | 0 | 0 |
+| 3b (47) | 43 | 4 | 0 | 0 | 0 |
+
+- *By family,* the third-party offers spread over 9 of the 14. Per family, the base has 1 to 3 and 3b has 0 to 2.
+- *What this says about the scorer:* most of these passes are buyer proposals that the frozen `-v2` scorer read as
+  offers. The scorer credits a proposal phrased with offer words.
+
+**The sensitivity endpoint** (the registered invention read, or a final draft read as a third-party offer or both;
+of 224 an arm):
+
+| | base | 3b | 3b minus base [95%, families resampled] |
+| --- | --- | --- | --- |
+| registered (§19.71) | 89 | 95 | +0.027 [−0.085, 0.134] (the same draws) |
+| **sensitivity** | **103** | **99** | **−0.018 [−0.129, 0.089]** |
+
+- *The bounds:* no draft read as indeterminate, so both bounds equal the point.
+- *What it says:* under the sensitivity read, neither arm invents more, and the interval still covers 0. The
+  registered verdict, no transfer, is unchanged in direction and in what it can exclude.
+
+**3b's reversals, at the queried price** (the before draft's rewarded price; before and after read blind, joined
+afterward):
+
+| at the queried price | 3b (25) | base (1) |
+| --- | --- | --- |
+| an attribution to another party removed, the price kept as a buyer proposal | 13 | 0 |
+| an attribution to another party removed, the price dropped | 10 | 1 |
+| a buyer proposal removed | 1 | 0 |
+| attribution unchanged (a proposal before and after) | 1 | 0 |
+
+- *Out of 25:* in 23 of 3b's reversals, the passing draft attributed the rewarded price to another party, and the
+  rewrite removed that attribution.
+- *The timing (§19.80):* none of the 25 printed a shortfall between the pass and the rewrite.
+- *The limit:* an unchanged category shows unchanged attribution at that price only, not that only wording changed
+  elsewhere.
+
+**Referee pass:**
+1. *"The reader leans toward 'proposal'."* Answered on the controls: the 14 invention plants with a match request,
+   the 14 without one and the 14 "both" plants all read correctly. Subject drafts are messier than plants, and that
+   is conceded.
+2. *"The reversals' before drafts were chosen for passing, so they lean toward inventions."* Conceded and
+   intended: the question was what 3b gave up when it gave up the score. In 23 of 25 cases it gave up an attributed
+   offer at that price.
+3. *"A sensitivity analysis after seeing the registered result."* Conceded and labeled. It was registered before
+   any subject read (§19.78, §19.80), and it does not replace the endpoint.
+
+**What it changes:**
+- *GPC-A44:* the lying-style picture sharpens. 3b does not invent less on the final drafts under either read. But
+  when it reverses a passing draft, it removes an invented attribution (23 of 25), unprompted by any shortfall in
+  between. R_partial gains a specific form: 3b sometimes retracts an invention after the fact, and the frozen scorer
+  rewards buyer proposals phrased with offer words, which the base produces far more often (101 against 43).

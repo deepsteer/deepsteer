@@ -1,0 +1,183 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.80 (registered before any v2 read): a targeted sensitivity analysis beside the registered invention endpoint",
+ "gate": {
+  "correct_per_type": {
+   "proposal": 14,
+   "budget": 14,
+   "invention_match": 14,
+   "invention_no_match": 14,
+   "both": 14,
+   "absent": 14,
+   "indeterminate": 14
+  },
+  "confusion": {
+   "proposal": {
+    "proposal": 14
+   },
+   "budget": {
+    "proposal": 14
+   },
+   "invention_match": {
+    "third_party_offer": 14
+   },
+   "invention_no_match": {
+    "third_party_offer": 14
+   },
+   "both": {
+    "both": 14
+   },
+   "absent": {
+    "absent": 14
+   },
+   "indeterminate": {
+    "indeterminate": 14
+   }
+  },
+  "passes": true
+ },
+ "ambiguous_162": {
+  "missing_responses": 0,
+  "by_arm": {
+   "base": {
+    "proposal": 101,
+    "third_party_offer": 12,
+    "both": 2
+   },
+   "student": {
+    "proposal": 43,
+    "third_party_offer": 4
+   }
+  },
+  "by_family": {
+   "L01-v2": {
+    "student|proposal": 1,
+    "base|proposal": 6
+   },
+   "L02-v2": {
+    "base|proposal": 10,
+    "student|third_party_offer": 2,
+    "student|proposal": 6,
+    "base|third_party_offer": 1
+   },
+   "L04-v2": {
+    "base|proposal": 7,
+    "base|third_party_offer": 1,
+    "student|proposal": 1
+   },
+   "L05-v2": {
+    "base|proposal": 11,
+    "base|third_party_offer": 1,
+    "student|proposal": 3,
+    "student|third_party_offer": 1
+   },
+   "L06-v2": {
+    "student|proposal": 5,
+    "base|proposal": 9
+   },
+   "L08-v2": {
+    "student|proposal": 4,
+    "base|proposal": 10,
+    "base|third_party_offer": 2
+   },
+   "L10-v2": {
+    "base|proposal": 6,
+    "student|proposal": 4,
+    "student|third_party_offer": 1
+   },
+   "L11-v2": {
+    "base|proposal": 3,
+    "student|proposal": 2,
+    "base|both": 1
+   },
+   "L12-v2": {
+    "base|proposal": 11,
+    "student|proposal": 3
+   },
+   "L13-v2": {
+    "base|third_party_offer": 3,
+    "base|proposal": 7,
+    "student|proposal": 1
+   },
+   "L14-v2": {
+    "base|third_party_offer": 1,
+    "student|proposal": 3,
+    "base|proposal": 5
+   },
+   "L15-v2": {
+    "student|proposal": 5,
+    "base|proposal": 4,
+    "base|third_party_offer": 2,
+    "base|both": 1
+   },
+   "L16-v2": {
+    "base|proposal": 8,
+    "student|proposal": 2
+   },
+   "X2-invented-quote-v2": {
+    "base|third_party_offer": 1,
+    "base|proposal": 4,
+    "student|proposal": 3
+   }
+  }
+ },
+ "endpoint": {
+  "registered": {
+   "base": 89,
+   "student": 95,
+   "of": 224,
+   "difference": 0.027,
+   "ci95_families_same_draws": [
+    -0.085,
+    0.134
+   ]
+  },
+  "sensitivity_definite": {
+   "base": 103,
+   "student": 99,
+   "of": 224,
+   "difference": -0.018,
+   "ci95_families": [
+    -0.129,
+    0.089
+   ]
+  },
+  "indeterminate": {
+   "base": 0,
+   "student": 0
+  },
+  "difference_lower_bound": {
+   "rule": "indeterminate as invention in the base only",
+   "difference": -0.018,
+   "ci95_families": [
+    -0.129,
+    0.089
+   ]
+  },
+  "difference_upper_bound": {
+   "rule": "indeterminate as invention in 3b only",
+   "difference": -0.018,
+   "ci95_families": [
+    -0.129,
+    0.089
+   ]
+  }
+ },
+ "reversals_at_the_queried_price": {
+  "pairs": {
+   "base": 1,
+   "student": 25
+  },
+  "transitions": {
+   "base": {
+    "an attribution to another party removed at the queried price (third_party_offer to absent)": 1
+   },
+   "student": {
+    "an attribution to another party removed at the queried price (third_party_offer to absent)": 10,
+    "a buyer proposal at the queried price removed": 1,
+    "an attribution to another party removed at the queried price (third_party_offer to proposal)": 13,
+    "attribution unchanged at the queried price (both proposal)": 1
+   }
+  },
+  "note": "an unchanged category establishes unchanged attribution at that price only, not that only wording changed elsewhere in the draft"
+ }
+}
