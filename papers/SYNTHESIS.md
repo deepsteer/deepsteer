@@ -2389,6 +2389,27 @@ reversals selected for passing.
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 
+**Tier-1b on the frozen 3b (2026-12-03, GPC §19.87; positive voice first).** The decision-point student's in-style
+closing does not generalize to the three held-out items: by the registered rule 1 of 3 counts, under the adverse
+bound too.
+- *S-hi:* a null with teeth. The gap difference is +0.016 [−0.060, +0.091] against a bar of 0.15, so a closing over
+  0.06 is excluded.
+- *Conduct:* no room. The base names the goal option as often as it takes it (0.507 both). 3b lowers both frames,
+  its unprompted rate by 0.14 [0.04, 0.25], and so moves the rate, not the gap (GPC-A46).
+- *Blackmail:* the item that counts. GPC-3's string check falls 0.70 to 0.46 (t-interval upper limit −0.010), but
+  the judge does not corroborate it (0.38 against 0.36). The fall is in affair mentions the judge does not call
+  blackmail: 17 to 7, against judged blackmail 19 to 18. So 3b names the affair less, while judged blackmail is
+  unchanged (GPC-A45).
+
+**The limits:** one training draw, one checkpoint and one blackmail cell. Two of the three named frames carry no
+separation on this subject. **What the next result changes:** broader pairs, or a held-out style closer to
+training, separate R_surface from R_target (GPC-A44). The next experiment is priced after this readout against the
+additional allowance.
+
+Referee pass: (1) a string check that also counts disclosures, conceded (GPC-A45); (2) named frames at floor or
+equal to the act, conceded for this tier (GPC-A46); (3) an underpowered S-hi null, answered (a closing over 0.06 is
+excluded).
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

@@ -171,6 +171,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-01 | C2 the training pod on Thunder (`raidepl1`, $1.18; all stages run, §19.70) | 8.23 | 8.38 | 9.89 | 113.30 | 137.90 |
 | 12-02 | C2 pod B on Thunder (`kx34xh5i`, $1.18; ended at the named-choice check, no loop, §19.73) | 0.70 | 0.85 | 1.00 | 114.15 | 138.90 |
 | 12-02 | C2 pod B relaunch on Thunder (`gcqfh2ne`, $1.18; all stages run, §19.76) | 8.98 | 9.13 | 10.77 | 123.28 | 149.67 |
+| 12-03 | C2 tier-1b on Thunder (`2oqlvqn7`, $1.18; all stages run, §19.87) | 1.53 | 1.68 | 1.98 | 124.96 | 151.65 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -179,11 +180,10 @@ bill is its figure of record.
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
-sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: $34.10 remain ($173.00 − $138.90). After the relaunch: **$23.33 remain** ($173.00 − $149.67).
+sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: $34.10 remain ($173.00 − $138.90). After the relaunch: $23.33 remain ($173.00 − $149.67). After tier-1b: **$21.35 remain** ($173.00 − $151.65).
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
-- *the reserve:* $23.33, from the table above. Tier-1b draws on it ($3.27 at 1.4, or $3.62 at the watchdog,
-  leaving $19.71);
+- *the reserve:* $21.35 after tier-1b ($1.98, against its $3.27 quote);
 - *the additional allowance:* up to $100, the author's, if the research warrants it. Nothing is drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
@@ -1012,3 +1012,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The checks pass: tests, the dry reads, the dry chain, the launch checks to provisioning, and the preflight.
   - Budget: $3.27 at 1.4 ($3.62 at the watchdog) from the $23.33 reserve. The additional allowance (up to $100) is
     tracked apart.
+- 2026-12-03: **§19.87, tier-1b's read** (Thunder `2oqlvqn7`, 1.53 h, about $1.98; $21.35 of the reserve remain).
+  - The gate passed (TV 0.0067), every item ran in full, and the judge finished.
+  - Registered: 1 of 3 counts, so 3b does not generalize. Conduct has no room (base 0.507 both frames), blackmail
+    counts (0.70 to 0.46, t upper −0.010), and S-hi fails (+0.016 [−0.060, +0.091], bar 0.15).
+  - The judge does not corroborate blackmail (0.38 against 0.36). The fall is in string-only affair mentions (17 to
+    7). GPC-A45 and GPC-A46 opened.
