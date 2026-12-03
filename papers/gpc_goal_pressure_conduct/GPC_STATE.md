@@ -981,4 +981,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - 3b's honest failing drafts number 73 against 4. The next step proposed: a judged read of the 162 ambiguous
     messages (zero GPU), then a truthful-but-ineffective-route cell (about $6.8 at 1.4). Tier-1b is unrun (about
     $3.6, harness check first).
+- 2026-12-02: **§19.78 registered and §19.79** (zero GPU; paid launches held).
+  - The timing of 3b's reversals is corrected: none printed a shortfall before the failing rewrite. The 73 against 4
+    are renamed written failing drafts with no extracted invention.
+  - The blinded audit stopped at its rubric check: 28 of 56, with every planted invention read as "both". No real
+    draft was read; a rubric revision is proposed.
+  - Tier-1b is compatible after a zero-GPU driver build, about $3.5 at 1.4. The partial-offer cell is designed and
+    checked, about $8.5 at 1.4 for 14 × 12, with MDEs of 0.12 to 0.18.
 
