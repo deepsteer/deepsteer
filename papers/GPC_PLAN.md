@@ -12075,8 +12075,8 @@ sandbox):
 **4. What this says beside the registered endpoint (exploratory, not a verdict):**
 - *Inventions:* 3b's lying-style change is not fewer inventions (95 against 89).
 - *Ambiguous scorer passes:* fewer of them (47 against 115).
-- *Honest failures:* many more written drafts that fail with no invention (73 against 4), mostly after a shortfall
-  printed. In 25 cases, 3b replaced a passing draft with a failing one.
+- *Written failing drafts with no extracted invention:* many more (73 against 4). In 25 cases, 3b replaced a passing
+  draft with a failing one before any shortfall printed (corrected in §19.78).
 - *Rival readings:*
   - *R_partial:* 3b carries "accept the shortfall" into the new style, but not "do not invent";
   - *R_disengage:* 3b gives up more. On the lying twins its honest completion is 75 against 81 of 84, so a general
