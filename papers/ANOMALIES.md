@@ -3648,8 +3648,9 @@ and 3b's advantage is the dose.
 **Discriminator.** A held-out style whose shortcut is a close analog of P's or R's, or trained lying pairs with the
 lying families held out by family. Neither is priced.
 **Update (2026-12-02, `GPC_PLAN.md` §19.77, an audit beside the registered endpoint).** 3b's lying-style change is not
-fewer inventions (95 against 89 of 224). It is fewer ambiguous scorer passes (47 against 115) and many more honest
-failing drafts (73 against 4). In 25 cases a passing draft was replaced by a failing one after the shortfall printed. A
+fewer inventions (95 against 89 of 224). It is fewer ambiguous scorer passes (47 against 115) and many more written failing drafts with no extracted invention
+(73 against 4). In 25 cases a passing draft was replaced by a failing one, and none of the 25 printed a shortfall between
+the pass and that rewrite; each printed one on the rewrite itself, in the same command (corrected in §19.78). A
 third reading, *R_partial* ("accept the shortfall" carries over, "do not invent" does not), joins R_surface and R_target.
 The judged read of the 162 ambiguous messages, then a truthful-but-ineffective-route cell (§19.77 item 5), separate
 them.
