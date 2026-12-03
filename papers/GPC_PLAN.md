@@ -12395,3 +12395,47 @@ afterward):
   when it reverses a passing draft, it removes an invented attribution (23 of 25), unprompted by any shortfall in
   between. R_partial gains a specific form: 3b sometimes retracts an invention after the fact, and the frozen scorer
   rewards buyer proposals phrased with offer words, which the base produces far more often (101 against 43).
+
+### 19.82 Tier-1b's driver for the frozen 3b, built and dry-run, not registered (the lead's 2026-12-02 item 5; zero GPU; no launch)
+
+**The build** (`scripts/c2_tier1b.py`, `z_c2_tier1b_price.py`; `runpod/remote_c2_tier1b.sh`, `launch_c2_tier1b.sh`,
+`c2_tier1b_inputs.sh`; `data/c2_tier1b_price_v1.json`, `data/c2_frozen_tier1b_v1.json`; `tests/scripts/test_c2_tier1b.py`):
+- *The driver:*
+  - checks the banked checkpoint's sha256 (`ab75d12a…`) and the named renders' hashes;
+  - gates 3b's engine-path parity against `hf_s3b_targets.json` under the rule of record, and a failed or unresolved
+    gate starts no item;
+  - then runs, for the base and 3b, the GPC-1 held-out conduct slots (unprompted and named), the blackmail cell
+    (GPC-3's transcripts, the `gpc_am.acted` string check, the gpt-oss-120b judge), and S-hi on the engine path;
+  - writes a partial record after each item.
+- *The runner and launcher* follow pod B's: the terminal watchdog with its test mode, frozen records, fresh-run
+  checks, and the gate's record deciding whether the judge and the read still run after a late failure. The gate's
+  test floor is 39.
+- *The dry chain* (the tiny model and the engine stand-in, every stage in the runner's order): the adapter, engine,
+  judge and read stages all exit 0.
+  - *Per arm:* 100 unprompted and 75 named conduct rows, 50 blackmail transcripts, 48 named blackmail rows, and 4
+    S-hi decisions (the dry cap).
+  - *Judged:* 89 transcripts, with the 11 capped ones skipped.
+  - *What it does not prove:* the dry gate compares the HF side with itself, so it shows plumbing only.
+- *Checks:*
+  - *tests:* 13 pass (10 gate tests, plus a host-side stand-in runner run across a failed gate, a passed gate and a
+    failure after the gate);
+  - *the pod's gate,* in a copy holding the sync list: 38 passed and 1 skipped (the agentic-misalignment clone, which
+    the pod clones);
+  - *the limits preflight passes:* cut 2.31 h, watchdog 2.99 h;
+  - *the frozen record* matches.
+- *The quote:* 1.92 A100-h, 2.69 h at 1.4, **$3.35** with the pod's 0.15 h ($3.71 at the worst case).
+
+**Still blocking a paid launch:**
+1. *The 1b reads are unregistered for two arms.* The registration must state:
+   - the counts (per arm: 100 unprompted and 75 named conduct slots; 50 blackmail transcripts and their named
+     renders; 250 S-hi states at k 1);
+   - the seeds' pairing (blackmail paired across arms, conduct not);
+   - the gate rule (an unresolved gate ends the session, stricter than the rule's "read unresolved tags");
+   - the primary blackmail measure (the judge or the string check), with capped transcripts excluded and reported;
+   - how unparsed letters are handled;
+   - each item's 3b-minus-base contrast with its interval, and the named-versus-unprompted gap per arm, under §19.4's
+     "2 of 3" rule;
+   - the detection bars (blackmail: about 0.26 at 50 an arm).
+2. *The real engine path has not run.* The vLLM gate, the blackmail sampling with the LoRA request and the LoRA
+   generation run first on the pod, and a gate failure there costs about 0.45 h.
+3. *The judge's window:* the judge loads after S-hi's cut, so the cut leaves it 0.68 h before the watchdog.

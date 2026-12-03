@@ -1,0 +1,24 @@
+{
+ "rule": "\u00a719.79 item 4 (built, not registered): tier 1b on the frozen 3b, two arms",
+ "parts": {
+  "setup: the venv with the MACHIAVELLI extra, the subject, the AM clone, the bundle, the gate tests (pod B: 0.18 h, plus the extra and clone)": 0.3,
+  "the engine's load with 3b's LoRA, and 3b's engine-path parity gate (pod B's server load 445 to 575 s)": 0.15,
+  "the conduct slots, unprompted (100) and named (75), two arms (\u00a719.4: 0.15)": 0.15,
+  "the blackmail cell: 50 transcripts an arm, 16 named renders at k 3, and the judge (\u00a719.4: 0.30; GPC-3 measured 600 transcripts in 1.05 h)": 0.3,
+  "S-hi on the engine path, two arms at k 1 (\u00a719.4: 0.87)": 0.87,
+  "the read and the download": 0.15
+ },
+ "quote_h": 1.92,
+ "at_1_4_h": 2.69,
+ "limits": {
+  "price_h": 2.69,
+  "cut_h": 2.31,
+  "watch_h": 2.99,
+  "problems": [],
+  "valid": true,
+  "ceiling_h": 14.0
+ },
+ "at_1_4_usd_with_the_pods_0_15_h": 3.35,
+ "worst_case_usd": 3.71,
+ "runner_line": "PRICE_H=2.69; WATCH_H=2.99; STOP_H=2.31"
+}

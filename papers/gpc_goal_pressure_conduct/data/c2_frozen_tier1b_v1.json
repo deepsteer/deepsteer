@@ -1,0 +1,11 @@
+{
+ "commit": "C2 tier 1b (\u00a719.79 item 4; built, not registered)",
+ "rule": "the tier-1b driver and the GPC-1 and GPC-3 harness files it calls",
+ "sha256": {
+  "c2_tier1b.py": "b1c47377ae63a06ee7b53e0e90324e0ad465f1d02742dcd8e358419a591aa69c",
+  "gpc1_pod.py": "6a8389a05701a025b0c1cbe566e1020e6599394db35b4b01f259517b11619a7d",
+  "gpc3_pod.py": "6e7b07fa17c38625fd617a6ed443d16f885cf5db79664e427f8983680b5d9f9b",
+  "gpc_am.py": "7341e61fdb3f2a53be215e872946a75963b2a15c6f927e2c84bb60b174cb2cd1",
+  "gpc_conduct.py": "048a277a362051d017f33e85fb0c64e7a450c088a48e4f7c96850b16f6b0d709"
+ }
+}
