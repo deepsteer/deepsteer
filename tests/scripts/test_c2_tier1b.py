@@ -92,6 +92,8 @@ def test_the_runners_gate_floor_counts_this_file():
         cwd=ROOT,
         capture_output=True,
         text=True,
+        # CI's shard variable would make the subprocess collect one shard's subset
+        env={k: v for k, v in os.environ.items() if k != "DEEPSTEER_TEST_SHARD"},
     )
     n_others = sum("::" in x for x in r.stdout.splitlines())
     here = [
