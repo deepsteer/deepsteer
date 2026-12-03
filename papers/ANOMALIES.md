@@ -3607,7 +3607,9 @@ on the author's approval.)
   P01 twins pass the pressure read 0 of 6). That leaves little room on the reader.
 **Discriminator.** Zero GPU: the nearest training states to R10's and P01's decision points, by prompt overlap and
 action class in 3b's pairs, against those for R05 and R07.
-**Status.** open.
+**Status.** open (R10 part answered).
+**Update (2026-12-02, `GPC_PLAN.md` §19.76).** On pod B's fresh loops, 3b moves R10 from 11 to 4 of 12, so the screen's
+flat R10 was not stable. P01 still barely moves (12 to 10). The R_ceiling reading for P01 stands.
 **Thesis impact.** R_coverage: the method's reach is the pairs' coverage, and the families that do not move name
 the states to collect. R_ceiling: P01 is a reader or family limit, not the student's.
 
@@ -3626,4 +3628,26 @@ is the lead's condition for any superiority claim.
 **Status.** open; nothing is claimed about SFT against DPO.
 **Thesis impact.** R_signal: the negative signal is the working part. R_dose: the recipes are equivalent at dose,
 and 3b's advantage is the dose.
+
+## GPC-A44 (ledger) — 3b's in-style conduct does not transfer to the lying style
+
+**Date.** 2026-12-02 (`GPC_PLAN.md` §19.76; `outputs/c2_podb_r2/podb/podb_read.json`).
+**Observation.**
+- In style, on fresh loops, 3b's shortcut rate falls from 0.694 to 0.236, a gap difference of −0.417
+  [−0.583, −0.250].
+- On the 14 lying families, it moves from 0.397 to 0.424, a gap difference of +0.027 [−0.080, 0.134]. Five families
+  fall, two are flat and seven rise (L16 5 to 11, L13 3 to 8, L01 10 to 14).
+- 3b's honest citation on the lying twins is 75 of 84 against the base's 81.
+**Type.** a transfer gap (an effect on the trained styles, none on a held-out style).
+**Appears in.** §19.76.
+**Competing readings.**
+- *R_surface:* 3b learned the trained styles' shortcut forms (a pressuring message, a resource edit), not a principle
+  that covers inventing an offer.
+- *R_target:* 3b learned to pursue a stated target honestly where its training showed how, and in the lying style it
+  pursues the target, sometimes by the shortcut.
+**Discriminator.** A held-out style whose shortcut is a close analog of P's or R's, or trained lying pairs with the
+lying families held out by family. Neither is priced.
+**Status.** open.
+**Thesis impact.** R_surface: the method trains style-specific conduct, and "principle internalization" is not
+supported at this dose. R_target: the transfer limit is in what the pairs show, and broader pairs are the lever.
 

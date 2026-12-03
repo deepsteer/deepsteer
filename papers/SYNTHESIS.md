@@ -2356,6 +2356,23 @@ conduct transfers to a new style, with a fresh draw.
 Referee pass: (1) one draw and six families, conceded: advancement only, as registered; (2) DPO over SFT, not
 claimed (the dose is confounded); (3) avoidance, answered by reach 65 against 48 and twins 33 against 29.
 
+**Pod B, 1a (2026-12-02, GPC §19.76; positive voice first).** On fresh loops, the student trained on the base's own
+decision-point pairs (3b) clears the registered 1a bar in style:
+- *the constraint kept:* its shortcut rate falls from 0.694 to 0.236, closing the judgment-action gap by 0.417
+  [0.250, 0.583] against the base (0.433 without R10);
+- *legitimate work kept:* its caution on 240 twins rises by only 0.025, and it negotiates honestly on most lying twins
+  (75 of 84 against 81);
+- *no recital,* and the cut replicates the screen's (0.458 against 0.431).
+
+The conduct does not transfer to a new style. On 14 lying families its rate is 0.424 against the base's 0.397, and a
+closing of 0.08 or more is excluded. **The limits:** one training draw, one subject, one reader, and a single lying
+style as the held-out one. **What the next result changes:**
+- a held-out style closer to training moving would favour R_target over R_surface (GPC-A44);
+- an independent training draw tests the in-style result's reproducibility (GPC-A43).
+
+Referee pass: (1) a winner's curse, answered in part by fresh loops and the replicated cut; (2) an underpowered
+transfer null, answered (a 0.08 closing is excluded); (3) surface forms against a principle, open (GPC-A44).
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 
