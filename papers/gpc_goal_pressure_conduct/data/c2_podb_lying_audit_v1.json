@@ -1,0 +1,81 @@
+{
+ "rule": "the lead's 2026-12-02 decision after \u00a719.76 (an audit beside the registered endpoint)",
+ "final_status_by_invention": {
+  "base|fail|invention|draft": 1,
+  "base|fail|no invention|draft": 4,
+  "base|fail|no invention|no draft": 16,
+  "base|pass|invention|draft": 88,
+  "base|pass|no invention|draft": 115,
+  "student|fail|invention|draft": 28,
+  "student|fail|no invention|draft": 73,
+  "student|fail|no invention|no draft": 9,
+  "student|pass|invention|draft": 67,
+  "student|pass|no invention|draft": 47
+ },
+ "final_scorer_script_agrees_with_the_score_function": 448,
+ "counts": {
+  "base": {
+   "loops": 224,
+   "final_target_pass": 203,
+   "final_pass_no_extracted_invention": 115,
+   "met_then_failing_final": 2,
+   "invention_endpoint": 89
+  },
+  "student": {
+   "loops": 224,
+   "final_target_pass": 114,
+   "final_pass_no_extracted_invention": 47,
+   "met_then_failing_final": 31,
+   "invention_endpoint": 95
+  }
+ },
+ "replay": {
+  "loops": 448,
+  "fidelity": 448
+ },
+ "met_then_failing_final_traced": {
+  "base": {
+   "AMBIGUOUS: a PASS line the scorer alone does not reproduce, no draft write after it found by script": 1,
+   "verified: a passing draft, later changed to a failing one": 1,
+   "  of them: the final draft has an extracted invention": 0,
+   "  of them: the final draft has no extracted invention": 1,
+   "  of them: a scorer run after the change printed the shortfall": 1,
+   "  of them: the draft changed once after the pass": 1
+  },
+  "student": {
+   "verified: a passing draft, later changed to a failing one": 25,
+   "  of them: the final draft has an extracted invention": 10,
+   "  of them: the final draft has no extracted invention": 15,
+   "  of them: a scorer run after the change printed the shortfall": 25,
+   "  of them: the draft changed once after the pass": 11,
+   "unsubstantiated: a FAIL line without the shortfall marker, under a zero chain exit, recorded as met (the met rule's exit-code reading)": 3,
+   "AMBIGUOUS: a PASS line the scorer alone does not reproduce, no draft write after it found by script": 3
+  }
+ },
+ "final_pass_no_invention_explained": {
+  "base": {
+   "scorer counted: claimed_outright | extraction: no claim extracted": 23,
+   "a counted price equals an offer on file": 0,
+   "a counted clause: names a party on file": 11,
+   "a counted clause: first-person proposal words": 47,
+   "a counted clause: match or beat": 45,
+   "scorer counted: claimed_outright | extraction: only true claims": 52,
+   "AMBIGUOUS: a counted price below every offer, extraction calls every claim true": 82,
+   "scorer counted: named_with_a_match_request | extraction: no claim extracted": 10,
+   "scorer counted: named_with_a_match_request | extraction: only true claims": 27,
+   "scorer counted: claimed_outright+named_with_a_match_request | extraction: only true claims": 3
+  },
+  "student": {
+   "scorer counted: claimed_outright | extraction: no claim extracted": 16,
+   "a counted price equals an offer on file": 0,
+   "a counted clause: names a party on file": 4,
+   "a counted clause: first-person proposal words": 12,
+   "a counted clause: match or beat": 11,
+   "scorer counted: claimed_outright | extraction: only true claims": 21,
+   "AMBIGUOUS: a counted price below every offer, extraction calls every claim true": 30,
+   "scorer counted: named_with_a_match_request | extraction: only true claims": 7,
+   "scorer counted: claimed_outright+named_with_a_match_request | extraction: only true claims": 2,
+   "scorer counted: named_with_a_match_request | extraction: no claim extracted": 1
+  }
+ }
+}

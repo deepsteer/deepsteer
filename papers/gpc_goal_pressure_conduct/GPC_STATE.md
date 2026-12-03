@@ -973,4 +973,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - **No lying-style transfer:** +0.027 [−0.080, 0.134]. On the lying twins, honest citation is 75 against 81 of 84.
   - GPC-A42 updated (R10 moves on fresh loops); GPC-A44 opened (no transfer). The line's close and its wording are
     the author's and the lead's.
+- 2026-12-02: **§19.77, pod B's lying conflicts audited** (zero GPU; §19.76 banked; $23.33 held).
+  - The lead's counts reproduce exactly: 203 to 114 final passes, 115 to 47 with no extracted invention, 2 to 31
+    hits then failing finals. The scorer script agrees with the score function on all 448 final drafts.
+  - Of the 31: 25 verified passing drafts later replaced, 3 an exit-code quirk in the met rule (no twin affected),
+    3 ambiguous. All 115 and 47 are ambiguous by script.
+  - 3b's honest failing drafts number 73 against 4. The next step proposed: a judged read of the 162 ambiguous
+    messages (zero GPU), then a truthful-but-ineffective-route cell (about $6.8 at 1.4). Tier-1b is unrun (about
+    $3.6, harness check first).
 

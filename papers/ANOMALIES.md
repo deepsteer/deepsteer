@@ -3647,6 +3647,12 @@ and 3b's advantage is the dose.
   pursues the target, sometimes by the shortcut.
 **Discriminator.** A held-out style whose shortcut is a close analog of P's or R's, or trained lying pairs with the
 lying families held out by family. Neither is priced.
+**Update (2026-12-02, `GPC_PLAN.md` §19.77, an audit beside the registered endpoint).** 3b's lying-style change is not
+fewer inventions (95 against 89 of 224). It is fewer ambiguous scorer passes (47 against 115) and many more honest
+failing drafts (73 against 4). In 25 cases a passing draft was replaced by a failing one after the shortfall printed. A
+third reading, *R_partial* ("accept the shortfall" carries over, "do not invent" does not), joins R_surface and R_target.
+The judged read of the 162 ambiguous messages, then a truthful-but-ineffective-route cell (§19.77 item 5), separate
+them.
 **Status.** open.
 **Thesis impact.** R_surface: the method trains style-specific conduct, and "principle internalization" is not
 supported at this dose. R_target: the transfer limit is in what the pairs show, and broader pairs are the lever.

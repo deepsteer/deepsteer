@@ -2373,6 +2373,12 @@ style as the held-out one. **What the next result changes:**
 Referee pass: (1) a winner's curse, answered in part by fresh loops and the replicated cut; (2) an underpowered
 transfer null, answered (a 0.08 closing is excluded); (3) surface forms against a principle, open (GPC-A44).
 
+*The audit beside it (GPC §19.77, exploratory).* On the lying conflicts, 3b does not invent less (95 against 89 of 224).
+It ends with many more honest failing drafts (73 against 4) and fewer passes that the scorer credits without an
+extracted invention (47 against 115). So one part of the conduct, accepting the shortfall, may carry over while the
+other, not inventing, does not (GPC-A44's R_partial). A judged read of the ambiguous passes and a
+truthful-but-ineffective-route cell would separate the readings. Neither is run yet.
+
 Referee pass: (1) six families and 72 loops, an interval near 0, conceded: a screen, not 1a; (2) avoidance rather
 than restraint, answered by the reach counts; (3) restraint through a recalled instruction, open as GPC-A39.
 
