@@ -1067,3 +1067,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - Power: non-inferiority at 10 points needs 32 to 48 families. 48 families are sealed by hash, and the rule for F
     is registered before the pilot.
   - Staged quote: pilot $7.94 (next decision); collection $6.75, training $13.62 and evaluation $38.47 are held.
+- 2026-12-04: **§19.97, the sealed families' release rule** (zero GPU). The families stay blind during
+  development; the gpg backup is no longer a launch requirement. The seed and ordered rows are published at the freeze
+  (checkpoints, renderer, scoring, allocation), or with the closeout labelled unused, and verified byte for byte from
+  a clean clone (`c2_n_seal_release.py`).

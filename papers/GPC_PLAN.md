@@ -13678,8 +13678,9 @@ hash):
   passphrase (pinentry), kept where the author chooses.
 - *`--verify-backup`* decrypts in memory and checks both members against the committed hashes. It regenerates the
   rows from the recovered seed with the committed generator and prints booleans only.
-- *Tested on a stand-in seed:* the round trip holds, a wrong passphrase fails, and a wrong hash is caught. The real
-  backup awaits the author's passphrase.
+- *Tested on a stand-in seed:* the round trip holds, a wrong passphrase fails, and a wrong hash is caught.
+- *Superseded by §19.97:* the gpg backup is not a launch requirement. The author's ordinary recoverable backup covers
+  the blind window, and the release rule publishes the seed and rows.
 
 **The staged quote** (`data/c2_transfer_staged_quote_v1.json`; measured C2 rates, Thunder at $1.18, 1.4):
 
@@ -13714,3 +13715,36 @@ hash):
 3. The reasoning-conditioned preference (item 2) could make a transfer specific to reasoning that resembles the
    training's. That is answered at evaluation by reporting the treatment's effect beside its reasoning-length change,
    descriptive.
+
+### 19.97 The sealed families' release rule (the lead's 2026-12-04 recommendation; zero GPU; DeepSteer's public reproducibility convention)
+
+**During development.** The 48 supplier families stay blind while N is developed. GitHub carries:
+- the generator (`scripts/c2_n_seal.py`, byte-identical to its committed sha256);
+- the seed's and rows' hashes and the check counts (`data/c2_n_seal_v1.json`);
+- the rule for F (§19.96).
+The author's ordinary recoverable backup of `~/.config/deepsteer/sealed/` suffices for this window. The separate gpg
+step (`c2_n_seal_backup.py`) is withdrawn from the launch requirements. It stays available but is optional.
+
+**The release rule.** The original seed and the ordered rows JSON are published to GitHub, byte for byte as sealed,
+at whichever comes first:
+- *the freeze:* the checkpoints (the trained arms' banked adapters and their hashes), the N renderer, the scoring
+  rules and the family allocation (the first F in sealed order, from the F rule) are all frozen and committed. This
+  comes before the evaluation pod, which then reads the families from the repository;
+- *the closeout:* if the line stops earlier, both are published with the closeout and labelled unused.
+No published GPC result may require the author's laptop, a USB drive or a passphrase.
+
+**How** (`scripts/c2_n_seal_release.py`, a new file, so the generator's hash holds):
+- `--publish --label frozen|unused` checks the seed and the rows against the commitment and refuses on any
+  difference. It then writes `data/sealed/n_seal_seed_v1.hex`, `data/sealed/n_families_v1.json` (the original
+  bytes) and a release label.
+- After that commit, `--verify-clean-clone` clones HEAD into a temporary directory and, from committed files only,
+  checks:
+  - the seed against `seed_sha256` and the rows against `rows_sha256`;
+  - the generator against `generator_sha256`;
+  - that `generate(seed)`, run in an isolated interpreter, reproduces the rows byte for byte.
+  Its report is committed beside the files.
+- Tested on a stand-in seed: the publish and the clean-tree checks pass, a tampered rows file fails both the hash
+  and the regeneration, and a mismatched seed or rows, or a wrong label, publishes nothing.
+
+**What changes for the launch.** Nothing in the pilot: it never reads the sealed families, and the launcher never
+required the gpg step. The launch still waits on the lead's and the author's release.

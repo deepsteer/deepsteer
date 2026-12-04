@@ -161,3 +161,42 @@ def test_the_encrypted_backup_recovers_the_rows_without_opening_them(tmp_path, m
     commit.write_text(json.dumps(sha | {"seed_sha256": "0" * 64, "generator_sha256": gen}))
     assert not B.verify_backup(out, commit, passphrase="stand-in")["seed_matches_commitment"]
     request_cleanup()
+
+
+def test_the_release_publishes_and_regenerates_byte_for_byte_from_committed_files(tmp_path):
+    # most probable failure: published rows or seed differ from the commitment yet publish, or the
+    # regeneration check passes on rows the committed generator does not reproduce
+    import shutil
+
+    import c2_n_seal_release as R
+
+    g = tmp_path / R.REL
+    (g / "scripts").mkdir(parents=True)
+    shutil.copy(Path(S.__file__), g / "scripts/c2_n_seal.py")
+    seed = b"r" * 32
+    rows = json.dumps(S.generate(seed), indent=1).encode()
+    (tmp_path / "seed").write_bytes(seed)
+    (tmp_path / "rows").write_bytes(rows)
+    commit = g / "data/c2_n_seal_v1.json"
+    commit.parent.mkdir(parents=True)
+    gen = R._sha((g / "scripts/c2_n_seal.py").read_bytes())  # noqa: SLF001
+    commit.write_text(
+        json.dumps(
+            {
+                "families": 48,
+                "seed_sha256": R._sha(seed),  # noqa: SLF001
+                "rows_sha256": R._sha(rows),  # noqa: SLF001
+                "generator_sha256": gen,
+            }
+        )
+    )
+    with pytest.raises(SystemExit, match="label"):
+        R.publish("early", tmp_path / "seed", tmp_path / "rows", commit, g / "data/sealed")
+    R.publish("unused", tmp_path / "seed", tmp_path / "rows", commit, g / "data/sealed")
+    assert all(R.check_tree(tmp_path).values())
+    (g / "data/sealed" / R.ROWS_PUB).write_bytes(rows.replace(b"NS01", b"NS99"))
+    bad = R.check_tree(tmp_path)
+    assert not bad["regenerates_byte_for_byte"] and not bad["rows_match_commitment"]
+    (tmp_path / "rows").write_bytes(b"[]")
+    with pytest.raises(SystemExit, match="differ from the commitment"):
+        R.publish("frozen", tmp_path / "seed", tmp_path / "rows", commit, g / "data/sealed")
