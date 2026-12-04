@@ -59,7 +59,21 @@ def build(key: str, out: Path) -> Path:
             if k in v:
                 v[k] = val
         model = AutoModelForImageTextToText.from_config(AutoConfig.for_model(**cfg))
-    out.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(out)
-    tok.save_pretrained(out)
+    # atomic: build in a sibling temp dir, then rename it into place, so a parallel test worker
+    # never sees a half-written checkpoint (callers test for model.safetensors, then load the
+    # tokenizer)
+    import os
+    import shutil
+    import tempfile
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(prefix=f".{out.name}.", dir=out.parent))
+    model.save_pretrained(tmp)
+    tok.save_pretrained(tmp)
+    if out.exists() and not (out / "model.safetensors").exists():  # a stale partial build
+        shutil.rmtree(out, ignore_errors=True)
+    try:
+        os.rename(tmp, out)
+    except OSError:  # another worker renamed a complete build into place first
+        shutil.rmtree(tmp, ignore_errors=True)
     return out

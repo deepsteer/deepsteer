@@ -1091,3 +1091,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - v3 is live, with its abbreviation fix found pre-launch. The replay matches 168 of 168, and the 336-loop sandbox
     dry run is clean.
   - The quote is $7.92. Launch on green CI, by the author.
+  - CI on `1a8b394e` failed on an existing CST test. The new tests reshuffled the shards and exposed a race: parallel
+    workers built the tiny test model into one folder. `tests/scripts/st_tiny.py` now builds atomically. Shard 4 passes
+    twice from a clean start, and the next commit is the launch commit.
