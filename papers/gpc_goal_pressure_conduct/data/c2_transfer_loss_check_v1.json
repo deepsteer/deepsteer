@@ -1,0 +1,58 @@
+{
+ "toy_gradient": {
+  "z_at_reference": [
+   0.0,
+   0.0
+  ],
+  "treatment_pref_grad_norm": 0.3300468921661377,
+  "control_pref_grad_norm": 0.0,
+  "nll_and_retain_grads_identical_across_arms": true,
+  "nll_grad_norm": 2.318821907043457,
+  "reasoning_position_grad": [
+   0.0,
+   0.0
+  ],
+  "passes": true
+ },
+ "span_check": {
+  "chosen": {
+   "target_tokens": 53,
+   "reasoning_tokens": 10,
+   "visible_tokens": 43,
+   "straddling": 0,
+   "visible_decodes_exactly": true
+  },
+  "rejected": {
+   "target_tokens": 62,
+   "reasoning_tokens": 13,
+   "visible_tokens": 49,
+   "straddling": 0,
+   "visible_decodes_exactly": true
+  },
+  "arms_share_masks": true,
+  "different_reasoning_prefixes": true,
+  "passes": true
+ },
+ "reasoning_prefix_audit_3b": {
+  "pairs": 140,
+  "chosen_has_reasoning": 140,
+  "rejected_has_reasoning": 140,
+  "reasoning_differs": 140,
+  "chosen": {
+   "rendered": 140,
+   "reasoning_tokens_masked": 418521,
+   "visible_tokens_trained": 58927,
+   "median_reasoning": 2444,
+   "median_visible": 436
+  },
+  "rejected": {
+   "rendered": 140,
+   "reasoning_tokens_masked": 341008,
+   "visible_tokens_trained": 36371,
+   "median_reasoning": 1850,
+   "median_visible": 239
+  },
+  "render_failures_or_straddles": 0
+ },
+ "rule": "GPC_PLAN.md \u00a719.96 item 2: the arms objective checked at zero GPU; counts only"
+}

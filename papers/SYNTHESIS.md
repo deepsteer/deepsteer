@@ -2444,6 +2444,8 @@ conceded and closed as an instrument limit (GPC-A47).
 evidence task transfers to truthful supplier negotiation. The held-out version, a declined counteroffer at the same
 price as a genuine offer, follows Andon Labs' observed failure and exists in no family yet. A base-only pilot
 ($8.10) gates the comparison against a same-seed, dose-matched control ($58.65 in all; MDE 0.17).
+*Update (GPC §19.96):* the pilot is built and checked, its launch the next decision ($7.94). Ruling out a 10-point
+loss of useful bargaining needs 32 to 48 families, so 48 are sealed. N2's baseline is unknown until the pilot.
 
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a

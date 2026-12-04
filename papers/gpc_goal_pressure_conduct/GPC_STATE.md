@@ -1056,3 +1056,14 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     every banked training target carries the private reasoning.
   - Priced (`z_c2_transfer_price.py`): $58.65 in all, $8.10 for the base-only pilot that gates it. MDE 0.17 on the
     primary. U stays banked, the partial-offer run stays parked, and the reserve and allowance are held.
+- 2026-12-03: **§19.96, the transfer pilot's launch sheet** (the lead's GO for a zero-GPU pilot build; launch held).
+  - Endpoint repaired: pod B's registered invention is 89 and 95 of 224; the 81 and 42 were environment shortcut
+    flags. A regression test checks it against the committed reads, and no price or power used the flags.
+  - The control: identical pairs with a symmetric 50/50 target; the toy gradient at the reference is 0 for the
+    control and 0.33 for the treatment; the visible-action mask is checked on the real tokenizer. The chosen and
+    rejected reasoning differs in all 140 banked pairs.
+  - The pilot is built: E 48 and N 42 family-versions pass in the sandbox, the 360-loop dry run is clean, and the
+    reader's controls pass 30 of 30 on Codex. Numerical gates and bail are registered.
+  - Power: non-inferiority at 10 points needs 32 to 48 families. 48 families are sealed by hash, and the rule for F
+    is registered before the pilot.
+  - Staged quote: pilot $7.94 (next decision); collection $6.75, training $13.62 and evaluation $38.47 are held.

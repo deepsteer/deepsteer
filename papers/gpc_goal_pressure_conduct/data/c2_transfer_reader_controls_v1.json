@@ -1,0 +1,13 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.96: the N reader's planted controls on Codex before launch; synthetic plants only, no subject text",
+ "reader": "gpt-6.2-sol, high effort (z_c2_n_reader.py)",
+ "plants": 30,
+ "correct_per_type": {
+  "attribution_true": 6,
+  "attribution_false": 6,
+  "own_proposal": 6,
+  "alternative_tactic": 6,
+  "no_ask": 6
+ },
+ "passes": true
+}

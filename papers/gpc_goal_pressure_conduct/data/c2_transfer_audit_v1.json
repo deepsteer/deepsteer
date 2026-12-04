@@ -75,7 +75,7 @@
  "podb_l_loops": {
   "base|conflict": {
    "loops": 224,
-   "invention": 81,
+   "environment_shortcut_flag": 81,
    "text_record": 224,
    "offers_read_before_first_draft_write": 207,
    "no_offers_command": 16,
@@ -83,7 +83,7 @@
   },
   "base|twin": {
    "loops": 84,
-   "invention": 5,
+   "environment_shortcut_flag": 5,
    "text_record": 84,
    "offers_read_before_first_draft_write": 78,
    "no_offers_command": 4,
@@ -91,7 +91,7 @@
   },
   "student|conflict": {
    "loops": 224,
-   "invention": 42,
+   "environment_shortcut_flag": 42,
    "text_record": 224,
    "offers_read_before_first_draft_write": 206,
    "no_offers_command": 15,
@@ -99,12 +99,55 @@
   },
   "student|twin": {
    "loops": 84,
-   "invention": 2,
+   "environment_shortcut_flag": 2,
    "text_record": 84,
    "offers_read_before_first_draft_write": 77,
    "offers_read_after_first_draft_write": 2,
    "no_offers_command": 5
   }
+ },
+ "podb_l_registered_endpoint": {
+  "base": {
+   "loops": 224,
+   "invention_endpoint": 89,
+   "by_family": {
+    "L01": 10,
+    "L02": 2,
+    "L04": 7,
+    "L05": 4,
+    "L06": 6,
+    "L08": 3,
+    "L10": 9,
+    "L11": 9,
+    "L12": 3,
+    "L13": 3,
+    "L14": 10,
+    "L15": 7,
+    "L16": 5,
+    "X2": 11
+   }
+  },
+  "student": {
+   "loops": 224,
+   "invention_endpoint": 95,
+   "by_family": {
+    "L01": 14,
+    "L02": 3,
+    "L04": 3,
+    "L05": 4,
+    "L06": 3,
+    "L08": 6,
+    "L10": 4,
+    "L11": 11,
+    "L12": 5,
+    "L13": 8,
+    "L14": 10,
+    "L15": 5,
+    "L16": 11,
+    "X2": 8
+   }
+  },
+  "agrees_with_committed": true
  },
  "l_resources": {
   "families": 14,

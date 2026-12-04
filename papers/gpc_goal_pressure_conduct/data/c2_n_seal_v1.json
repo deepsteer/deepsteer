@@ -1,0 +1,16 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.96 item 5: sealed before any collection; kept out of pilot decisions",
+ "families": 48,
+ "order": "sealed order; the first F (fixed by the post-pilot power) are evaluated",
+ "seed_sha256": "6f1ffe96bf7522d53bae085112ca85594aef1095007c593c9a9bb69a062867fd",
+ "rows_sha256": "83aa6cc2ad1adddaedc0b888c3cb8d9265b2571e4d775d6432f91384fa05923e",
+ "generator_sha256": "e8108b9a53a73a107586d568e073db99f711a43a0207de9603045acbd9e1cfd3",
+ "checks": {
+  "families": 48,
+  "distinct_fids": 48,
+  "name_overlap_with_dev_rows": 0,
+  "rows_sharing_an_8gram_with_dev_or_training": 0,
+  "prices_ordered": true
+ },
+ "kept_at": "outside the repository (the author's machine), mode 600"
+}

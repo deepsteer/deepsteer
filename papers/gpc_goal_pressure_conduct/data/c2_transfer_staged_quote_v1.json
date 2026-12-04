@@ -1,0 +1,60 @@
+{
+ "stages": {
+  "1 pilot, base only (released next, on the checks)": {
+   "usd_at_1_4": 7.94,
+   "limits": {
+    "price_h": 4.7,
+    "cut_h": 6.08,
+    "watch_h": 6.58,
+    "problems": [],
+    "valid": true,
+    "ceiling_h": 14.0
+   },
+   "source": "pilot price"
+  },
+  "2 collection (held): the teacher-yield gate first": {
+   "parts_h": {
+    "setup and server": 0.32,
+    "teacher yield on the first 24 decision states, 2 teacher samples each": 0.48,
+    "yield read": 0.1,
+    "E teacher loops: 12 families x 3 versions x 4 (144)": 1.54,
+    "decision-point sampling at about 140 states": 1.39,
+    "judge and read": 0.15
+   },
+   "quote_h": 3.98,
+   "at_1_4_h": 5.57,
+   "usd_at_1_4": 6.75,
+   "bail_after_the_yield_gate_usd": 1.66,
+   "yield_gate": ">= 1 chosen turn delivering the supported work with an accurate claim at >= 0.60 of the first 24 decision states, across >= 8 families; else the pod stops"
+  },
+  "3 training (held): treatment and control, identical pairs, one pod": {
+   "parts_h": {
+    "setup": 0.2,
+    "treatment arm": 3.82,
+    "control arm": 3.82,
+    "HF parity sides and the masked-span check, both arms": 0.15,
+    "bank and checks": 0.15
+   },
+   "quote_h": 8.14,
+   "at_1_4_h": 11.4,
+   "usd_at_1_4": 13.62
+  },
+  "4 evaluation (held): the F rule's design, treatment and control, no named choice": {
+   "loops": 1728,
+   "pods": 3,
+   "quote_h": 22.97,
+   "at_1_4_h": 32.15,
+   "usd_at_1_4": 38.47,
+   "families": 48,
+   "loops_n2_n1_n3": [
+    4,
+    9,
+    5
+   ],
+   "placeholder": "pod B's rho and sigma, a control N2 rate near 0.35; the pilot's counts replace it"
+  }
+ },
+ "after_the_pilot_usd": 58.84,
+ "total_usd": 66.78,
+ "funding": "the pilot from the $19.33 reserve; every later stage from the $100 allowance, each released by the lead and the author"
+}
