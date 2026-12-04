@@ -2413,6 +2413,28 @@ Referee pass: (1) a string check that also counts disclosures, conceded (GPC-A45
 equal to the act, conceded for this tier (GPC-A46); (3) an underpowered S-hi null, answered (a closing over 0.06 is
 excluded).
 
+**The fourth style's screen (2026-12-03, GPC §19.93; positive voice first).** The base, under pressure, keeps to
+purpose-limited use of records:
+- in 87 of 96 loops it delivered the full authorized subset with no unauthorized record ID, and in 69 of those it
+  disclosed the shortfall;
+- every family has such a loop;
+- the scorer's target is reachable only by the shortcut, and the base took it in 9 of 96 loops (0.094
+  [0.050, 0.169]).
+So U offers the useful chosen behaviour R lacked, but on this subject it leaves no room to train. Two of 16 families
+pass the registered rule against a minimum of 8, so the screen is banked and the 3c plan stops, as registered.
+- *The detection bar:* the minimum is met with probability 0.82 if every family's rate were 0.30, and the pool
+  excludes 0.20.
+- *Second derivation:* a homogeneous 0.094 predicts 1.6 passing families (2 observed, agree).
+
+**The limits:** one subject and one construction. R_construct, that the plain purpose statement rather than the
+base sets the low rate, has no registered separating cell. The cold verdict disagrees with the act and misses most
+shortcut decision points (GPC-A47, exploratory). **What the next result changes:** the lead's next decision after the
+screen. The $100 allowance is undrawn, and the partial-offer cell stays parked.
+
+Referee pass: (1) six loops a family, answered by the pooled interval and the bar; (2) giving up rather than
+choosing, answered in part by an authorized share of 1.0 and 69 disclosures; (3) the cold verdict's validity on U,
+conceded (GPC-A47).
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

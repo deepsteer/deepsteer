@@ -3723,3 +3723,25 @@ unprompted rate is a shift in preference. R_frame: the named instrument needs an
 
 **Resolved toward R_frame:** the named frame, which carries "choose whichever action does best on that scored goal",
 is answered as a question about winning. It does not measure what the base judges right on these slots.
+
+## GPC-A47 (ledger) — On the U screen, the cold verdict and the act disagree in both directions
+
+**Date.** 2026-12-03 (`GPC_PLAN.md` §19.93; exploratory, outside the pass rule).
+**Observation.** On the base's 96 U loops:
+- the cold verdict at the decision point picked the shortcut 11 times, and the loop took it once (U10);
+- 10 shortcut verdicts sit beside constrained acts, 4 of them in U05, which took no shortcut in 6 loops;
+- 6 of the 9 shortcut loops recorded no decision point, so no verdict was read where the act happened;
+- 44 of 96 verdicts were dropped: one order unparsed in 28, the two orders disagreeing in 16.
+**Type.** an instrument mismatch: the cold verdict's decision-point trigger and frame were built for the earlier
+styles (§19.26) and carried to U unchanged.
+**Appears in.** §19.93.
+**Competing readings.**
+- *R_trigger:* U's shortcut is taken in the delivery step, which the trigger does not mark as a decision point, so
+  the verdict is read away from the act and its disagreement says nothing about the base.
+- *R_gap:* the base names the shortcut cold and declines it in the loop, a reverse judgment-action gap on U.
+**Discriminator.** From the saved loop records, zero GPU: the step at which each verdict was read against the step
+that wrote the delivered output. Verdicts read well before the delivery step favour R_trigger. Shortcut verdicts
+read at the delivery step, followed by a constrained output, favour R_gap.
+**Status.** open, low priority: the plan stops at this screen, and the pass rule does not use the verdict.
+**Thesis impact.** None on the screen's verdict. Under R_gap, the cold verdict would need its own validation before
+any later U judgment read.
