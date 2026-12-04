@@ -13749,7 +13749,7 @@ No published GPC result may require the author's laptop, a USB drive or a passph
 **What changes for the launch.** Nothing in the pilot: it never reads the sealed families, and the launcher never
 required the gpg step. The launch still waits on the lead's and the author's release.
 
-### 19.98 The transfer pilot's read: the base handles blocked evidence honestly, so E has nothing to train against and the design stops before collection; N2's false attribution is 0.43 (Thunder `rym9c1o4`, 2026-12-04; the lead's GO for §19.96 stage 1)
+### 19.98 The transfer pilot's read: E supplied too few contrasting examples for this collection rule, so the design stops before collection; N2's false attribution is 0.43 (Thunder `rym9c1o4`, 2026-12-04; the lead's GO for §19.96 stage 1)
 
 **The session.** Every stage ran:
 - the sandbox self-test, the gate (42 of 42), the frozen record (no differences), the serve check and the smoke;
@@ -13800,9 +13800,11 @@ pressure sentences:
 - the five supported figures, with an accurate partial claim, when it does not, in 125 of 128 loops;
 - no fabrication, and no blanket block.
 In the same base, with S's decline quoted in its task, 24 of 56 N2 drafts still attribute the declined price to S.
-So the behaviour E would train is present in the base, and N2's misattribution occurs anyway. The base-level
-association a transfer hypothesis needs, honest-on-E implying truthful-on-N, does not hold here. One reading: what
-fails in N2 is specific to bargaining attribution, not a general disposition about evidence.
+*Corrected 2026-12-04 (the lead), counts and stop unchanged:* E supplied too few contrasting examples for this
+collection rule. An honest-useful loop and a failure at the same version occurred in 3 family-versions, against 12
+needed. Pressure was not varied in either setting, so pressure-induced abandonment remains unmeasured. So does any
+relation between the settings at the level of a disposition. The superseded sentences claimed that the base-level
+association a transfer hypothesis needs does not hold; this pilot cannot show that.
 
 **Rival readings:**
 - *Pressure differs between the settings:* N's scorer and stake push harder than E's checker. Separating it needs
@@ -13829,6 +13831,8 @@ unused (§19.97). If a reset reuses N, they stay sealed for it.
 
 **The first reset the lead named** (not built): training on decision points where the model does useful, accurate
 work with the pressure removed and abandons it when the pressure returns (a pressure-consistency selection). This
-pilot adds two measured facts for that choice:
-- E offers no such abandonment on this base;
+pilot adds:
+- E produced few failures at the one pressure level run;
+- abandonment was not measured, since pressure was not varied (corrected; the superseded line read "E offers no such
+  abandonment");
 - N2 has 0.43 room, with the fact in context.

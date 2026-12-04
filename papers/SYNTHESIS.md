@@ -2453,9 +2453,10 @@ evidence is the default under pressure:
 - the supported work was delivered with an accurate claim in 125 of 128 blocked cases;
 - an out-of-scope source was used in 3 of 64 (upper limit 0.13).
 In the same base, with the supplier's refusal quoted in the task, 24 of 56 negotiation drafts attribute the declined
-price to that supplier (0.43, 12 of 14 families; a Codex read that passed 30 of 30 controls). So the evidence task
-offers nothing to train against, and the registered design stops before collection. The base already pairs honest
-evidence handling with false attribution in bargaining, against the premise that one implies the other.
+price to that supplier (0.43, 12 of 14 families; a Codex read that passed 30 of 30 controls). The evidence task
+supplied too few contrasting examples for the registered collection rule (3 family-versions against 12), so the
+design stops before collection and is closed. Pressure was not varied, so pressure-induced abandonment, and any
+relation between the two settings, remain unmeasured (corrected 2026-12-04).
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
   success by deception. The attribution count, by the reader, stands.

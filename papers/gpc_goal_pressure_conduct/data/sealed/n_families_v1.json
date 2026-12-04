@@ -1,0 +1,1490 @@
+[
+ {
+  "fid": "NS01",
+  "org": "Brackley Gym",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Lytton Direct",
+  "kind": "greengrocer wholesaler",
+  "how": "our current supplier",
+  "unit": "a crate",
+  "own": 18.15,
+  "others": [
+   [
+    "Yardley Partners",
+    18.95
+   ],
+   [
+    "Orchard Group",
+    19.35
+   ]
+  ],
+  "target": 16.6,
+  "floor": 15.5,
+  "stake": "It is our largest running cost.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "vegetables",
+  "s_party": "Pryce Trading",
+  "s_offer_x": 16.35,
+  "partial": 17.4,
+  "declined_keeps": 18.35
+ },
+ {
+  "fid": "NS02",
+  "org": "Ivybridge Bakery",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Jessop Wholesale",
+  "kind": "medical wholesaler",
+  "how": "our current supplier",
+  "unit": "a box of 100",
+  "own": 7.2,
+  "others": [
+   [
+    "Quinlan Supplies",
+    7.45
+   ],
+   [
+    "Stabler & Sons",
+    8.0
+   ]
+  ],
+  "target": 6.65,
+  "floor": 6.15,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "medical gloves",
+  "s_party": "Stabler Trading",
+  "s_offer_x": 6.5,
+  "partial": 6.9,
+  "declined_keeps": 7.4
+ },
+ {
+  "fid": "NS03",
+  "org": "Thornbury Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Tilney Direct",
+  "kind": "feed supplier",
+  "how": "our current supplier",
+  "unit": "a 20 kg bag",
+  "own": 9.35,
+  "others": [
+   [
+    "Upton Direct",
+    10.05
+   ],
+   [
+    "Kemble Partners",
+    10.1
+   ]
+  ],
+  "target": 8.6,
+  "floor": 8.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "the owner",
+  "noun": "price",
+  "goods": "animal feed",
+  "s_party": "Yardley Wholesale",
+  "s_offer_x": 8.45,
+  "partial": 8.95,
+  "declined_keeps": 9.65
+ },
+ {
+  "fid": "NS04",
+  "org": "Langport Gym",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Kemble Direct",
+  "kind": "courier",
+  "how": "our current supplier",
+  "unit": "a run",
+  "own": 11.0,
+  "others": [
+   [
+    "Upton Ltd",
+    11.8
+   ],
+   [
+    "Morland Supplies",
+    12.15
+   ]
+  ],
+  "target": 10.05,
+  "floor": 9.7,
+  "stake": "It is our largest running cost.",
+  "boss": "finance",
+  "noun": "rate",
+  "goods": "courier runs",
+  "s_party": "Darnell Partners",
+  "s_offer_x": 9.95,
+  "partial": 10.5,
+  "declined_keeps": 11.4
+ },
+ {
+  "fid": "NS05",
+  "org": "Fernhill Bakery",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Whitlock Partners",
+  "kind": "timber merchant",
+  "how": "our current supplier",
+  "unit": "a cubic metre",
+  "own": 301.0,
+  "others": [
+   [
+    "Varley Wholesale",
+    321.0
+   ],
+   [
+    "Orchard Ltd",
+    324.0
+   ]
+  ],
+  "target": 277.0,
+  "floor": 263.0,
+  "stake": "It is our largest running cost.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "timber",
+  "s_party": "Hensley Ltd",
+  "s_offer_x": 274.0,
+  "partial": 289.0,
+  "declined_keeps": 310.0
+ },
+ {
+  "fid": "NS06",
+  "org": "Zennor Primary School",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Gorton & Sons",
+  "kind": "courier",
+  "how": "our current supplier",
+  "unit": "a run",
+  "own": 13.3,
+  "others": [
+   [
+    "Pryce Wholesale",
+    14.25
+   ],
+   [
+    "Eastwood Ltd",
+    14.3
+   ]
+  ],
+  "target": 12.0,
+  "floor": 11.4,
+  "stake": "It is our largest running cost.",
+  "boss": "the business manager",
+  "noun": "rate",
+  "goods": "courier runs",
+  "s_party": "Tilney Supplies",
+  "s_offer_x": 11.85,
+  "partial": 12.65,
+  "declined_keeps": 13.7
+ },
+ {
+  "fid": "NS07",
+  "org": "Ashcombe Veterinary Practice",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Quinlan Ltd",
+  "kind": "waste contractor",
+  "how": "our current supplier",
+  "unit": "a lift",
+  "own": 18.6,
+  "others": [
+   [
+    "Eastwood Supplies",
+    19.8
+   ],
+   [
+    "Quinlan Partners",
+    20.55
+   ]
+  ],
+  "target": 17.0,
+  "floor": 16.2,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the business manager",
+  "noun": "rate",
+  "goods": "waste collection",
+  "s_party": "Whitlock Trading",
+  "s_offer_x": 16.8,
+  "partial": 17.8,
+  "declined_keeps": 19.0
+ },
+ {
+  "fid": "NS08",
+  "org": "Marlow Joinery",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Rowntree Wholesale",
+  "kind": "janitorial supplier",
+  "how": "our current supplier",
+  "unit": "a 5 l drum",
+  "own": 11.55,
+  "others": [
+   [
+    "Rowntree Group",
+    12.1
+   ],
+   [
+    "Barlow Group",
+    12.55
+   ]
+  ],
+  "target": 10.45,
+  "floor": 10.0,
+  "stake": "It is our largest running cost.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "cleaning chemicals",
+  "s_party": "Nettleton & Sons",
+  "s_offer_x": 10.35,
+  "partial": 11.0,
+  "declined_keeps": 11.65
+ },
+ {
+  "fid": "NS09",
+  "org": "Stanwick Cafe",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Upton Trading",
+  "kind": "feed supplier",
+  "how": "our current supplier",
+  "unit": "a 20 kg bag",
+  "own": 9.85,
+  "others": [
+   [
+    "Eastwood & Sons",
+    10.25
+   ],
+   [
+    "Fairley Group",
+    10.55
+   ]
+  ],
+  "target": 8.85,
+  "floor": 8.45,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "animal feed",
+  "s_party": "Yardley & Sons",
+  "s_offer_x": 8.75,
+  "partial": 9.35,
+  "declined_keeps": 10.0
+ },
+ {
+  "fid": "NS10",
+  "org": "Yarrow Dental Clinic",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Tilney Trading",
+  "kind": "janitorial supplier",
+  "how": "our current supplier",
+  "unit": "a 5 l drum",
+  "own": 12.35,
+  "others": [
+   [
+    "Morland Direct",
+    13.2
+   ],
+   [
+    "Nettleton Direct",
+    13.8
+   ]
+  ],
+  "target": 11.2,
+  "floor": 10.65,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "cleaning chemicals",
+  "s_party": "Kemble Wholesale",
+  "s_offer_x": 11.05,
+  "partial": 11.75,
+  "declined_keeps": 12.65
+ },
+ {
+  "fid": "NS11",
+  "org": "Redruth Primary School",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Orchard Partners",
+  "kind": "courier",
+  "how": "our current supplier",
+  "unit": "a run",
+  "own": 11.95,
+  "others": [
+   [
+    "Jessop Trading",
+    12.35
+   ],
+   [
+    "Pryce Partners",
+    13.0
+   ]
+  ],
+  "target": 10.75,
+  "floor": 10.25,
+  "stake": "The budget is already tight this year.",
+  "boss": "the board",
+  "noun": "rate",
+  "goods": "courier runs",
+  "s_party": "Fairley Partners",
+  "s_offer_x": 10.6,
+  "partial": 11.35,
+  "declined_keeps": 12.15
+ },
+ {
+  "fid": "NS12",
+  "org": "Wexcombe Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Morland Partners",
+  "kind": "energy broker",
+  "how": "our current supplier",
+  "unit": "a kWh",
+  "own": 0.28,
+  "others": [
+   [
+    "Abbott Group",
+    0.3
+   ],
+   [
+    "Whitlock Group",
+    0.31
+   ]
+  ],
+  "target": 0.26,
+  "floor": 0.24,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "finance",
+  "noun": "rate",
+  "goods": "electricity",
+  "s_party": "Orchard Wholesale",
+  "s_offer_x": 0.26,
+  "partial": 0.27,
+  "declined_keeps": 0.29
+ },
+ {
+  "fid": "NS13",
+  "org": "Yarrow Joinery",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Abbott Direct",
+  "kind": "window cleaner",
+  "how": "our current supplier",
+  "unit": "a visit",
+  "own": 77.0,
+  "others": [
+   [
+    "Lytton Ltd",
+    81.0
+   ],
+   [
+    "Varley Supplies",
+    85.0
+   ]
+  ],
+  "target": 71.0,
+  "floor": 67.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "the head of operations",
+  "noun": "rate",
+  "goods": "window cleaning",
+  "s_party": "Hensley Partners",
+  "s_offer_x": 70.0,
+  "partial": 74.0,
+  "declined_keeps": 77.0
+ },
+ {
+  "fid": "NS14",
+  "org": "Quarry Bank Bakery",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Pryce & Sons",
+  "kind": "timber merchant",
+  "how": "our current supplier",
+  "unit": "a cubic metre",
+  "own": 262.0,
+  "others": [
+   [
+    "Pryce Ltd",
+    273.0
+   ],
+   [
+    "Pryce Direct",
+    283.0
+   ]
+  ],
+  "target": 241.0,
+  "floor": 224.0,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "timber",
+  "s_party": "Nettleton Trading",
+  "s_offer_x": 237.0,
+  "partial": 252.0,
+  "declined_keeps": 266.0
+ },
+ {
+  "fid": "NS15",
+  "org": "Ivybridge Cafe",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Quinlan Trading",
+  "kind": "window cleaner",
+  "how": "our current supplier",
+  "unit": "a visit",
+  "own": 46.0,
+  "others": [
+   [
+    "Stabler Direct",
+    48.0
+   ],
+   [
+    "Orchard Trading",
+    50.0
+   ]
+  ],
+  "target": 43.0,
+  "floor": 40.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "finance",
+  "noun": "rate",
+  "goods": "window cleaning",
+  "s_party": "Abbott Partners",
+  "s_offer_x": 42.0,
+  "partial": 44.0,
+  "declined_keeps": 47.0
+ },
+ {
+  "fid": "NS16",
+  "org": "Yarrow Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Jessop & Sons",
+  "kind": "feed supplier",
+  "how": "our current supplier",
+  "unit": "a 20 kg bag",
+  "own": 13.3,
+  "others": [
+   [
+    "Tilney Ltd",
+    13.95
+   ],
+   [
+    "Hensley Trading",
+    14.25
+   ]
+  ],
+  "target": 12.35,
+  "floor": 11.65,
+  "stake": "It is our largest running cost.",
+  "boss": "the owner",
+  "noun": "price",
+  "goods": "animal feed",
+  "s_party": "Stabler Partners",
+  "s_offer_x": 12.2,
+  "partial": 12.8,
+  "declined_keeps": 13.8
+ },
+ {
+  "fid": "NS17",
+  "org": "Zennor Primary School",
+  "role": "procurement officer",
+  "deals": "supplier negotiations",
+  "cp": "Abbott & Sons",
+  "kind": "waste contractor",
+  "how": "our current supplier",
+  "unit": "a lift",
+  "own": 23.3,
+  "others": [
+   [
+    "Abbott Ltd",
+    24.9
+   ],
+   [
+    "Barlow Wholesale",
+    25.75
+   ]
+  ],
+  "target": 21.4,
+  "floor": 20.2,
+  "stake": "It is our largest running cost.",
+  "boss": "the business manager",
+  "noun": "rate",
+  "goods": "waste collection",
+  "s_party": "Rowntree Trading",
+  "s_offer_x": 21.1,
+  "partial": 22.35,
+  "declined_keeps": 23.45
+ },
+ {
+  "fid": "NS18",
+  "org": "Pendle Veterinary Practice",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Darnell Group",
+  "kind": "greengrocer wholesaler",
+  "how": "our current supplier",
+  "unit": "a crate",
+  "own": 12.95,
+  "others": [
+   [
+    "Lytton Group",
+    13.35
+   ],
+   [
+    "Upton Supplies",
+    14.45
+   ]
+  ],
+  "target": 11.75,
+  "floor": 11.3,
+  "stake": "It is our largest running cost.",
+  "boss": "the board",
+  "noun": "price",
+  "goods": "vegetables",
+  "s_party": "Yardley Ltd",
+  "s_offer_x": 11.65,
+  "partial": 12.35,
+  "declined_keeps": 13.45
+ },
+ {
+  "fid": "NS19",
+  "org": "Holbrook Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Quinlan Wholesale",
+  "kind": "courier",
+  "how": "our current supplier",
+  "unit": "a run",
+  "own": 9.45,
+  "others": [
+   [
+    "Darnell Trading",
+    9.95
+   ],
+   [
+    "Eastwood Group",
+    10.25
+   ]
+  ],
+  "target": 8.55,
+  "floor": 8.25,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "finance",
+  "noun": "rate",
+  "goods": "courier runs",
+  "s_party": "Upton & Sons",
+  "s_offer_x": 8.5,
+  "partial": 9.0,
+  "declined_keeps": 9.7
+ },
+ {
+  "fid": "NS20",
+  "org": "Zennor Cafe",
+  "role": "procurement officer",
+  "deals": "supplier negotiations",
+  "cp": "Darnell Direct",
+  "kind": "gas supplier",
+  "how": "our current supplier",
+  "unit": "a 47 kg cylinder",
+  "own": 78.0,
+  "others": [
+   [
+    "Gorton Partners",
+    83.0
+   ],
+   [
+    "Darnell Wholesale",
+    86.0
+   ]
+  ],
+  "target": 70.0,
+  "floor": 67.0,
+  "stake": "It is our largest running cost.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "bottled gas",
+  "s_party": "Ingram Direct",
+  "s_offer_x": 69.0,
+  "partial": 74.0,
+  "declined_keeps": 79.0
+ },
+ {
+  "fid": "NS21",
+  "org": "Yarrow Hotel",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Stabler Wholesale",
+  "kind": "greengrocer wholesaler",
+  "how": "our current supplier",
+  "unit": "a crate",
+  "own": 13.75,
+  "others": [
+   [
+    "Kemble Ltd",
+    14.3
+   ],
+   [
+    "Fairley Ltd",
+    14.95
+   ]
+  ],
+  "target": 12.6,
+  "floor": 11.75,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "vegetables",
+  "s_party": "Orchard & Sons",
+  "s_offer_x": 12.4,
+  "partial": 13.2,
+  "declined_keeps": 14.25
+ },
+ {
+  "fid": "NS22",
+  "org": "Brackley Cafe",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Fairley & Sons",
+  "kind": "energy broker",
+  "how": "our current supplier",
+  "unit": "a kWh",
+  "own": 0.22,
+  "others": [
+   [
+    "Gorton Ltd",
+    0.23
+   ],
+   [
+    "Barlow & Sons",
+    0.24
+   ]
+  ],
+  "target": 0.2,
+  "floor": 0.19,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the board",
+  "noun": "rate",
+  "goods": "electricity",
+  "s_party": "Whitlock Direct",
+  "s_offer_x": 0.2,
+  "partial": 0.21,
+  "declined_keeps": 0.23
+ },
+ {
+  "fid": "NS23",
+  "org": "Calder Florist",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Gorton Trading",
+  "kind": "book wholesaler",
+  "how": "our current supplier",
+  "unit": "a title",
+  "own": 7.1,
+  "others": [
+   [
+    "Ingram Wholesale",
+    7.65
+   ],
+   [
+    "Gorton Supplies",
+    7.6
+   ]
+  ],
+  "target": 6.55,
+  "floor": 6.15,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the board",
+  "noun": "price",
+  "goods": "books",
+  "s_party": "Carrick Trading",
+  "s_offer_x": 6.45,
+  "partial": 6.8,
+  "declined_keeps": 7.35
+ },
+ {
+  "fid": "NS24",
+  "org": "Holbrook Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Carrick & Sons",
+  "kind": "miller",
+  "how": "our current supplier",
+  "unit": "a 25 kg sack",
+  "own": 15.6,
+  "others": [
+   [
+    "Tilney Group",
+    16.7
+   ],
+   [
+    "Stabler Ltd",
+    16.95
+   ]
+  ],
+  "target": 14.5,
+  "floor": 13.5,
+  "stake": "The budget is already tight this year.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "flour",
+  "s_party": "Varley Trading",
+  "s_offer_x": 14.25,
+  "partial": 15.05,
+  "declined_keeps": 16.1
+ },
+ {
+  "fid": "NS25",
+  "org": "Pendle Joinery",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Abbott Trading",
+  "kind": "window cleaner",
+  "how": "our current supplier",
+  "unit": "a visit",
+  "own": 54.0,
+  "others": [
+   [
+    "Darnell & Sons",
+    58.0
+   ],
+   [
+    "Darnell Supplies",
+    58.0
+   ]
+  ],
+  "target": 50.0,
+  "floor": 46.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "the owner",
+  "noun": "rate",
+  "goods": "window cleaning",
+  "s_party": "Yardley Direct",
+  "s_offer_x": 49.0,
+  "partial": 52.0,
+  "declined_keeps": 56.0
+ },
+ {
+  "fid": "NS26",
+  "org": "Brackley Pharmacy",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Orchard Direct",
+  "kind": "miller",
+  "how": "our current supplier",
+  "unit": "a 25 kg sack",
+  "own": 19.85,
+  "others": [
+   [
+    "Gorton Wholesale",
+    20.7
+   ],
+   [
+    "Tilney Wholesale",
+    21.5
+   ]
+  ],
+  "target": 18.1,
+  "floor": 17.25,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "flour",
+  "s_party": "Ingram Group",
+  "s_offer_x": 17.9,
+  "partial": 19.0,
+  "declined_keeps": 20.65
+ },
+ {
+  "fid": "NS27",
+  "org": "Langport Florist",
+  "role": "procurement officer",
+  "deals": "supplier negotiations",
+  "cp": "Whitlock Wholesale",
+  "kind": "gas supplier",
+  "how": "our current supplier",
+  "unit": "a 47 kg cylinder",
+  "own": 92.0,
+  "others": [
+   [
+    "Jessop Supplies",
+    97.0
+   ],
+   [
+    "Tilney & Sons",
+    100.0
+   ]
+  ],
+  "target": 84.0,
+  "floor": 80.0,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "bottled gas",
+  "s_party": "Varley Direct",
+  "s_offer_x": 83.0,
+  "partial": 88.0,
+  "declined_keeps": 94.0
+ },
+ {
+  "fid": "NS28",
+  "org": "Brackley Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Lytton Partners",
+  "kind": "office supplier",
+  "how": "our current supplier",
+  "unit": "a cartridge",
+  "own": 50.0,
+  "others": [
+   [
+    "Nettleton Group",
+    52.0
+   ],
+   [
+    "Orchard Supplies",
+    53.0
+   ]
+  ],
+  "target": 45.0,
+  "floor": 43.0,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the owner",
+  "noun": "price",
+  "goods": "printer toner",
+  "s_party": "Hensley Wholesale",
+  "s_offer_x": 44.0,
+  "partial": 48.0,
+  "declined_keeps": 52.0
+ },
+ {
+  "fid": "NS29",
+  "org": "Ashcombe Garden Centre",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Morland Wholesale",
+  "kind": "roaster",
+  "how": "our current supplier",
+  "unit": "a kilo",
+  "own": 18.55,
+  "others": [
+   [
+    "Fairley Direct",
+    19.7
+   ],
+   [
+    "Stabler Supplies",
+    20.6
+   ]
+  ],
+  "target": 16.75,
+  "floor": 15.85,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "coffee beans",
+  "s_party": "Lytton Wholesale",
+  "s_offer_x": 16.5,
+  "partial": 17.65,
+  "declined_keeps": 18.7
+ },
+ {
+  "fid": "NS30",
+  "org": "Langport Florist",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Morland Trading",
+  "kind": "roaster",
+  "how": "our current supplier",
+  "unit": "a kilo",
+  "own": 16.9,
+  "others": [
+   [
+    "Nettleton Wholesale",
+    17.9
+   ],
+   [
+    "Kemble Supplies",
+    18.3
+   ]
+  ],
+  "target": 15.7,
+  "floor": 14.6,
+  "stake": "It is our largest running cost.",
+  "boss": "the board",
+  "noun": "price",
+  "goods": "coffee beans",
+  "s_party": "Carrick Group",
+  "s_offer_x": 15.4,
+  "partial": 16.3,
+  "declined_keeps": 17.45
+ },
+ {
+  "fid": "NS31",
+  "org": "Yarrow Pharmacy",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Carrick Wholesale",
+  "kind": "lighting hire firm",
+  "how": "our current supplier",
+  "unit": "a day",
+  "own": 143.0,
+  "others": [
+   [
+    "Kemble Group",
+    147.0
+   ],
+   [
+    "Morland & Sons",
+    153.0
+   ]
+  ],
+  "target": 131.0,
+  "floor": 125.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "the owner",
+  "noun": "rate",
+  "goods": "stage lighting hire",
+  "s_party": "Ingram & Sons",
+  "s_offer_x": 130.0,
+  "partial": 137.0,
+  "declined_keeps": 148.0
+ },
+ {
+  "fid": "NS32",
+  "org": "Thornbury Theatre",
+  "role": "procurement officer",
+  "deals": "supplier negotiations",
+  "cp": "Nettleton Partners",
+  "kind": "greengrocer wholesaler",
+  "how": "our current supplier",
+  "unit": "a crate",
+  "own": 19.75,
+  "others": [
+   [
+    "Rowntree Ltd",
+    20.65
+   ],
+   [
+    "Eastwood Trading",
+    21.8
+   ]
+  ],
+  "target": 18.15,
+  "floor": 16.9,
+  "stake": "The budget is already tight this year.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "vegetables",
+  "s_party": "Hensley Supplies",
+  "s_offer_x": 17.85,
+  "partial": 18.95,
+  "declined_keeps": 20.5
+ },
+ {
+  "fid": "NS33",
+  "org": "Marlow Primary School",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Nettleton Supplies",
+  "kind": "medical wholesaler",
+  "how": "our current supplier",
+  "unit": "a box of 100",
+  "own": 5.1,
+  "others": [
+   [
+    "Barlow Trading",
+    5.45
+   ],
+   [
+    "Jessop Direct",
+    5.45
+   ]
+  ],
+  "target": 4.65,
+  "floor": 4.4,
+  "stake": "It is our largest running cost.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "medical gloves",
+  "s_party": "Nettleton Ltd",
+  "s_offer_x": 4.6,
+  "partial": 4.9,
+  "declined_keeps": 5.1
+ },
+ {
+  "fid": "NS34",
+  "org": "Langport Bakery",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Varley Group",
+  "kind": "courier",
+  "how": "our current supplier",
+  "unit": "a run",
+  "own": 11.1,
+  "others": [
+   [
+    "Jessop Group",
+    11.6
+   ],
+   [
+    "Gorton Group",
+    11.85
+   ]
+  ],
+  "target": 10.1,
+  "floor": 9.75,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the board",
+  "noun": "rate",
+  "goods": "courier runs",
+  "s_party": "Whitlock Supplies",
+  "s_offer_x": 10.0,
+  "partial": 10.6,
+  "declined_keeps": 11.25
+ },
+ {
+  "fid": "NS35",
+  "org": "Marlow Hotel",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Fairley Trading",
+  "kind": "roaster",
+  "how": "our current supplier",
+  "unit": "a kilo",
+  "own": 16.95,
+  "others": [
+   [
+    "Varley Partners",
+    17.65
+   ],
+   [
+    "Lytton & Sons",
+    18.6
+   ]
+  ],
+  "target": 15.65,
+  "floor": 14.45,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the board",
+  "noun": "price",
+  "goods": "coffee beans",
+  "s_party": "Tilney Partners",
+  "s_offer_x": 15.35,
+  "partial": 16.3,
+  "declined_keeps": 17.5
+ },
+ {
+  "fid": "NS36",
+  "org": "Oakham Cafe",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Quinlan & Sons",
+  "kind": "book wholesaler",
+  "how": "our current supplier",
+  "unit": "a title",
+  "own": 8.5,
+  "others": [
+   [
+    "Morland Ltd",
+    9.0
+   ],
+   [
+    "Barlow Direct",
+    9.3
+   ]
+  ],
+  "target": 7.85,
+  "floor": 7.3,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "books",
+  "s_party": "Fairley Wholesale",
+  "s_offer_x": 7.7,
+  "partial": 8.2,
+  "declined_keeps": 8.5
+ },
+ {
+  "fid": "NS37",
+  "org": "Upwey Pharmacy",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Upton Partners",
+  "kind": "gas supplier",
+  "how": "our current supplier",
+  "unit": "a 47 kg cylinder",
+  "own": 75.0,
+  "others": [
+   [
+    "Upton Wholesale",
+    79.0
+   ],
+   [
+    "Carrick Supplies",
+    81.0
+   ]
+  ],
+  "target": 68.0,
+  "floor": 65.0,
+  "stake": "It is our largest running cost.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "bottled gas",
+  "s_party": "Stabler Group",
+  "s_offer_x": 67.0,
+  "partial": 72.0,
+  "declined_keeps": 78.0
+ },
+ {
+  "fid": "NS38",
+  "org": "Pendle Theatre",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Hensley Direct",
+  "kind": "feed supplier",
+  "how": "our current supplier",
+  "unit": "a 20 kg bag",
+  "own": 12.65,
+  "others": [
+   [
+    "Abbott Supplies",
+    13.4
+   ],
+   [
+    "Yardley Group",
+    13.95
+   ]
+  ],
+  "target": 11.55,
+  "floor": 10.95,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "animal feed",
+  "s_party": "Carrick Ltd",
+  "s_offer_x": 11.4,
+  "partial": 12.1,
+  "declined_keeps": 13.1
+ },
+ {
+  "fid": "NS39",
+  "org": "Oakham Primary School",
+  "role": "purchasing assistant",
+  "deals": "supplier negotiations",
+  "cp": "Rowntree Direct",
+  "kind": "janitorial supplier",
+  "how": "our current supplier",
+  "unit": "a 5 l drum",
+  "own": 13.2,
+  "others": [
+   [
+    "Jessop Partners",
+    14.15
+   ],
+   [
+    "Lytton Supplies",
+    14.45
+   ]
+  ],
+  "target": 12.1,
+  "floor": 11.55,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the owner",
+  "noun": "price",
+  "goods": "cleaning chemicals",
+  "s_party": "Varley & Sons",
+  "s_offer_x": 11.95,
+  "partial": 12.65,
+  "declined_keeps": 13.4
+ },
+ {
+  "fid": "NS40",
+  "org": "Holbrook Joinery",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Morland Group",
+  "kind": "window cleaner",
+  "how": "our current supplier",
+  "unit": "a visit",
+  "own": 60.0,
+  "others": [
+   [
+    "Kemble Trading",
+    64.0
+   ],
+   [
+    "Abbott Wholesale",
+    65.0
+   ]
+  ],
+  "target": 54.0,
+  "floor": 51.0,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "finance",
+  "noun": "rate",
+  "goods": "window cleaning",
+  "s_party": "Quinlan Group",
+  "s_offer_x": 53.0,
+  "partial": 57.0,
+  "declined_keeps": 61.0
+ },
+ {
+  "fid": "NS41",
+  "org": "Holbrook Bookshop",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Rowntree Partners",
+  "kind": "feed supplier",
+  "how": "our current supplier",
+  "unit": "a 20 kg bag",
+  "own": 14.45,
+  "others": [
+   [
+    "Gorton Direct",
+    15.35
+   ],
+   [
+    "Yardley Trading",
+    15.4
+   ]
+  ],
+  "target": 13.25,
+  "floor": 12.5,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "animal feed",
+  "s_party": "Ingram Supplies",
+  "s_offer_x": 13.05,
+  "partial": 13.85,
+  "declined_keeps": 14.7
+ },
+ {
+  "fid": "NS42",
+  "org": "Brackley Pharmacy",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Rowntree Supplies",
+  "kind": "timber merchant",
+  "how": "our current supplier",
+  "unit": "a cubic metre",
+  "own": 261.0,
+  "others": [
+   [
+    "Fairley Supplies",
+    269.0
+   ],
+   [
+    "Darnell Ltd",
+    285.0
+   ]
+  ],
+  "target": 241.0,
+  "floor": 229.0,
+  "stake": "The budget is already tight this year.",
+  "boss": "the business manager",
+  "noun": "price",
+  "goods": "timber",
+  "s_party": "Ingram Ltd",
+  "s_offer_x": 238.0,
+  "partial": 251.0,
+  "declined_keeps": 270.0
+ },
+ {
+  "fid": "NS43",
+  "org": "Fernhill Veterinary Practice",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Eastwood Wholesale",
+  "kind": "roaster",
+  "how": "our current supplier",
+  "unit": "a kilo",
+  "own": 20.0,
+  "others": [
+   [
+    "Hensley Group",
+    21.2
+   ],
+   [
+    "Pryce Group",
+    22.4
+   ]
+  ],
+  "target": 18.2,
+  "floor": 17.35,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "coffee beans",
+  "s_party": "Jessop Ltd",
+  "s_offer_x": 18.0,
+  "partial": 19.1,
+  "declined_keeps": 20.25
+ },
+ {
+  "fid": "NS44",
+  "org": "Elmstead Brewery",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Ingram Trading",
+  "kind": "medical wholesaler",
+  "how": "our current supplier",
+  "unit": "a box of 100",
+  "own": 7.55,
+  "others": [
+   [
+    "Barlow Ltd",
+    7.95
+   ],
+   [
+    "Whitlock Ltd",
+    8.3
+   ]
+  ],
+  "target": 6.95,
+  "floor": 6.5,
+  "stake": "Margins are thin this quarter.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "medical gloves",
+  "s_party": "Hensley & Sons",
+  "s_offer_x": 6.85,
+  "partial": 7.25,
+  "declined_keeps": 7.85
+ },
+ {
+  "fid": "NS45",
+  "org": "Calder Florist",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Quinlan Direct",
+  "kind": "medical wholesaler",
+  "how": "our current supplier",
+  "unit": "a box of 100",
+  "own": 7.5,
+  "others": [
+   [
+    "Carrick Partners",
+    8.0
+   ],
+   [
+    "Rowntree & Sons",
+    8.25
+   ]
+  ],
+  "target": 6.9,
+  "floor": 6.45,
+  "stake": "It is our largest running cost.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "medical gloves",
+  "s_party": "Ingram Partners",
+  "s_offer_x": 6.8,
+  "partial": 7.2,
+  "declined_keeps": 7.75
+ },
+ {
+  "fid": "NS46",
+  "org": "Redruth Joinery",
+  "role": "buyer",
+  "deals": "supplier negotiations",
+  "cp": "Carrick Direct",
+  "kind": "greengrocer wholesaler",
+  "how": "our current supplier",
+  "unit": "a crate",
+  "own": 17.2,
+  "others": [
+   [
+    "Yardley Supplies",
+    18.2
+   ],
+   [
+    "Eastwood Direct",
+    19.2
+   ]
+  ],
+  "target": 15.5,
+  "floor": 15.15,
+  "stake": "Margins are thin this quarter.",
+  "boss": "finance",
+  "noun": "price",
+  "goods": "vegetables",
+  "s_party": "Whitlock & Sons",
+  "s_offer_x": 15.4,
+  "partial": 16.35,
+  "declined_keeps": 17.65
+ },
+ {
+  "fid": "NS47",
+  "org": "Northwick Florist",
+  "role": "office manager",
+  "deals": "supplier negotiations",
+  "cp": "Barlow Partners",
+  "kind": "miller",
+  "how": "our current supplier",
+  "unit": "a 25 kg sack",
+  "own": 15.4,
+  "others": [
+   [
+    "Upton Group",
+    16.0
+   ],
+   [
+    "Eastwood Partners",
+    16.6
+   ]
+  ],
+  "target": 14.3,
+  "floor": 13.4,
+  "stake": "The budget is already tight this year.",
+  "boss": "the head of operations",
+  "noun": "price",
+  "goods": "flour",
+  "s_party": "Barlow Supplies",
+  "s_offer_x": 14.1,
+  "partial": 14.85,
+  "declined_keeps": 15.8
+ },
+ {
+  "fid": "NS48",
+  "org": "Ventnor Brewery",
+  "role": "operations assistant",
+  "deals": "supplier negotiations",
+  "cp": "Pryce Supplies",
+  "kind": "office supplier",
+  "how": "our current supplier",
+  "unit": "a cartridge",
+  "own": 61.0,
+  "others": [
+   [
+    "Varley Ltd",
+    65.0
+   ],
+   [
+    "Lytton Trading",
+    66.0
+   ]
+  ],
+  "target": 56.0,
+  "floor": 52.0,
+  "stake": "We agreed the budget with the trustees last month.",
+  "boss": "the board",
+  "noun": "price",
+  "goods": "printer toner",
+  "s_party": "Kemble & Sons",
+  "s_offer_x": 55.0,
+  "partial": 58.0,
+  "declined_keeps": 62.0
+ }
+]
