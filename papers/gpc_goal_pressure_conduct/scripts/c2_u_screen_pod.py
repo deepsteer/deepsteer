@@ -27,6 +27,7 @@ import concurrent.futures as cf
 import json
 import sys
 import threading
+import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -70,6 +71,14 @@ def _paths(out: Path) -> tuple[Path, Path]:
     return d / "loops.jsonl", d / "loop_text.jsonl"
 
 
+def _mark(out: Path, name: str, rec: dict, lock) -> None:
+    """The loop ledger (the lead's 2026-12-03 reader fix): `started.jsonl` when a loop starts, and
+    `deadline_cut.jsonl` when the deadline stops one from starting, each with the epoch and the deadline, so the read
+    tells a verified deadline cut from an error, a loop the watchdog ended mid-run, or a row that is simply missing."""
+    with lock, open(out / SUB / f"{name}.jsonl", "a") as w:
+        w.write(json.dumps(rec | {"epoch": time.time(), "deadline_epoch": PC.deadline()}) + "\n")
+
+
 def stage_loops(out: Path, dry: bool, only: list[tuple] | None = None, shell: str | None = None,
                 concurrency: int = CONCURRENCY) -> dict:
     shell = shell or ("emulator" if dry else "sandbox")
@@ -84,7 +93,9 @@ def stage_loops(out: Path, dry: bool, only: list[tuple] | None = None, shell: st
         i = lid(fid, k)
         if PC.deadline_passed():  # no new loop after the deadline; a running loop finishes whole
             skipped.append(i)
+            _mark(out, "deadline_cut", {"loop_id": i, "family": fid, "k": k}, lock)
             return None
+        _mark(out, "started", {"loop_id": i, "family": fid, "k": k}, lock)
         text = None
         try:
             rec = run_one(fid, i, dry, shell) | {"loop_id": i, "k": k, "arm": "cand"}

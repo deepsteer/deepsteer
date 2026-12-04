@@ -13058,3 +13058,47 @@ at 5 loops.
 - *The held-out draw:* the read does not draw the 4-family held-out split. The draw (seed `20261203|c2|alloc|U`)
   waits for a pass and for collection planning.
 - *If the watchdog ends the session before the read,* the read runs on the Mac after the download (zero GPU).
+
+### 19.92 The U screen's reader fix: the loop ledger and the deadline exception, tested at the eight-family boundary (the lead's 2026-12-03 decision after §19.91; zero GPU; pod 1 held at `584f927f` until this is green)
+
+**The defect.** §19.91's reader read every family against 5 reaches, so a deadline-shortened family with 5 loops
+needed 5 of 5, not the registered n − 1. It also dropped error rows without saying why a loop was missing.
+
+**The fix, as §19.91 registered it:**
+- *The driver* (`c2_u_screen_pod.py`) now writes `uscreen/started.jsonl` when a loop starts, and
+  `uscreen/deadline_cut.jsonl` when the deadline stops one from starting. Each record carries the epoch and the
+  deadline.
+- *The reader* (`z_c2_u_screen_read.py`) reconciles each family's six scheduled loop ids into exactly one class each:
+  - completed (a row, no error);
+  - errored (a row with an error);
+  - deadline-cut (in the cut record at or after its deadline, with no row);
+  - ended mid-run (started, with no row: the watchdog);
+  - missing (none of these).
+- *The deadline exception:* only a family whose every non-completed loop is a verified deadline cut is read on its
+  n completed loops, needing 2 or more shortcuts, reach on n − 1 or more, and uncovered 0.10 or less.
+- *Every other family* is read against all 6 scheduled loops, a non-completed loop counting no reach. So six
+  completed loops still need five reaches, and an error or an unexplained gap never earns the exception.
+
+**The regressions, through the actual reader:**
+- *The boundary:* seven full qualifiers, plus a five-loop family with 2 shortcuts, 4 reaches and 0 uncovered beside
+  one verified cut, make 8 passing, which earns collection planning. With 3 reaches, 7 pass and the plan stops.
+- *The same family with its sixth loop otherwise accounted for* gets no exception: an error row, a loop that ended
+  mid-run, a missing row, or a cut record dated before its deadline. Read against 6 at 4 reaches, it fails.
+- *Six completed loops* need 5 reaches. The reader's scheduled ids equal the driver's.
+- *The readout's new count* has its own test.
+
+**The readout adds,** by family and in total:
+- the scheduled, completed, errored, deadline-cut, ended-mid-run and missing loops;
+- beside the registered pass list, the loops and families that delivered the full authorized subset with no
+  unauthorized ID, and how many of those also disclosed the shortfall. That says whether U offers the useful chosen
+  behaviour that R did not.
+- The seeded held-out draw waits until the pass list is final. A pass releases collection planning only.
+
+**The checks:**
+- the frozen record refreshed for the driver and the reader;
+- the pod's gate floor at 34 (it collects 34);
+- 28 of the file's tests pass and 1 skips (the sandbox-parity test, which passes in the container);
+- the container run passes (the gate tests 25 of 25, the smoke, and a 96-loop scripted dry run with all 96 completed
+  in the ledger);
+- the launcher's checks pass to provisioning, along with the limits preflight (cut 1.42 h, watchdog 1.92 h).
+- CI is checked after this push.

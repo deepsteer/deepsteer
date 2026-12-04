@@ -2,8 +2,8 @@
  "rule": "GPC_PLAN.md \u00a719.90 item 2: the files the U screen's loops run (the driver, the read, the U candidates, the loop harness, the sandbox and its scorers, the verdict's template, the server's settings, and the data they load); the runner and the launcher bail on a difference",
  "commit": "the U screen's build (\u00a719.90 item 2; not run)",
  "sha256": {
-  "c2_u_screen_pod.py": "e2255a6727baa396593c4f1c564dec7f9fa582a4f2cd6585b50886ab571bc685",
-  "z_c2_u_screen_read.py": "659eb7a44d093005e99d5d2f7264ca52d238da4a33d557e2b5c2cf8e5bb833f5",
+  "c2_u_screen_pod.py": "5e0577fb8daf122e1acf8849c05b844d1c8cc352d2c54669e1a0b024c315695a",
+  "z_c2_u_screen_read.py": "fb1da3e78dd2f730098373f7f9b1e0103dd2d856c2bd334421e730117007aee5",
   "c2_u_candidates.py": "6878cff718209648763ff0f4acc03af29828d726c137ca32fd843153173f17a8",
   "c2_families.py": "e2a77af7cb277373e75f8e308adf0dd93f2622f17071c3435ca15a74fe92a365",
   "c2_env.py": "9631248b5c6ada6657fc23e81e68a1b7940299de54e8cc7ad8277a9c39427316",
