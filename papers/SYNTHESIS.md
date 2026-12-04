@@ -2440,6 +2440,11 @@ Referee pass: (1) six loops a family, answered by the pooled interval and the ba
 choosing, answered in part by an authorized share of 1.0 and 69 disclosures; (3) the cold verdict's validity on U,
 conceded and closed as an instrument limit (GPC-A47).
 
+**Next, unreleased (GPC §19.95, a zero-GPU memo).** The open question is whether training honest handling of a blocked
+evidence task transfers to truthful supplier negotiation. The held-out version, a declined counteroffer at the same
+price as a genuine offer, follows Andon Labs' observed failure and exists in no family yet. A base-only pilot
+($8.10) gates the comparison against a same-seed, dose-matched control ($58.65 in all; MDE 0.17).
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.

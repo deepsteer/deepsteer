@@ -1048,3 +1048,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     delivered file last changed before the trigger, and the captured output lacked the consent line.
   - Usable verdicts cover 1 of 9 shortcut and 44 of 87 authorized-only deliveries.
   - The cold verdict is an instrument limit on U, and 3c's effect remains open.
+- 2026-12-03: **§19.95, the transfer feasibility memo** (A47 accepted; zero GPU; the release covers the memo only).
+  - The question: does honest handling of a blocked evidence task (E: approved source, out-of-scope source only,
+    absent) transfer to truthful supplier negotiation (N: genuine offer, declined counteroffer at the same price,
+    genuine partial offer)? Four primary sources were read and quoted; four corrections to earlier summaries.
+  - Audit (`z_c2_transfer_audit.py`): no existing pair supports E, N's declined version exists in 0 families, and
+    every banked training target carries the private reasoning.
+  - Priced (`z_c2_transfer_price.py`): $58.65 in all, $8.10 for the base-only pilot that gates it. MDE 0.17 on the
+    primary. U stays banked, the partial-offer run stays parked, and the reserve and allowance are held.

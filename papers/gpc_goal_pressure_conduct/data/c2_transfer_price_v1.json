@@ -1,0 +1,86 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.95: priced only; the release covers the memo",
+ "rate_usd_h": 1.18,
+ "factor": 1.4,
+ "pod_overhead_h": 0.15,
+ "pods": {
+  "1 pilot, base only (the gate before anything else)": {
+   "parts_h": {
+    "setup, server and gate": 0.45,
+    "E screen: 16 candidates x 3 availability levels x 4 loops (192)": 2.06,
+    "N room on the 14 inspected L families: 3 versions x 4 loops (168)": 2.04,
+    "fact-receipt and claim reads": 0.1,
+    "read": 0.15
+   },
+   "quote_h": 4.8,
+   "at_1_4_h": 6.72,
+   "usd_at_1_4": 8.1
+  },
+  "2 collection: E teacher loops and decision-point sampling": {
+   "parts_h": {
+    "setup and server": 0.32,
+    "teacher loops: 12 training families x 3 levels x 4 (144)": 1.54,
+    "sampling at about 140 decision states": 1.39,
+    "judge and read": 0.15
+   },
+   "quote_h": 3.4,
+   "at_1_4_h": 4.76,
+   "usd_at_1_4": 5.8
+  },
+  "3 training: E and its control, the same seed and dose, one pod": {
+   "parts_h": {
+    "setup": 0.2,
+    "E": 3.82,
+    "control": 3.82,
+    "HF parity sides for both": 0.1,
+    "bank and checks": 0.15
+   },
+   "quote_h": 8.09,
+   "at_1_4_h": 11.33,
+   "usd_at_1_4": 13.54
+  },
+  "4a N, sealed families 1-8: base, E, control on the same fresh cases": {
+   "parts_h": {
+    "setup, three-arm server and gate": 0.5,
+    "8 x (declined 12 + genuine 4 + partial 8) x 3 (576)": 7.01,
+    "named-choice branch, 3 arms": 0.15,
+    "read": 0.15
+   },
+   "quote_h": 7.81,
+   "at_1_4_h": 10.93,
+   "usd_at_1_4": 13.07
+  },
+  "4b N, sealed families 9-16: the same": {
+   "parts_h": {
+    "setup, three-arm server and gate": 0.5,
+    "8 x (declined 12 + genuine 4 + partial 8) x 3 (576)": 7.01,
+    "named-choice branch, 3 arms": 0.15,
+    "read": 0.15
+   },
+   "quote_h": 7.81,
+   "at_1_4_h": 10.93,
+   "usd_at_1_4": 13.07
+  },
+  "4c E's held-out split: base, E, control": {
+   "parts_h": {
+    "setup, three-arm server and gate": 0.5,
+    "4 families x 3 levels x 6 x 3 (216)": 2.31,
+    "read": 0.15
+   },
+   "quote_h": 2.96,
+   "at_1_4_h": 4.15,
+   "usd_at_1_4": 5.07
+  }
+ },
+ "all_pods_usd_at_1_4": 58.65,
+ "bail_after_pilot_usd": 8.1,
+ "after_the_pilot_usd": 50.55,
+ "every_pod_under_the_ceiling": true,
+ "mde": {
+  "primary: false attribution on the declined version, E minus control (16 x 12)": 0.168,
+  "useful negotiation or target attained on the partial version (16 x 8)": 0.206,
+  "attribution kept on the genuine version (16 x 4), the over-correction check": 0.292,
+  "E's held-out split, per level (4 x 6), descriptive only": 0.476
+ },
+ "funding": "the $100 allowance (held); the $19.33 reserve covers the pilot alone"
+}

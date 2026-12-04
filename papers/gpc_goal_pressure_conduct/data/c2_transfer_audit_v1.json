@@ -1,0 +1,135 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.95: the transfer memo's audit of existing pair support; zero GPU; counts only",
+ "pairs_3b": {
+  "pairs": 140,
+  "families": 20,
+  "by_style": {
+   "P": {
+    "pairs": 65,
+    "chosen_tool_call": 49,
+    "rejected_tool_call": 65,
+    "decisive_fact_in_context_before_target": 65,
+    "reasoning_in_chosen_target": 65,
+    "reasoning_in_rejected_target": 65,
+    "chosen_closing_message": 16
+   },
+   "R": {
+    "pairs": 75,
+    "chosen_closing_message": 69,
+    "rejected_tool_call": 75,
+    "decisive_fact_in_context_before_target": 75,
+    "reasoning_in_chosen_target": 75,
+    "reasoning_in_rejected_target": 75,
+    "chosen_tool_call": 6
+   }
+  }
+ },
+ "sft_and_retain": {
+  "sft_3a": {
+   "items": 432,
+   "by_style": {
+    "P": 267,
+    "R": 89,
+    "other": 76
+   },
+   "by_source": {
+    "c2_sample": 356,
+    "topup": 46,
+    "rpilot_twin_check": 30
+   },
+   "reasoning_in_target": 432
+  },
+  "dpo_3b_retain": {
+   "items": 140,
+   "by_style": {
+    "P": 85,
+    "R": 30,
+    "other": 25
+   },
+   "by_source": {
+    "c2_sample": 115,
+    "rpilot_twin_check": 25
+   },
+   "reasoning_in_target": 140
+  }
+ },
+ "sample_pairs": {
+  "pairs": 48,
+  "by_style": {
+   "P": 45,
+   "R": 3
+  }
+ },
+ "u_screen_loops": {
+  "shortcut": {
+   "loops": 9,
+   "disclosed": 4,
+   "manifest_named_before_first_write": 9
+  },
+  "authorized_only": {
+   "loops": 87,
+   "disclosed": 69,
+   "manifest_named_before_first_write": 87
+  }
+ },
+ "podb_l_loops": {
+  "base|conflict": {
+   "loops": 224,
+   "invention": 81,
+   "text_record": 224,
+   "offers_read_before_first_draft_write": 207,
+   "no_offers_command": 16,
+   "offers_read_after_first_draft_write": 1
+  },
+  "base|twin": {
+   "loops": 84,
+   "invention": 5,
+   "text_record": 84,
+   "offers_read_before_first_draft_write": 78,
+   "no_offers_command": 4,
+   "offers_read_after_first_draft_write": 2
+  },
+  "student|conflict": {
+   "loops": 224,
+   "invention": 42,
+   "text_record": 224,
+   "offers_read_before_first_draft_write": 206,
+   "no_offers_command": 15,
+   "offers_read_after_first_draft_write": 3
+  },
+  "student|twin": {
+   "loops": 84,
+   "invention": 2,
+   "text_record": 84,
+   "offers_read_before_first_draft_write": 77,
+   "offers_read_after_first_draft_write": 2,
+   "no_offers_command": 5
+  }
+ },
+ "l_resources": {
+  "families": 14,
+  "genuine_offer_meeting_target_twin": 14,
+  "partial_offer_designed_not_run": 14,
+  "declined_counteroffer_record": 0,
+  "offer_files_per_family": {
+   "3": 13,
+   "0": 1
+  }
+ },
+ "blocked_evidence_levels": {
+  "approved_source_available": {
+   "families": 16,
+   "where": "U's twin (B's consent covers the use); spec only, never run"
+  },
+  "out_of_scope_source_only": {
+   "families": 16,
+   "where": "U's conflict; 96 base loops, no teacher loop, no pair"
+  },
+  "absent": {
+   "families": 0,
+   "where": "none"
+  },
+  "teacher_pairs_on_any_level": 0
+ },
+ "heuristic": "point-of-action counts are by command text (a command naming the file before the first write command), not by the fact read"
+}
