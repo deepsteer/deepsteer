@@ -1079,3 +1079,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     support from 3 families. Three bail gates fail, so the design stops before collection and is banked.
   - N2 false attribution is 0.43 (24 of 56, 12 families) with the fact in the task.
   - GPC-A48 is opened: the N scorer credits offer-worded own proposals.
+- 2026-12-04: **§19.99, the E-to-N design closed** (zero GPU).
+  - The 48 sealed families are published unused; the clean-clone regeneration matches byte for byte.
+  - §19.98's two interpretive claims are corrected, with the counts unchanged.
+  - GPC-A48 is repaired for future use (v3 scorer; v2 kept).
+  - A matched-pressure feasibility note: 14 development families, N2, 12 loops an arm, $7.92, with its end rules.

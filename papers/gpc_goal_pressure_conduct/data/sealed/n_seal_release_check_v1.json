@@ -1,0 +1,7 @@
+{
+ "seed_matches_commitment": true,
+ "rows_match_commitment": true,
+ "generator_matches_commitment": true,
+ "regenerates_byte_for_byte": true,
+ "passes": true
+}
