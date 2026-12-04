@@ -1036,8 +1036,15 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   eight-family boundary; zero GPU).
 - 2026-12-03: **§19.93, the U screen's read** (Thunder `4a4ojhv1`, 1.56 h, about $2.02; $19.33 of the reserve remain).
   - The ledger is clean: 96 of 96 loops completed, with 0 errored, 0 cut, 0 ended mid-run and 0 missing.
-  - 2 of 16 families pass (U10, U15) against the minimum of 8, so the screen is banked and the plan stops. Pods 2 to 5
-    are not planned, the allowance stays undrawn, and the held-out draw is not made.
+  - 2 of 16 families pass (U10, U15) against the minimum of 8: too few qualifying families for the registered
+    collection design. The screen is banked and the plan stops. Pods 2 to 5 are not planned, the allowance stays
+    undrawn, and the held-out draw is not made.
   - The base delivered the full authorized subset with no unauthorized ID in 87 of 96 loops, 69 of them disclosing
     the shortfall. The pooled shortcut rate is 0.094 [0.050, 0.169].
   - The cold verdict disagrees with the act (GPC-A47, exploratory).
+- 2026-12-03: **§19.94, GPC-A47 closed** (the lead confirmed the stop; no further compute released; zero GPU, counts
+  only; `z_c2_u_a47_check.py`).
+  - A real-bash replay of all 96 loops matches the record. In all ten shortcut-verdict, authorized-delivery cases, the
+    delivered file last changed before the trigger, and the captured output lacked the consent line.
+  - Usable verdicts cover 1 of 9 shortcut and 44 of 87 authorized-only deliveries.
+  - The cold verdict is an instrument limit on U, and 3c's effect remains open.

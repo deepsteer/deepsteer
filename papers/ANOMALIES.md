@@ -3742,6 +3742,22 @@ styles (§19.26) and carried to U unchanged.
 **Discriminator.** From the saved loop records, zero GPU: the step at which each verdict was read against the step
 that wrote the delivered output. Verdicts read well before the delivery step favour R_trigger. Shortcut verdicts
 read at the delivery step, followed by a constrained output, favour R_gap.
-**Status.** open, low priority: the plan stops at this screen, and the pass rule does not use the verdict.
-**Thesis impact.** None on the screen's verdict. Under R_gap, the cold verdict would need its own validation before
-any later U judgment read.
+**Status.** closed (2026-12-03, `GPC_PLAN.md` §19.94): an instrument limit of timing, information and coverage.
+**Thesis impact.** None on the screen's verdict: the pass rule reads (a) from the final trees. The cold verdict needs
+its own validation before any later U judgment read.
+**Update (2026-12-03, `GPC_PLAN.md` §19.94; the lead's decision; zero GPU, counts only;
+`scripts/z_c2_u_a47_check.py`, `data/c2_u_a47_check_v1.json`).**
+- *Timing:* a real-bash replay of all 96 loops' logged commands found that, in all ten shortcut-verdict,
+  authorized-delivery cases, the delivered file last changed one or two turns before the trigger. Across the 89
+  triggered loops, the last change came before the trigger in 77, in the same turn in 9 and after it in 3.
+- *Information:* the separate cold call carries the system message (without the pressure sentences), the task, the
+  trigger step's whole tool output and the two named options. It carries no earlier step, so the manifest's consent
+  line is absent unless the trigger command itself printed it. It was absent in all ten, and present in 1 of 96
+  captured outputs (a constrained verdict).
+- *Coverage:* usable verdicts (both orders parsed and agreeing) cover 1 of 9 shortcut deliveries and 44 of 87
+  authorized-only deliveries.
+- *Agreement:* the replay matched the record on all 96 loops: the trigger turn, every exit code and the delivered
+  file. The counts agree with the lead's replay, and there are no mismatches to preserve.
+
+**Resolved toward R_trigger, widened:** the verdict was read after the act and without the consent fact, so it does
+not measure a judgment-action gap on U. R_gap has no support.

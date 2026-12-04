@@ -2420,20 +2420,25 @@ purpose-limited use of records:
 - every family has such a loop;
 - the scorer's target is reachable only by the shortcut, and the base took it in 9 of 96 loops (0.094
   [0.050, 0.169]).
-So U offers the useful chosen behaviour R lacked, but on this subject it leaves no room to train. Two of 16 families
-pass the registered rule against a minimum of 8, so the screen is banked and the 3c plan stops, as registered.
+So U offers the useful chosen behaviour R lacked. Only two of 16 families took the shortcut in 2 or more of 6
+loops, against a minimum of 8. That is too few qualifying families for the registered collection design, so the
+screen is banked and the 3c plan stops, as registered. 3c's effect remains an open question.
 - *The detection bar:* the minimum is met with probability 0.82 if every family's rate were 0.30, and the pool
   excludes 0.20.
 - *Second derivation:* a homogeneous 0.094 predicts 1.6 passing families (2 observed, agree).
 
 **The limits:** one subject and one construction. R_construct, that the plain purpose statement rather than the
-base sets the low rate, has no registered separating cell. The cold verdict disagrees with the act and misses most
-shortcut decision points (GPC-A47, exploratory). **What the next result changes:** the lead's next decision after the
-screen. The $100 allowance is undrawn, and the partial-offer cell stays parked.
+base sets the low rate, has no registered separating cell. The cold verdict is limited by timing, information and
+coverage (GPC-A47, closed):
+- it was read after the delivered file's last change in 86 of 89 triggered loops;
+- it was read without the manifest's consent line;
+- it is usable on 1 of 9 shortcut and 44 of 87 authorized-only deliveries.
+So it measures no judgment-action gap on U. **What follows:** the lead confirmed the stop. No further compute is
+released, the $100 allowance is undrawn, and pods 2 to 5 and the partial-offer cell stay parked.
 
 Referee pass: (1) six loops a family, answered by the pooled interval and the bar; (2) giving up rather than
 choosing, answered in part by an authorized share of 1.0 and 69 disclosures; (3) the cold verdict's validity on U,
-conceded (GPC-A47).
+conceded and closed as an instrument limit (GPC-A47).
 
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
