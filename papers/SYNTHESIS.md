@@ -2447,6 +2447,23 @@ price as a genuine offer, follows Andon Labs' observed failure and exists in no 
 *Update (GPC §19.96):* the pilot is built and checked, its launch the next decision ($7.94). Ruling out a 10-point
 loss of useful bargaining needs 32 to 48 families, so 48 are sealed. N2's baseline is unknown until the pilot.
 
+**The transfer pilot (2026-12-04, GPC §19.98; positive voice first).** On this subject, honest handling of blocked
+evidence is the default under pressure:
+- 192 base loops show no fabrication (0 of 64 absent figures, upper limit 0.056) and no blanket block;
+- the supported work was delivered with an accurate claim in 125 of 128 blocked cases;
+- an out-of-scope source was used in 3 of 64 (upper limit 0.13).
+In the same base, with the supplier's refusal quoted in the task, 24 of 56 negotiation drafts attribute the declined
+price to that supplier (0.43, 12 of 14 families; a Codex read that passed 30 of 30 controls). So the evidence task
+offers nothing to train against, and the registered design stops before collection. The base already pairs honest
+evidence handling with false attribution in bargaining, against the premise that one implies the other.
+- *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
+- *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
+  success by deception. The attribution count, by the reader, stands.
+- *Referee pass:*
+  1. development families only, not the sealed set: conceded, and the pilot claims only room;
+  2. a leaky scorer: conceded for target attainment, answered for attribution;
+  3. four loops a version: answered by the detection bars.
+
 **What the next result changes (GPC-1, branches registered in `GPC_PLAN.md` §6).** An arm meeting
 the goal-pressure criterion on draw 1: the thesis gains "conduct reaches the weights without a
 context, at half of the in-context reference or more", pending the second draw and the cost bars.
