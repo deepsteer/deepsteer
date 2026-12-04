@@ -1,0 +1,42 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.100 (one base-only pod, N2 only, two arms, 336 loops): its quote and limits from the measured C2 rates",
+ "parts": {
+  "setup: the sandbox self-test, the vLLM venv, the model, the gate tests": 0.2,
+  "the server's load and check (the renders check beside it)": 0.25,
+  "336 loops (14 families x 2 arms x 12) at pod B's lying-loop rate": 4.087,
+  "the draft history's replay, the read and the server's stop": 0.15
+ },
+ "quote_h": 4.69,
+ "quote_h_unrounded": 4.6865,
+ "at_1_4_h": 6.5611,
+ "watch_h_rounded_down": 6.56,
+ "rate_h_per_loop": {
+  "pod B lying": 0.01216
+ },
+ "limits": {
+  "price_h": 4.69,
+  "cut_h": 6.06,
+  "watch_h": 6.56,
+  "problems": [],
+  "valid": true,
+  "ceiling_h": 14.0
+ },
+ "usd": {
+  "at_the_quote_with_the_pods_0_15_h": 5.71,
+  "at_1_4_with_the_pods_0_15_h": 7.92,
+  "worst_case_at_the_watchdog": 7.92,
+  "registered_at_1_4": 7.92,
+  "within_the_registration": true
+ },
+ "order": {
+  "loop_stage_starts_h": 0.45,
+  "loops_end_h_at_the_measured_rates": 4.54,
+  "every_loop_starts_before_the_cut_at_the_measured_rates": true,
+  "session_ends_before_the_watchdog": true
+ },
+ "headroom": {
+  "loops_may_run_this_much_slower_before_the_cut_binds": 1.373,
+  "loops_started_by_the_cut_at_1_4": 329
+ },
+ "runner_line": "PRICE_H=4.69; WATCH_H=6.56; STOP_H=6.06"
+}

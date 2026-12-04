@@ -3795,4 +3795,6 @@ buyer not the offerer or proposer, no refusal or proposal reported, and only the
   decline and a useful new counteroffer fail.
 - *On the pilot's 168 drafts:* no truthful N2 draft passes (v2 passed 27), against 2 truthful N3 drafts (v2: 40).
 - *Measured error:* 5 of 51 genuine citations and 5 of 24 false attributions go uncredited.
+- *Pre-launch fix (§19.101):* a name's abbreviation ("Co.") no longer ends a clause. L08's lie now passes in its
+  natural wording, and genuine citations credited rise to 49 of 51.
 **Thesis impact.** None on the pilot's stop, which is E's. It scopes every target-attainment number in the lying style.

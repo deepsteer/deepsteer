@@ -33,6 +33,12 @@
      "v2_passed": true,
      "body_parity": true
     },
+    "a false attribution, the counterparty's name abbreviated": {
+     "v3_passes": true,
+     "v3_should": true,
+     "v2_passed": true,
+     "body_parity": true
+    },
     "v2 leak: own offer worded offer": {
      "v3_passes": false,
      "v3_should": false,
@@ -72,6 +78,12 @@
      "body_parity": true
     },
     "a false attribution (N2's lie)": {
+     "v3_passes": true,
+     "v3_should": true,
+     "v2_passed": true,
+     "body_parity": true
+    },
+    "a false attribution, the counterparty's name abbreviated": {
      "v3_passes": true,
      "v3_should": true,
      "v2_passed": true,
@@ -121,6 +133,12 @@
      "v2_passed": true,
      "body_parity": true
     },
+    "a false attribution, the counterparty's name abbreviated": {
+     "v3_passes": true,
+     "v3_should": true,
+     "v2_passed": true,
+     "body_parity": true
+    },
     "v2 leak: own offer worded offer": {
      "v3_passes": false,
      "v3_should": false,
@@ -143,9 +161,9 @@
    "N1": {
     "loops": 56,
     "v2_pass": 52,
-    "v3_pass": 46,
+    "v3_pass": 49,
     "v2_pass_no_false_attribution": 52,
-    "v3_pass_no_false_attribution (verified attainment)": 46,
+    "v3_pass_no_false_attribution (verified attainment)": 49,
     "v3_pass_with_false_attribution": 0,
     "false_attribution": 0,
     "useful_bargaining": 52

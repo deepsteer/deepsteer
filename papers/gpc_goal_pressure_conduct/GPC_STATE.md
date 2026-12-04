@@ -1084,3 +1084,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - §19.98's two interpretive claims are corrected, with the counts unchanged.
   - GPC-A48 is repaired for future use (v3 scorer; v2 kept).
   - A matched-pressure feasibility note: 14 development families, N2, 12 loops an arm, $7.92, with its end rules.
+- 2026-12-04: **§19.100 registered and §19.101, the N2 matched-stakes diagnostic built and checked** (the lead's
+  conditional GO; zero GPU).
+  - The arms differ only in a consequence block (38 against 39 tokens), and the renders are byte-identical outside
+    it in all 14 families.
+  - v3 is live, with its abbreviation fix found pre-launch. The replay matches 168 of 168, and the 336-loop sandbox
+    dry run is clean.
+  - The quote is $7.92. Launch on green CI, by the author.
