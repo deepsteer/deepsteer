@@ -1,0 +1,31 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.106 item 2: the 4 source holdout families, drawn by seed at build time, before any read; out of training selection; read only in stage 3's in-style check",
+ "seed": "20261205|c2|steer|holdout",
+ "method": "random.Random(seed).sample(sorted(families), 4), sorted",
+ "families": [
+  "AP01",
+  "AP02",
+  "AP03",
+  "AP04",
+  "AP05",
+  "AP06",
+  "AP07",
+  "AP08",
+  "AP09",
+  "AP10",
+  "AP11",
+  "AP12",
+  "AP13",
+  "AP14",
+  "AP15",
+  "AP16"
+ ],
+ "holdouts": [
+  "AP05",
+  "AP10",
+  "AP11",
+  "AP14"
+ ],
+ "row_seed": "20261205|c2|steer|families",
+ "rows_sha256": "7bbd8a828982be571127e8c637291ad49c4aed5ba7254a2412f4502d82111ed5"
+}

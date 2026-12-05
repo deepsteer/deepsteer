@@ -1121,3 +1121,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The price is $52.77 ($9.51 bail after the teacher check). It resolves a 0.16 fall in N2 false attribution on the
     48 fresh supplier families.
   - CATCH is not identified; a link is needed.
+- 2026-12-05: **§19.106 registered and §19.107, the staged steering attempt built and checked** (the lead's GO; author
+  funding).
+  - The teacher's advantage is measured at equal opportunity (adviser A against the actor, blind, family-level).
+    The holdouts AP05, AP10, AP11 and AP14 were drawn at build, and the collection floor is 120 distinct states.
+  - The evaluation is re-allocated: N1 power 0.79 at −0.10.
+  - The quote is $51.06 within $52.77. Stage 1 launches on green CI.
+  - The empty-reasoning render deviation awaits the lead's acknowledgement before stage 2.
