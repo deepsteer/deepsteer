@@ -18,6 +18,15 @@ for f in data/c2_steer_checks_v1.json data/c2_steer_stage_price_v1.json data/c2_
   [ -s "$G/$f" ] || { echo "BAIL: $G/$f is missing (stage 1's download holds the set; z_c2_recipes_v2.py the retain)"; exit 1; }
 done
 [ ! -e "$G/outputs/c2_steer_train/steer_train" ] || { echo "BAIL: outputs/c2_steer_train already holds a training record; move it aside"; exit 1; }
+# the 120-state floor on what will actually train (§19.108): z_c2_steer_effective_floor.py, run on the Mac after
+# stage 1's download, must have passed on this very training set
+python3 - "$G" <<'PY' || { echo "BAIL: the effective 120-state floor has not passed on this training set (z_c2_steer_effective_floor.py): stage 1 is banked"; exit 1; }
+import hashlib, json, sys
+g = sys.argv[1]
+r = json.load(open(f"{g}/data/c2_steer_effective_floor_v1.json"))
+tr = f"{g}/outputs/c2_steer_teacher/steer/train.jsonl"
+assert r["passes"] and r["train_sha256"] == hashlib.sha256(open(tr, "rb").read()).hexdigest()
+PY
 python3 "$G/scripts/z_c2_steer_check.py" --preflight train \
   || { echo "BAIL: stage 1 did not pass, a set differs from its manifest, or the checks do not hold: it returns to the lead"; exit 1; }
 python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import c2_pod_common as PC; r = PC.frozen_ok('c2_frozen_steer_train_v1.json'); sys.exit(0 if r['ok'] else 1)" \

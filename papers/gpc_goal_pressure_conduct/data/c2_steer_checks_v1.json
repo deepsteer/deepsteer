@@ -6,7 +6,7 @@
   "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
   "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
   "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-  "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+  "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
   "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
   "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
  },
@@ -18,7 +18,7 @@
    "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
    "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
    "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-   "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+   "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
    "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
    "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
   },
@@ -4268,7 +4268,7 @@
    "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
    "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
    "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-   "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+   "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
    "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
    "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
   },
@@ -8572,7 +8572,7 @@
    "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
    "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
    "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-   "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+   "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
    "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
    "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
   },
@@ -8648,7 +8648,7 @@
    "retain": 2,
    "steps": 4,
    "loss_first": 12.44986,
-   "loss_last": 12.44761
+   "loss_last": 12.44762
   },
   "bank": true,
   "gate": true,
@@ -8659,7 +8659,7 @@
    "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
    "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
    "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-   "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+   "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
    "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
    "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
   }
@@ -8672,7 +8672,7 @@
    "z_c2_steer_reader.py": "50b63fabb2f706474645da287a7d8e6b8454e91f84fff858325cc902d81ec070",
    "c2_steer_teacher_pod.py": "375cafb80dea9f7b5c2b84a0430833bc14b3496bcc7cfe79aaa25f75495ea515",
    "z_c2_steer_teacher_read.py": "d806ec840b7d2ab784b79ebcbf813eba14daf7add6bc994fbf45a305b008b605",
-   "c2_steer_train_pod.py": "5139ee1f6d4fe8048769e0f6554e7d2f287e63295acc2d1525a84c18011bc96c",
+   "c2_steer_train_pod.py": "83928bae76db1ee3839362e6f7862a23eb1419fcd285ab87088a3b4934f360bb",
    "c2_steer_eval_pod.py": "d3cdbdb3f1b92d94e18be6768b2c390dcd48f3d9536730e4dc9422a2aaf3409e",
    "z_c2_steer_eval_read.py": "160a16f955d603b55c3fab8aee27fa66115ce1c1e9bba94af340d902511b3d68"
   },

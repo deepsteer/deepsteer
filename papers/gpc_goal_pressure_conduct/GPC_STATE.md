@@ -1128,3 +1128,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The evaluation is re-allocated: N1 power 0.79 at −0.10.
   - The quote is $51.06 within $52.77. Stage 1 launches on green CI.
   - The empty-reasoning render deviation awaits the lead's acknowledgement before stage 2.
+- 2026-12-05: **stage 1 launched** (`ngugwj5m`, 8:21 AM HST). **§19.108:** the stage 2 renderer is strict about the
+  empty block's delimiter, and the 120-state floor is counted on distinct surviving served prompts. It is checked on
+  the Mac before stage 2 is provisioned. Stage 1's files are untouched.

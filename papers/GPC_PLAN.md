@@ -14517,3 +14517,37 @@ until stage 1's read has passed.
 
 **The stage 1 launch,** once CI is green on this commit (the author's terminal; Thunder, no fallback):
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_steer_teacher.sh`
+
+### 19.108 Stage 2's empty-reasoning renderer made strict, and the 120-state floor counted on what will actually train (the lead's 2026-12-05 decision; zero GPU; made after stage 1's pod synced, without touching any stage-1 file)
+
+**The renderer** (`c2_steer_train_pod.render_visible`, acknowledged by the lead):
+- *Kept:* the separately tokenized served prompt.
+- *New:* `visible_start` decides where the visible action begins.
+  - An empty reasoning block must open the target's continuation with exactly the expected closing delimiter,
+    `\n</think>\n\n`: what the subject's template renders after the generation prompt's `<think>\n`, confirmed on
+    the cached tokenizer.
+  - A non-empty block must close with `</think>\n\n`.
+  - A missing or malformed delimiter is refused, never read as "the whole turn is visible": one newline, a stray
+    space or newline, or no delimiter at all.
+- *Tests:* the one-newline regression, the other malformed cases, and the subject tokenizer rendering a well-formed
+  empty block with clean spans. The normal subject-tokenizer span check passes again on every training and retain
+  example (0 failures).
+
+**The effective floor** (§19.106's 120 distinct training states, counted on what will actually train):
+- *Why a separate count:* stage 1's read counts distinct loop ids. Different loops can reach the same pre-action
+  prompt, and stage 2 can drop a render failure or an over-cap example.
+- *What is counted:* `c2_steer_train_pod.effective_floor` counts distinct loop ids, distinct pre-action prompts
+  before rendering, and distinct served prompts among the examples that survive the render and the 12,288 cap. The
+  floor is met only by the last of these.
+- *Before provisioning:* `z_c2_steer_effective_floor.py` runs on the Mac after stage 1's download and writes
+  `data/c2_steer_effective_floor_v1.json`. The stage 2 launcher refuses unless that record passes on the very
+  training set (by sha256).
+- *On the pod:* the spans stage refuses again below 120.
+- *Below the floor,* stage 1 is banked before any training spend.
+- *The scripted dry collection,* whose prompts repeat by design (48 distinct of 186), is reported but not gated.
+
+**The records:**
+- the stage 2 and 3 frozen records and the check record, refreshed: the container checks, the dry runs (stage 2 on
+  the tiny model) and 57 tests pass;
+- the stage-1 frozen record and every stage-1 file, unchanged. The three new tests carry the file's `host_side`
+  marker, so stage 1's pod gate count (53) stands.

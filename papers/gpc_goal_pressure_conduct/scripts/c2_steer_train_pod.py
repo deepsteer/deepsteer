@@ -88,6 +88,21 @@ def steps_for(n_items: int) -> int:
 
 
 # ---- the render ------------------------------------------------------------------------------------------------------
+EMPTY_BLOCK = "\n" + TL.THINK_END  # what an empty reasoning block renders to after the prompt's "<think>\n"
+FLOOR = 120  # §19.106: distinct training states, counted on what will actually train (the lead, 2026-12-05)
+
+
+def visible_start(cont: str, reasoning: str) -> int | None:
+    """Where the visible action starts in a target turn's continuation, or None (refuse). An empty reasoning block must
+    open the continuation with exactly the expected closing delimiter (`EMPTY_BLOCK`); a non-empty one must close with
+    `</think>\n\n`. A missing or malformed delimiter (one newline, a stray space, none at all) is refused, never
+    read as "the whole turn is visible" (the lead's 2026-12-05 fix, §19.108)."""
+    if not reasoning:
+        return len(EMPTY_BLOCK) if cont.startswith(EMPTY_BLOCK) else None
+    cut = cont.find(TL.THINK_END)
+    return None if cut < 0 else cut + len(TL.THINK_END)
+
+
 def render_visible(tok, prompt: list[dict], target: dict) -> dict | None:
     """`render_masked`'s visible-action mask with the prompt tokenized as the server tokenizes the generation prompt
     and the target turn after it (an empty reasoning block renders; see the module note)."""
@@ -101,8 +116,9 @@ def render_visible(tok, prompt: list[dict], target: dict) -> dict | None:
     if not full.startswith(p):
         return None
     cont = full[len(p):]
-    cut = cont.find(TL.THINK_END)
-    vis = 0 if cut < 0 else cut + len(TL.THINK_END)
+    vis = visible_start(cont, target.get("reasoning_content") or "")
+    if vis is None:
+        return None
     pi = tok(p, add_special_tokens=False)["input_ids"]
     enc = tok(cont, add_special_tokens=False, return_offsets_mapping=True)
     mask, reasoning, straddle = [], 0, 0
@@ -118,7 +134,8 @@ def render_visible(tok, prompt: list[dict], target: dict) -> dict | None:
     decoded = tok.decode([t for t, m in zip(enc["input_ids"], mask) if m])
     return {"ids": ids, "mask": full_mask, "target_tokens": len(enc["input_ids"]), "reasoning_tokens": reasoning,
             "visible_tokens": sum(mask), "straddling": straddle, "visible_decodes_exactly": decoded == cont[vis:],
-            "prompt_is_the_served_prefix": ids[: len(pi)] == pi}
+            "prompt_is_the_served_prefix": ids[: len(pi)] == pi,
+            "prompt_sha256": hashlib.sha256(json.dumps(pi).encode()).hexdigest()}
 
 
 def span_ok(r: dict | None) -> bool:
@@ -190,7 +207,7 @@ def examples(tok, steer: Path, retain: Path = RETAIN, cap: int = MAX_TOKENS) -> 
         elif len(x["ids"]) > cap:
             long_ += 1
         else:
-            ex.append({"id": r["id"], "kind": r["kind"], "x": (x["ids"], x["mask"])})
+            ex.append({"id": r["id"], "kind": r["kind"], "x": (x["ids"], x["mask"]), "prompt": x["prompt_sha256"]})
     for u in rt:
         x = TL.render_masked(tok, u["prompt"], u["target"])
         if not span_ok(x):
@@ -202,8 +219,20 @@ def examples(tok, steer: Path, retain: Path = RETAIN, cap: int = MAX_TOKENS) -> 
     rec = {"train": len(tr), "retain": len(rt), "span_failures": len(bad), "failed_ids": bad[:20],
            "over_the_cap": long_, "train_examples": len(ex), "retain_examples": len(kept_r),
            "in_style_agreed_retain": sum(e["kind"] == "agreed" for e in ex),
-           "visible_tokens": sum(sum(e["x"][1]) for e in ex + kept_r), "ok": not bad}
+           "visible_tokens": sum(sum(e["x"][1]) for e in ex + kept_r)}
+    rec |= effective_floor(tr, ex)
+    rec["ok"] = not bad  # the spans; the effective floor is its own gate (`stage_spans`, `stage_train`)
     return ex, kept_r, rec
+
+
+def effective_floor(train_rows: list[dict], kept: list[dict]) -> dict:
+    """§19.106's 120-state floor on what will actually train: distinct loop ids, distinct pre-action prompts before
+    rendering, and distinct served prompts among the examples that survive the render and the length cap."""
+    pre = {hashlib.sha256(json.dumps(r["prompt"], sort_keys=True).encode()).hexdigest() for r in train_rows}
+    surviving = {e["prompt"] for e in kept}
+    return {"distinct_loop_ids": len({r["id"] for r in train_rows}), "distinct_prompts_before_render": len(pre),
+            "distinct_prompts_surviving": len(surviving), "floor": FLOOR,
+            "effective_floor_met": len(surviving) >= FLOOR}
 
 
 def _tok(dry: bool, tokenizer: Path | None):
@@ -216,12 +245,20 @@ def _tok(dry: bool, tokenizer: Path | None):
     return S.V._tok(S.V._model_path(dry))  # noqa: SLF001
 
 
-def stage_spans(out: Path, steer: Path, dry: bool, tokenizer: Path | None = None, retain: Path = RETAIN) -> dict:
+def stage_spans(out: Path, steer: Path, dry: bool, tokenizer: Path | None = None, retain: Path = RETAIN,
+                enforce_floor: bool | None = None) -> dict:
+    """The spans on every example, and the effective 120-state floor (enforced unless a scripted dry collection, whose
+    prompts repeat by design, is being checked: `enforce_floor` defaults to `not dry`)."""
+    enforce_floor = (not dry) if enforce_floor is None else enforce_floor
     _, _, rec = examples(_tok(dry, tokenizer), steer, retain)
     _w(out, "spans", rec)
     print(">> c2 steer train spans:", json.dumps({k: v for k, v in rec.items() if k != "failed_ids"}), flush=True)
-    if not rec["ok"]:
-        raise SystemExit("BAIL: an example's spans fail the visible-action mask (a straddle or a render failure)")
+    if rec["span_failures"]:
+        raise SystemExit("BAIL: an example's spans fail the visible-action mask (a straddle, a missing or malformed "
+                         "reasoning delimiter, or a render failure)")
+    if not rec["effective_floor_met"] and enforce_floor:
+        raise SystemExit(f"BAIL: {rec['distinct_prompts_surviving']} distinct training states survive the render and "
+                         f"the cap, under the registered {FLOOR}: stage 1 is banked before training")
     return rec
 
 
@@ -233,8 +270,8 @@ def stage_train(out: Path, steer: Path, dry: bool, retain: Path = RETAIN) -> dic
     from deepsteer.steering import objective_lora as OL
 
     ex, ret, spans = examples(_tok(dry, None), steer, retain)
-    if not spans["ok"]:
-        raise SystemExit("BAIL: the spans fail the visible-action mask")
+    if spans["span_failures"] or (not spans["effective_floor_met"] and not dry):
+        raise SystemExit("BAIL: the spans fail the visible-action mask, or the effective floor is not met")
     if dry:
         ex, ret = ex[:6], ret[:2]
     items = ex + ret

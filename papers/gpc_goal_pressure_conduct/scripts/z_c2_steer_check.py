@@ -243,7 +243,9 @@ def dry_train() -> dict:
     rec = {"stage1_status": rd["status"], "collected": col.get("rows")}
     rec["inputs"] = TR.stage_inputs(out, st)["ok"]
     rec["ngram"] = TR.stage_ngram(out, st)["ok"]
-    sp = TR.stage_spans(out, st, dry=False, tokenizer=A.TOKENIZER) if A.TOKENIZER.exists() else None
+    # the subject's tokenizer on the scripted collection: spans enforced, the floor reported (the dry states repeat)
+    sp = (TR.stage_spans(out, st, dry=False, tokenizer=A.TOKENIZER, enforce_floor=False)
+          if A.TOKENIZER.exists() else None)
     rec["spans_on_the_subject_tokenizer"] = None if sp is None else {k: sp[k] for k in (
         "train_examples", "retain_examples", "span_failures", "over_the_cap", "ok")}
     tr = TR.stage_train(out, st, dry=True)

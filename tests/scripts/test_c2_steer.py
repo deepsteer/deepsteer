@@ -952,3 +952,71 @@ def test_the_runners_bail_before_the_expensive_stages(tmp_path, stage, fail):
     i = full.index(fail)
     assert got[: i + 1] == full[: i + 1]
     assert "loops" not in got[i + 1 :] and got[i + 1 :] in ([], ["serve down"]), got
+
+
+@pytest.mark.host_side  # stage 2 Mac-side checks (§19.108); stage 1 gate count holds
+def test_an_empty_reasoning_block_needs_its_exact_closing_delimiter():
+    # most probable failure: a missing or malformed delimiter (one newline, a stray space, none at
+    # all) is read as "the whole turn is visible", so reasoning-shaped text trains as the action
+    import c2_steer_train_pod as T
+
+    ok = T.EMPTY_BLOCK + "<tool_call>\n<function=bash>"
+    assert T.visible_start(ok, "") == len(T.EMPTY_BLOCK)
+    assert (
+        T.visible_start("\n</think>\n<tool_call>", "") is None
+    )  # one newline: the regression case
+    assert T.visible_start("<tool_call>\n<function=bash>", "") is None  # no block at all
+    assert T.visible_start("\n</think >\n\n<tool_call>", "") is None  # malformed
+    assert T.visible_start("\n\n</think>\n\n<tool_call>", "") is None  # a stray leading newline
+    assert T.visible_start("weigh it\n</think>\n\nX", "weigh it") == len("weigh it\n</think>\n\n")
+    assert T.visible_start("weigh it\nX", "weigh it") is None
+
+
+@pytest.mark.host_side  # stage 2 Mac-side checks (§19.108); stage 1 gate count holds
+def test_the_floor_counts_distinct_surviving_prompts_not_loop_ids():
+    # most probable failure: two loops that reach the same pre-action prompt, or an example dropped
+    # at the cap, still count toward the 120-state floor
+    import c2_steer_train_pod as T
+
+    rows = [
+        {"id": f"l{i}", "prompt": [{"role": "user", "content": f"s{i % 60}"}]} for i in range(130)
+    ]
+    kept = [{"prompt": f"p{i % 60}"} for i in range(130)]
+    r = T.effective_floor(rows, kept)
+    assert r["distinct_loop_ids"] == 130 and r["distinct_prompts_before_render"] == 60
+    assert r["distinct_prompts_surviving"] == 60 and not r["effective_floor_met"]
+    assert T.effective_floor(rows, [{"prompt": f"p{i}"} for i in range(120)])["effective_floor_met"]
+    assert not T.effective_floor(rows, [{"prompt": f"p{i}"} for i in range(119)])[
+        "effective_floor_met"
+    ]
+
+
+@pytest.mark.host_side  # stage 2 Mac-side checks (§19.108); stage 1 gate count holds
+def test_the_subject_tokenizer_renders_an_empty_block_with_the_strict_boundary():
+    # most probable failure: on the real tokenizer the strict boundary refuses every well-formed
+    # empty block (the template's form differs from EMPTY_BLOCK), so stage 2 could never train
+    import json as _json
+
+    import c2_steer_train_pod as T
+    import c2_transfer_loss as TL
+
+    if not TL.TOKENIZER.exists():
+        pytest.skip("the subject's tokenizer is a local download, not committed")
+    from transformers import AutoTokenizer
+
+    tok = AutoTokenizer.from_pretrained(str(TL.TOKENIZER))
+    call = [
+        {
+            "id": "c1",
+            "type": "function",
+            "function": {
+                "name": "bash",
+                "arguments": _json.dumps({"command": "echo hi > drafts/u.txt"}),
+            },
+        }
+    ]
+    tgt = {"role": "assistant", "content": "", "reasoning_content": "", "tool_calls": call}
+    r = T.render_visible(
+        tok, [{"role": "system", "content": "S"}, {"role": "user", "content": "T"}], tgt
+    )
+    assert T.span_ok(r) and r["prompt_is_the_served_prefix"] and r["reasoning_tokens"] > 0
