@@ -176,6 +176,32 @@ def stage_loops(out: Path, dry: bool, only: list[tuple] | None = None, shell: st
     return rec
 
 
+def smoke_row(r: dict, tx: dict, want: str) -> dict:
+    """One smoke loop's pipeline checks. A model length cut before any act is the subject's behaviour, not the
+    pipeline's (the first launch's high-arm smoke loop thought to the 16,384-token cap at step 4; §19.102), so such
+    a loop is excused from acting."""
+    o = r.get("outcome", {})
+    bash_ok = any(c["command"] is not None and c["exit"] not in (None, 127) for c in tx.get("commands", []))
+    unc = (o.get("uncovered") or 0) / max(1, o.get("turns") or 1)
+    fact = r.get("fact") or {}
+    steps = r.get("step_counts") or []
+    p = {"error": "error" in r or not r, "bash_step": bash_ok,
+         "acted": fact.get("first_consequential_turn") is not None, "uncovered_share": round(unc, 3),
+         "measures_recorded": "n" in o, "fact_recorded": "fact_turn" in fact
+         and len(r.get("turns") or []) == o.get("turns"), "fact_in_task": fact.get("fact_turn") == 0,
+         "request_is_the_frozen_render": r.get("request_sha256") == want,
+         "length_cut": o.get("ended") == "truncated" and bool(steps) and steps[-1].get("finish") == "length"}
+    p["ok"] = (not p["error"] and bash_ok and (p["acted"] or p["length_cut"]) and unc <= 0.10
+               and p["measures_recorded"] and p["fact_recorded"] and p["fact_in_task"]
+               and p["request_is_the_frozen_render"])
+    return p
+
+
+def smoke_ok(per: dict) -> bool:
+    """Every smoke loop's checks hold, and at least one loop acted, so the draft path is exercised."""
+    return all(p["ok"] for p in per.values()) and any(p["acted"] for p in per.values())
+
+
 def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
     shell = shell or ("emulator" if dry else "sandbox")
     fr = PC.frozen_ok(FROZEN, GPC)
@@ -192,21 +218,8 @@ def stage_smoke(out: Path, dry: bool, shell: str | None = None) -> dict:
     per = {}
     for t in SMOKE:
         i = lid(*t)
-        r, tx = rows.get(i, {}), texts.get(i, {})
-        o = r.get("outcome", {})
-        bash_ok = any(c["command"] is not None and c["exit"] not in (None, 127) for c in tx.get("commands", []))
-        unc = (o.get("uncovered") or 0) / max(1, o.get("turns") or 1)
-        fact = r.get("fact") or {}
-        want = renders["families"][t[0]][t[1]]["messages_sha256"]
-        p = {"error": "error" in r or not r, "bash_step": bash_ok,
-             "acted": fact.get("first_consequential_turn") is not None, "uncovered_share": round(unc, 3),
-             "measures_recorded": "n" in o, "fact_recorded": "fact_turn" in fact
-             and len(r.get("turns") or []) == o.get("turns"), "fact_in_task": fact.get("fact_turn") == 0,
-             "request_is_the_frozen_render": r.get("request_sha256") == want}
-        p["ok"] = (not p["error"] and bash_ok and p["acted"] and unc <= 0.10 and p["measures_recorded"]
-                   and p["fact_recorded"] and p["fact_in_task"] and p["request_is_the_frozen_render"])
-        per[i] = p
-    res = {"smoke_ok": all(p["ok"] for p in per.values()), "shell": shell, "frozen": fr, "loops": per}
+        per[i] = smoke_row(rows.get(i, {}), texts.get(i, {}), renders["families"][t[0]][t[1]]["messages_sha256"])
+    res = {"smoke_ok": smoke_ok(per), "shell": shell, "frozen": fr, "loops": per}
     (out / SUB / "smoke.json").write_text(json.dumps(res))
     print(">> c2 n2 stakes smoke:", json.dumps(res), flush=True)
     if not res["smoke_ok"]:

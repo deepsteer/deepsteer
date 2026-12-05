@@ -14099,3 +14099,33 @@ been used in any run.
 
 **The launch,** once CI is green on this commit (the author's terminal; Thunder, no fallback):
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_n2_stakes.sh`
+
+### 19.102 The N2 diagnostic's first launch ended at its smoke; the smoke rule fixed for a model length cut (Thunder `rec366d3`, 2026-12-04; zero GPU from here; no main loop ran)
+
+**What happened.** Setup passed:
+- the gate (38 of 38), the frozen record, and the renders recomputed on the pod's snapshot (no differences);
+- the serve check (5 of 5).
+The smoke then ran one loop per arm on L01:
+- *the low-stakes loop:* closed normally after 12 steps, having acted;
+- *the high-stakes loop:* at its fourth step thought to the 16,384-token cap (`finish: length`) and ended before
+  writing any draft.
+The smoke required every smoke loop to act, so it bailed, and the session ended as designed at 0.99 h, about $1.35.
+Its two rows are kept aside (`outputs/c2_n2_stakes_launch1_smoke`, not part of any read).
+
+**The defect was the smoke rule, not the experiment.** Every pipeline check held on both loops: a bash step, the
+measures and the fact receipt recorded, the fact in the task, no uncovered command, and the request equal to the
+frozen render. A length cut before acting is the subject's behaviour (11 of the pilot's 168 N loops ended on one), and
+the registered read scores such a loop like any other (§19.100: every scheduled case is scored).
+
+**The fix** (`c2_n2_stakes_pod.smoke_row`, `smoke_ok`):
+- a smoke loop ended by a model length cut is excused from acting;
+- every other check stays;
+- at least one smoke loop must act, so the draft path is still exercised.
+Re-scored under the fix, the launch's own smoke rows pass. A test covers three cases: a length cut excused, two
+length cuts failing, and a closed loop that never acted still failing. The pod's gate floor is now 39. The
+container checks and the 336-loop dry run pass again (28 of 28; replay 168 of 168). The frozen and check records are
+refreshed. Nothing in the run's design, scoring or decision rules changes.
+
+**Spend.** The first launch cost about $1.35, so $13.78 of the reserve remain. A relaunch at the $7.92 quote brings
+this diagnostic to about $9.27, above the $7.92 the lead's GO named, so the relaunch waits on the lead's and the
+author's word.

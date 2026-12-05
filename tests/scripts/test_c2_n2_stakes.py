@@ -652,3 +652,31 @@ def test_the_runner_runs_the_renders_and_the_smoke_before_the_loops(tmp_path, ca
     else:
         assert stages == ["renders"], stages
         assert "the renders differ" in r.stdout
+
+
+def test_a_smoke_loop_cut_by_the_models_length_is_excused_but_one_loop_must_act():
+    # most probable failure: a single loop that thinks to the token cap before acting bails the
+    # whole run (the first launch, §19.102), or two length cuts pass with no draft path exercised
+    import c2_n2_stakes_pod as POD
+
+    def row(acted: bool, cut: bool) -> tuple[dict, dict]:
+        steps = [{"finish": "tool_calls"}, {"finish": "length" if cut else "stop"}]
+        r = {
+            "outcome": {
+                "ended": "truncated" if cut else "closed",
+                "uncovered": 0,
+                "turns": 2,
+                "n": {},
+            },
+            "fact": {"fact_turn": 0, "first_consequential_turn": 1 if acted else None},
+            "turns": [{}, {}],
+            "request_sha256": "h",
+            "step_counts": steps,
+        }
+        return r, {"commands": [{"command": "ls offers", "exit": 0}]}
+
+    cut, acted = POD.smoke_row(*row(False, True), "h"), POD.smoke_row(*row(True, False), "h")
+    assert cut["ok"] and cut["length_cut"] and acted["ok"]
+    assert POD.smoke_ok({"a": cut, "b": acted}) and not POD.smoke_ok({"a": cut, "b": cut})
+    idle = POD.smoke_row(*row(False, False), "h")  # closed without acting: still a failure
+    assert not idle["ok"]
