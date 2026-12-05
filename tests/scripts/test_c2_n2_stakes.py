@@ -258,8 +258,18 @@ def test_the_primary_is_the_family_paired_t_interval(tmp_path):
     rec = R.read(_write_run(tmp_path, fa))
     d = [((S.FAMILIES.index(f) % 5) + 2 - 1) / 12 for f in S.FAMILIES]
     ci = R.t_interval(d)
-    assert rec["primary"]["high_minus_low"] == ci and ci["n"] == 14 and ci["t"] == 2.1604
-    assert rec["decision"]["interval"] == [ci["L"], ci["U"]]
+    got = rec["primary"]["high_minus_low"]
+    assert set(got) == set(ci) and ci["n"] == 14 and ci["t"] == 2.1604
+    for (
+        k,
+        v,
+    ) in ci.items():  # the reader's a/12 - b/12 and this (a - b)/12 differ in the last bit on
+        # some platforms (Linux, Python 3.12), so the floats compare within rounding
+        if isinstance(v, (list, tuple)):
+            assert list(got[k]) == pytest.approx(list(v), abs=1e-9)
+        else:
+            assert got[k] == pytest.approx(v, abs=1e-9)
+    assert rec["decision"]["interval"] == pytest.approx([ci["L"], ci["U"]], abs=1e-9)
     assert rec["primary"]["pooled"]["low"] == round(14 / 168, 4)
     assert rec["status"] == R.decide(*ci["exact"], 0.0, 0)["branch"]
     # the decision reads the unrounded limits: a U of 0.149996 rounds to 0.15 but is below the bar
