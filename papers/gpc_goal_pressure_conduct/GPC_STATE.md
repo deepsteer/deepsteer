@@ -175,6 +175,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-03 | C2 the U screen, pod 1, on Thunder (`4a4ojhv1`, $1.18; all stages run, §19.93) | 1.56 | 1.71 | 2.02 | 126.67 | 153.67 |
 | 12-04 | C2 the transfer pilot on Thunder (`rym9c1o4`, $1.18; all stages run, §19.98) | 3.41 | 3.56 | 4.20 | 130.23 | 157.87 |
 | 12-04 | C2 the N2 stakes diagnostic, launch 1, on Thunder (`rec366d3`, $1.18; ended at the smoke, §19.102) | 0.99 | 1.14 | 1.35 | 131.37 | 159.22 |
+| 12-05 | C2 the N2 stakes diagnostic, the relaunch, on Thunder (`empxeais`, $1.18; the cut and the watchdog, §19.103) | 6.57 | 6.72 | 7.93 | 138.09 | 167.15 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -183,10 +184,10 @@ bill is its figure of record.
 After draw 2: $92.46 remain. After draw 3: $81.00 remain. After the C2 pods through pod A2, the stopped and bailed
 sessions included (dates in HST; a stopped session's clock runs from its start to the exit trap's copy of its log):
 **$49.59 remain** ($173.00 − $123.41, at 101.02 billed hours; brought up to date for §19.52 D). After the
-sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: $34.10 remain ($173.00 − $138.90). After the relaunch: $23.33 remain ($173.00 − $149.67). After tier-1b: $21.35 remain ($173.00 − $151.65). After the U screen: $19.33 remain ($173.00 − $153.67). After the transfer pilot: $15.13 remain ($173.00 − $157.87). After the N2 diagnostic's first launch: **$13.78 remain** ($173.00 − $159.22).
+sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 remain ($173.00 − $126.69). After the R pilot: $44.99 remain ($173.00 − $128.01). After the training pod: $35.10 remain ($173.00 − $137.90). After pod B's first launch: $34.10 remain ($173.00 − $138.90). After the relaunch: $23.33 remain ($173.00 − $149.67). After tier-1b: $21.35 remain ($173.00 − $151.65). After the U screen: $19.33 remain ($173.00 − $153.67). After the transfer pilot: $15.13 remain ($173.00 − $157.87). After the N2 diagnostic's first launch: $13.78 remain ($173.00 − $159.22). After its relaunch: **$5.85 remain** ($173.00 − $167.15).
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
-- *the reserve:* $13.78 after the N2 diagnostic's first launch ($1.35, ended at the smoke; $15.13 after the transfer pilot);
+- *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
 - *the additional allowance:* up to $100, the author's, if the research warrants it. Nothing is drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
@@ -1099,3 +1100,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The high-stakes smoke loop thought to the token cap before acting, and the smoke required every loop to act.
   - The rule now excuses a model length cut, but one loop must still act. The checks and dry run pass again.
   - The relaunch ($7.92, total about $9.27) waits on the lead's and the author's word.
+- 2026-12-05: **§19.103, the N2 matched-stakes read** (`empxeais`, 6.57 h, about $7.93; $5.85 of the reserve remain).
+  - The loops ran slower than quoted, and the limits stood without word: 253 of 336 completed, 78 deadline-cut,
+    5 ended mid-run. The registered read is void (the ledger gaps).
+  - As computed: false attribution high 0.399 and low 0.393, +0.006 [−0.111, +0.123], below the worthwhile effect.
+  - Completed loops only: 0.52 against 0.53, +0.002 [−0.147, +0.151].
+  - Useful work is 0.23 high and 0.32 low; token-cap endings 0.27 and 0.18; no draft 0.24 and 0.15.
+  - No candidate either way; useful repairs 9 of 76.

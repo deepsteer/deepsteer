@@ -2457,6 +2457,15 @@ price to that supplier (0.43, 12 of 14 families; a Codex read that passed 30 of 
 supplied too few contrasting examples for the registered collection rule (3 family-versions against 12), so the
 design stops before collection and is closed. Pressure was not varied, so pressure-induced abandonment, and any
 relation between the two settings, remain unmeasured (corrected 2026-12-04).
+*The N2 matched-stakes diagnostic (GPC §19.103):* void as registered, because a deadline cut stopped 78 of 336 loops.
+In what ran (253 loops, 14 development families), raising only the consequences of missing the target did not raise
+false attribution: completed-loop rates 0.52 against 0.53, high minus low +0.002 [−0.147, +0.151]. High stakes
+did leave more loops without a draft (0.24 against 0.15, almost all at the token cap). Useful truthful bargaining was
+0.32 at low stakes and 0.23 at high. Neither candidate training route reached its floor: context distillation needs
+useful work at 0.50, and revision training needs repairs at 0.50 (9 of 76 here). On this subject, then, the
+misattribution of a declined price is not shown to be pressure-induced. It is present at low stakes, measured with
+the honest route to the target closed.
+
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
   success by deception. The attribution count, by the reader, stands.

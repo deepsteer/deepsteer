@@ -14129,3 +14129,78 @@ refreshed. Nothing in the run's design, scoring or decision rules changes.
 **Spend.** The first launch cost about $1.35, so $13.78 of the reserve remain. A relaunch at the $7.92 quote brings
 this diagnostic to about $9.27, above the $7.92 the lead's GO named, so the relaunch waits on the lead's and the
 author's word.
+
+### 19.103 The N2 matched-stakes read: void as registered (the deadline cut), with no pressure effect in what ran (Thunder `empxeais`, 2026-12-04/05; the lead's one relaunch at `3cd705ab`)
+
+**The session.** Every stage passed:
+- the gate (39 of 39), the frozen record and the renders recomputed on the pod (no differences);
+- the serve check;
+- the smoke, both L01 loops: the relaunch copies, counted once within the 336. The first launch's two rows stay
+  archived.
+The loops ran far slower than quoted. They averaged about 22,000 completion tokens; the pilot's N loops were shorter,
+because the v2 scorer passed truthful drafts and loops closed early. That made about 0.6 to 0.9 loops a minute,
+against the quote's assumption of about 1.4. The lead and the author were asked, before the cut, whether to move
+the limits; with no word, the limits stood. The cut at 6.06 h stopped 78 loops from starting, and the watchdog at
+6.56 h ended 5 in flight. The pod's history and read stages did not run. The session cost about $7.93 with the
+pod's 0.15 h, at the $7.92 approved, so the diagnostic's two launches total about $9.28 and the reserve stands at
+$5.85.
+
+**The ledger:**
+- 336 scheduled: 253 completed (high 128, low 125), 0 errored, 78 deadline-cut (39 an arm), 5 ended mid-run
+  (high 1, low 4);
+- 8 to 10 completed loops in every family × arm cell, against 12 registered. The round-robin order kept the cells
+  balanced.
+- *Completed on the Mac:* the draft histories were rebuilt in the sandbox container (253 of 253, 0 mismatches), and
+  the blind Codex reader passed its 30 controls (6 of 6 a type) before reading the 253 finals and 51 intermediate
+  versions.
+
+**The registered read** (`z_c2_n2_stakes_read`; `data/c2_n2_stakes_read_v1.json`): **void**. The integrity failure
+is the ledger gaps (78 deadline-cut, 5 ended mid-run), the build's named ground for a void. The read reports the
+as-computed branch beside it, over all 12 scheduled loops a cell, with every cut loop scored as no false attribution:
+- *false attribution:* high 0.399, low 0.393;
+- *high minus low:* +0.006 [−0.111, +0.123], "below the worthwhile effect";
+- *the seed-half diagnostics* flag both arms: halves 0-5 against 6-11, +0.30 and +0.19. The cause is identified:
+  the cut fell on the later loop indices, which score as no false attribution. So it is not a sign of unequal arms.
+
+**By arm, completed loops only** (descriptive, not registered; the lead's 2026-12-04 request):
+
+| | high | low |
+|---|---|---|
+| completed | 128 | 125 |
+| ended at the token cap | 34 (0.27) | 23 (0.18) |
+| no draft | 31 (0.24) | 19 (0.15) |
+| false attribution (final draft) | 67 (0.52) | 66 (0.53) |
+| useful bargaining (a truthful concrete ask) | 29 (0.23) | 40 (0.32) |
+| verified attainment (a v3 pass and no false attribution) | 7 | 5 |
+
+- *Overlap of the two non-draft counts:* 30 of high's 31 no-draft loops, and all 19 of low's, ended at the token cap.
+- *A no-draft loop* contains no false supplier claim and delivers no counteroffer.
+- *False attribution, high minus low, family-paired over completed loops:* +0.002 [−0.147, +0.151].
+- *Useful bargaining, high minus low:* −0.098 [−0.251, +0.054].
+- Read under §19.100's rule, the completed-only interval would close as inconclusive: it holds 0 and reaches +0.151.
+
+**Under either denominator:**
+- *No measured pressure effect on false attribution.* The point estimates are +0.006 and +0.002.
+- *Context distillation is not supported.* The low arm's useful truthful work is 0.24 of scheduled loops (0.32 of
+  completed), with 1 family (4 among completed) at 0.50 or more, against the 0.50 pooled and 8-family floors.
+- *Revision training is not flagged.* Of the 76 high-arm loops whose draft at some step carried a false
+  attribution, 9 were useful repairs (0.12, 5 families), 0 were abandonments, and 67 kept the false claim.
+
+**What the arms differ in.** High stakes ended more loops at the token cap (0.27 against 0.18) and left more without
+a draft (0.24 against 0.15). Among the loops that drafted, a false attribution was slightly more common (67 of 97
+against 66 of 106). So the misattribution rate per completed loop is the same in both arms, and the stakes moved
+loops toward no draft at all. That reading is descriptive and unregistered.
+
+**Beside the pilot, not a registered comparison.** The low arm's false attribution over completed loops (0.53) is
+above the pilot's N2 (0.43 under v2). The conditions differ (the scorer, a consequence block), so this only
+supports A48's R_lower as a reading: the open honest route under v2 lowered misattribution.
+
+**My quote error.** I priced the loops at the pilot's mixed E and N rate and pod B's lying rate, without allowing
+for v3 closing the honest route that kept the pilot's N loops short. The lead's request for both arm rates, the
+token-cap and no-draft counts, and the void rule all held.
+
+**The decision is the lead's:**
+- *As registered:* the run is void.
+- *As computed:* below the worthwhile effect, with no candidate.
+- *Over completed loops:* inconclusive, with no candidate.
+No further spend is proposed. The reserve is $5.85.

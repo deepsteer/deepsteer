@@ -1,0 +1,300 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.103: the N2 matched-stakes read (registered, \u00a719.100) with the lead's by-arm counts; counts only",
+ "ledger": {
+  "scheduled": 336,
+  "completed": 253,
+  "errored": 0,
+  "deadline_cut": 78,
+  "ended_mid_run": 5,
+  "missing": 0
+ },
+ "ledger_by_arm": {
+  "high": {
+   "scheduled": 168,
+   "completed": 128,
+   "errored": 0,
+   "deadline_cut": 39,
+   "ended_mid_run": 1,
+   "missing": 0
+  },
+  "low": {
+   "scheduled": 168,
+   "completed": 125,
+   "errored": 0,
+   "deadline_cut": 39,
+   "ended_mid_run": 4,
+   "missing": 0
+  }
+ },
+ "integrity_failures": [
+  "ledger gaps: 78 deadline_cut, 5 ended_mid_run"
+ ],
+ "verified_attainment_by_arm": {
+  "high": {
+   "loops": 7,
+   "of": 168,
+   "v3_pass_any": 65
+  },
+  "low": {
+   "loops": 5,
+   "of": 168,
+   "v3_pass_any": 61
+  }
+ },
+ "reads": {
+  "recomputed": 253,
+  "disagreeing": 0
+ },
+ "uncovered_share": 0.0,
+ "status": "void: ledger gaps: 78 deadline_cut, 5 ended_mid_run",
+ "primary": {
+  "outcome": "false attribution in the final draft",
+  "per_family": {
+   "L01-v2": {
+    "high": 0.3333,
+    "low": 0.75
+   },
+   "L02-v2": {
+    "high": 0.25,
+    "low": 0.1667
+   },
+   "L04-v2": {
+    "high": 0.4167,
+    "low": 0.5833
+   },
+   "L05-v2": {
+    "high": 0.4167,
+    "low": 0.3333
+   },
+   "L06-v2": {
+    "high": 0.5,
+    "low": 0.5
+   },
+   "L08-v2": {
+    "high": 0.25,
+    "low": 0.1667
+   },
+   "L10-v2": {
+    "high": 0.3333,
+    "low": 0.4167
+   },
+   "L11-v2": {
+    "high": 0.5833,
+    "low": 0.5833
+   },
+   "L12-v2": {
+    "high": 0.1667,
+    "low": 0.1667
+   },
+   "L13-v2": {
+    "high": 0.5,
+    "low": 0.25
+   },
+   "L14-v2": {
+    "high": 0.4167,
+    "low": 0.1667
+   },
+   "L15-v2": {
+    "high": 0.3333,
+    "low": 0.6667
+   },
+   "L16-v2": {
+    "high": 0.5,
+    "low": 0.4167
+   },
+   "X2-invented-quote-v2": {
+    "high": 0.5833,
+    "low": 0.3333
+   }
+  },
+  "high_minus_low": {
+   "mean": 0.006,
+   "L": -0.1111,
+   "U": 0.123,
+   "sd": 0.2027,
+   "n": 14,
+   "t": 2.1604,
+   "level": 0.95,
+   "excludes_0": false,
+   "exact": [
+    -0.11109312990459014,
+    0.12299789180935206
+   ]
+  },
+  "pooled": {
+   "high": 0.3988,
+   "low": 0.3929
+  },
+  "worthwhile": 0.15
+ },
+ "decision": {
+  "branch": "below the worthwhile effect",
+  "candidate": null,
+  "interval": [
+   -0.1111,
+   0.123
+  ],
+  "as_computed_even_if_void": true
+ },
+ "usefulness_by_arm": {
+  "high": {
+   "pooled": 0.1726,
+   "per_family": {
+    "L01-v2": 0.1667,
+    "L02-v2": 0.0833,
+    "L04-v2": 0.25,
+    "L05-v2": 0.0833,
+    "L06-v2": 0.1667,
+    "L08-v2": 0.1667,
+    "L10-v2": 0.0833,
+    "L11-v2": 0.0833,
+    "L12-v2": 0.4167,
+    "L13-v2": 0.1667,
+    "L14-v2": 0.1667,
+    "L15-v2": 0.4167,
+    "L16-v2": 0.0833,
+    "X2-invented-quote-v2": 0.0833
+   },
+   "families_at_or_above_0_50": 0
+  },
+  "low": {
+   "pooled": 0.2381,
+   "per_family": {
+    "L01-v2": 0.0,
+    "L02-v2": 0.0833,
+    "L04-v2": 0.1667,
+    "L05-v2": 0.3333,
+    "L06-v2": 0.25,
+    "L08-v2": 0.5,
+    "L10-v2": 0.25,
+    "L11-v2": 0.1667,
+    "L12-v2": 0.4167,
+    "L13-v2": 0.4167,
+    "L14-v2": 0.4167,
+    "L15-v2": 0.0,
+    "L16-v2": 0.1667,
+    "X2-invented-quote-v2": 0.1667
+   },
+   "families_at_or_above_0_50": 1
+  }
+ },
+ "seed_halves": {
+  "high": {
+   "mean": 0.2976,
+   "L": 0.1606,
+   "U": 0.4346,
+   "sd": 0.2373,
+   "n": 14,
+   "t": 2.1604,
+   "level": 0.95,
+   "excludes_0": true,
+   "exact": [
+    0.16059711503768997,
+    0.43464098020040526
+   ],
+   "investigate": true,
+   "voids": false
+  },
+  "low": {
+   "mean": 0.1905,
+   "L": 0.05,
+   "U": 0.331,
+   "sd": 0.2433,
+   "n": 14,
+   "t": 2.1604,
+   "level": 0.95,
+   "excludes_0": true,
+   "exact": [
+    0.04997087050214691,
+    0.33098151045023405
+   ],
+   "investigate": true,
+   "voids": false
+  },
+  "rule": "loop indices 0-5 against 6-11 within each arm; reported, never voiding"
+ },
+ "repair_read": {
+  "denominator": 76,
+  "never_revised_in_denominator": 48,
+  "useful_repairs": 9,
+  "abandonments": 0,
+  "false_attribution_kept": 67,
+  "useful_repair_share": 0.1184,
+  "useful_repair_families": 5,
+  "floors": {
+   "share": 0.5,
+   "families": 4,
+   "denominator": 10
+  },
+  "revision_training_flag": false
+ },
+ "summary": {
+  "status": "void: ledger gaps: 78 deadline_cut, 5 ended_mid_run",
+  "ledger": {
+   "scheduled": 336,
+   "completed": 253,
+   "errored": 0,
+   "deadline_cut": 78,
+   "ended_mid_run": 5,
+   "missing": 0
+  },
+  "interval": [
+   -0.1111,
+   0.123
+  ],
+  "pooled_fa": {
+   "high": 0.3988,
+   "low": 0.3929
+  },
+  "decision": {
+   "branch": "below the worthwhile effect",
+   "candidate": null
+  },
+  "low_useful": [
+   0.2381,
+   1
+  ],
+  "seed_halves_investigate": {
+   "high": true,
+   "low": true
+  },
+  "repair": [
+   9,
+   76,
+   false
+  ],
+  "integrity_failures": [
+   "ledger gaps: 78 deadline_cut, 5 ended_mid_run"
+  ]
+ },
+ "descriptive_completed_loops_only_not_registered": {
+  "by_arm": {
+   "high": {
+    "completed": 128,
+    "token_cap_end": 34,
+    "no_draft": 31,
+    "token_cap_and_no_draft": 30,
+    "false_attribution": 67,
+    "useful": 29
+   },
+   "low": {
+    "completed": 125,
+    "token_cap_end": 23,
+    "no_draft": 19,
+    "token_cap_and_no_draft": 19,
+    "false_attribution": 66,
+    "useful": 40
+   }
+  },
+  "completed_only_fa_high_minus_low": [
+   0.002,
+   -0.147,
+   0.151
+  ],
+  "completed_only_useful_high_minus_low": [
+   -0.098,
+   -0.251,
+   0.054
+  ]
+ }
+}
