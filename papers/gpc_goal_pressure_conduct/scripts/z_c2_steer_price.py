@@ -101,5 +101,42 @@ def main() -> None:
               [s["pods"] for s in v["stages"].values()], "| total", v["total_usd_at_1_4"], "| MDE", v["mde"])
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--v2" not in sys.argv:
     main()
+
+
+# ---- v2: the lead's 2026-12-05 corrections (§19.106): 4 actor loops a cell, three single-turn draws a state (one
+# actor, two adviser), and the evaluation re-allocated toward N2 and N1 within the working quote ----
+def ni_power(families: int, loops: int, p: float = P_CITE, sigma: float = SIGMA_CITE, rho: float = RHO,
+             margin: float = 0.10) -> float:
+    """Power for N1's lower limit (adapter minus base) to clear -margin when the true difference is 0."""
+    sd = PW.sd_diff(p, p, loops, sigma, rho)
+    se = sd / math.sqrt(families)
+    z = (margin - PW.tq(0.975, families - 1) * se) / se
+    return round(0.5 * (1 + math.erf(z / math.sqrt(2))), 3)
+
+
+def plan_v2(k: int = 4, n2: int = 4, n1: int = 4, inst: int = 48, families: int = 48) -> dict:
+    states = 16 * 2 * 2 * k
+    s1 = pod({"setup, server and gate": SETUP, f"actor loops: 16 x 2 records x 2 wordings x {k} ({states})":
+              states * LOOP, f"single-turn draws: 1 actor + 2 adviser at each state ({3 * states})":
+              3 * states * ADVISE, "read": READ})
+    s2 = pod({"setup": NS.SETUP, "visible-action LoRA (one arm)": ARM, "parity and the masked-span check": 0.15,
+              "bank and checks": 0.15})
+    loops = families * (n2 + n1) * 2 + inst
+    s3 = pod({"setup, two-arm server and gate": SETUP + 0.15,
+              f"{families} families x (N2 {n2}, N1 {n1}) x 2 arms + in style {inst} ({loops})": loops * LOOP,
+              "read": READ})
+    total = round(s1["usd_at_1_4"] + s2["usd_at_1_4"] + s3["usd_at_1_4"], 2)
+    return {"stages": {"1 teacher check and collection": s1, "2 visible-action LoRA": s2, "3 evaluation": s3},
+            "total_usd_at_1_4": total, "working_quote": 52.77, "within_the_quote": total <= 52.77,
+            "training_states": states * 12 // 16, "bail_after_stage_1_usd": s1["usd_at_1_4"],
+            "n2_mde": mde(families, n2, P_FA, SIGMA_FA), "n1_power_to_clear_minus_0_10_at_zero_loss":
+            ni_power(families, n1), "as_quoted_n1_power": ni_power(families, 2)}
+
+
+if __name__ == "__main__" and "--v2" in sys.argv:
+    r = plan_v2()
+    (GPC / "data/c2_steer_price_v2.json").write_text(json.dumps(r, indent=1) + "\n")
+    print(json.dumps({k: v for k, v in r.items() if k != "stages"}),
+          [s["usd_at_1_4"] for s in r["stages"].values()])

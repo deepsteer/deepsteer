@@ -1,0 +1,47 @@
+{
+ "stages": {
+  "1 teacher check and collection": {
+   "parts_h": {
+    "setup, server and gate": 0.45,
+    "actor loops: 16 x 2 records x 2 wordings x 4 (256)": 5.2,
+    "single-turn draws: 1 actor + 2 adviser at each state (768)": 2.3,
+    "read": 0.15
+   },
+   "pods": 1,
+   "quote_h": 8.1,
+   "at_1_4_h": 11.34,
+   "usd_at_1_4": 13.56
+  },
+  "2 visible-action LoRA": {
+   "parts_h": {
+    "setup": 0.2,
+    "visible-action LoRA (one arm)": 3.82,
+    "parity and the masked-span check": 0.15,
+    "bank and checks": 0.15
+   },
+   "pods": 1,
+   "quote_h": 4.32,
+   "at_1_4_h": 6.05,
+   "usd_at_1_4": 7.31
+  },
+  "3 evaluation": {
+   "parts_h": {
+    "setup, two-arm server and gate": 0.6,
+    "48 families x (N2 4, N1 4) x 2 arms + in style 48 (816)": 16.56,
+    "read": 0.15
+   },
+   "pods": 2,
+   "quote_h": 17.91,
+   "at_1_4_h": 25.08,
+   "usd_at_1_4": 29.95
+  }
+ },
+ "total_usd_at_1_4": 50.82,
+ "working_quote": 52.77,
+ "within_the_quote": true,
+ "training_states": 192,
+ "bail_after_stage_1_usd": 13.56,
+ "n2_mde": 0.16,
+ "n1_power_to_clear_minus_0_10_at_zero_loss": 0.794,
+ "as_quoted_n1_power": 0.551
+}
