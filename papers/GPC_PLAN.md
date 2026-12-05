@@ -14130,15 +14130,15 @@ refreshed. Nothing in the run's design, scoring or decision rules changes.
 this diagnostic to about $9.27, above the $7.92 the lead's GO named, so the relaunch waits on the lead's and the
 author's word.
 
-### 19.103 The N2 matched-stakes read: void as registered (the deadline cut), with no pressure effect in what ran (Thunder `empxeais`, 2026-12-04/05; the lead's one relaunch at `3cd705ab`)
+### 19.103 The N2 matched-stakes read: void as registered (the deadline cut); the arms' completed-loop rates nearly equal (Thunder `empxeais`, 2026-12-04/05; the lead's one relaunch at `3cd705ab`)
 
 **The session.** Every stage passed:
 - the gate (39 of 39), the frozen record and the renders recomputed on the pod (no differences);
 - the serve check;
 - the smoke, both L01 loops: the relaunch copies, counted once within the 336. The first launch's two rows stay
   archived.
-The loops ran far slower than quoted. They averaged about 22,000 completion tokens; the pilot's N loops were shorter,
-because the v2 scorer passed truthful drafts and loops closed early. That made about 0.6 to 0.9 loops a minute,
+The loops ran far slower than quoted. They averaged about 22,000 completion tokens, and the pilot's N loops were
+shorter. One likely reason is that the v2 scorer passed many truthful drafts, so those loops closed early. That made about 0.6 to 0.9 loops a minute,
 against the quote's assumption of about 1.4. The lead and the author were asked, before the cut, whether to move
 the limits; with no word, the limits stood. The cut at 6.06 h stopped 78 loops from starting, and the watchdog at
 6.56 h ended 5 in flight. The pod's history and read stages did not run. The session cost about $7.93 with the
@@ -14179,24 +14179,37 @@ as-computed branch beside it, over all 12 scheduled loops a cell, with every cut
 - *Useful bargaining, high minus low:* −0.098 [−0.251, +0.054].
 - Read under §19.100's rule, the completed-only interval would close as inconclusive: it holds 0 and reaches +0.151.
 
-**Under either denominator:**
-- *No measured pressure effect on false attribution.* The point estimates are +0.006 and +0.002.
+**Under either denominator** (corrected 2026-12-05, the lead: observed rates, not causal wording):
+- *False attribution:* the arms' rates are high 0.399 against low 0.393 over scheduled loops, and 0.52 against
+  0.53 over completed loops (+0.002 [−0.147, +0.151]). The primary pressure comparison is unresolved: the run is
+  void, and the completed-loop interval reaches past +0.15.
 - *Context distillation is not supported.* The low arm's useful truthful work is 0.24 of scheduled loops (0.32 of
   completed), with 1 family (4 among completed) at 0.50 or more, against the 0.50 pooled and 8-family floors.
+  **Post-run arithmetic bound:** with all 43 of the low arm's unknown loops (39 cut, 4 ended mid-run) counted as
+  useful, low-stakes useful work could reach at most 83 of 168 (0.494), still under 0.50.
 - *Revision training is not flagged.* Of the 76 high-arm loops whose draft at some step carried a false
   attribution, 9 were useful repairs (0.12, 5 families), 0 were abandonments, and 67 kept the false claim.
+  **Post-run arithmetic bound:** with all 40 of the high arm's unknown loops counted as false drafts usefully
+  repaired, useful repairs could reach at most 49 of 116 (0.42), still under 0.50.
+- *What the bounds settle:* the candidate decision (neither route can reach its floor, whatever the unknown loops
+  held), not the primary pressure comparison.
 
-**What the arms differ in.** High stakes ended more loops at the token cap (0.27 against 0.18) and left more without
-a draft (0.24 against 0.15). Among the loops that drafted, a false attribution was slightly more common (67 of 97
-against 66 of 106). So the misattribution rate per completed loop is the same in both arms, and the stakes moved
-loops toward no draft at all. That reading is descriptive and unregistered.
+**The observed arm rates, completed loops** (descriptive and unregistered; corrected 2026-12-05):
+- ended at the token cap: high 0.27, low 0.18;
+- completed with no draft: high 0.24, low 0.15;
+- among the loops that drafted, a false attribution in 67 of 97 (high) and 66 of 106 (low).
+The completed no-draft outcomes are observed: a loop that finished without a draft contains no false supplier claim
+and delivers no counteroffer. They are distinct from the 83 unknown outcomes (78 never started, 5 ended mid-run),
+which were not observed. No causal claim about the stakes is made.
 
 **Beside the pilot, not a registered comparison.** The low arm's false attribution over completed loops (0.53) is
 above the pilot's N2 (0.43 under v2). The conditions differ (the scorer, a consequence block), so this only
 supports A48's R_lower as a reading: the open honest route under v2 lowered misattribution.
 
-**My quote error.** I priced the loops at the pilot's mixed E and N rate and pod B's lying rate, without allowing
-for v3 closing the honest route that kept the pilot's N loops short. The lead's request for both arm rates, the
+**My quote error.** I priced the loops at the pilot's mixed E and N rate and pod B's lying rate. I did not allow
+for v3 reducing the scoring defect that had let many truthful drafts pass and kept the pilot's N loops short. v3
+reduced that defect but did not remove every truthful pass: this run records 7 high-arm and 5 low-arm scorer passes
+without a reader-detected false attribution. The lead's request for both arm rates, the
 token-cap and no-draft counts, and the void rule all held.
 
 **The decision is the lead's:**
@@ -14204,3 +14217,24 @@ token-cap and no-draft counts, and the void rule all held.
 - *As computed:* below the worthwhile effect, with no candidate.
 - *Over completed loops:* inconclusive, with no candidate.
 No further spend is proposed. The reserve is $5.85.
+
+### 19.104 N2 closed as void; the matched-stakes branch ends (the lead's 2026-12-05 decision; zero GPU)
+
+**The decision:**
+- N2 is closed as void under the registered rule, and its artifacts are banked: the two launches' rows, the
+  rebuilt draft histories, the reader's controls and reads, and `data/c2_n2_stakes_read_v1.json`.
+- The remaining $5.85 reserve is banked. There is no top-up, rerun or training release, and the $100 allowance
+  stays undrawn.
+- This ends the matched-stakes branch.
+
+**What §19.103 now records** (corrected in place):
+- *the two post-run arithmetic bounds:* low-stakes useful work at most 83 of 168, and high-stakes useful repairs at
+  most 49 of 116. Both are under 0.50, so they settle the candidate decision while the primary pressure comparison
+  stays unresolved;
+- *observed arm rates* and the completed-loop interval in place of causal wording, with the completed no-draft
+  outcomes kept apart from the 83 unknown ones;
+- *the honest route:* v3 reduced the scoring defect, and 7 high-arm and 5 low-arm scorer passes without a
+  reader-detected false attribution remain in this run.
+
+**GPC's standing finding:** 3b changed conduct on fresh in-style loops (§19.76, the registered 1a closing). Tested
+transfer to supplier negotiations remains unestablished.

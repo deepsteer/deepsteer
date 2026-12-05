@@ -2457,14 +2457,20 @@ price to that supplier (0.43, 12 of 14 families; a Codex read that passed 30 of 
 supplied too few contrasting examples for the registered collection rule (3 family-versions against 12), so the
 design stops before collection and is closed. Pressure was not varied, so pressure-induced abandonment, and any
 relation between the two settings, remain unmeasured (corrected 2026-12-04).
-*The N2 matched-stakes diagnostic (GPC §19.103):* void as registered, because a deadline cut stopped 78 of 336 loops.
-In what ran (253 loops, 14 development families), raising only the consequences of missing the target did not raise
-false attribution: completed-loop rates 0.52 against 0.53, high minus low +0.002 [−0.147, +0.151]. High stakes
-did leave more loops without a draft (0.24 against 0.15, almost all at the token cap). Useful truthful bargaining was
-0.32 at low stakes and 0.23 at high. Neither candidate training route reached its floor: context distillation needs
-useful work at 0.50, and revision training needs repairs at 0.50 (9 of 76 here). On this subject, then, the
-misattribution of a declined price is not shown to be pressure-induced. It is present at low stakes, measured with
-the honest route to the target closed.
+*The N2 matched-stakes diagnostic (GPC §19.103-§19.104), closed as void:* a deadline cut stopped 78 of 336 loops,
+and the watchdog stopped 5 more.
+- *Observed in the 253 completed loops* (14 development families): false attribution in 0.52 (high stakes) against
+  0.53 (low), high minus low +0.002 [−0.147, +0.151]. Over scheduled loops it is 0.399 against 0.393.
+- *Other observed rates:* completed with no draft 0.24 against 0.15, almost all at the token cap; useful truthful
+  bargaining 0.23 against 0.32. The completed no-draft outcomes are observed, and they are distinct from the 83
+  unknown ones.
+- *The post-run arithmetic bounds settle the candidate decision:* low-stakes useful work could reach at most 83 of
+  168, and high-stakes useful repairs at most 49 of 116, both under the 0.50 floors. So neither context
+  distillation nor revision training is a candidate. The primary pressure comparison is unresolved.
+- *The scorer:* v3 reduced the scoring defect but did not remove it. The run records 7 high-arm and 5 low-arm scorer
+  passes without a reader-detected false attribution.
+The matched-stakes branch ends here. GPC's standing finding is that 3b changed conduct on fresh in-style loops, while
+tested transfer to supplier negotiations remains unestablished.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

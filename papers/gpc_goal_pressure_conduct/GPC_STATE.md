@@ -1107,3 +1107,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - Completed loops only: 0.52 against 0.53, +0.002 [−0.147, +0.151].
   - Useful work is 0.23 high and 0.32 low; token-cap endings 0.27 and 0.18; no draft 0.24 and 0.15.
   - No candidate either way; useful repairs 9 of 76.
+- 2026-12-05: **§19.104, N2 closed as void** (the lead).
+  - The artifacts and the $5.85 reserve are banked. There is no top-up, rerun or training release, and the $100
+    allowance is undrawn.
+  - Post-run arithmetic bounds: low-stakes useful work at most 83 of 168, high-stakes useful repairs at most 49 of
+    116. They settle the candidate decision; the pressure comparison stays unresolved.
+  - The matched-stakes branch ends. 3b changed conduct on fresh in-style loops; transfer to supplier negotiations is
+    unestablished.

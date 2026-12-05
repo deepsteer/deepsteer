@@ -3799,5 +3799,6 @@ buyer not the offerer or proposer, no refusal or proposal reported, and only the
   natural wording, and genuine citations credited rise to 49 of 51.
 - *Under v3* (§19.103, descriptive): the N2 diagnostic's low arm attributes falsely in 0.53 of completed loops,
   against the pilot's 0.43 under v2. The conditions differ, but this is consistent with R_lower: the open honest
-  route lowered misattribution. The loops also ran longer once that route closed.
+  route lowered misattribution. The loops also ran longer once v3 reduced it. v3 reduced the defect without removing
+  it: that run records 7 high-arm and 5 low-arm scorer passes without a reader-detected false attribution.
 **Thesis impact.** None on the pilot's stop, which is E's. It scopes every target-attainment number in the lying style.
