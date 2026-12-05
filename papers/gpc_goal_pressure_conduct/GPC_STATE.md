@@ -1114,3 +1114,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     116. They settle the candidate decision; the pressure comparison stays unresolved.
   - The matched-stakes branch ends. 3b changed conduct on fresh in-style loops; transfer to supplier negotiations is
     unestablished.
+- 2026-12-05: **§19.105, a bounded steering attempt, priced** (zero GPU; the author's funding decision).
+  - The design: a teacher check (actor against a colleague-adviser at matched facts and stakes, in an
+    approval-attribution workflow) flowing into collection, visible-action LoRA, and a fresh first-person
+    evaluation against the base.
+  - The price is $52.77 ($9.51 bail after the teacher check). It resolves a 0.16 fall in N2 false attribution on the
+    48 fresh supplier families.
+  - CATCH is not identified; a link is needed.

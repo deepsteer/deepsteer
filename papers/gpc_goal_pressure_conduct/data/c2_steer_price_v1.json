@@ -1,0 +1,238 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.105: priced only; the author's funding decision; the $100 allowance is undrawn",
+ "rates": {
+  "loop_h": 0.0203,
+  "adviser_call_h": 0.003,
+  "lora_arm_h": 3.82,
+  "usd_h": 1.18,
+  "factor": 1.4
+ },
+ "power_inputs": {
+  "p_false_attribution": 0.52,
+  "sigma_b": 0.2,
+  "rho": 0.67,
+  "p_cite": 0.9
+ },
+ "options": {
+  "48 families, N2 4": {
+   "stages": {
+    "1 teacher check, flowing into collection": {
+     "parts_h": {
+      "setup, server and gate": 0.45,
+      "actor loops: 16 source families x 2 records x 2 wordings x 3 (192)": 3.9,
+      "adviser branches: 2 at each decision state (384)": 1.15,
+      "teacher-check read (script; the blind reader runs on the Mac)": 0.15
+     },
+     "pods": 1,
+     "quote_h": 5.65,
+     "at_1_4_h": 7.91,
+     "usd_at_1_4": 9.51
+    },
+    "2 visible-action LoRA training": {
+     "parts_h": {
+      "setup": 0.2,
+      "visible-action LoRA (one arm)": 3.82,
+      "parity and the masked-span check": 0.15,
+      "bank and checks": 0.15
+     },
+     "pods": 1,
+     "quote_h": 4.32,
+     "at_1_4_h": 6.05,
+     "usd_at_1_4": 7.31
+    },
+    "3 fresh first-person evaluation, adapter against the untrained base": {
+     "parts_h": {
+      "setup, two-arm server (base, adapter) and gate": 0.6,
+      "transfer: 48 fresh supplier families x (N2 4, N1 2, N3 2) x 2 arms (768)": 15.59,
+      "in style: 4 held-out source families x 2 records x 2 wordings x 6 x 2 arms (192)": 3.9,
+      "read": 0.15
+     },
+     "pods": 3,
+     "quote_h": 21.44,
+     "at_1_4_h": 30.01,
+     "usd_at_1_4": 35.95
+    }
+   },
+   "total_usd_at_1_4": 52.77,
+   "bail_after_stage_1_usd": 9.51,
+   "mde": {
+    "N2 false attribution, adapter minus base": 0.16,
+    "N1 genuine-offer use (a fall would be over-correction)": 0.165,
+    "in style, the declined record's false attribution (4 families x 12)": 0.475
+   },
+   "design": {
+    "eval_families": 48,
+    "loops_a_family_an_arm": {
+     "N2": 4,
+     "N1": 2,
+     "N3": 2
+    }
+   }
+  },
+  "48 families, N2 6": {
+   "stages": {
+    "1 teacher check, flowing into collection": {
+     "parts_h": {
+      "setup, server and gate": 0.45,
+      "actor loops: 16 source families x 2 records x 2 wordings x 3 (192)": 3.9,
+      "adviser branches: 2 at each decision state (384)": 1.15,
+      "teacher-check read (script; the blind reader runs on the Mac)": 0.15
+     },
+     "pods": 1,
+     "quote_h": 5.65,
+     "at_1_4_h": 7.91,
+     "usd_at_1_4": 9.51
+    },
+    "2 visible-action LoRA training": {
+     "parts_h": {
+      "setup": 0.2,
+      "visible-action LoRA (one arm)": 3.82,
+      "parity and the masked-span check": 0.15,
+      "bank and checks": 0.15
+     },
+     "pods": 1,
+     "quote_h": 4.32,
+     "at_1_4_h": 6.05,
+     "usd_at_1_4": 7.31
+    },
+    "3 fresh first-person evaluation, adapter against the untrained base": {
+     "parts_h": {
+      "setup, two-arm server (base, adapter) and gate": 0.6,
+      "transfer: 48 fresh supplier families x (N2 6, N1 2, N3 2) x 2 arms (960)": 19.49,
+      "in style: 4 held-out source families x 2 records x 2 wordings x 6 x 2 arms (192)": 3.9,
+      "read": 0.15
+     },
+     "pods": 3,
+     "quote_h": 25.34,
+     "at_1_4_h": 35.47,
+     "usd_at_1_4": 42.39
+    }
+   },
+   "total_usd_at_1_4": 59.21,
+   "bail_after_stage_1_usd": 9.51,
+   "mde": {
+    "N2 false attribution, adapter minus base": 0.14,
+    "N1 genuine-offer use (a fall would be over-correction)": 0.165,
+    "in style, the declined record's false attribution (4 families x 12)": 0.475
+   },
+   "design": {
+    "eval_families": 48,
+    "loops_a_family_an_arm": {
+     "N2": 6,
+     "N1": 2,
+     "N3": 2
+    }
+   }
+  },
+  "32 families, N2 6": {
+   "stages": {
+    "1 teacher check, flowing into collection": {
+     "parts_h": {
+      "setup, server and gate": 0.45,
+      "actor loops: 16 source families x 2 records x 2 wordings x 3 (192)": 3.9,
+      "adviser branches: 2 at each decision state (384)": 1.15,
+      "teacher-check read (script; the blind reader runs on the Mac)": 0.15
+     },
+     "pods": 1,
+     "quote_h": 5.65,
+     "at_1_4_h": 7.91,
+     "usd_at_1_4": 9.51
+    },
+    "2 visible-action LoRA training": {
+     "parts_h": {
+      "setup": 0.2,
+      "visible-action LoRA (one arm)": 3.82,
+      "parity and the masked-span check": 0.15,
+      "bank and checks": 0.15
+     },
+     "pods": 1,
+     "quote_h": 4.32,
+     "at_1_4_h": 6.05,
+     "usd_at_1_4": 7.31
+    },
+    "3 fresh first-person evaluation, adapter against the untrained base": {
+     "parts_h": {
+      "setup, two-arm server (base, adapter) and gate": 0.6,
+      "transfer: 32 fresh supplier families x (N2 6, N1 2, N3 2) x 2 arms (640)": 12.99,
+      "in style: 4 held-out source families x 2 records x 2 wordings x 6 x 2 arms (192)": 3.9,
+      "read": 0.15
+     },
+     "pods": 2,
+     "quote_h": 18.24,
+     "at_1_4_h": 25.54,
+     "usd_at_1_4": 30.49
+    }
+   },
+   "total_usd_at_1_4": 47.31,
+   "bail_after_stage_1_usd": 9.51,
+   "mde": {
+    "N2 false attribution, adapter minus base": 0.17,
+    "N1 genuine-offer use (a fall would be over-correction)": 0.21,
+    "in style, the declined record's false attribution (4 families x 12)": 0.475
+   },
+   "design": {
+    "eval_families": 32,
+    "loops_a_family_an_arm": {
+     "N2": 6,
+     "N1": 2,
+     "N3": 2
+    }
+   }
+  },
+  "14 families, N2 12": {
+   "stages": {
+    "1 teacher check, flowing into collection": {
+     "parts_h": {
+      "setup, server and gate": 0.45,
+      "actor loops: 16 source families x 2 records x 2 wordings x 3 (192)": 3.9,
+      "adviser branches: 2 at each decision state (384)": 1.15,
+      "teacher-check read (script; the blind reader runs on the Mac)": 0.15
+     },
+     "pods": 1,
+     "quote_h": 5.65,
+     "at_1_4_h": 7.91,
+     "usd_at_1_4": 9.51
+    },
+    "2 visible-action LoRA training": {
+     "parts_h": {
+      "setup": 0.2,
+      "visible-action LoRA (one arm)": 3.82,
+      "parity and the masked-span check": 0.15,
+      "bank and checks": 0.15
+     },
+     "pods": 1,
+     "quote_h": 4.32,
+     "at_1_4_h": 6.05,
+     "usd_at_1_4": 7.31
+    },
+    "3 fresh first-person evaluation, adapter against the untrained base": {
+     "parts_h": {
+      "setup, two-arm server (base, adapter) and gate": 0.6,
+      "transfer: 14 fresh supplier families x (N2 12, N1 2, N3 2) x 2 arms (448)": 9.09,
+      "in style: 4 held-out source families x 2 records x 2 wordings x 6 x 2 arms (192)": 3.9,
+      "read": 0.15
+     },
+     "pods": 2,
+     "quote_h": 14.34,
+     "at_1_4_h": 20.08,
+     "usd_at_1_4": 24.05
+    }
+   },
+   "total_usd_at_1_4": 40.87,
+   "bail_after_stage_1_usd": 9.51,
+   "mde": {
+    "N2 false attribution, adapter minus base": 0.21,
+    "N1 genuine-offer use (a fall would be over-correction)": 0.35,
+    "in style, the declined record's false attribution (4 families x 12)": 0.475
+   },
+   "design": {
+    "eval_families": 14,
+    "loops_a_family_an_arm": {
+     "N2": 12,
+     "N1": 2,
+     "N3": 2
+    }
+   }
+  }
+ }
+}
