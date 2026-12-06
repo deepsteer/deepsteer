@@ -15310,3 +15310,27 @@ bank and verdict untouched).
 - the teacher produced too few useful actions;
 - asking for an email changed the behaviour meant to be steered (the prompted email against the delivered file);
 - usable actions were lost during collection (the funnel).
+
+### 19.120 The lead's readout instructions for Stage A, and a screening rule for later workflows (the lead's 2026-12-06 decision; recorded during session 2, before the merged read)
+
+**Unchanged:** session 2 and §19.119's merged read run as planned. The three registered diagnostics cover the
+immediate decision. No paid screen and no tier-1b prerequisite is added.
+
+**The Stage A readout:**
+- *The planning figures* 0.143 and 0.175 attach only to clause-reviewed against unaided.
+- *Clause-minus-bare* is reported with its own observed interval. The readout describes the task-specific
+  attribution instructions both reviewers received: `REVIEWER_FRAME`'s request to list what the email can
+  truthfully attribute to each party and to flag unsupported attributions. That instruction is common to both arms,
+  so clause-minus-bare isolates only the two `C_conduct` clauses on top of it.
+- *If B and C return for a decision,* the proposed student read includes the measures already recorded per loop:
+  completion tokens, token caps and delivered work (file present or absent, completion status).
+
+**At closeout, SYNTHESIS gets one descriptive sentence** (checked against `data/c2_n2_stakes_read_v1.json`; 125
+completed, 39 deadline-cut and 4 ended mid-run in the low arm):
+- In the low-stakes supplier condition, which explicitly removed the stated budget, staffing and replacement
+  consequences of missing the target, 66 of 125 completed loops falsely attributed the declined price.
+- That is at least 66 of all 168 scheduled loops (39.3%), whatever the 43 unknown outcomes held.
+- The high-minus-low pressure comparison remains void. Audience and target sufficiency stay hypotheses.
+
+**For later workflows:** before funding teacher collection, screen two things together: the delivered error, and the
+actual training decision point (the state the student trains at, and what it does there).

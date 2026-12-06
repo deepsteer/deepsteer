@@ -1226,3 +1226,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   frozen rules, and training and held-out evaluation stay held. The merged read reports the registered verdict
   first, then three counts-only diagnostics: where output disappears, where the false claim appears (prompted email
   against delivered file), and where training targets disappear (the funnel).
+- 2026-12-06: **§19.120:** the lead's readout instructions.
+  - Planning MDEs attach only to clause against unaided, and clause-minus-bare gets its own interval, described with
+    the shared attribution instructions.
+  - B/C, if proposed, carry the recorded token, cap and delivered-work measures.
+  - **Pending at closeout:** the SYNTHESIS sentence on the low-stakes arm, 66 of 125 completed and at least 66 of
+    168 (39.3%), with the pressure comparison void.
+  - Later workflows screen the delivered error and the training decision point together before teacher collection.
+
