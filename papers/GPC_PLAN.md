@@ -15223,3 +15223,37 @@ the allowance remains. §19.115 holds except where this section changes it.
 - Each session has its own pool with its own controls; the final read merges both.
 - An empty review still goes to its actor call, so the calls stay the same in both conditions. Empty reviews are
   counted.
+
+### 19.118 Clarification: the after-session-1 reach check for G2 (the lead's 2026-12-05 correction; recorded before any session-1 outcome is read; the frozen files untouched)
+
+**The decisions this records.** Session 1 is GO; it was launched by the author on 2026-12-05 from `ffb08257`'s
+frozen files. The lead confirmed §19.117's four choices as implemented:
+1. *G1:* at least 0.15 pooled unaided N2 false attribution, with at least one such event in each of six or more
+   families (the §19.112 rule). The per-family counts are shown alongside, so any concentration is visible.
+2. *Capped emails:* blind-read and scored on their visible content, and excluded from training targets. A file
+   already delivered before a later cap is scored.
+3. *Reader controls:* each session's blinded pool passes its own 30 controls before its subject read. The paired
+   state results merge across sessions for the final family-level analysis.
+4. *Empty reviews:* the actor call follows and the empty review is counted, keeping equal opportunity across the
+   reviewer arms.
+
+**The correction.**
+- *The defect:* `z_c2_n_review_read.reach` gave every session-2 state the largest clause-over-unaided advantage,
+  then tested the family t-interval. That maximizes the mean, but uneven gains widen the interval, so a G2 that can
+  still pass could be declared unreachable. The lead's 14-family example: final family differences of 1, 1/12 × 4
+  and 0 × 9 give a lower limit of −0.0567. Lowering only the first family to 1/12 gives +0.0058. Both reproduce on
+  the registered interval.
+- *The rule:* at halfway, G2 certifies futility only if even the largest attainable family-averaged mean is 0 or
+  less; otherwise G2 stays reachable.
+- *Unchanged:* the other gates' most-favorable completion (each is monotone in it), the integrity stop, and the
+  final registered G2 interval with every other full-run gate.
+- *Where it lives:* the read module is in the pod's frozen record, so it is not edited. A new offline module,
+  `scripts/z_c2_n_review_reach.py`, imports it and writes the reach record with `rule_id` "§19.118 G2 futility by
+  the largest attainable mean". Session 2's preflight (`z_c2_n_review_check.py`, launcher-side only, not frozen and
+  not run on the pod) refuses any reach record without that id.
+- *The regressions* (`tests/scripts/test_c2_n_review_reach.py`, host-side, outside the pod's gate files):
+  - the lead's example, whose interval fails while G2 stays reachable;
+  - a best-case mean of exactly 0, which stops;
+  - a reach record from the superseded rule, which session 2 refuses.
+
+**Session 2** is authorized only on a valid continue record, within the $24.48 Stage A cap.

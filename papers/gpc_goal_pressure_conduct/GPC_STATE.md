@@ -1213,3 +1213,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   the sandbox. The dry chain ran 280 of 280 loops, G0 to G5 passed on the stand-in, and the false-draft-then-cap
   regression read 26 of 26 files and scored them false. Each session is 7.30 h with a 10.22 h watchdog. Session 1
   is cleared for the author's launch; session 2 waits for session 1's read and the reach record.
+- 2026-12-05: **Session 1 launched** (from `ffb08257`). **§19.118:** the lead confirmed §19.117's four choices. The
+  halfway G2 reach check is corrected: futility only if the largest attainable mean is 0 or less. The fix is a new
+  offline module, and the frozen files are untouched. Session 2 needs a continue record carrying the new rule's id.

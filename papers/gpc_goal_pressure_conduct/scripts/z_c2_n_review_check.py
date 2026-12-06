@@ -284,6 +284,8 @@ def preflight(session: int) -> list[str]:
         reach = json.loads(RD.REACH.read_text()) if RD.REACH.exists() else {}
         if reach.get("continue") is not True:
             bad.append("no after-session-1 reach record saying continue (data/c2_n2_review_s1_reach_v1.json)")
+        elif reach.get("rule_id") != "§19.118 G2 futility by the largest attainable mean":
+            bad.append("the reach record is not z_c2_n_review_reach.py's (§19.118's corrected G2 rule)")
     return bad
 
 
