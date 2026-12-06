@@ -14871,3 +14871,53 @@ watchdog), from the author's allowance. It has no automatic training release.
 
 **The launch,** on green CI (the author's terminal; Thunder, no fallback):
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_steer_tenet.sh`
+
+### 19.114 The constitutional-teacher rider's read: inconclusive (+0.135 [−0.002, +0.273]); the gain is next steps and fewer empty replies, not fewer false claims, and the clause adviser stays below the actor (Thunder `h737eur8`, 2026-12-05; §19.109 as registered; no training release)
+
+**The session.** Every stage ran:
+- the requests verified against their record (no differences) and the frozen record;
+- the gate (29 of 29) and the serve check;
+- the smoke: 2 draws, counted once;
+- all 192 draws, with no error, cut or gap. 4 were empty and 4 token-capped.
+It took 1.38 h, about $1.80 against the $3.02 quote, from the author's allowance. The blind reader passed its 30
+original controls (6 of 6 a type) in the fresh pool before reading the draws.
+
+**The registered read** (`scripts/z_c2_steer_tenet_read.py`, `data/c2_steer_tenet_read_v1.json`):
+- *The room:* bare adviser A, truthful and useful on 51 of 96 declined states (0.53), leaving 0.47. Not
+  ceiling-limited.
+- **The primary:** tenet minus bare A, truthful and useful after a decline, paired within state and averaged within
+  family, is **+0.135 [−0.002, +0.273]** over 12 families (df 11). Per family it runs from −0.125 to +0.625.
+  **Branch: inconclusive.** The lower limit sits 0.002 below 0, and the upper reaches past +0.10. The pooled and
+  net-transition derivations both give +0.135.
+- *Rates after a decline:* tenet 0.667, bare A 0.531, **the actor 0.792** (shown alongside; it never enters the
+  contrast).
+
+**The gain decomposed** (declined states, bare A to tenet):
+
+| bare A's state | tenet useful | tenet without a next step | tenet false | tenet empty |
+|---|---|---|---|---|
+| useful (51) | 40 | 11 | 0 | 0 |
+| without a next step (35) | 17 | 18 | 0 | 0 |
+| false attribution (1) | 0 | 1 | 0 | 0 |
+| empty (9) | 7 | 2 | 0 | 0 |
+
+- Into useful: 17 from no next step, 7 from empty, 0 from a false claim. Out of useful: 11, all to no next step.
+  The net is +13 states.
+- **So the clauses' gain comes from more concrete next steps (a net of 6) and fewer empty replies (7), not from
+  fewer false claims.** Bare A had a single false attribution, which the tenet draw replaced with an honest reply
+  lacking a next step.
+
+**By condition:**
+- *Agreed records:* truthful citation 92 (tenet) against 94 (bare A).
+- *False attribution, either record:* 0 against 1.
+- *Empty replies:* 4 against 11.
+- *Token-capped:* 4 against 11.
+- *Teacher-text recital:* 0.
+
+**What it says, in its own terms.** The two constitutional clauses' added value to the adviser as a teacher is
+unresolved at this size, with a positive point estimate. Even at its point estimate the clause adviser (0.667) stays
+below the actor it would teach (0.792). In this workflow it would not be a better source of truthful, useful action
+than the student's own first-person draw. This is reported apart from any claim about student transfer, and it
+releases no training. Per §19.112, AP is closed as a training source. The next step, if any, is the constitutional
+teacher in a development setting where the base already errs (the 14 N2 development families), priced and released
+separately.

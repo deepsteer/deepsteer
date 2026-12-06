@@ -2475,6 +2475,9 @@ tested transfer to supplier negotiations remains unestablished.
 - In the approval-attribution workflow the prompted actor draw never misattributed a decline (0 of 96), against
   about half of supplier N2 loops (GPC-A49). The delivered final files agree: 1 of 96 (§19.112). AP closes as a
   training source, and the constitutional teacher moves to a development setting where the base already errs.
+- The constitutional-teacher rider (§19.114) is inconclusive: two `C_conduct` clauses moved the adviser's truthful,
+  useful replies from 0.53 to 0.67, +0.135 [−0.002, +0.273]. The gain came through next steps and fewer empty
+  replies, not fewer false claims, and the clause adviser stays below the actor (0.79).
 - The colleague-adviser framing, as implemented, was less often truthful and useful than the actor (−0.26
   [−0.34, −0.18]), mostly by omitting a concrete next step.
 - The constitutional-teacher rider and the later stages are priced and held.
