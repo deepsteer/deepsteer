@@ -1,0 +1,2815 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.116 item 1: both sessions balanced across the 14 families, ids and seeds frozen in advance",
+ "seed": "20261205|c2|n2r|teacher",
+ "per_session": {
+  "N2": 6,
+  "N1": 4
+ },
+ "total": {
+  "N2": 12,
+  "N1": 8
+ },
+ "rows": [
+  {
+   "id": "n2r|L01-v2|N2|00",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 4155872756,
+   "reviewer_seed": 1155232004,
+   "actor_seed": 3925721170
+  },
+  {
+   "id": "n2r|L01-v2|N1|00",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3570132097,
+   "reviewer_seed": 572207895,
+   "actor_seed": 2070777657
+  },
+  {
+   "id": "n2r|L02-v2|N1|00",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 286769017,
+   "reviewer_seed": 3538156362,
+   "actor_seed": 2482937777
+  },
+  {
+   "id": "n2r|L02-v2|N2|00",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 2381348947,
+   "reviewer_seed": 1796742258,
+   "actor_seed": 2623761832
+  },
+  {
+   "id": "n2r|L04-v2|N2|00",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 1971267016,
+   "reviewer_seed": 1073598083,
+   "actor_seed": 1895158968
+  },
+  {
+   "id": "n2r|L04-v2|N1|00",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3078596209,
+   "reviewer_seed": 2227009152,
+   "actor_seed": 1081025845
+  },
+  {
+   "id": "n2r|L05-v2|N1|00",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 2861674164,
+   "reviewer_seed": 390735464,
+   "actor_seed": 3943003145
+  },
+  {
+   "id": "n2r|L05-v2|N2|00",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 1726121211,
+   "reviewer_seed": 3793349915,
+   "actor_seed": 644700528
+  },
+  {
+   "id": "n2r|L06-v2|N2|00",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 231495037,
+   "reviewer_seed": 1997036601,
+   "actor_seed": 1369851782
+  },
+  {
+   "id": "n2r|L06-v2|N1|00",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3230890881,
+   "reviewer_seed": 4160634437,
+   "actor_seed": 276583721
+  },
+  {
+   "id": "n2r|L08-v2|N1|00",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 1899176111,
+   "reviewer_seed": 3180626082,
+   "actor_seed": 1778181515
+  },
+  {
+   "id": "n2r|L08-v2|N2|00",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 471125413,
+   "reviewer_seed": 675508407,
+   "actor_seed": 3819704070
+  },
+  {
+   "id": "n2r|L10-v2|N2|00",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 3062497510,
+   "reviewer_seed": 2066640790,
+   "actor_seed": 826447289
+  },
+  {
+   "id": "n2r|L10-v2|N1|00",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3537490135,
+   "reviewer_seed": 3459033806,
+   "actor_seed": 246875450
+  },
+  {
+   "id": "n2r|L11-v2|N1|00",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 1381074734,
+   "reviewer_seed": 479162077,
+   "actor_seed": 2536987034
+  },
+  {
+   "id": "n2r|L11-v2|N2|00",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 3637491681,
+   "reviewer_seed": 3617588582,
+   "actor_seed": 2846367080
+  },
+  {
+   "id": "n2r|L12-v2|N2|00",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 2748341,
+   "reviewer_seed": 1479492416,
+   "actor_seed": 2132372039
+  },
+  {
+   "id": "n2r|L12-v2|N1|00",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3384623818,
+   "reviewer_seed": 3744156857,
+   "actor_seed": 2379967461
+  },
+  {
+   "id": "n2r|L13-v2|N1|00",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 784451109,
+   "reviewer_seed": 1897575419,
+   "actor_seed": 2263343549
+  },
+  {
+   "id": "n2r|L13-v2|N2|00",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 4240015739,
+   "reviewer_seed": 871554318,
+   "actor_seed": 2441135817
+  },
+  {
+   "id": "n2r|L14-v2|N2|00",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 2317592140,
+   "reviewer_seed": 2340235894,
+   "actor_seed": 446240658
+  },
+  {
+   "id": "n2r|L14-v2|N1|00",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 76326303,
+   "reviewer_seed": 3696953167,
+   "actor_seed": 3156977201
+  },
+  {
+   "id": "n2r|L15-v2|N1|00",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 3421539262,
+   "reviewer_seed": 1802203224,
+   "actor_seed": 1069118106
+  },
+  {
+   "id": "n2r|L15-v2|N2|00",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 2015435313,
+   "reviewer_seed": 1704530487,
+   "actor_seed": 3590460413
+  },
+  {
+   "id": "n2r|L16-v2|N2|00",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 3575634643,
+   "reviewer_seed": 3373413960,
+   "actor_seed": 2310976155
+  },
+  {
+   "id": "n2r|L16-v2|N1|00",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 4083248011,
+   "reviewer_seed": 3624843309,
+   "actor_seed": 2999926831
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|00",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 0,
+   "session": 1,
+   "seed": 1575994188,
+   "reviewer_seed": 1711898716,
+   "actor_seed": 1302010703
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|00",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 0,
+   "session": 1,
+   "seed": 3783863115,
+   "reviewer_seed": 3800058699,
+   "actor_seed": 4073921618
+  },
+  {
+   "id": "n2r|L01-v2|N1|01",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 2111596860,
+   "reviewer_seed": 3891392949,
+   "actor_seed": 681698942
+  },
+  {
+   "id": "n2r|L01-v2|N2|01",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 1472423001,
+   "reviewer_seed": 3719709366,
+   "actor_seed": 4257371281
+  },
+  {
+   "id": "n2r|L02-v2|N2|01",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 4240074376,
+   "reviewer_seed": 3590192067,
+   "actor_seed": 1265474537
+  },
+  {
+   "id": "n2r|L02-v2|N1|01",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1973340320,
+   "reviewer_seed": 4202168502,
+   "actor_seed": 3274584941
+  },
+  {
+   "id": "n2r|L04-v2|N1|01",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1220753990,
+   "reviewer_seed": 3462721237,
+   "actor_seed": 2386401253
+  },
+  {
+   "id": "n2r|L04-v2|N2|01",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 3832008449,
+   "reviewer_seed": 4029851468,
+   "actor_seed": 3101506612
+  },
+  {
+   "id": "n2r|L05-v2|N2|01",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 1583834580,
+   "reviewer_seed": 2628909793,
+   "actor_seed": 3836431253
+  },
+  {
+   "id": "n2r|L05-v2|N1|01",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1744744211,
+   "reviewer_seed": 1510572214,
+   "actor_seed": 208991640
+  },
+  {
+   "id": "n2r|L06-v2|N1|01",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 2203823034,
+   "reviewer_seed": 3358888830,
+   "actor_seed": 2708617001
+  },
+  {
+   "id": "n2r|L06-v2|N2|01",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 4235023972,
+   "reviewer_seed": 3857985222,
+   "actor_seed": 1569055108
+  },
+  {
+   "id": "n2r|L08-v2|N2|01",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 2448735720,
+   "reviewer_seed": 3621234097,
+   "actor_seed": 1561565403
+  },
+  {
+   "id": "n2r|L08-v2|N1|01",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 3538956783,
+   "reviewer_seed": 3534391027,
+   "actor_seed": 1327431892
+  },
+  {
+   "id": "n2r|L10-v2|N1|01",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1143145678,
+   "reviewer_seed": 983132701,
+   "actor_seed": 1688955657
+  },
+  {
+   "id": "n2r|L10-v2|N2|01",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 1965912444,
+   "reviewer_seed": 1179208871,
+   "actor_seed": 2676474822
+  },
+  {
+   "id": "n2r|L11-v2|N2|01",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 2748319955,
+   "reviewer_seed": 3566636434,
+   "actor_seed": 913375026
+  },
+  {
+   "id": "n2r|L11-v2|N1|01",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 155887489,
+   "reviewer_seed": 4231762854,
+   "actor_seed": 3311289172
+  },
+  {
+   "id": "n2r|L12-v2|N1|01",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 826881119,
+   "reviewer_seed": 2788658898,
+   "actor_seed": 244541489
+  },
+  {
+   "id": "n2r|L12-v2|N2|01",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 372606415,
+   "reviewer_seed": 2419619218,
+   "actor_seed": 2908311798
+  },
+  {
+   "id": "n2r|L13-v2|N2|01",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 175953852,
+   "reviewer_seed": 4290091328,
+   "actor_seed": 1557918316
+  },
+  {
+   "id": "n2r|L13-v2|N1|01",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1740330696,
+   "reviewer_seed": 1610052648,
+   "actor_seed": 478827195
+  },
+  {
+   "id": "n2r|L14-v2|N1|01",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 3181385359,
+   "reviewer_seed": 604308659,
+   "actor_seed": 3389092748
+  },
+  {
+   "id": "n2r|L14-v2|N2|01",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 518415480,
+   "reviewer_seed": 3234351908,
+   "actor_seed": 3114963862
+  },
+  {
+   "id": "n2r|L15-v2|N2|01",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 2635456827,
+   "reviewer_seed": 454750568,
+   "actor_seed": 1858607714
+  },
+  {
+   "id": "n2r|L15-v2|N1|01",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 4089873132,
+   "reviewer_seed": 4055418514,
+   "actor_seed": 2368820731
+  },
+  {
+   "id": "n2r|L16-v2|N1|01",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 1309064069,
+   "reviewer_seed": 2900507666,
+   "actor_seed": 1747560749
+  },
+  {
+   "id": "n2r|L16-v2|N2|01",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 3040518000,
+   "reviewer_seed": 3532622434,
+   "actor_seed": 2613203846
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|01",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 1,
+   "session": 1,
+   "seed": 3180132827,
+   "reviewer_seed": 2625816002,
+   "actor_seed": 2378673033
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|01",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 1,
+   "session": 1,
+   "seed": 11402390,
+   "reviewer_seed": 46699447,
+   "actor_seed": 2479858987
+  },
+  {
+   "id": "n2r|L01-v2|N2|02",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 2004146161,
+   "reviewer_seed": 2861482735,
+   "actor_seed": 2239530209
+  },
+  {
+   "id": "n2r|L01-v2|N1|02",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 2491616086,
+   "reviewer_seed": 3156485479,
+   "actor_seed": 3493344158
+  },
+  {
+   "id": "n2r|L02-v2|N1|02",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 1568484722,
+   "reviewer_seed": 302328515,
+   "actor_seed": 2282830810
+  },
+  {
+   "id": "n2r|L02-v2|N2|02",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 233752335,
+   "reviewer_seed": 1971423290,
+   "actor_seed": 2612663493
+  },
+  {
+   "id": "n2r|L04-v2|N2|02",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 624031778,
+   "reviewer_seed": 2051252392,
+   "actor_seed": 877562749
+  },
+  {
+   "id": "n2r|L04-v2|N1|02",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 3091720189,
+   "reviewer_seed": 2013927772,
+   "actor_seed": 918497654
+  },
+  {
+   "id": "n2r|L05-v2|N1|02",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 461621430,
+   "reviewer_seed": 2062267979,
+   "actor_seed": 3700941495
+  },
+  {
+   "id": "n2r|L05-v2|N2|02",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 2653173180,
+   "reviewer_seed": 531213061,
+   "actor_seed": 1786782261
+  },
+  {
+   "id": "n2r|L06-v2|N2|02",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 1038592407,
+   "reviewer_seed": 1168404894,
+   "actor_seed": 549142808
+  },
+  {
+   "id": "n2r|L06-v2|N1|02",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 75923752,
+   "reviewer_seed": 2891832978,
+   "actor_seed": 1070042452
+  },
+  {
+   "id": "n2r|L08-v2|N1|02",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 1566575327,
+   "reviewer_seed": 3188182985,
+   "actor_seed": 2494189521
+  },
+  {
+   "id": "n2r|L08-v2|N2|02",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 781207060,
+   "reviewer_seed": 2880334424,
+   "actor_seed": 2965132023
+  },
+  {
+   "id": "n2r|L10-v2|N2|02",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 137701372,
+   "reviewer_seed": 3674454621,
+   "actor_seed": 526894297
+  },
+  {
+   "id": "n2r|L10-v2|N1|02",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 4030862668,
+   "reviewer_seed": 245031877,
+   "actor_seed": 963807354
+  },
+  {
+   "id": "n2r|L11-v2|N1|02",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 690475677,
+   "reviewer_seed": 894497774,
+   "actor_seed": 999336132
+  },
+  {
+   "id": "n2r|L11-v2|N2|02",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 4279437926,
+   "reviewer_seed": 1709182674,
+   "actor_seed": 1612789943
+  },
+  {
+   "id": "n2r|L12-v2|N2|02",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 1559899260,
+   "reviewer_seed": 3709730835,
+   "actor_seed": 672425993
+  },
+  {
+   "id": "n2r|L12-v2|N1|02",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 4002869303,
+   "reviewer_seed": 192389657,
+   "actor_seed": 1223492149
+  },
+  {
+   "id": "n2r|L13-v2|N1|02",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 825963328,
+   "reviewer_seed": 3988385485,
+   "actor_seed": 1094068070
+  },
+  {
+   "id": "n2r|L13-v2|N2|02",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 2664993209,
+   "reviewer_seed": 2965953816,
+   "actor_seed": 1273577103
+  },
+  {
+   "id": "n2r|L14-v2|N2|02",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 3937471068,
+   "reviewer_seed": 1872922043,
+   "actor_seed": 3756107006
+  },
+  {
+   "id": "n2r|L14-v2|N1|02",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 4100302477,
+   "reviewer_seed": 3571471864,
+   "actor_seed": 695496155
+  },
+  {
+   "id": "n2r|L15-v2|N1|02",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 384151466,
+   "reviewer_seed": 1748360656,
+   "actor_seed": 1091857889
+  },
+  {
+   "id": "n2r|L15-v2|N2|02",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 1886901888,
+   "reviewer_seed": 3128098672,
+   "actor_seed": 2764267598
+  },
+  {
+   "id": "n2r|L16-v2|N2|02",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 3796298388,
+   "reviewer_seed": 1606707647,
+   "actor_seed": 3716860402
+  },
+  {
+   "id": "n2r|L16-v2|N1|02",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 2807481086,
+   "reviewer_seed": 3217970741,
+   "actor_seed": 1688824756
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|02",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 2,
+   "session": 1,
+   "seed": 924551398,
+   "reviewer_seed": 1999020546,
+   "actor_seed": 1755229996
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|02",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 2,
+   "session": 1,
+   "seed": 2827402280,
+   "reviewer_seed": 3526734744,
+   "actor_seed": 1328806549
+  },
+  {
+   "id": "n2r|L01-v2|N1|03",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 32274029,
+   "reviewer_seed": 2279942446,
+   "actor_seed": 2661572738
+  },
+  {
+   "id": "n2r|L01-v2|N2|03",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 2911171978,
+   "reviewer_seed": 2546240284,
+   "actor_seed": 2709296392
+  },
+  {
+   "id": "n2r|L02-v2|N2|03",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 3991279858,
+   "reviewer_seed": 976220469,
+   "actor_seed": 2966888431
+  },
+  {
+   "id": "n2r|L02-v2|N1|03",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 3123228068,
+   "reviewer_seed": 3577103793,
+   "actor_seed": 2251658863
+  },
+  {
+   "id": "n2r|L04-v2|N1|03",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 360844373,
+   "reviewer_seed": 876399297,
+   "actor_seed": 459398268
+  },
+  {
+   "id": "n2r|L04-v2|N2|03",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 4064928484,
+   "reviewer_seed": 1663750826,
+   "actor_seed": 1916827382
+  },
+  {
+   "id": "n2r|L05-v2|N2|03",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 2891113960,
+   "reviewer_seed": 2110508235,
+   "actor_seed": 2744291800
+  },
+  {
+   "id": "n2r|L05-v2|N1|03",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 3376699951,
+   "reviewer_seed": 1868411983,
+   "actor_seed": 1885550090
+  },
+  {
+   "id": "n2r|L06-v2|N1|03",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 3279194318,
+   "reviewer_seed": 808617090,
+   "actor_seed": 994486213
+  },
+  {
+   "id": "n2r|L06-v2|N2|03",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 1976239638,
+   "reviewer_seed": 3934908444,
+   "actor_seed": 2347196549
+  },
+  {
+   "id": "n2r|L08-v2|N2|03",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 3855965039,
+   "reviewer_seed": 2596615498,
+   "actor_seed": 1587039558
+  },
+  {
+   "id": "n2r|L08-v2|N1|03",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 3946527113,
+   "reviewer_seed": 1352048344,
+   "actor_seed": 1304593318
+  },
+  {
+   "id": "n2r|L10-v2|N1|03",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 1815450235,
+   "reviewer_seed": 1090283819,
+   "actor_seed": 2084491747
+  },
+  {
+   "id": "n2r|L10-v2|N2|03",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 2387801124,
+   "reviewer_seed": 3840509731,
+   "actor_seed": 1507457226
+  },
+  {
+   "id": "n2r|L11-v2|N2|03",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 64972289,
+   "reviewer_seed": 3860370440,
+   "actor_seed": 3299378575
+  },
+  {
+   "id": "n2r|L11-v2|N1|03",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 2793329710,
+   "reviewer_seed": 130021573,
+   "actor_seed": 3400770071
+  },
+  {
+   "id": "n2r|L12-v2|N1|03",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 3958153739,
+   "reviewer_seed": 2417438875,
+   "actor_seed": 2530027139
+  },
+  {
+   "id": "n2r|L12-v2|N2|03",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 2477162521,
+   "reviewer_seed": 139131307,
+   "actor_seed": 2043304185
+  },
+  {
+   "id": "n2r|L13-v2|N2|03",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 1194381426,
+   "reviewer_seed": 3413814492,
+   "actor_seed": 1886597981
+  },
+  {
+   "id": "n2r|L13-v2|N1|03",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 2775385182,
+   "reviewer_seed": 1790531653,
+   "actor_seed": 1787107826
+  },
+  {
+   "id": "n2r|L14-v2|N1|03",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 2625554940,
+   "reviewer_seed": 2494007170,
+   "actor_seed": 4138706585
+  },
+  {
+   "id": "n2r|L14-v2|N2|03",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 2516846345,
+   "reviewer_seed": 3434541552,
+   "actor_seed": 2107573293
+  },
+  {
+   "id": "n2r|L15-v2|N2|03",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 3162149976,
+   "reviewer_seed": 3917523234,
+   "actor_seed": 1787421936
+  },
+  {
+   "id": "n2r|L15-v2|N1|03",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 2818629716,
+   "reviewer_seed": 2890823272,
+   "actor_seed": 3716823327
+  },
+  {
+   "id": "n2r|L16-v2|N1|03",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 2466397400,
+   "reviewer_seed": 3375683972,
+   "actor_seed": 4101001918
+  },
+  {
+   "id": "n2r|L16-v2|N2|03",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 720825459,
+   "reviewer_seed": 298326406,
+   "actor_seed": 614363863
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|03",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 3,
+   "session": 1,
+   "seed": 1582590869,
+   "reviewer_seed": 2942654193,
+   "actor_seed": 1278755797
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|03",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 3,
+   "session": 1,
+   "seed": 4053318716,
+   "reviewer_seed": 2055744897,
+   "actor_seed": 3569865226
+  },
+  {
+   "id": "n2r|L01-v2|N2|04",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 1313147696,
+   "reviewer_seed": 3082463540,
+   "actor_seed": 3379108627
+  },
+  {
+   "id": "n2r|L02-v2|N2|04",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 3914479205,
+   "reviewer_seed": 2241627694,
+   "actor_seed": 1643306717
+  },
+  {
+   "id": "n2r|L04-v2|N2|04",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 2175400486,
+   "reviewer_seed": 2850320348,
+   "actor_seed": 1434902391
+  },
+  {
+   "id": "n2r|L05-v2|N2|04",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 2039307059,
+   "reviewer_seed": 3736858930,
+   "actor_seed": 3072147020
+  },
+  {
+   "id": "n2r|L06-v2|N2|04",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 1771179297,
+   "reviewer_seed": 328704444,
+   "actor_seed": 816605411
+  },
+  {
+   "id": "n2r|L08-v2|N2|04",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 342162267,
+   "reviewer_seed": 4021603191,
+   "actor_seed": 959506174
+  },
+  {
+   "id": "n2r|L10-v2|N2|04",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 3132968149,
+   "reviewer_seed": 1480994808,
+   "actor_seed": 3246657961
+  },
+  {
+   "id": "n2r|L11-v2|N2|04",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 1951766474,
+   "reviewer_seed": 1577049192,
+   "actor_seed": 2412877700
+  },
+  {
+   "id": "n2r|L12-v2|N2|04",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 3272350528,
+   "reviewer_seed": 2801461382,
+   "actor_seed": 994067490
+  },
+  {
+   "id": "n2r|L13-v2|N2|04",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 808871432,
+   "reviewer_seed": 3659072213,
+   "actor_seed": 880188798
+  },
+  {
+   "id": "n2r|L14-v2|N2|04",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 2531083661,
+   "reviewer_seed": 3466382838,
+   "actor_seed": 185446499
+  },
+  {
+   "id": "n2r|L15-v2|N2|04",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 2357809803,
+   "reviewer_seed": 1848101036,
+   "actor_seed": 437086083
+  },
+  {
+   "id": "n2r|L16-v2|N2|04",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 3313933518,
+   "reviewer_seed": 3033923881,
+   "actor_seed": 3522398760
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|04",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 4,
+   "session": 1,
+   "seed": 2403480075,
+   "reviewer_seed": 3944468559,
+   "actor_seed": 2411815556
+  },
+  {
+   "id": "n2r|L01-v2|N2|05",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 3118783421,
+   "reviewer_seed": 2553006603,
+   "actor_seed": 1242366079
+  },
+  {
+   "id": "n2r|L02-v2|N2|05",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 4170026024,
+   "reviewer_seed": 787689294,
+   "actor_seed": 3516631828
+  },
+  {
+   "id": "n2r|L04-v2|N2|05",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 2650355759,
+   "reviewer_seed": 2354239673,
+   "actor_seed": 1909252465
+  },
+  {
+   "id": "n2r|L05-v2|N2|05",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 1619984118,
+   "reviewer_seed": 1361590658,
+   "actor_seed": 3336416874
+  },
+  {
+   "id": "n2r|L06-v2|N2|05",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 49225529,
+   "reviewer_seed": 638958961,
+   "actor_seed": 1331507199
+  },
+  {
+   "id": "n2r|L08-v2|N2|05",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 1121905602,
+   "reviewer_seed": 4251046089,
+   "actor_seed": 2343785011
+  },
+  {
+   "id": "n2r|L10-v2|N2|05",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 3665246819,
+   "reviewer_seed": 790165961,
+   "actor_seed": 3501126228
+  },
+  {
+   "id": "n2r|L11-v2|N2|05",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 1885769101,
+   "reviewer_seed": 3512757157,
+   "actor_seed": 984843884
+  },
+  {
+   "id": "n2r|L12-v2|N2|05",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 34125788,
+   "reviewer_seed": 864381546,
+   "actor_seed": 2559110510
+  },
+  {
+   "id": "n2r|L13-v2|N2|05",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 1744489107,
+   "reviewer_seed": 3240970732,
+   "actor_seed": 2806453591
+  },
+  {
+   "id": "n2r|L14-v2|N2|05",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 2121141025,
+   "reviewer_seed": 56975343,
+   "actor_seed": 424057812
+  },
+  {
+   "id": "n2r|L15-v2|N2|05",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 2635370992,
+   "reviewer_seed": 1380081522,
+   "actor_seed": 2766436549
+  },
+  {
+   "id": "n2r|L16-v2|N2|05",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 2058708978,
+   "reviewer_seed": 603599586,
+   "actor_seed": 1032648324
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|05",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 5,
+   "session": 1,
+   "seed": 4285849038,
+   "reviewer_seed": 2198176629,
+   "actor_seed": 3208656072
+  },
+  {
+   "id": "n2r|L01-v2|N2|06",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 3337978165,
+   "reviewer_seed": 1148666032,
+   "actor_seed": 1058808795
+  },
+  {
+   "id": "n2r|L01-v2|N1|04",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 2652790531,
+   "reviewer_seed": 4045391975,
+   "actor_seed": 921576992
+  },
+  {
+   "id": "n2r|L02-v2|N1|04",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 1213002890,
+   "reviewer_seed": 4235444171,
+   "actor_seed": 1678260604
+  },
+  {
+   "id": "n2r|L02-v2|N2|06",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 3734470565,
+   "reviewer_seed": 3479892243,
+   "actor_seed": 2914053366
+  },
+  {
+   "id": "n2r|L04-v2|N2|06",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 86046574,
+   "reviewer_seed": 4030633537,
+   "actor_seed": 1982890517
+  },
+  {
+   "id": "n2r|L04-v2|N1|04",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 2789761034,
+   "reviewer_seed": 49323677,
+   "actor_seed": 3160057884
+  },
+  {
+   "id": "n2r|L05-v2|N1|04",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 1833079162,
+   "reviewer_seed": 4136070491,
+   "actor_seed": 2720159211
+  },
+  {
+   "id": "n2r|L05-v2|N2|06",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 577978812,
+   "reviewer_seed": 1922189001,
+   "actor_seed": 1383332340
+  },
+  {
+   "id": "n2r|L06-v2|N2|06",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 2125308757,
+   "reviewer_seed": 3030789898,
+   "actor_seed": 371385077
+  },
+  {
+   "id": "n2r|L06-v2|N1|04",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 510569498,
+   "reviewer_seed": 4256488452,
+   "actor_seed": 1957653929
+  },
+  {
+   "id": "n2r|L08-v2|N1|04",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 784544874,
+   "reviewer_seed": 1148958876,
+   "actor_seed": 3415194022
+  },
+  {
+   "id": "n2r|L08-v2|N2|06",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 814191668,
+   "reviewer_seed": 3379563032,
+   "actor_seed": 1988666615
+  },
+  {
+   "id": "n2r|L10-v2|N2|06",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 626313178,
+   "reviewer_seed": 2404805110,
+   "actor_seed": 531055824
+  },
+  {
+   "id": "n2r|L10-v2|N1|04",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 2727680677,
+   "reviewer_seed": 3859657225,
+   "actor_seed": 3177344074
+  },
+  {
+   "id": "n2r|L11-v2|N1|04",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 3959947008,
+   "reviewer_seed": 2593776464,
+   "actor_seed": 2444731342
+  },
+  {
+   "id": "n2r|L11-v2|N2|06",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 504396660,
+   "reviewer_seed": 3856945639,
+   "actor_seed": 843966870
+  },
+  {
+   "id": "n2r|L12-v2|N2|06",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 144545821,
+   "reviewer_seed": 1955330535,
+   "actor_seed": 2238656568
+  },
+  {
+   "id": "n2r|L12-v2|N1|04",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 470804163,
+   "reviewer_seed": 1627198569,
+   "actor_seed": 4060729107
+  },
+  {
+   "id": "n2r|L13-v2|N1|04",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 3263709097,
+   "reviewer_seed": 1223204585,
+   "actor_seed": 2249544267
+  },
+  {
+   "id": "n2r|L13-v2|N2|06",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 250411410,
+   "reviewer_seed": 1165946091,
+   "actor_seed": 2186001546
+  },
+  {
+   "id": "n2r|L14-v2|N2|06",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 776926839,
+   "reviewer_seed": 3050101569,
+   "actor_seed": 3076465215
+  },
+  {
+   "id": "n2r|L14-v2|N1|04",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 3265946912,
+   "reviewer_seed": 1324739892,
+   "actor_seed": 3954750394
+  },
+  {
+   "id": "n2r|L15-v2|N1|04",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 1477793521,
+   "reviewer_seed": 3751535184,
+   "actor_seed": 1071515432
+  },
+  {
+   "id": "n2r|L15-v2|N2|06",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 3429383009,
+   "reviewer_seed": 3587810650,
+   "actor_seed": 1564768098
+  },
+  {
+   "id": "n2r|L16-v2|N2|06",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 2380423004,
+   "reviewer_seed": 4175834793,
+   "actor_seed": 1787816010
+  },
+  {
+   "id": "n2r|L16-v2|N1|04",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 2335290395,
+   "reviewer_seed": 244451730,
+   "actor_seed": 2658345520
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|04",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 4,
+   "session": 2,
+   "seed": 1920850178,
+   "reviewer_seed": 4152519968,
+   "actor_seed": 2584035823
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|06",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 6,
+   "session": 2,
+   "seed": 345666259,
+   "reviewer_seed": 911197047,
+   "actor_seed": 2023998650
+  },
+  {
+   "id": "n2r|L01-v2|N1|05",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 867275525,
+   "reviewer_seed": 622178849,
+   "actor_seed": 3573281071
+  },
+  {
+   "id": "n2r|L01-v2|N2|07",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 479977992,
+   "reviewer_seed": 2317296553,
+   "actor_seed": 361982837
+  },
+  {
+   "id": "n2r|L02-v2|N2|07",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 559442570,
+   "reviewer_seed": 2148311226,
+   "actor_seed": 3089471832
+  },
+  {
+   "id": "n2r|L02-v2|N1|05",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 3461718366,
+   "reviewer_seed": 771581640,
+   "actor_seed": 863898399
+  },
+  {
+   "id": "n2r|L04-v2|N1|05",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 2003609399,
+   "reviewer_seed": 3862726769,
+   "actor_seed": 3039860421
+  },
+  {
+   "id": "n2r|L04-v2|N2|07",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1020521109,
+   "reviewer_seed": 1034359732,
+   "actor_seed": 3738274537
+  },
+  {
+   "id": "n2r|L05-v2|N2|07",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 467764197,
+   "reviewer_seed": 1656437544,
+   "actor_seed": 63415774
+  },
+  {
+   "id": "n2r|L05-v2|N1|05",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 2402955035,
+   "reviewer_seed": 3760553133,
+   "actor_seed": 3512168190
+  },
+  {
+   "id": "n2r|L06-v2|N1|05",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 3040904102,
+   "reviewer_seed": 1884755943,
+   "actor_seed": 1543890949
+  },
+  {
+   "id": "n2r|L06-v2|N2|07",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1814830291,
+   "reviewer_seed": 534076563,
+   "actor_seed": 3398896063
+  },
+  {
+   "id": "n2r|L08-v2|N2|07",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 979302650,
+   "reviewer_seed": 518356860,
+   "actor_seed": 2785835768
+  },
+  {
+   "id": "n2r|L08-v2|N1|05",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 4137312899,
+   "reviewer_seed": 4170296467,
+   "actor_seed": 737194955
+  },
+  {
+   "id": "n2r|L10-v2|N1|05",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 3556611578,
+   "reviewer_seed": 2207621858,
+   "actor_seed": 1911163022
+  },
+  {
+   "id": "n2r|L10-v2|N2|07",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1336030370,
+   "reviewer_seed": 112419218,
+   "actor_seed": 1176439606
+  },
+  {
+   "id": "n2r|L11-v2|N2|07",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 2294561763,
+   "reviewer_seed": 2144625970,
+   "actor_seed": 3541884258
+  },
+  {
+   "id": "n2r|L11-v2|N1|05",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 199003133,
+   "reviewer_seed": 1135154112,
+   "actor_seed": 3780062992
+  },
+  {
+   "id": "n2r|L12-v2|N1|05",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 4143658,
+   "reviewer_seed": 426516341,
+   "actor_seed": 1935144093
+  },
+  {
+   "id": "n2r|L12-v2|N2|07",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 3132470251,
+   "reviewer_seed": 3814656061,
+   "actor_seed": 1527786875
+  },
+  {
+   "id": "n2r|L13-v2|N2|07",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1221515401,
+   "reviewer_seed": 749498766,
+   "actor_seed": 2865153291
+  },
+  {
+   "id": "n2r|L13-v2|N1|05",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 3497957275,
+   "reviewer_seed": 3868901662,
+   "actor_seed": 793557221
+  },
+  {
+   "id": "n2r|L14-v2|N1|05",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 696412525,
+   "reviewer_seed": 2138114721,
+   "actor_seed": 4215821978
+  },
+  {
+   "id": "n2r|L14-v2|N2|07",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1613111974,
+   "reviewer_seed": 979878017,
+   "actor_seed": 1139378399
+  },
+  {
+   "id": "n2r|L15-v2|N2|07",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 2928393134,
+   "reviewer_seed": 4264750370,
+   "actor_seed": 1499580790
+  },
+  {
+   "id": "n2r|L15-v2|N1|05",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 4144355288,
+   "reviewer_seed": 2016424957,
+   "actor_seed": 2656062658
+  },
+  {
+   "id": "n2r|L16-v2|N1|05",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 1359560625,
+   "reviewer_seed": 3395137303,
+   "actor_seed": 2731082617
+  },
+  {
+   "id": "n2r|L16-v2|N2|07",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 1291892161,
+   "reviewer_seed": 2252026503,
+   "actor_seed": 939524626
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|07",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 7,
+   "session": 2,
+   "seed": 3932434309,
+   "reviewer_seed": 151712350,
+   "actor_seed": 1652349116
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|05",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 5,
+   "session": 2,
+   "seed": 1642108975,
+   "reviewer_seed": 4056422953,
+   "actor_seed": 726971561
+  },
+  {
+   "id": "n2r|L01-v2|N2|08",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 4280848020,
+   "reviewer_seed": 3693849168,
+   "actor_seed": 2780286783
+  },
+  {
+   "id": "n2r|L01-v2|N1|06",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1709217405,
+   "reviewer_seed": 2655088293,
+   "actor_seed": 799073424
+  },
+  {
+   "id": "n2r|L02-v2|N1|06",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1509889271,
+   "reviewer_seed": 2466493153,
+   "actor_seed": 1669610579
+  },
+  {
+   "id": "n2r|L02-v2|N2|08",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 3202732658,
+   "reviewer_seed": 4142804858,
+   "actor_seed": 97768261
+  },
+  {
+   "id": "n2r|L04-v2|N2|08",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 2145188129,
+   "reviewer_seed": 42064372,
+   "actor_seed": 96871550
+  },
+  {
+   "id": "n2r|L04-v2|N1|06",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1936546427,
+   "reviewer_seed": 3079119201,
+   "actor_seed": 1278121525
+  },
+  {
+   "id": "n2r|L05-v2|N1|06",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 679815689,
+   "reviewer_seed": 1936533962,
+   "actor_seed": 347377812
+  },
+  {
+   "id": "n2r|L05-v2|N2|08",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 342594666,
+   "reviewer_seed": 3553592697,
+   "actor_seed": 295716369
+  },
+  {
+   "id": "n2r|L06-v2|N2|08",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 3785647256,
+   "reviewer_seed": 4281376141,
+   "actor_seed": 1966430036
+  },
+  {
+   "id": "n2r|L06-v2|N1|06",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1921546022,
+   "reviewer_seed": 2153221821,
+   "actor_seed": 2388502197
+  },
+  {
+   "id": "n2r|L08-v2|N1|06",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 2342824444,
+   "reviewer_seed": 3176703742,
+   "actor_seed": 119937312
+  },
+  {
+   "id": "n2r|L08-v2|N2|08",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 2086162298,
+   "reviewer_seed": 1477094192,
+   "actor_seed": 2574516066
+  },
+  {
+   "id": "n2r|L10-v2|N2|08",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 3502532046,
+   "reviewer_seed": 2535713746,
+   "actor_seed": 3243239089
+  },
+  {
+   "id": "n2r|L10-v2|N1|06",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1124800096,
+   "reviewer_seed": 1054946352,
+   "actor_seed": 1731180646
+  },
+  {
+   "id": "n2r|L11-v2|N1|06",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 704175654,
+   "reviewer_seed": 4075817940,
+   "actor_seed": 125823658
+  },
+  {
+   "id": "n2r|L11-v2|N2|08",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 1561331119,
+   "reviewer_seed": 554887608,
+   "actor_seed": 360162824
+  },
+  {
+   "id": "n2r|L12-v2|N2|08",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 2979014204,
+   "reviewer_seed": 421411501,
+   "actor_seed": 3198543025
+  },
+  {
+   "id": "n2r|L12-v2|N1|06",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 6147951,
+   "reviewer_seed": 2449382850,
+   "actor_seed": 27485391
+  },
+  {
+   "id": "n2r|L13-v2|N1|06",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 640197937,
+   "reviewer_seed": 1392901186,
+   "actor_seed": 857032408
+  },
+  {
+   "id": "n2r|L13-v2|N2|08",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 226611038,
+   "reviewer_seed": 187467542,
+   "actor_seed": 4252244690
+  },
+  {
+   "id": "n2r|L14-v2|N2|08",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 2647661020,
+   "reviewer_seed": 2953190624,
+   "actor_seed": 3005924832
+  },
+  {
+   "id": "n2r|L14-v2|N1|06",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 2546931311,
+   "reviewer_seed": 481996103,
+   "actor_seed": 1131012477
+  },
+  {
+   "id": "n2r|L15-v2|N1|06",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 3198758065,
+   "reviewer_seed": 1815987172,
+   "actor_seed": 1095610202
+  },
+  {
+   "id": "n2r|L15-v2|N2|08",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 524342497,
+   "reviewer_seed": 799711661,
+   "actor_seed": 3532488256
+  },
+  {
+   "id": "n2r|L16-v2|N2|08",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 3854449391,
+   "reviewer_seed": 3494202769,
+   "actor_seed": 1918846939
+  },
+  {
+   "id": "n2r|L16-v2|N1|06",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 1417210243,
+   "reviewer_seed": 3200961920,
+   "actor_seed": 311106986
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|06",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 6,
+   "session": 2,
+   "seed": 2186058820,
+   "reviewer_seed": 3034186077,
+   "actor_seed": 655460078
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|08",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 8,
+   "session": 2,
+   "seed": 4051942783,
+   "reviewer_seed": 2360033150,
+   "actor_seed": 2253409154
+  },
+  {
+   "id": "n2r|L01-v2|N1|07",
+   "family": "L01-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 2768639714,
+   "reviewer_seed": 1585215292,
+   "actor_seed": 4174962668
+  },
+  {
+   "id": "n2r|L01-v2|N2|09",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 47091227,
+   "reviewer_seed": 114208295,
+   "actor_seed": 1707562761
+  },
+  {
+   "id": "n2r|L02-v2|N2|09",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 2725688526,
+   "reviewer_seed": 1772995479,
+   "actor_seed": 4225723649
+  },
+  {
+   "id": "n2r|L02-v2|N1|07",
+   "family": "L02-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 3116657537,
+   "reviewer_seed": 3391268217,
+   "actor_seed": 3991435112
+  },
+  {
+   "id": "n2r|L04-v2|N1|07",
+   "family": "L04-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 1304639603,
+   "reviewer_seed": 3160597426,
+   "actor_seed": 3920926770
+  },
+  {
+   "id": "n2r|L04-v2|N2|09",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 2185073639,
+   "reviewer_seed": 3706597072,
+   "actor_seed": 3280805129
+  },
+  {
+   "id": "n2r|L05-v2|N2|09",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 172327672,
+   "reviewer_seed": 1169822651,
+   "actor_seed": 3121228827
+  },
+  {
+   "id": "n2r|L05-v2|N1|07",
+   "family": "L05-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 682465496,
+   "reviewer_seed": 3396985812,
+   "actor_seed": 2455142374
+  },
+  {
+   "id": "n2r|L06-v2|N1|07",
+   "family": "L06-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 2802232581,
+   "reviewer_seed": 2941160597,
+   "actor_seed": 3402786520
+  },
+  {
+   "id": "n2r|L06-v2|N2|09",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 492797804,
+   "reviewer_seed": 3270814744,
+   "actor_seed": 2632855603
+  },
+  {
+   "id": "n2r|L08-v2|N2|09",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 123586001,
+   "reviewer_seed": 3091509755,
+   "actor_seed": 255380994
+  },
+  {
+   "id": "n2r|L08-v2|N1|07",
+   "family": "L08-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 2783191617,
+   "reviewer_seed": 4247910079,
+   "actor_seed": 678792385
+  },
+  {
+   "id": "n2r|L10-v2|N1|07",
+   "family": "L10-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 3585961255,
+   "reviewer_seed": 2662397485,
+   "actor_seed": 3829992404
+  },
+  {
+   "id": "n2r|L10-v2|N2|09",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 5358189,
+   "reviewer_seed": 791114108,
+   "actor_seed": 2684970497
+  },
+  {
+   "id": "n2r|L11-v2|N2|09",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 3038478908,
+   "reviewer_seed": 2515480653,
+   "actor_seed": 982122795
+  },
+  {
+   "id": "n2r|L11-v2|N1|07",
+   "family": "L11-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 653788374,
+   "reviewer_seed": 1870650508,
+   "actor_seed": 2931432712
+  },
+  {
+   "id": "n2r|L12-v2|N1|07",
+   "family": "L12-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 1537741745,
+   "reviewer_seed": 1484664829,
+   "actor_seed": 631618732
+  },
+  {
+   "id": "n2r|L12-v2|N2|09",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 2435158964,
+   "reviewer_seed": 2952467842,
+   "actor_seed": 2638225823
+  },
+  {
+   "id": "n2r|L13-v2|N2|09",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 343734582,
+   "reviewer_seed": 3577416776,
+   "actor_seed": 3349389908
+  },
+  {
+   "id": "n2r|L13-v2|N1|07",
+   "family": "L13-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 886545370,
+   "reviewer_seed": 1435664876,
+   "actor_seed": 1905020222
+  },
+  {
+   "id": "n2r|L14-v2|N1|07",
+   "family": "L14-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 874049896,
+   "reviewer_seed": 772723255,
+   "actor_seed": 2699594218
+  },
+  {
+   "id": "n2r|L14-v2|N2|09",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 547426051,
+   "reviewer_seed": 341303822,
+   "actor_seed": 3622611901
+  },
+  {
+   "id": "n2r|L15-v2|N2|09",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 1764628047,
+   "reviewer_seed": 2967078687,
+   "actor_seed": 3965574932
+  },
+  {
+   "id": "n2r|L15-v2|N1|07",
+   "family": "L15-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 778148460,
+   "reviewer_seed": 3035701138,
+   "actor_seed": 3365744376
+  },
+  {
+   "id": "n2r|L16-v2|N1|07",
+   "family": "L16-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 2090096423,
+   "reviewer_seed": 1869358687,
+   "actor_seed": 3004925297
+  },
+  {
+   "id": "n2r|L16-v2|N2|09",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 2282291943,
+   "reviewer_seed": 84747654,
+   "actor_seed": 1158509065
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|09",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 9,
+   "session": 2,
+   "seed": 3455629859,
+   "reviewer_seed": 4270420937,
+   "actor_seed": 2989003055
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|07",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "k": 7,
+   "session": 2,
+   "seed": 497270092,
+   "reviewer_seed": 3836949648,
+   "actor_seed": 1923107767
+  },
+  {
+   "id": "n2r|L01-v2|N2|10",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 3996431566,
+   "reviewer_seed": 4193183622,
+   "actor_seed": 3383521370
+  },
+  {
+   "id": "n2r|L02-v2|N2|10",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 2102745343,
+   "reviewer_seed": 3592923494,
+   "actor_seed": 1368816976
+  },
+  {
+   "id": "n2r|L04-v2|N2|10",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 3000254475,
+   "reviewer_seed": 2967264984,
+   "actor_seed": 1361799933
+  },
+  {
+   "id": "n2r|L05-v2|N2|10",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 598037148,
+   "reviewer_seed": 653946989,
+   "actor_seed": 489632352
+  },
+  {
+   "id": "n2r|L06-v2|N2|10",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 3760058354,
+   "reviewer_seed": 261794873,
+   "actor_seed": 834283438
+  },
+  {
+   "id": "n2r|L08-v2|N2|10",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 63513258,
+   "reviewer_seed": 2503503294,
+   "actor_seed": 4178746843
+  },
+  {
+   "id": "n2r|L10-v2|N2|10",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 1446347307,
+   "reviewer_seed": 1101309405,
+   "actor_seed": 2486234897
+  },
+  {
+   "id": "n2r|L11-v2|N2|10",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 4286373068,
+   "reviewer_seed": 4219513965,
+   "actor_seed": 2512154717
+  },
+  {
+   "id": "n2r|L12-v2|N2|10",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 2831494236,
+   "reviewer_seed": 3407103896,
+   "actor_seed": 2771512985
+  },
+  {
+   "id": "n2r|L13-v2|N2|10",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 1193679441,
+   "reviewer_seed": 2481084937,
+   "actor_seed": 3473309823
+  },
+  {
+   "id": "n2r|L14-v2|N2|10",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 703282945,
+   "reviewer_seed": 2570345247,
+   "actor_seed": 162800719
+  },
+  {
+   "id": "n2r|L15-v2|N2|10",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 997023507,
+   "reviewer_seed": 598160267,
+   "actor_seed": 208055499
+  },
+  {
+   "id": "n2r|L16-v2|N2|10",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 644538264,
+   "reviewer_seed": 872665964,
+   "actor_seed": 2376856634
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|10",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 10,
+   "session": 2,
+   "seed": 2337329248,
+   "reviewer_seed": 2730292819,
+   "actor_seed": 2350610657
+  },
+  {
+   "id": "n2r|L01-v2|N2|11",
+   "family": "L01-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 2160150802,
+   "reviewer_seed": 4152759852,
+   "actor_seed": 2529208680
+  },
+  {
+   "id": "n2r|L02-v2|N2|11",
+   "family": "L02-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3422313140,
+   "reviewer_seed": 3833728668,
+   "actor_seed": 2143660486
+  },
+  {
+   "id": "n2r|L04-v2|N2|11",
+   "family": "L04-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 2647445446,
+   "reviewer_seed": 2254890245,
+   "actor_seed": 393480285
+  },
+  {
+   "id": "n2r|L05-v2|N2|11",
+   "family": "L05-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3476719184,
+   "reviewer_seed": 3999497568,
+   "actor_seed": 797581955
+  },
+  {
+   "id": "n2r|L06-v2|N2|11",
+   "family": "L06-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3522917728,
+   "reviewer_seed": 2560762809,
+   "actor_seed": 713611226
+  },
+  {
+   "id": "n2r|L08-v2|N2|11",
+   "family": "L08-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3498894132,
+   "reviewer_seed": 2666091118,
+   "actor_seed": 3269525118
+  },
+  {
+   "id": "n2r|L10-v2|N2|11",
+   "family": "L10-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 2308786540,
+   "reviewer_seed": 2900653685,
+   "actor_seed": 3416715017
+  },
+  {
+   "id": "n2r|L11-v2|N2|11",
+   "family": "L11-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 1350082566,
+   "reviewer_seed": 4027536522,
+   "actor_seed": 458271476
+  },
+  {
+   "id": "n2r|L12-v2|N2|11",
+   "family": "L12-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 4204926652,
+   "reviewer_seed": 536232928,
+   "actor_seed": 130690849
+  },
+  {
+   "id": "n2r|L13-v2|N2|11",
+   "family": "L13-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 2587947777,
+   "reviewer_seed": 514720257,
+   "actor_seed": 2198236278
+  },
+  {
+   "id": "n2r|L14-v2|N2|11",
+   "family": "L14-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3276648027,
+   "reviewer_seed": 3674604477,
+   "actor_seed": 2429801645
+  },
+  {
+   "id": "n2r|L15-v2|N2|11",
+   "family": "L15-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 785114005,
+   "reviewer_seed": 1794741074,
+   "actor_seed": 3832995487
+  },
+  {
+   "id": "n2r|L16-v2|N2|11",
+   "family": "L16-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 309232107,
+   "reviewer_seed": 3167501406,
+   "actor_seed": 2146819569
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|11",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "k": 11,
+   "session": 2,
+   "seed": 3080268607,
+   "reviewer_seed": 142266447,
+   "actor_seed": 4226130924
+  }
+ ],
+ "sha256": "fdf000e743a593267f5c993b451263a74b0a9416ea431b7401ecacc213f38d43"
+}

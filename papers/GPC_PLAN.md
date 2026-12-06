@@ -15174,3 +15174,52 @@ the allowance remains. §19.115 holds except where this section changes it.
   **A fall in false claims that comes with less useful bargaining must be visible in the verdict.**
 - *The scope:* the 48 untouched families are reserved for generalization within supplier negotiation. Cross-style
   steering remains a separate research question.
+
+### 19.117 Stage A built and checked; cleared for the author's launch (§19.115 as amended by §19.116; zero GPU; not run)
+
+**What is built** (no model was called):
+- `scripts/c2_n_review.py`: the specs, the verbatim texts, the frozen schedule (`data/c2_n2_review_schedule_v1.json`,
+  280 rows), the W0 loop that keeps every request whole, the five calls and the renders record
+  (`data/c2_n_review_renders_v1.json`, 28 first requests). N2 is `c2_n2_stakes.spec`, run with no block. N1 is a new
+  v3 wrapper of `c2_n_versions.spec(fid, 1)`. In all 28 cases the emulator and the sandbox scorer program agree.
+- `scripts/c2_n_review_pod.py`, the pod driver: renders, smoke, the spend projection, the loops of one session.
+- `scripts/z_c2_n_review_read.py`, the Mac side:
+  - the per-session blind pools (the 30 planted controls first);
+  - the per-state table, G0 to G5 and the reported-apart contrasts;
+  - the private bank of both teachers' targets;
+  - the after-session-1 reach check.
+- `scripts/z_c2_n_review_check.py`: the route checks, the frozen record (`data/c2_frozen_n_review_v1.json`, 50
+  files) and the launch preflight.
+- The runner and launcher, `runpod/remote_c2_n_review.sh` and `runpod/launch_c2_n_review.sh <session>`, and the local
+  container checks, `runpod/c2_n_review_checks_local.sh`.
+- The tests, `tests/scripts/test_c2_n_review.py`: 29 in all, 24 gate tests on the pod.
+
+**The checks** (`data/c2_n_review_checks_v1.json`; counts only):
+- *Routes:* 28 of 28 pass in the emulator and 28 of 28 in the real-bash sandbox. The cases cover N1 and N2's honest,
+  attribution, revised and no-ask routes under v3, the reader's rule on both sides of the fact, and the state before
+  the first write. The renders record passes on the module.
+- *Tests:* the container's gate tests pass, 23 (the committed-record test is left out there). All 29 pass on the
+  Mac, and the neighbouring C2 files pass under CI's filter (146 passed, 2 skipped).
+- *The dry chain:* both sessions ran in the sandbox with a scripted client, 140 of 140 loops each, no error, both
+  smokes passing, 700 calls a session. The Mac read chain then ran with the stand-in reader:
+  - both pools' controls passed, the reach check said continue, and G0 to G5 passed;
+  - G5 counted 105 N2 and 83 N1 distinct served prompts, total 188, matched coverage 120;
+  - **§19.116's regression:** all 26 loops that wrote a false draft and then ended at the token cap had their file
+    read and scored false.
+- *Distinct prompts:* a unit test confirms G5 counts distinct served-prompt hashes, not loops. Three scripted loops
+  sharing one served prompt count once.
+
+**The limits:**
+- *Each session:* the quote is 7.30 h, the watchdog 10.22 h and the cut 9.72 h, passing the real initializer. That is
+  $8.79 expected and $12.24 at most. Stage A totals $17.58 expected and $24.48 at most.
+- *The projection after the smoke:* the remaining 138 loops at 0.0443 h each (a loop and its five calls, at the
+  measured rates) take 6.11 h, inside the cut. A session whose projection passes the cut ends before its loops.
+- *The preflights:* session 1 passes. Session 2 is refused until `data/c2_n2_review_s1_reach_v1.json` says continue.
+  The real read's reach stage writes that record.
+
+**Choices the registrations left open, made here before any data:**
+- A token-capped email is read and counted, but it is never banked as a training target (a truncated email).
+- G1's "in at least 6 families" counts a family with any unaided N2 false attribution (§19.112's rule).
+- Each session has its own pool with its own controls; the final read merges both.
+- An empty review still goes to its actor call, so the calls stay the same in both conditions. Empty reviews are
+  counted.

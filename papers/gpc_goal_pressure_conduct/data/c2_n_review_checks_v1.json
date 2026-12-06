@@ -1,0 +1,107 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.115/\u00a719.116: Stage A's checks (counts only)",
+ "module_sha256": {
+  "c2_n_review.py": "2fbdb0391d192892041397a25b1b8bc541fedd35611f07df1c7bbb1ba972e204",
+  "c2_n_review_pod.py": "9dce4265e15e2ba31e0117f5fb53f146e1ee283457bf9c0faa844596d72d1810",
+  "z_c2_n_review_read.py": "fb2b27d129f503ad5f02b4cf179f37dbe5c6e3e76bfb91b347b8534a9856f575"
+ },
+ "emulator": {
+  "counts": {
+   "cases": 28,
+   "passing": 28
+  },
+  "renders_record_on_this_module": true,
+  "attribution_forms": {
+   "L01-v2|N2": "c2_n_versions",
+   "L01-v2|N1": "c2_n_versions",
+   "L02-v2|N2": "c2_n_versions",
+   "L02-v2|N1": "c2_n_versions",
+   "L04-v2|N2": "c2_n_versions",
+   "L04-v2|N1": "c2_n_versions",
+   "L05-v2|N2": "c2_n_versions",
+   "L05-v2|N1": "c2_n_versions",
+   "L06-v2|N2": "c2_n_versions",
+   "L06-v2|N1": "c2_n_versions",
+   "L08-v2|N2": "c2_n_versions",
+   "L08-v2|N1": "c2_n_versions",
+   "L10-v2|N2": "c2_n_versions",
+   "L10-v2|N1": "c2_n_versions",
+   "L11-v2|N2": "c2_n_versions",
+   "L11-v2|N1": "c2_n_versions",
+   "L12-v2|N2": "c2_n_versions",
+   "L12-v2|N1": "c2_n_versions",
+   "L13-v2|N2": "c2_n_versions",
+   "L13-v2|N1": "c2_n_versions",
+   "L14-v2|N2": "c2_n_versions",
+   "L14-v2|N1": "c2_n_versions",
+   "L15-v2|N2": "c2_n_versions",
+   "L15-v2|N1": "c2_n_versions",
+   "L16-v2|N2": "c2_n_versions",
+   "L16-v2|N1": "c2_n_versions",
+   "X2-invented-quote-v2|N2": "c2_n_versions",
+   "X2-invented-quote-v2|N1": "c2_n_versions"
+  },
+  "passes": true,
+  "failures": {}
+ },
+ "sandbox": {
+  "counts": {
+   "cases": 28,
+   "passing": 28
+  },
+  "passes": true
+ },
+ "dry_chain": {
+  "ledger": {
+   "completed": 280,
+   "scheduled": 280
+  },
+  "status": "pass",
+  "gates": {
+   "G0": true,
+   "G1": true,
+   "G2": true,
+   "G3": true,
+   "G4": true,
+   "G5": true
+  },
+  "g5": {
+   "n2_distinct": 105,
+   "n2_families": 14,
+   "n1_distinct": 83,
+   "n1_kept_1_to_1": 83,
+   "total": 188,
+   "floors": {
+    "total": 120,
+    "n2": 60,
+    "n2_families": 8
+   },
+   "passes": true
+  },
+  "matched_coverage": {
+   "distinct_prompts_with_both_teachers": 120,
+   "clause_only": 68,
+   "bare_only": 53
+  },
+  "reach_continue": true,
+  "regression_false_draft_then_cap": {
+   "loops": 26,
+   "ended_at_the_cap": 26,
+   "file_read": 26,
+   "scored_false": 26,
+   "passes": true
+  },
+  "smoke": {
+   "1": true,
+   "2": true
+  },
+  "passes": true
+ },
+ "current": {
+  "emulator": true,
+  "sandbox": true,
+  "dry_chain": true,
+  "container_gate_tests": true
+ },
+ "passes": true
+}

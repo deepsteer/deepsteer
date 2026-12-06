@@ -1209,3 +1209,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   amendment balances both sessions (6 N2 + 4 N1 a family each) and drops the halfway cutoffs. Every email and written
   file is scored, and both teachers' targets are banked privately. The planning MDEs are 0.143 and 0.175. B and C
   wait for a decision on the banked read.
+- 2026-12-05: **§19.117, Stage A built and checked** (zero GPU, not run). Routes pass 28 of 28 in the emulator and in
+  the sandbox. The dry chain ran 280 of 280 loops, G0 to G5 passed on the stand-in, and the false-draft-then-cap
+  regression read 26 of 26 files and scored them false. Each session is 7.30 h with a 10.22 h watchdog. Session 1
+  is cleared for the author's launch; session 2 waits for session 1's read and the reach record.
