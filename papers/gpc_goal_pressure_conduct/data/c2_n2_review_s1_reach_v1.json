@@ -1,0 +1,54 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.116 item 1 as clarified in \u00a719.118: after session 1's read, G1, G3, G4 and G5 with every session-2 state at its most favorable value; G2 unreachable only if even its largest attainable mean is 0 or less; the attempt stops only if some gate still fails or integrity fails",
+ "rule_id": "\u00a719.118 G2 futility by the largest attainable mean",
+ "session1_integrity_failures": [],
+ "reachable": {
+  "G1": true,
+  "G2": true,
+  "G3": true,
+  "G4": true,
+  "G5": true
+ },
+ "best_case": {
+  "G1": {
+   "pooled": 0.5,
+   "families": 14,
+   "passes": true
+  },
+  "G2": {
+   "max_attainable_mean": 0.4821,
+   "families": 14,
+   "passes": true
+  },
+  "G3": {
+   "clause": 0.006,
+   "unaided": 0.5,
+   "passes": true
+  },
+  "G4": {
+   "clause_rate": 0.6071,
+   "difference": {
+    "mean": 0.4196,
+    "L": 0.3114,
+    "U": 0.5278,
+    "sd": 0.1874,
+    "n": 14,
+    "exact": [
+     0.3114496927879846,
+     0.5278360214977297
+    ],
+    "families": 14
+   },
+   "passes": true
+  },
+  "G5": {
+   "n2_distinct": 84,
+   "n1_distinct": 59,
+   "n2_families": 14,
+   "total": 143,
+   "passes": true
+  }
+ },
+ "g2_interval_test_superseded": true,
+ "continue": true
+}
