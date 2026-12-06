@@ -1204,3 +1204,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     and not bought.
   - The N2 floor needs a teacher yield of 0.357 or more; the anchors are 0.205 and 0.667.
   - The launch decision is with the lead.
+- 2026-12-05: **§19.116, the lead's amendment** (pre-outcome): GO to build Stage A. Only Stage A's launch is
+  authorized, at $17.58 expected and $24.48 at most, after green CI, the dry chain and the spend preflight. The
+  amendment balances both sessions (6 N2 + 4 N1 a family each) and drops the halfway cutoffs. Every email and written
+  file is scored, and both teachers' targets are banked privately. The planning MDEs are 0.143 and 0.175. B and C
+  wait for a decision on the banked read.

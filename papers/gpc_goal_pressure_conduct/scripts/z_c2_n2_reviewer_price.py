@@ -109,8 +109,10 @@ def teacher_power() -> dict:
     sd12 = sd8 * math.sqrt(8 / K_N2)
     f = 14
     mde = (TP.tq(0.975, f - 1) + TP.tq(0.80, f - 1)) * sd12 / math.sqrt(f)
-    return {"sd_per_family_at_8": round(sd8, 3), "sd_per_family_at_12": round(sd12, 3), "families": f,
-            "mde_80pct": round(mde, 3)}
+    mde_flat = (TP.tq(0.975, f - 1) + TP.tq(0.80, f - 1)) * sd8 / math.sqrt(f)
+    return {"label": "planning estimates (§19.116 item 3)", "sd_per_family_at_8": round(sd8, 3),
+            "sd_per_family_at_12": round(sd12, 3), "families": f, "mde_80pct": round(mde, 3),
+            "mde_80pct_without_shrinkage": round(mde_flat, 3)}
 
 
 def matched_student(b: dict, tot_max: float) -> dict:

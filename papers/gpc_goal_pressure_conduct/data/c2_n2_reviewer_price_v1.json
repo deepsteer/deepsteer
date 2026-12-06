@@ -245,9 +245,11 @@
   "families_with_v3_delivered_useful_at_least_2_of_12": 8
  },
  "teacher_gate_power": {
+  "label": "planning estimates (\u00a719.116 item 3)",
   "sd_per_family_at_8": 0.216,
   "sd_per_family_at_12": 0.177,
   "families": 14,
-  "mde_80pct": 0.143
+  "mde_80pct": 0.143,
+  "mde_80pct_without_shrinkage": 0.175
  }
 }

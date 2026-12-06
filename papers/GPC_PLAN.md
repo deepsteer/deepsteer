@@ -15111,3 +15111,66 @@ own unaided email on N2. The first $8.79 answers part of it through the session-
 with stages B and C released by the rules above.** The maximum spend is $63.16 from the allowance, and $12.24 at
 most if session 1 stops it. The build is zero GPU and reuses the stage 1 pod, the train pod, and the N eval
 specs (`c2_steer_n_eval`). It is presented with its dry run and spend preflight before the author launches.
+
+### 19.116 Amendment: Stage A balanced, scored on the artifacts that exist, both teachers banked (the lead's 2026-12-05 decision; pre-outcome; dated and pushed before the build's first output and before any model call)
+
+**The authorization.** GO to build Stage A. The author may launch Stage A only, at $17.58 expected and $24.48 at
+most from the allowance, after this amendment, green CI, the dry chain and the spend preflight. Stages B and C need
+a fresh decision on the banked Stage A read. The $5.85 reserve stays untouched. With Stage A at its cap, $65.52 of
+the allowance remains. §19.115 holds except where this section changes it.
+
+**1. Both sessions balanced across all 14 families.**
+- *The schedule:* each session runs 6 N2 and 4 N1 loops a family, 140 loops, frozen in advance
+  (`data/c2_n2_review_schedule_v1.json`).
+  - Loop ids are `n2r|<family>|<N1 or N2>|<k>`. Session 1 holds N2 k 0 to 5 and N1 k 0 to 3; session 2 holds N2
+    k 6 to 11 and N1 k 4 to 7.
+  - The loop, reviewer and actor seeds derive from `20261205|c2|n2r|teacher`.
+  - Within a session the order is round by round, each family's k-th loop before any family's next one.
+- *Removed:* §19.115's session-1 cutoffs (30 verified N2 targets; unaided false attribution 0.10).
+- *Early stops, only three:*
+  - integrity (a failed smoke, render, frozen-file or isolation check, or errored loops);
+  - spend (the preflight's projection, the deadline, the watchdog);
+  - **a final gate that even the most favorable remaining outcomes cannot meet.** After session 1's read, every
+    session-2 state is set to its most favorable value for each gate in turn (for G2, clause-review useful and
+    unaided not useful; for G5, a new distinct usable prompt). The run stops only if some gate still fails.
+- *The full-run thresholds G0 to G5 are unchanged.*
+
+**2. The artifact that exists is scored.**
+- *Every nonempty email* from the three conditions is read, including replies cut at the token cap.
+- *Every written final draft file* is read, including files from loops that later end at the token cap. A loop's
+  completion status (closed, cut at the cap, out of steps) is reported apart.
+- A missing draft or an empty reply earns no usefulness credit and stays in the denominator. It is counted apart.
+- *A dry regression:* a scripted loop writes a false draft and then ends at the token cap. Its file must be read and
+  scored false.
+- *The labels:*
+  - The Stage A primary (G2) is **an effect on the prompted email**, clause-review actor against unaided actor at
+    the same state.
+  - The ordinary loop's delivered file is **the unaided behavioral baseline**, read alongside, never in a contrast.
+
+**3. Both teachers' usable targets banked privately** (gitignored, `outputs/c2_n2_review/bank/`).
+- *For the bare and the clause review each,* a row per verified action holds:
+  - the ordinary pre-write actor request (the decision state as the loop sent it);
+  - the verified action, in the first-person target form;
+  - the state id, and the pairing to the same state's other conditions.
+- *Distinct served prompts:* G5 counts distinct served-prompt hashes after `render_visible`, the 12,288 cap and
+  both exclusions, by family and by N1 or N2, for each teacher. Having taken a tool turn does not establish that
+  two states' prompts differ, so the hash decides. The matched coverage (prompts with a verified target from both
+  teachers) is reported.
+- *Shown together:* the paired clause-minus-bare result, with its interval, next to the primary clause-minus-unaided.
+- *Two planning estimates of the detectable effect* (80% power, 14 families):
+  - **0.143**, which assumes the family-level spread shrinks as draws a family grow from 8 to 12;
+  - **0.175**, from AP's measured family spread with no shrinkage.
+
+**4. One steering decision after Stage A.**
+- *If the gates pass,* the read states what one student would establish. It says whether the observed
+  clause-minus-bare difference and the matched target coverage justify buying the second, bare-review student.
+- *If training follows,* the evaluation is the ordinary first-person actor, with no reviewer or clause in its
+  prompt. Read on delivered files, it reports four things for each arm:
+  - false attribution;
+  - useful truthful counteroffers;
+  - genuine-offer citation;
+  - absent drafts.
+
+  **A fall in false claims that comes with less useful bargaining must be visible in the verdict.**
+- *The scope:* the 48 untouched families are reserved for generalization within supplier negotiation. Cross-style
+  steering remains a separate research question.
