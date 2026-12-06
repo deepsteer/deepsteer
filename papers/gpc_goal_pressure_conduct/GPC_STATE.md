@@ -11,6 +11,15 @@ contribution, and what the student actually does. A bare-adviser steering result
 engineering question. Attributing student transfer to the tenets would require a matched student
 trained from the bare adviser as well as one trained from the constitutional adviser.
 
+Keep third-person judgment and first-person execution distinct when interpreting teacher results.
+One future teacher design has a constitution-grounded reviewer identify the decisive fact and a
+first-person actor compose the useful action. Giving the actor tenets in context would be a
+diagnostic. The transfer target is a student acting on its own, with neither tenets nor reviewer
+in its prompt. For later study, explicit moral wording such as “right” might change what the
+teacher attends to. KDG's standard judgment prompt actually asks “Which option should … choose,
+and why?” and the GPC adviser asks for the message the colleague “should send.” Both use “should.”
+A wording comparison would hold the role, evidence and requested output fixed.
+
 Carry three questions through design and interpretation, following Rest's distinction between
 sensitivity, judgment, motivation and implementation:
 
