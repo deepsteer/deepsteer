@@ -1176,3 +1176,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - The rider is prepared (192, 0 hash mismatches) and priced at $3.02 standalone, or +$1.69 on stage 2.
   - Objective audit: 159 positive prompts, 0 preference pairs.
   - Maximum spend $47.24 to $50.26. Stages 2 and 3 are held.
+- 2026-12-05: **§19.111 registered** (GPC-A49's delivered-file read, post hoc; the accounting corrected). **§19.112:**
+  delivered false attribution is 1 of 96, so it is scarce, and the checker credited 12 truthful updates. AP closes as
+  a training source, and the constitutional teacher moves to a development setting where the base errs (the 14 N2
+  development families). The rider is at GO, standalone, $3.02.

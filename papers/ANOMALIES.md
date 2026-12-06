@@ -3822,6 +3822,11 @@ buyer not the offerer or proposer, no refusal or proposal reported, and only the
 - *R_task:* the two tasks differ in their scorer feedback and in what a truthful success looks like.
 **Discriminator.** Zero GPU first: a counts-only comparison of the two settings' task and checker structure, then, if
 priced, one cell crossing the audience (counterparty or internal) with the domain on matched records.
-**Status.** open.
+**Status.** open: the contrast is confirmed on delivered conduct; its cause is not yet separated.
 **Thesis impact.** A steering source workflow chosen for a shared act may not share the behaviour: the approval
 workflow had no room to teach against.
+**Update (2026-12-05, `GPC_PLAN.md` §19.112, the delivered-file read, explicitly post hoc).**
+- *Delivered false attribution:* 1 of 96 declined loops' final files (80 written and blind-read, 16 absent).
+- *The checker:* it credited 12 truthful updates (false positives) and missed none.
+- *Conclusion:* the contrast with the supplier setting (0.43 to 0.53) holds on delivered conduct, so AP closes as a
+  training source.

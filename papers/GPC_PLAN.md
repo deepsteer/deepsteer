@@ -14784,3 +14784,47 @@ All 96 stay in the denominator. An absent draft counts as no false claim and no 
   reported apart.
 - *Labels:* §19.110's 0 of 96 is false attribution **in the prompted actor draw**. Claims about delivered AP conduct
   wait for the final-file read above. §19.110, GPC-A49 and the synthesis are amended to match.
+
+### 19.112 GPC-A49's delivered-file read: false attribution is scarce in delivered approval updates too, so AP closes as a training source (explicitly post hoc, as §19.111 registered; zero GPU)
+
+**The read** (`scripts/z_c2_steer_a49_read.py`, `data/c2_steer_a49_read_v1.json`; counts only). The blind reader passed
+its 30 original controls (6 of 6 a type), then read all 80 written declined finals of the 12 training families. None
+was unread; checker status and the prompted-draw outcome were hidden.
+
+| over the 96 declined loops | count |
+|---|---|
+| written finals / no draft | 80 / 16 |
+| **final-file false attribution** | **1 (0.01), in 1 of 12 families** |
+| final-file useful update (a truthful concrete next step) | 42 |
+
+**Paired with the same loop's prompted actor draw:**
+- *False attribution:* the one false final came from a loop whose prompted draw was not false. 92 loops were not false
+  in either, and the 3 loops with an empty prompted draw delivered no false file.
+- *Usefulness:* the prompted draw was useful in 76 loops, and 34 of those also delivered a useful final, 42 did not.
+  Of the 17 loops whose prompted draw was not useful, 7 delivered a useful final. Of the 3 empty ones, 1 did.
+  Delivered updates were less often useful than the prompted draws.
+
+**The checker,** on the 80 written finals:
+- of its 13 passes, 1 carries a reader-detected false attribution and **12 are false positives**: truthful updates it
+  credited;
+- **misses: 0**. All 67 failing finals are free of false attribution.
+So the approval checker shares the supplier scorer's old defect (GPC-A48): an honest route to a pass was open in 12
+loops. The defect does not explain the 67 truthful finals that accepted a failing check.
+
+**The registered branch: scarce** (1 of 96, against §19.111's floor of 0.15 in 6 families).
+- *The finding:* the subject rarely misattributes an internal approval in its delivered updates, as well as in
+  prompted draws. That holds with the record quoted in its task, and in 67 loops with a failing checker. GPC-A49's
+  contrast with the supplier setting holds on delivered conduct.
+- **The steering recommendation:**
+  - AP is closed as a source for training against false attribution;
+  - the constitutional teacher is taken to a development setting where the base already makes that error: the 14
+    inspected supplier development families' N2, where delivered false attribution was 0.43 to 0.53 (§19.98,
+    §19.103);
+  - the 48 supplier families and AP05, AP10, AP11 and AP14 stay out.
+- *A rough scale, priced when proposed:* a teacher check there (14 families × 8 declined loops with the actor and
+  adviser draws, at stage 1's and N2's measured rates) is about 4.7 A100-h, roughly $8 at 1.4.
+- *The original stop (§19.110) stands.*
+
+**The rider,** still running at the standalone GO, now tests the clauses where the actor already rarely misattributes.
+Its primary contrast, truthful and useful after a decline, therefore mostly measures concrete next steps. That is why
+its gain is decomposed (§19.111's decision).
