@@ -1,0 +1,9 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.110: the rider's 192 requests prepared and checked (counts only; the requests stay in outputs)",
+ "scheduled": 192,
+ "prepared": 192,
+ "missing_state": 0,
+ "a_hash_mismatch": 0,
+ "integrity_failures": [],
+ "system_added_chars": 321
+}

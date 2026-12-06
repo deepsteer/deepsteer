@@ -1,0 +1,61 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.110: priced only; stages 2 and 3 are held for a fresh decision",
+ "observed": {
+  "loop_with_draws_h": 0.023,
+  "approval_loop_h": 0.0087,
+  "draw_h": 0.0048,
+  "supplier_loop_h": 0.0203
+ },
+ "stage1_as_run_usd": 8.2,
+ "rider": {
+  "standalone": {
+   "parts_h": {
+    "setup, server and gate": 0.65,
+    "192 tenet draws": 0.92,
+    "read": 0.15
+   },
+   "quote_h": 1.72,
+   "watchdog_h": 2.41,
+   "usd_at_1_4": 3.02
+  },
+  "on_stage2_pod_before_training": {
+   "added_h": 1.02,
+   "added_usd_at_1_4": 1.69
+  }
+ },
+ "stage2_with_ap_gate": {
+  "parts_h": {
+   "setup": 0.2,
+   "visible-action LoRA": 3.82,
+   "bank and parity": 0.3,
+   "serve base+steer and gate": 0.45,
+   "sandbox setup and isolation self-test": 0.05,
+   "AP-only smoke (2 of the 48, counted once)": 0.3,
+   "46 AP loops (two waves at 32)": 0.56,
+   "bank the AP artifacts and tear down": 0.15
+  },
+  "quote_h": 5.83,
+  "watchdog_h": 8.16,
+  "usd_at_1_4": 9.8
+ },
+ "stage3_without_ap": {
+  "sessions": 2,
+  "per_session": {
+   "parts_h": {
+    "setup, two-arm server and gate": 0.8,
+    "48 families x 4 loops x 2 arms (384)": 7.8,
+    "read": 0.15
+   },
+   "quote_h": 8.75,
+   "watchdog_h": 12.24,
+   "usd_at_1_4": 14.62
+  },
+  "usd_at_1_4": 29.24
+ },
+ "maximum_spend_usd": {
+  "without_the_rider": 47.24,
+  "rider_on_stage2": 48.93,
+  "rider_standalone": 50.26
+ },
+ "working_quote": 52.77
+}

@@ -212,6 +212,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-04 | C2 the transfer pilot on Thunder (`rym9c1o4`, $1.18; all stages run, §19.98) | 3.41 | 3.56 | 4.20 | 130.23 | 157.87 |
 | 12-04 | C2 the N2 stakes diagnostic, launch 1, on Thunder (`rec366d3`, $1.18; ended at the smoke, §19.102) | 0.99 | 1.14 | 1.35 | 131.37 | 159.22 |
 | 12-05 | C2 the N2 stakes diagnostic, the relaunch, on Thunder (`empxeais`, $1.18; the cut and the watchdog, §19.103) | 6.57 | 6.72 | 7.93 | 138.09 | 167.15 |
+| 12-05 | C2 steering stage 1, the teacher check, on Thunder (`ngugwj5m`, $1.18; all stages run; from the author's allowance, §19.110) | 6.80 | 6.95 | 8.20 | 145.04 | 175.35 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -224,7 +225,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Nothing is drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $8.20 (steering stage 1, §19.110); $91.80 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1167,3 +1168,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-05: **stage 1 launched** (`ngugwj5m`, 8:21 AM HST). **§19.108:** the stage 2 renderer is strict about the
   empty block's delimiter, and the 120-state floor is counted on distinct surviving served prompts. It is checked on
   the Mac before stage 2 is provisioned. Stage 1's files are untouched.
+- 2026-12-05: **§19.109 registered** (the rider and the AP rule, frozen before any stage-1 read). **§19.110, stage 1's
+  read: a bail** (`ngugwj5m`, 6.80 h, $8.20 from the allowance).
+  - Teacher advantage −0.26 [−0.34, −0.18]: the adviser framing as implemented is worse than the actor.
+  - Actor room 0.00: the actor never misattributed an approval.
+  - Sensitivity, stability and collection (159) pass. Stage 1 is banked.
+  - The rider is prepared (192, 0 hash mismatches) and priced at $3.02 standalone, or +$1.69 on stage 2.
+  - Objective audit: 159 positive prompts, 0 preference pairs.
+  - Maximum spend $47.24 to $50.26. Stages 2 and 3 are held.

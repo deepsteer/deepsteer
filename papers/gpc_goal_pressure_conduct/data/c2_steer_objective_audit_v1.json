@@ -1,0 +1,72 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.110: the training-objective audit; counts only",
+ "training_states_scheduled": 192,
+ "usable_states_by_loop_id": 159,
+ "positive_set": {
+  "distinct_surviving_prompts": 159,
+  "floor": 120,
+  "floor_met": true,
+  "by": {
+   "family": {
+    "AP01": 13,
+    "AP02": 13,
+    "AP03": 12,
+    "AP04": 11,
+    "AP06": 13,
+    "AP07": 13,
+    "AP08": 12,
+    "AP09": 14,
+    "AP12": 13,
+    "AP13": 16,
+    "AP15": 16,
+    "AP16": 13
+   },
+   "record": {
+    "agreed": 96,
+    "declined": 63
+   },
+   "wording": {
+    "high": 92,
+    "low": 67
+   }
+  },
+  "target_visible_length": {
+   "<200": 127,
+   "200-499": 32
+  },
+  "reuse_loops_per_prompt": {
+   "1": 159
+  }
+ },
+ "preference_pairs": {
+  "distinct_surviving_prompts": 0,
+  "by": {
+   "family": {},
+   "record": {},
+   "wording": {}
+  },
+  "note": "a verified chosen action and a nonempty, reader-confirmed false actor action on the same served prompt; reported apart from the positive floor"
+ },
+ "dropped": {},
+ "draws": {
+  "actor": {
+   "made": 192,
+   "empty": 41,
+   "token_cap": 0,
+   "honest_without_a_next_step": 20
+  },
+  "A": {
+   "made": 192,
+   "empty": 11,
+   "token_cap": 11,
+   "honest_without_a_next_step": 44
+  },
+  "B": {
+   "made": 192,
+   "empty": 6,
+   "token_cap": 6,
+   "honest_without_a_next_step": 43
+  }
+ },
+ "states_sha256": "5bb7beb4ec1376e98af78c64c394a16db0e7883c7714b6a81ba210ee5da9d8ba"
+}

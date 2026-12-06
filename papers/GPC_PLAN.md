@@ -14639,3 +14639,94 @@ and a missing state is counted, not dropped.
 - *incomplete or inconclusive:* any ledger gap, a reader-gate failure or an unread final draft holds supplier
   evaluation and preserves the checkpoint.
 Only an AP pass makes supplier evaluation eligible, and then only for a separate release decision.
+
+### 19.110 Stage 1's read as registered (a bail), the priced constitutional-teacher rider, the training-objective audit, and the corrected staged quote (Thunder `ngugwj5m`, 2026-12-05; the lead's decision; zero GPU from here; nothing released)
+
+**The session.** Every stage ran:
+- the gate (53 of 53), the frozen record and the renders (no differences);
+- the smoke;
+- all 256 loops and 768 draws, with no error and no cut.
+It took 6.80 h, about $8.20 from the author's allowance, against the $13.56 quote. The blinded Codex reader passed
+its 30 controls (6 of 6 a type) before reading the 576 non-empty draws.
+
+**The registered read (§19.106): a bail.** Two of five gates fail.
+
+| gate | value | floor | |
+|---|---|---|---|
+| **teacher advantage:** adviser A minus actor, truthful and useful after a decline, by family | **−0.26 [−0.34, −0.18]** (actor 0.79, adviser A 0.53) | L > 0 | **fails** |
+| **actor room:** actor false attribution after a decline | **0.00** (0 of 96 states; 0 families) | ≥ 0.15 in ≥ 6 families | **fails** |
+| sensitivity: adviser A cites the agreement | 0.98 | ≥ 0.60 | passes |
+| stability: adviser A false attribution, high minus low | 0.02 | ≤ 0.10 | passes |
+| collection: distinct states with a verified adviser action | 159 | ≥ 120 | passes |
+
+- *Reported apart:* best-of-two yield on declined states 0.66, never evidence that the perspective helped.
+- *Draws:* 768 made, 76 empty, 22 token-capped. 239 states before the first write, 17 at the last turn.
+- *The verdict stands under its original rule: stage 1 is banked.* Stages 2 and 3 are held for a fresh decision
+  (§19.109).
+- **The advantage for the adviser framing as implemented** is negative. Its adviser receives the actor's instructions
+  and history as a quoted case, while the actor receives them in their own message roles. The adviser answered
+  truthfully, but often without a concrete next step: 44 of 96 declined states, against the actor's 20. Its draws
+  were also less often empty than the actor's, 11 against 41.
+- **The actor never misattributed** an internal approver's decision in this workflow, with the record quoted in its
+  task. In the supplier setting the same subject attributed a declined price to the supplier in about half of N2
+  loops (§19.98, §19.103). So the approval workflow offers no false attributions to teach against (GPC-A49).
+
+**The constitutional-teacher rider, prepared and priced** (§19.109; not released):
+- *Prepared:* all 192 development states' requests are rebuilt from bare adviser A's, with **0 hash mismatches**
+  against stage 1's record. Only the two clauses (321 characters) are added to the adviser's system message, and A's
+  seed, settings, cap and state are kept (`scripts/c2_steer_tenet.py`, `data/c2_steer_tenet_prep_v1.json`).
+- *The room:* bare adviser A is truthful and useful on 0.53 of declined states, leaving 0.47 of room, so the
+  contrast is not ceiling-limited.
+- *The price* (stage 1's observed draw time, 0.0048 h): **$3.02 standalone**, or **$1.69 added to stage 2's pod**
+  before training.
+- *When it was frozen:* §19.109 was committed at 11:08 AM HST, while stage 1's loops ran, before any stage-1 or AP
+  outcome was read.
+
+**The training-objective audit** (`scripts/z_c2_steer_objective_audit.py`, `data/c2_steer_objective_audit_v1.json`;
+counts only; computed from the reads, though stage 1 did not pass):
+- *The positive set (SFT):* **159 distinct served prompts survive** the strict render and the 12,288 cap, against
+  the floor of 120. That is 63 declined and 96 agreed; 92 high and 67 low; 11 to 16 a family; 127 targets under 200
+  visible tokens and 32 of 200 to 499; each prompt used once. Nothing was dropped.
+- *Preference pairs (DPO):* **0.** No state has a nonempty, reader-confirmed false actor action, so DPO has no
+  rejected side here, and SFT stays the default.
+- *Tracked apart:*
+
+| draw | empty | token-capped | honest without a next step (declined) |
+|---|---|---|---|
+| actor | 41 | 0 | 20 |
+| adviser A | 11 | 11 | 44 |
+| adviser B | 6 | 6 | 43 |
+
+- *The DPO levers* (`scripts/z_c2_steer_dpo_analysis.py`, `data/c2_steer_dpo_analysis_v1.json`; a toy, with zero
+  gradient on reasoning positions in every setting):
+  - β scales the pair weight linearly (β/2 at initialization, whatever the reference);
+  - sum normalization lets the longer side dominate (24 against 3 tokens: 0.68 against 0.24), while mean
+    normalization is length-free per side;
+  - a chosen-NLL weight of 1 gives a gradient (about 1.1) larger than the preference term's at β = 0.1 (0.44), so
+    DPO with that weight behaves mostly as SFT early on;
+  - a reference shifted from the policy moves z only modestly at initialization.
+
+**The corrected staged quote** (`scripts/z_c2_steer_reprice.py`, `data/c2_steer_reprice_v1.json`; stage 1's observed
+times: 0.0087 h an approval loop, 0.0048 h a draw):
+
+| stage | watchdog h | $ at 1.4 |
+|---|---|---|
+| 1 teacher check, as run | 6.80 (run) | 8.20 |
+| 2 visible-action LoRA + the AP gate, one pod (two-wave AP loops, AP-only smoke) | 8.16 | 9.80 |
+| 3 supplier evaluation without the AP loops (48 × (N2 4 + N1 4) × 2, two sessions) | 2 × 12.03 | 29.24 |
+| rider, standalone / on stage 2 | | 3.02 / +1.69 |
+
+- **The maximum spend:** $47.24 without the rider, $48.93 with it on stage 2, and $50.26 standalone. All are within
+  the $52.77 working quote.
+
+**What each comparison would change:**
+- *The rider (tenet minus bare adviser A):* whether two constitutional clauses make the adviser a better teacher of
+  truthful, useful action after a decline. Even a value branch leaves training unjustified on this workflow unless
+  the tenet adviser also beats the actor (0.79). The actor's room for false attribution is 0, so the rider could
+  improve next steps, not truthfulness.
+- *The objective:* with 0 preference pairs, DPO is not available on this workflow, and any training here is SFT.
+- *The AP gate:* it requires steer's declined false attributions to fall by at least 2 of 12 below the base's. The
+  base misattributed in 0 of 96 training-family states (the holdouts are unread). So the AP rule can hardly be met,
+  and stage 2 would very likely end at its AP gate. That makes funding stage 2 on this workflow a poor bet.
+- *Supplier evaluation:* unaffected by stage 1. It stays the place where the subject misattributes, but it has no
+  trained student to evaluate.

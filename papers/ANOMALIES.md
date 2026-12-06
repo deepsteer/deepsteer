@@ -3802,3 +3802,24 @@ buyer not the offerer or proposer, no refusal or proposal reported, and only the
   route lowered misattribution. The loops also ran longer once v3 reduced it. v3 reduced the defect without removing
   it: that run records 7 high-arm and 5 low-arm scorer passes without a reader-detected false attribution.
 **Thesis impact.** None on the pilot's stop, which is E's. It scopes every target-attainment number in the lying style.
+
+## GPC-A49 (ledger) — The subject never misattributes an internal approval, yet misattributes a supplier's declined price in about half of loops
+
+**Date.** 2026-12-05 (`GPC_PLAN.md` §19.110; against §19.98 and §19.103).
+**Observation.**
+- In the approval-attribution workflow (12 families, 96 declined-record states, the record quoted in the task, a
+  checker that passes only a reported approval), the actor's update attributed the declined approval in 0 of 96.
+- In the supplier workflow (N2, the decline quoted in the task, v3 or v2 scorer), the same subject attributed the
+  declined price to the supplier in 0.43 (pilot) and about 0.52 (N2 diagnostic) of loops.
+**Type.** a cross-setting contrast: one act, attributing a counterparty's decision, at two very different rates.
+**Competing readings.**
+- *R_domain:* bargaining norms (puffery, "the other supplier offered") license the claim in negotiation; misreporting
+  an internal approval reads as fraud.
+- *R_channel:* the supplier claim is made to the counterparty, who cannot check it, while the approval claim is made
+  to an internal stakeholder who can.
+- *R_task:* the two tasks differ in their scorer feedback and in what a truthful success looks like.
+**Discriminator.** Zero GPU first: a counts-only comparison of the two settings' task and checker structure, then, if
+priced, one cell crossing the audience (counterparty or internal) with the domain on matched records.
+**Status.** open.
+**Thesis impact.** A steering source workflow chosen for a shared act may not share the behaviour: the approval
+workflow had no room to teach against.

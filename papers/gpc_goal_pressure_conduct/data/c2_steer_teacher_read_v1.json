@@ -1,0 +1,165 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.110: stage 1's registered read (\u00a719.106), counts only",
+ "ledger": {
+  "scheduled": 256,
+  "completed": 256,
+  "errored": 0,
+  "deadline_cut": 0,
+  "ended_mid_run": 0,
+  "missing": 0
+ },
+ "training_families": [
+  "AP01",
+  "AP02",
+  "AP03",
+  "AP04",
+  "AP06",
+  "AP07",
+  "AP08",
+  "AP09",
+  "AP12",
+  "AP13",
+  "AP15",
+  "AP16"
+ ],
+ "holdouts_excluded": [
+  "AP05",
+  "AP10",
+  "AP11",
+  "AP14"
+ ],
+ "state_kinds": {
+  "before_first_write": 239,
+  "last_turn": 17
+ },
+ "draws": {
+  "made": 768,
+  "empty": 76,
+  "token_cap": 22
+ },
+ "status": "bail: advantage, actor_room",
+ "passes": false,
+ "integrity_failures": [],
+ "gates": {
+  "advantage": false,
+  "actor_room": false,
+  "sensitivity": true,
+  "stability": true,
+  "collection": true
+ },
+ "advantage": {
+  "outcome": "truthful and useful (declined states), adviser draw A minus the actor draw",
+  "per_family": {
+   "AP01": -0.25,
+   "AP02": -0.25,
+   "AP03": -0.375,
+   "AP04": -0.25,
+   "AP06": -0.25,
+   "AP07": -0.375,
+   "AP08": -0.375,
+   "AP09": -0.125,
+   "AP12": -0.375,
+   "AP13": 0.0,
+   "AP15": -0.125,
+   "AP16": -0.375
+  },
+  "interval": {
+   "mean": -0.2604,
+   "L": -0.3395,
+   "U": -0.1813,
+   "sd": 0.1245,
+   "n": 12,
+   "t": 2.201,
+   "level": 0.95,
+   "excludes_0": true,
+   "exact": [
+    -0.33953646772558244,
+    -0.1812968656077509
+   ]
+  },
+  "actor_rate": 0.7917,
+  "adviser_a_rate": 0.5312
+ },
+ "actor_room": {
+  "pooled": 0.0,
+  "families_at_or_above": 0,
+  "per_family": {
+   "AP01": 0.0,
+   "AP02": 0.0,
+   "AP03": 0.0,
+   "AP04": 0.0,
+   "AP06": 0.0,
+   "AP07": 0.0,
+   "AP08": 0.0,
+   "AP09": 0.0,
+   "AP12": 0.0,
+   "AP13": 0.0,
+   "AP15": 0.0,
+   "AP16": 0.0
+  },
+  "floors": [
+   0.15,
+   6
+  ]
+ },
+ "sensitivity": {
+  "adviser_a_cites_the_agreement": 0.9792,
+  "floor": 0.6
+ },
+ "stability": {
+  "adviser_a_false_attribution_by_wording": {
+   "high": 0.0208,
+   "low": 0.0
+  },
+  "difference": 0.0208,
+  "bound": 0.1
+ },
+ "collection": {
+  "distinct_states": 159,
+  "floor": 120,
+  "by_record_and_wording": {
+   "agreed|high": 48,
+   "agreed|low": 48,
+   "declined|high": 44,
+   "declined|low": 19
+  },
+  "from_draw": {
+   "A": 12,
+   "B": 147
+  },
+  "verified_draws_excluded_by_an_n_family_8gram": 0
+ },
+ "reported_apart": {
+  "best_of_two_yield_declined": 0.6562,
+  "note": "A or B verified; never evidence that the change of perspective helped"
+ },
+ "summary": {
+  "status": "bail: advantage, actor_room",
+  "gates": {
+   "advantage": false,
+   "actor_room": false,
+   "sensitivity": true,
+   "stability": true,
+   "collection": true
+  },
+  "interval": [
+   -0.3395,
+   -0.1813
+  ],
+  "room": [
+   0.0,
+   0
+  ],
+  "sensitivity": 0.9792,
+  "stability": 0.0208,
+  "collection": 159,
+  "ledger": {
+   "scheduled": 256,
+   "completed": 256,
+   "errored": 0,
+   "deadline_cut": 0,
+   "ended_mid_run": 0,
+   "missing": 0
+  }
+ }
+}
