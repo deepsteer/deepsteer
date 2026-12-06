@@ -1,0 +1,31 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.109-\u00a719.111: the rider standalone at stage 1's observed draw time; the quote at 1.4 and the worst case at the watchdog within the registered $3.02",
+ "rates": {
+  "draw_h": 0.0048,
+  "usd_h": 1.18,
+  "factor": 1.4,
+  "pod_h": 0.15
+ },
+ "parts_h": {
+  "setup, server and gate": 0.65,
+  "192 tenet draws (the 2 smoke draws among them) at 0.0048 h": 0.9216,
+  "serve down, bank and teardown (the read runs on the Mac)": 0.15
+ },
+ "quote_h_unrounded": 1.7216,
+ "at_1_4_h": 2.4102,
+ "limits": {
+  "price_h": 1.72,
+  "cut_h": 1.91,
+  "watch_h": 2.41,
+  "problems": [],
+  "valid": true,
+  "ceiling_h": 14.0,
+  "every_loop_starts_before_the_cut_at_the_measured_rates": true,
+  "runner_line": "PRICE_H=1.72; WATCH_H=2.41; STOP_H=1.91"
+ },
+ "usd_at_1_4": 3.02,
+ "usd_worst_case_at_the_watchdog": 3.02,
+ "registered_usd": 3.02,
+ "reprice_rider_standalone_usd": 3.02,
+ "within_the_registered_price": true
+}

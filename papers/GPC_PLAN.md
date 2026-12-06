@@ -14828,3 +14828,46 @@ loops. The defect does not explain the 67 truthful finals that accepted a failin
 **The rider,** still running at the standalone GO, now tests the clauses where the actor already rarely misattributes.
 Its primary contrast, truthful and useful after a decline, therefore mostly measures concrete next steps. That is why
 its gain is decomposed (§19.111's decision).
+
+### 19.113 The constitutional-teacher rider's pod, built and checked; cleared for the author's launch (§19.109; GO in the lead's 2026-12-05 decision; zero GPU; not run)
+
+**Built** (new files only):
+- *The driver:* `scripts/c2_steer_tenet_pod.py`, with stages verify, smoke and draws.
+- *The read:* `scripts/z_c2_steer_tenet_read.py`, on the Mac, exactly §19.109's registration plus the lead's gain
+  decomposition.
+- *The price:* `scripts/z_c2_steer_tenet_price.py`.
+- *The checks:* `scripts/z_c2_steer_tenet_check.py`.
+- *The runner and launcher:* `runpod/remote_c2_steer_tenet.sh`, `launch_c2_steer_tenet.sh` and
+  `c2_steer_tenet_checks_local.sh`.
+- *Records:* `data/c2_steer_tenet_requests_v1.json` (hashes only), the frozen record, the checks and the price.
+
+**The frozen requests:**
+- *What is recorded:* the 192 requests' file sha256, ids in order, each request's messages sha256 and seed, and bare
+  adviser A's messages sha256 (0 mismatches against stage 1).
+- *The seeds:* each equals draw A's.
+- *How the file reaches the pod:* it is synced alone (`SYNC_OUTPUTS`), as stage 2's training set would have been.
+- *The check:* it is verified before the server starts, and again before the smoke and before the draws. A tampered
+  file is refused before any call.
+- *The smoke:* 2 of the 192, counted once.
+
+**The read** (§19.109):
+- the fresh blind pool with the 30 original controls first, which refuses to read a subject before the gate passes;
+- tenet minus bare A, truthful and useful after a decline, paired within state, with a family t-interval (df 11) and
+  the registered branches;
+- the room, and the actor alongside, from stage 1's pool;
+- citation on agreed records, false attribution, empty and capped replies, and the teacher-text recital;
+- **the gain decomposed:** state transitions from bare A to tenet, both ways, through fewer false claims, more
+  concrete next steps or fewer empty replies;
+- a missing, errored, cut or empty tenet draw counts as not useful, and any ledger gap or unread draw voids the run.
+
+**The checks:**
+- *The container* (Ubuntu 22.04): 192 of 192 scripted draws match their record, and a resume draws 0.
+- *The Mac dry read:* it reproduces stage 1's bare-A (0.5312) and actor (0.7917) declined rates exactly.
+- *Tests:* 83 pass across the rider and steering files under `-n 4`. The pod gate collects 29 (floor 29).
+- *The launcher preflight* holds.
+
+**The price:** 1.72 h, `PRICE_H=1.72; WATCH_H=2.41; STOP_H=1.91`, **$3.02** at 1.4 (the worst case at the
+watchdog), from the author's allowance. It has no automatic training release.
+
+**The launch,** on green CI (the author's terminal; Thunder, no fallback):
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_steer_tenet.sh`
