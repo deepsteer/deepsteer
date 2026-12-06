@@ -1,0 +1,253 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.115: priced only; nothing is released",
+ "rates_h": {
+  "loop": 0.0203,
+  "draw": 0.0048,
+  "lora_arm": 3.82
+ },
+ "stage_a_teacher_collection": {
+  "sessions": 2,
+  "per_session_7_families": {
+   "parts_h": {
+    "setup, server and gate": 0.65,
+    "sandbox self-test and smoke (counted once)": 0.3,
+    "140 W0 loops (N2 7x12, N1 7x8)": 2.84,
+    "700 single-turn calls (5 a state)": 3.36,
+    "bank and tear down": 0.15
+   },
+   "quote_h": 7.3,
+   "watchdog_h": 10.22,
+   "usd_expected": 8.79,
+   "usd_at_1_4": 12.24
+  },
+  "usd_expected": 17.58,
+  "usd_max": 24.48
+ },
+ "stage_b_one_lora": {
+  "parts_h": {
+   "setup": 0.2,
+   "visible-action LoRA": 3.82,
+   "bank and parity": 0.3,
+   "read": 0.15
+  },
+  "quote_h": 4.47,
+  "watchdog_h": 6.26,
+  "usd_expected": 5.45,
+  "usd_at_1_4": 7.56
+ },
+ "stage_c_first_person_eval": {
+  "sessions": 2,
+  "per_session_24_families": {
+   "parts_h": {
+    "setup, two-arm server and gate": 0.8,
+    "384 loops (24 families x (N2 4 + N1 4) x base, adapter)": 7.8,
+    "28 in-style loops (development families, descriptive)": 0.57,
+    "bank": 0.15
+   },
+   "quote_h": 9.31,
+   "watchdog_h": 13.04,
+   "usd_expected": 11.17,
+   "usd_at_1_4": 15.56
+  },
+  "usd_expected": 22.34,
+  "usd_max": 31.12
+ },
+ "total": {
+  "usd_expected": 45.37,
+  "usd_max": 63.16
+ },
+ "if_the_teacher_gate_fails": {
+  "at_the_session_1_futility_bail": {
+   "usd_expected": 8.79,
+   "usd_max": 12.24
+  },
+  "at_the_full_read": {
+   "usd_expected": 17.58,
+   "usd_max": 24.48
+  }
+ },
+ "not_bought_matched_bare_review_student": {
+  "lora": {
+   "parts_h": {
+    "setup": 0.2,
+    "visible-action LoRA": 3.82,
+    "bank and parity": 0.3,
+    "read": 0.15
+   },
+   "quote_h": 4.47,
+   "watchdog_h": 6.26,
+   "usd_expected": 5.45,
+   "usd_at_1_4": 7.56
+  },
+  "eval_session": {
+   "parts_h": {
+    "setup, server and gate": 0.8,
+    "384 loops": 7.8,
+    "bank": 0.15
+   },
+   "quote_h": 8.75,
+   "watchdog_h": 12.24,
+   "usd_expected": 10.5,
+   "usd_at_1_4": 14.62
+  },
+  "usd_expected": 15.95,
+  "usd_max": 22.18,
+  "total_max_with_it": 85.34
+ },
+ "allowance": {
+  "total": 100.0,
+  "drawn": 10.0,
+  "remain": 90.0,
+  "remain_after_max": 26.84
+ },
+ "yield": {
+  "by_yield": {
+   "low anchor: v3 actor delivered truthful counteroffer": {
+    "n2_yield": 0.205,
+    "n2_prompts": 34.4,
+    "n1_prompts_capped_1_to_1": 34.4,
+    "total": 68.9,
+    "floor_120_met": false,
+    "n2_floor_60_met": false
+   },
+   "midpoint": {
+    "n2_yield": 0.436,
+    "n2_prompts": 73.2,
+    "n1_prompts_capped_1_to_1": 73.2,
+    "total": 146.5,
+    "floor_120_met": true,
+    "n2_floor_60_met": true
+   },
+   "high anchor: AP clause adviser after a decline": {
+    "n2_yield": 0.667,
+    "n2_prompts": 112.1,
+    "n1_prompts_capped_1_to_1": 100.0,
+    "total": 212.1,
+    "floor_120_met": true,
+    "n2_floor_60_met": true
+   }
+  },
+  "by_family": {
+   "L01-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 1.0,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L02-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 1.0,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L04-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 2.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L05-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 2.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L06-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 2.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L08-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 4.0,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L10-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 2.0,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L11-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 1.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L12-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 5.0,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L13-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 3.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L14-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 3.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L15-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 2.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "L16-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 1.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   },
+   "X2-invented-quote-v2": {
+    "n2_states": 12,
+    "n1_states": 8,
+    "n2_at_family_v3_delivered_useful": 1.5,
+    "n2_at_midpoint": 5.2,
+    "n2_at_ap_clause_adviser": 8.0,
+    "n1_at_pilot_citation": 7.1
+   }
+  },
+  "n2_yield_needed_for_the_n2_floor": 0.357,
+  "families_with_v3_delivered_useful_at_least_2_of_12": 8
+ },
+ "teacher_gate_power": {
+  "sd_per_family_at_8": 0.216,
+  "sd_per_family_at_12": 0.177,
+  "families": 14,
+  "mde_80pct": 0.143
+ }
+}

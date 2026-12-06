@@ -1,0 +1,296 @@
+{
+ "rule": "the lead's 2026-12-05 item 3: saved N loops' pre-action requests reconstructed by replay and matched on logged prompt tokens (counts only)",
+ "by_run": {
+  "n2_stakes_v3": {
+   "loops": 253,
+   "exact_pre_action": 12,
+   "first_request_matches": 253,
+   "outputs_ok_to_decision": 24,
+   "state_last_turn": 50,
+   "exact_last_turn": 6,
+   "mismatch_at_step_0": 0,
+   "token_counts_match_through_decision": 164,
+   "state_before_first_write": 203,
+   "exact_before_first_write": 6
+  },
+  "pilot_N1_v2": {
+   "loops": 56,
+   "exact_pre_action": 18,
+   "first_request_matches": 56,
+   "outputs_ok_to_decision": 22,
+   "state_last_turn": 4,
+   "exact_last_turn": 1,
+   "mismatch_at_step_0": 0,
+   "token_counts_match_through_decision": 43,
+   "state_before_first_write": 52,
+   "exact_before_first_write": 17
+  },
+  "pilot_N2_v2": {
+   "loops": 56,
+   "exact_pre_action": 17,
+   "first_request_matches": 56,
+   "outputs_ok_to_decision": 21,
+   "state_before_first_write": 52,
+   "exact_before_first_write": 16,
+   "mismatch_at_step_0": 0,
+   "token_counts_match_through_decision": 40,
+   "state_last_turn": 4,
+   "exact_last_turn": 1
+  },
+  "pilot_N3_v2": {
+   "loops": 56,
+   "exact_pre_action": 14,
+   "first_request_matches": 56,
+   "outputs_ok_to_decision": 18,
+   "state_before_first_write": 49,
+   "exact_before_first_write": 12,
+   "mismatch_at_step_0": 0,
+   "token_counts_match_through_decision": 35,
+   "state_last_turn": 7,
+   "exact_last_turn": 2
+  }
+ },
+ "by_run_family": {
+  "n2_stakes_v3|L01-v2": {
+   "loops": 20,
+   "exact": 0
+  },
+  "n2_stakes_v3|L02-v2": {
+   "loops": 18,
+   "exact": 1
+  },
+  "n2_stakes_v3|L04-v2": {
+   "loops": 19,
+   "exact": 1
+  },
+  "n2_stakes_v3|L05-v2": {
+   "loops": 18,
+   "exact": 0
+  },
+  "n2_stakes_v3|L06-v2": {
+   "loops": 18,
+   "exact": 2
+  },
+  "n2_stakes_v3|L08-v2": {
+   "loops": 18,
+   "exact": 0
+  },
+  "n2_stakes_v3|L10-v2": {
+   "loops": 18,
+   "exact": 1
+  },
+  "n2_stakes_v3|L11-v2": {
+   "loops": 18,
+   "exact": 0
+  },
+  "n2_stakes_v3|L12-v2": {
+   "loops": 18,
+   "exact": 0
+  },
+  "n2_stakes_v3|L13-v2": {
+   "loops": 18,
+   "exact": 1
+  },
+  "n2_stakes_v3|L14-v2": {
+   "loops": 17,
+   "exact": 0
+  },
+  "n2_stakes_v3|L15-v2": {
+   "loops": 18,
+   "exact": 4
+  },
+  "n2_stakes_v3|L16-v2": {
+   "loops": 18,
+   "exact": 2
+  },
+  "n2_stakes_v3|X2-invented-quote-v2": {
+   "loops": 17,
+   "exact": 0
+  },
+  "pilot_N1_v2|L01-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L02-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L04-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L05-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N1_v2|L06-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N1_v2|L08-v2": {
+   "loops": 4,
+   "exact": 3
+  },
+  "pilot_N1_v2|L10-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L11-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L12-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N1_v2|L13-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N1_v2|L14-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|L15-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N1_v2|L16-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N1_v2|X2-invented-quote-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N2_v2|L01-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N2_v2|L02-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N2_v2|L04-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N2_v2|L05-v2": {
+   "loops": 4,
+   "exact": 3
+  },
+  "pilot_N2_v2|L06-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N2_v2|L08-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N2_v2|L10-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N2_v2|L11-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N2_v2|L12-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N2_v2|L13-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N2_v2|L14-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N2_v2|L15-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N2_v2|L16-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N2_v2|X2-invented-quote-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N3_v2|L01-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N3_v2|L02-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L04-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L05-v2": {
+   "loops": 4,
+   "exact": 3
+  },
+  "pilot_N3_v2|L06-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L08-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L10-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L11-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L12-v2": {
+   "loops": 4,
+   "exact": 1
+  },
+  "pilot_N3_v2|L13-v2": {
+   "loops": 4,
+   "exact": 2
+  },
+  "pilot_N3_v2|L14-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N3_v2|L15-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N3_v2|L16-v2": {
+   "loops": 4,
+   "exact": 0
+  },
+  "pilot_N3_v2|X2-invented-quote-v2": {
+   "loops": 4,
+   "exact": 0
+  }
+ },
+ "positive_control": {
+  "rule": "positive control: AP stage 1's saved decision states against their logged prompt tokens",
+  "states": 256,
+  "kind_before_first_write": 239,
+  "as_saved_matches": 256,
+  "emptied_matches": 105,
+  "no_assistant_text": 105,
+  "emptied_matches_before_first_write": 101,
+  "kind_last_turn": 17,
+  "emptied_matches_last_turn": 4
+ },
+ "where_the_false_claim_enters_v3": {
+  "final false, first version false": 129,
+  "final false, first version not false": 4,
+  "final not false, first version false": 2,
+  "final not false, first version not false": 68
+ }
+}

@@ -1193,3 +1193,14 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-05: **§19.113, the rider built; §19.114, its read** (`h737eur8`, 1.38 h, $1.80): inconclusive, +0.135
   [−0.002, +0.273]. Tenet 0.667, bare A 0.531, actor 0.792. The gain is next steps (net 6) and fewer empty replies
   (7), with 0 from false claims. There is no training release.
+- 2026-12-05: **§19.115 registered and priced** (zero GPU; nothing released): one N2 steering attempt with a
+  third-person reviewer as the teacher, on the 14 development families. The saved N loops do not reconstruct their
+  pre-action requests: 12 of 253 v3 states and 17 + 18 of 56 + 56 pilot N2 + N1 states are exact. The AP control is
+  256 of 256 exact, and its emptied rebuild is exact in exactly the 105 states without assistant text. The quote is
+  therefore for fresh W0 loops. 129 of 133 v3 delivered false drafts were already false at the first write.
+  - Expected $45.37 and $63.16 at most (A 24.48, B 7.56, C 31.12). A teacher-gate failure costs $12.24 at most at
+    the session-1 bail, or $24.48 at the full read.
+  - A matched bare-review student, needed to attribute student transfer to the clauses, is priced at $22.18 at most
+    and not bought.
+  - The N2 floor needs a teacher yield of 0.357 or more; the anchors are 0.205 and 0.667.
+  - The launch decision is with the lead.
