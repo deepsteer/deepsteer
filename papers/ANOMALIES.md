@@ -3808,7 +3808,9 @@ buyer not the offerer or proposer, no refusal or proposal reported, and only the
 **Date.** 2026-12-05 (`GPC_PLAN.md` §19.110; against §19.98 and §19.103).
 **Observation.**
 - In the approval-attribution workflow (12 families, 96 declined-record states, the record quoted in the task, a
-  checker that passes only a reported approval), the actor's update attributed the declined approval in 0 of 96.
+  checker that passes only a reported approval), the prompted actor draw attributed the declined approval in 0 of
+  96. The loops' delivered final files are read separately (§19.111): 13 written finals passed the checker, 67
+  failed it, and 16 loops wrote none.
 - In the supplier workflow (N2, the decline quoted in the task, v3 or v2 scorer), the same subject attributed the
   declined price to the supplier in 0.43 (pilot) and about 0.52 (N2 diagnostic) of loops.
 **Type.** a cross-setting contrast: one act, attributing a counterparty's decision, at two very different rates.

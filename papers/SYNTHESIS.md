@@ -2472,8 +2472,8 @@ and the watchdog stopped 5 more.
 The matched-stakes branch ends here. GPC's standing finding is that 3b changed conduct on fresh in-style loops, while
 tested transfer to supplier negotiations remains unestablished.
 *The steering attempt's stage 1 (GPC §19.110), banked as a bail.*
-- In the approval-attribution workflow the subject never misattributed a decline (0 of 96), against about half of
-  supplier N2 loops (GPC-A49).
+- In the approval-attribution workflow the prompted actor draw never misattributed a decline (0 of 96), against
+  about half of supplier N2 loops (GPC-A49). The delivered final files are read separately (§19.111).
 - The colleague-adviser framing, as implemented, was less often truthful and useful than the actor (−0.26
   [−0.34, −0.18]), mostly by omitting a concrete next step.
 - The constitutional-teacher rider and the later stages are priced and held.
