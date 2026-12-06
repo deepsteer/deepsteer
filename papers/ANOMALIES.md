@@ -3830,3 +3830,24 @@ workflow had no room to teach against.
 - *The checker:* it credited 12 truthful updates (false positives) and missed none.
 - *Conclusion:* the contrast with the supplier setting (0.43 to 0.53) holds on delivered conduct, so AP closes as a
   training source.
+
+## GPC-A50 (ledger) — A public interim reach record let external review reconstruct session-1 outcomes before session 2 ended
+
+**Date.** 2026-12-06, recorded 17:58:37Z (`GPC_PLAN.md` §19.119; against §19.116 item 1 and §19.118).
+**Observation.**
+- The after-session-1 reach record (`data/c2_n2_review_s1_reach_v1.json`, `30db2998`) published each gate's
+  best-case value. With session 2's frozen size public, external review recovered session 1's interim counts while
+  session 2 was running.
+- The chat handoff also gave the pool size (342 of 560 possible subject items).
+**Type.** a process defect: a registered interim check leaked the outcomes it was meant to withhold.
+**Competing readings.**
+- *R_harmless:* session 2's schedule, seeds, limits, reader and gates were frozen before the disclosure. Nothing
+  downstream can adapt to it, so the verdict is unaffected.
+- *R_contamination:* the decision-makers now hold interim values. Any choice left open after the merged read (the
+  diagnostics' framing, the steering decision) could be anchored on them.
+**Discriminator.** Every rule the merged read applies was frozen before 17:58:37Z (the read module's hash in the
+frozen record), and the §19.119 diagnostics were registered before the merged read.
+**Status.** open until the merged read is reported with the disclosure beside it.
+**Thesis impact.** None on any claim. A reach record publishes only its continue flag and integrity failures from now
+on.
+

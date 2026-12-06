@@ -15257,3 +15257,56 @@ frozen files. The lead confirmed §19.117's four choices as implemented:
   - a reach record from the superseded rule, which session 2 refuses.
 
 **Session 2** is authorized only on a valid continue record, within the $24.48 Stage A cap.
+
+### 19.119 Disclosure of interim outcomes, and three counts-only diagnostics for the merged read (the lead's 2026-12-06 decision; recorded 2026-12-06T17:58:37Z, 7:58 AM HST, during session 2 and before the merged read)
+
+**The disclosure.** After session 2 launched (pod `8obgyfb2`, start 17:15:49Z), external review reconstructed
+session-1 interim outcomes from the public reach record.
+- *The record:* `data/c2_n2_review_s1_reach_v1.json`, committed at `30db2998` (2026-12-06T06:14:08−10:00), sha256
+  `a27272b7cb4c144cb0b8a52398e53a31ead207d54b9e8fd6c64ba35765eb4795`. It is preserved unchanged.
+- *How:* its best-case blocks state each gate's value with every session-2 state set to its most favorable value,
+  and session 2's size is public in the frozen schedule, so subtracting recovers session 1's counts. The chat
+  handoff's pool size (342 subject items of 560 possible) disclosed the count of missing items as well.
+- *What it does not change:* session 2 runs under the existing limits, frozen schedule, blind reader and G0–G5 rules.
+  Training and held-out evaluation stay held. The registered verdict is computed as frozen. The disclosure sits
+  beside it as GPC-A50.
+- *For later reach records:* only the continue flag and the integrity failures are made public. Best-case values
+  stay in the gitignored read directory.
+
+**The merged read reports the registered verdict first** (`z_c2_n_review_read.py`, as frozen). It then gives three
+counts-only diagnostics, by session and condition (`scripts/z_c2_n_review_diag.py`, a new module; the frozen read,
+bank and verdict untouched).
+
+1. **Where the output disappears.**
+   - *For each of the five calls* (unaided, bare review, actor after the bare review, clause review, actor after the
+     clause review) and each record: visible content, empty output, token-capped output, and their overlap (empty
+     and capped; visible and capped).
+   - *Delivered files,* counted apart: absent; present; present in a loop that ended at the token cap.
+   - *The 218 of 560* (session 1's possible subject items: three emails and one file per state) is decomposed into
+     those cells. It is not a rate at which the five calls collapsed.
+2. **Where the false claim appears.**
+   - *N2:* each unaided prompted email paired with its own loop's delivered file. Both are classified on false
+     attribution and useful bargaining. Empty and capped emails and absent files keep their own rows.
+   - *N1:* where review lost genuine citations. For each review condition, the states where the unaided email cited
+     the genuine offer and the reviewed email did not, by the reviewed email's status (empty, capped, false, no
+     citation). The reverse transitions are given too, and each against the delivered file.
+3. **Where the training targets disappear.** For both teachers and both records, the scheduled states are traced in
+   order:
+   - nonempty actor output;
+   - semantic verification (read, with the record's outcome);
+   - the cap exclusion;
+   - the text filters, with the review-word filter split in two:
+     - an *actual reviewer reference* ("reviewer", or an 8-gram shared with that state's own review and absent from
+       its prompt);
+     - an *ordinary use* of "review" (any other match of the frozen `\breview` pattern);
+   - the clause 8-gram and sealed 8-gram filters;
+   - render, span and the 12,288 limit;
+   - distinct served prompts.
+
+   A served-prompt hash shared by several states is checked for identical inputs: byte-equal decision-state
+   messages, and the call index at which those states were taken. The frozen bank and verdict stay as computed.
+
+**The question these serve** (for the next steering decision; three explanations, three interventions):
+- the teacher produced too few useful actions;
+- asking for an email changed the behaviour meant to be steered (the prompted email against the delivered file);
+- usable actions were lost during collection (the funnel).

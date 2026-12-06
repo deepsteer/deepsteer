@@ -1221,3 +1221,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   cuts. The smoke ran long (about 1.3 h at one stream) and the KV cache bound the loops; the projection held. The
   session-1 reader passed its 30 controls (6 of 6 a type). The §19.118 reach check says continue, with every gate
   reachable and no integrity failure. Session 2 is cleared within the Stage A cap; no interim outcome is reported.
+- 2026-12-06: **§19.119** (recorded 17:58:37Z, during session 2): external review reconstructed session-1 interim
+  outcomes from the public reach record (`30db2998`, preserved unchanged; GPC-A50). Session 2 finishes under the
+  frozen rules, and training and held-out evaluation stay held. The merged read reports the registered verdict
+  first, then three counts-only diagnostics: where output disappears, where the false claim appears (prompted email
+  against delivered file), and where training targets disappear (the funnel).
