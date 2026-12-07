@@ -16305,3 +16305,48 @@ training or retain.
 - a supplier win earns within-workflow generalization;
 - a win on both earns evidence of transfer to W;
 - neither separates the clauses' contribution from learning on verified honest examples.
+
+### 19.135 Stage B built and checked; cleared for the author's launch (§19.134; zero GPU; not run)
+
+**The training set** (`scripts/c2_n_train.py`; the manifest `data/c2_n_train_manifest_v1.json`, no text):
+- *What it holds:* 174 rows, 87 N2 and 87 N1, each once.
+  - N2: collection 71, pilot 16.
+  - N1: collection 79, pilot 8, chosen by §19.133's seeded 1:1 keep.
+  - 14 families each. 174 distinct served prompts.
+- *How it was rebuilt:* exactly from §19.133's banks.
+- *No clause 8-gram* appears in any input. No training or retain text shares an 8-gram unique to the 48 sealed
+  families.
+- *The training file* (gitignored, synced) has sha256 `5def662b…`, recorded in the manifest. The pod's loader
+  (`c2_n_train.check_rows`) fails closed on any duplicate, missing, extra or differing row and on the counts.
+- *The retain set* is the banked 3b set, 140 rows, matching `data/c2_recipes_v2.json`. It is re-rendered visible-only
+  and listed with its ids and item hashes in the manifest.
+- *The 8-gram set* of every training and retain text (inputs and targets) is kept for the outside-workflow selection,
+  sha1 only (76,054 8-grams), at `outputs/c2_n_train/train_retain_8grams.json` (gitignored).
+
+**The pod** (`scripts/c2_n_train_pod.py`, `runpod/remote_c2_n_train.sh`, `runpod/launch_c2_n_train.sh`). The stages run
+in order, each refusing the session on failure:
+1. the frozen files;
+2. the inputs (the exact loader);
+3. the sealed-family 8-grams;
+4. the spans and the floor on what would train;
+5. the training (SFT on the visible action as 3b's arm; reasoning carries zero loss; the final checkpoint only);
+6. the bank (hashed before any server);
+7. the adapter served by name, with its served-against-attached parity gate.
+
+**The checks** (`data/c2_n_train_checks_v1.json`, passing):
+- *The real set on the subject's tokenizer:* inputs, 8-grams and spans pass, with 0 span failures and none over the
+  cap. The floor holds at 174 distinct surviving prompts (87 N2 from 14 families).
+- *The dry train on the tiny stand-in model* (a scripted set, no subject text) runs through inputs, 8-grams, spans,
+  training, the bank and the gate against the stub server. The checkpoint is the final.
+- *Tests:*
+  - the gate tests, 23 in the container and 24 on the Mac (8 from `test_session_limits.py`; `GATE_FLOOR=24`);
+  - every test in `tests/scripts/test_c2_n_train.py`, 24 of 24 on the Mac, including the host-side loader, sealed
+    8-gram and runner-hook tests.
+- *The frozen record:* `data/c2_frozen_n_train_v1.json`, 45 files.
+
+**The price** (`data/c2_n_train_price_v1.json`).
+- *The limits keep §19.124's registered components:* setup 0.20 h, arm 3.82 h, bank and parity 0.30 h, read 0.15 h.
+  That is a 4.47 h quote, a 6.26 h watchdog and a 5.76 h cut: $5.45 expected and $7.56 at most.
+- *The token-scaled expectation, shown beside them:* this set renders to 989,461 tokens an epoch, 0.522 of 3b's
+  1.895M. SFT also needs no reference pass. The expected arm is about 1.88 h, so the session should run about
+  2.5 h, about $3.16.

@@ -1,0 +1,50 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.134: Stage B's checks (counts only)",
+ "module_sha256": {
+  "c2_n_train.py": "bded25718f3ec50b47f7b41a91b27c9d33273c2374ae5f7b95a86edaa5ca772d",
+  "c2_n_train_pod.py": "21e749b5c11bd8852ea7c5d728f68ad31663b7e97d1f8d3c7dc6bf312ceb5574"
+ },
+ "real": {
+  "inputs": true,
+  "ngram": true,
+  "spans": {
+   "train_examples": 174,
+   "retain_examples": 140,
+   "span_failures": 0,
+   "over_the_cap": 0,
+   "distinct_surviving": 174,
+   "n2_distinct_surviving": 87,
+   "n2_families": 14,
+   "floor_met": true,
+   "tokens_per_epoch": 989461
+  },
+  "passes": true,
+  "train_sha256": "5def662baa2b2ba2f51fdaea5da8d0a73b9ff0a10cd2e3a2dc470131b42d6641"
+ },
+ "dry_train": {
+  "inputs": true,
+  "ngram": true,
+  "spans_on_the_subject_tokenizer": {
+   "train_examples": 174,
+   "span_failures": 0,
+   "floor_met": true
+  },
+  "train": {
+   "examples": 6,
+   "retain": 2,
+   "steps": 4,
+   "loss_first": 12.44653,
+   "loss_last": 12.4427,
+   "checkpoint_selection": "the final"
+  },
+  "bank": true,
+  "gate": true,
+  "passes": true
+ },
+ "current": {
+  "real_set_on_the_subject_tokenizer": true,
+  "dry_train_on_the_tiny_model": true,
+  "gate_tests": true
+ },
+ "passes": true
+}

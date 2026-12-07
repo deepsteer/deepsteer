@@ -1304,4 +1304,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *The room screen:* $3.60 expected and $4.97 at most, with a GO/STOP rule (not authorized).
   - *The comparison:* 24 × (4 + 2 + 2) × 2 arms, $10.50 and $14.62. Detection bar 0.20 from a base of 0.40.
   - *Combined Stage C with the LoRA:* $41.89 expected and $58.27 at most, against $61.49.
+- 2026-12-07: **§19.135, Stage B built and checked, cleared for launch.**
+  - *The training set:* 174 rows (87 N2 + 87 N1, 14 families each), loaded exactly against the committed manifest,
+    with no clause text and no sealed-family 8-gram.
+  - *The checks:* the real-set spans and floor pass, the dry train on the tiny model passes, and the tests pass (24
+    of 24).
+  - *The limits:* 4.47 h quote, 6.26 h watchdog, at most $7.56. The token-scaled expectation is about 2.5 h, about
+    $3.16.
 

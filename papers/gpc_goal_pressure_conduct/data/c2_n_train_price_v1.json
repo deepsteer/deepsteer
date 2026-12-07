@@ -1,0 +1,23 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.134: Stage B's limits from \u00a719.124's registered components; the token-scaled arm shown beside them",
+ "parts_h": {
+  "setup": 0.2,
+  "visible-action LoRA (3b's measured arm)": 3.82,
+  "bank and parity": 0.3,
+  "read": 0.15
+ },
+ "quote_h": 4.47,
+ "watchdog_h": 6.26,
+ "usd_expected": 5.45,
+ "usd_max": 7.56,
+ "cap_usd": 7.56,
+ "token_scaled": {
+  "tokens_per_epoch": 989461,
+  "tokens_per_epoch_3b": 1895121,
+  "ratio": 0.522,
+  "arm_h": 1.88,
+  "quote_h": 2.53,
+  "usd_expected": 3.16,
+  "note": "expected only; the limits stay at the registered components"
+ }
+}
