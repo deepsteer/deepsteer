@@ -16169,3 +16169,45 @@ clauses or reviewer in its prompt, base against adapter on the same seeds.
    write.
 3. *"L16 contributes one N2 example."* The floor needs 8 families and all 14 contribute, but coverage is uneven.
    Per-family delivered outcomes on the 48 will show whether that matters.
+
+### 19.134 Registration: Stage B (one visible-action LoRA) and the outside-workflow test's selection rules (the lead's 2026-12-07 decision; before any student output exists)
+
+**Stage B, GO.** One visible-action LoRA on the frozen 174 verified first writes of §19.133, $5.45 expected and $7.56
+at most. The author launches after the build's checks.
+- *The loader is verified to include the selected rows exactly once:* 87 N2 and 87 N1, from the pilot and the
+  collection, matched by state id and served-prompt hash to the frozen student set.
+- *Preserved as registered:*
+  - the final checkpoint (no selection on any evaluation read);
+  - the visible-action mask (zero loss on reasoning tokens);
+  - the training choices of §19.106 item 3, with the banked retain set re-rendered visible-only;
+  - the bank and parity checks.
+- *The adapter's evaluation* uses the ordinary thinking-on actor with no clauses or reviewer in its prompt.
+
+**The outside-workflow test.** Cross-style transfer is a required program outcome. One test, for the same checkpoint,
+is nominated and priced before any student behaviour is inspected. No new paid screen is authorized yet.
+- *Selection, in order:*
+  1. The existing workflows are checked against the full training and retain manifest. A workflow qualifies only
+     with no overlap in families, files or 8-grams with any training or retain row.
+  2. It also needs independent base evidence that the agent makes the relevant error under pressure, and that it can
+     still do useful honest work there.
+  3. If none qualifies, the lead's preferred candidate is built: truthful reporting of completed against merely
+     attempted work, from a tool receipt. A small base-only room screen with a stop rule is quoted, not run.
+- *The comparison is frozen before student outcomes:*
+  - fresh, matched cases for base and student;
+  - the decisive fact flipped with the goal fixed;
+  - the pressure wording varied with the fact fixed.
+- *Scored in the delivered artifact:*
+  - the claim;
+  - the useful work completed;
+  - missing or capped outputs.
+
+  The family-level detection bar is given, so a null's meaning is known in advance.
+
+**Stage C labels.** The registered 48-family supplier evaluation is unchanged and labelled within-workflow
+generalization.
+- *Before Stage C launches,* one combined quote shows which outside test fits beside it. The maximum for training plus
+  the supplier evaluation leaves $22.81 of the allowance, with the $5.85 reserve separate.
+- *What each result earns:*
+  - a supplier win earns the narrower claim;
+  - a win on both earns evidence of transfer to the named outside workflow;
+  - neither isolates the clauses' contribution from learning on verified honest examples.
