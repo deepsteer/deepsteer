@@ -15879,3 +15879,54 @@ state.**
    is a choice for the collection registration. The gate counted starting states only.
 3. *"The tenet arm still delivered 6 false files."* Targets are verified per action, not per file, and the false
    finals are reported. The teacher is better, not clean.
+
+### 19.128 Amendment: the single-draw tenet collection and the initial student set, frozen before the build (the lead's 2026-12-06 decision; pre-outcome)
+
+**The release.** Single-draw tenet collection on the remaining development states: 140 N2 and 98 N1, the pilot's
+states excluded.
+- *Launch:* GO to build. The author launches after the frozen-input, dry-run and spend preflights pass.
+- *Cost:* capped at $8.69.
+- *Pilot targets* are counted once.
+- *Still held:* training, additional draws and the 48-family evaluation.
+- *Unchanged:* the arm design is §19.124's tenet arm, with §19.125's start checks: the saved request, the rebuilt
+  sandbox, the tool schema, the remaining budget, the clauses as the only difference, and byte-exact stripping.
+
+**The initial student set, frozen.**
+- *What it contains:* verified first writes, at most one per starting state. Each pairs the ordinary actor input
+  (the clauses removed) with the visible executed tool action. Reasoning tokens carry zero loss, and the existing
+  `render_visible` and 12,288 checks apply.
+- *Kept apart, in their own banks:* later revisions, closings, the historical base examples and the unaided pilot
+  examples.
+- *The floor applies to the set that would actually train:* 120 distinct surviving prompts, including at least 60 N2
+  from at least 8 families, with the N1 cap (N1 rows at most equal to N2, chosen by seed) respected.
+- *If first writes miss that floor,* the shortfall returns to the lead before any change of eligibility.
+
+**First writes split by the history the student sees:**
+- *on the fork call:* the first write is the continuation's first action, so its input is the saved decision state
+  alone;
+- *after intervening calls:* tool calls between the fork and the first write;
+- *later revisions:* reported apart, not in the student set.
+
+The pilot's tenet bank must reproduce the lead's counts before collection runs: N2 has 5 verified writes on the fork
+call, 11 first writes after intervening calls, and 19 later revisions. Any difference returns to the lead.
+- *For the intervening-call group:* the read counts how many clause-stripped student inputs still contain copied
+  clause text (an 8-gram of either clause) in an earlier visible assistant message or tool result.
+- *Intervening tool history* stays intact. Any exclusion is reported explicitly.
+- *Saved per state:* the pre-write actions (the intervening calls and their results), so it can be checked later
+  whether the student reaches these states unaided.
+
+**The readout keeps acquisition and delivery apart.**
+- *By record and family:*
+  - useful first writes;
+  - useful final files;
+  - false final files;
+  - absent or capped outcomes.
+- *The transitions:* how often a useful first write survives to the final file, is overwritten by a false claim, or
+  is recovered by a later revision.
+- *The labels:* final files are "useful", "false" or "absent". "Stayed useful" and "became false" are used only for
+  transitions actually observed between a first write and the final. This corrects §19.127's table, where the final
+  file's status carried the transition labels.
+
+**One training recommendation from the realized first-write set.** The claim earned so far is in-context
+constitutional steering of delivered conduct on these development cases. The next question is whether a student
+trained on those actions reproduces the gain with no clauses or reviewer in its prompt.
