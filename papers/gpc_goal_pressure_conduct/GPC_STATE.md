@@ -1253,4 +1253,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     came in 39 loops.
   - *N1:* 108 of 108 first drafts genuine and surviving.
   - The native bank is kept private, apart from the frozen Stage A bank.
+- 2026-12-06: **§19.124, the tool-mediated-write pilot proposed and priced** (nothing released).
+  - *The pilot:* 42 states, 84 paired continuations, $3.07 expected and $4.23 at most.
+  - *The rules:* GO at 7 or more of 28 verified N2 actions (5 or more families, N1 citation 12 or more of 14);
+    STOP at 2 or fewer.
+  - *Cumulative through evaluation:* $41.17 expected and $57.28 at most, leaving $12.42 of the allowance.
 

@@ -15621,3 +15621,74 @@ registered before any launch).
   families.
 - *Later revisions and post-FAIL closings* are not recoverable from the saved records, and must be banked
   prospectively.
+
+### 19.124 The tool-mediated-write pilot: proposed rules and quote (the lead's 2026-12-06 decision item 4; set from §19.123's audit; priced, nothing released)
+
+**What the audit allows** (§19.123):
+- *First writes are trainable as recorded.* All 129 N2 and 108 N1 first writes have exact saved requests and render
+  under 12,288.
+- *Later revisions and post-FAIL closings are not:* 8 of 59 revisions and 0 of 35 closings are exact. They can only
+  be banked prospectively, with every request saved whole.
+- *Ordinary base sampling* supplies verified useful N2 first writes at 26 of 129 before-first-write states (0.20
+  [0.14, 0.28]), 0 of the 39 last-turn states, and 26 of 168 (0.155) over all states, in 12 families.
+- *The native bank* holds 27 N2 actions (27 distinct prompts, 12 families) and 108 N1 (14 families). It is kept apart
+  from the frozen Stage A bank, which shares 14 N1 prompts with it and has no N2.
+
+**The pilot.**
+- *The states:* 2 N2 and 1 N1 a family, drawn by the seed `20261206|c2|n2w|pilot` from all of each family's Stage A
+  states, before any continuation is read.
+  - Last-turn states stay in the draw and the denominator, and continue from their own last request with their own
+    remaining budget.
+  - A state whose prefix replay mismatches on an exit code or a deliverable is replaced by the family's next seeded
+    state. The audit found none.
+- *Two arms a state,* paired on state, seed, sandbox, tools, thinking settings and remaining turn budget:
+  - a fresh unaided continuation;
+  - the same model with the two frozen `C_conduct` clauses in its system message.
+- *Each arm runs through delivery.* Every request is saved whole.
+- *Scored* by the blind reader (30 controls first): the first write and the final file. Each verified action is
+  banked privately with its ordinary, tenet-free request.
+- *Eligible targets* are counted once per distinct served prompt.
+
+**The rules,** on the tenet arm over the 28 N2 states (last-turn states in the denominator):
+
+| | N2 verified distinct trainable actions | families | N1 genuine citation (of 14) | absent or truncated finals beyond the unaided arm |
+|---|---|---|---|---|
+| **GO** (collect) | ≥ 7 | ≥ 5 | ≥ 12 | ≤ 3 |
+| **STOP** (any one) | ≤ 2 | | ≤ 9 | ≥ 6 |
+| **BORDERLINE** | anything else, to the lead with the unaided arm's counts beside it | | | |
+
+- *The minimum passing yield* is 7 of 28 (0.25).
+- *Operating characteristics* on the N2 count (binomial over 28, ignoring clustering):
+
+| true yield | P(go count) | P(stop count) | P(borderline) |
+|---|---|---|---|
+| 0.155 (base) | 0.13 | 0.17 | 0.70 |
+| 0.20 | 0.32 | 0.06 | 0.62 |
+| 0.25 | 0.57 | 0.02 | 0.41 |
+| 0.30 | 0.78 | 0.00 | 0.22 |
+| 0.35 | 0.91 | 0.00 | 0.09 |
+
+  The small pilot almost never stops a viable run, but it sends one to the borderline about 40% of the time at the
+  minimum yield.
+- *What the pilot does not test:* 28 paired states cannot resolve a tenet-against-unaided difference. A modest
+  positive is a collection decision. Student efficacy is measured later.
+
+**Collection at the minimum passing yield.**
+- *Three tenet continuations* on each of the other 140 N2 states give 88 distinct N2 prompts expected at 0.25 (74 at
+  0.20; 60 at base needs 141 states). The 60 floor needs 92 states at 3 draws, or 122 at 2. N1 gets 1 continuation on
+  60 states (the 1:1 cap).
+- *The training floor (120 distinct, at least 60 N2 from at least 8 families) is checked on what trains* before the
+  LoRA is released.
+
+**The quote** (`scripts/z_c2_n_pilot_price.py`, `data/c2_n_pilot_price_v1.json`; a continuation at 0.0155 h):
+
+| stage | quote h | watchdog h | expected $ | maximum $ | cumulative expected | cumulative maximum |
+|---|---|---|---|---|---|---|
+| pilot (84 continuations) | 2.45 | 3.43 | 3.07 | 4.23 | 3.07 | 4.23 |
+| remaining collection (480 continuations) | 8.59 | 12.03 | 10.31 | 14.37 | 13.38 | 18.60 |
+| one LoRA | 4.47 | 6.26 | 5.45 | 7.56 | 18.83 | 26.16 |
+| delivered-file evaluation (two sessions) | 9.31 each | 13.04 each | 22.34 | 31.12 | 41.17 | 57.28 |
+
+- *An early stop* at the pilot costs $3.07 expected and $4.23 at most.
+- *Everything at its maximum* leaves $12.42 of the $69.70 allowance. The $5.85 reserve is separate.
+- *The 48 evaluation families* stay untouched until the evaluation.

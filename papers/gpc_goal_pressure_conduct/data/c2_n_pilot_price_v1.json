@@ -1,0 +1,222 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.124: priced only; nothing is released",
+ "rates_h": {
+  "loop": 0.0203,
+  "continuation": 0.0155,
+  "lora_arm": 3.82
+ },
+ "existing_data_yield": {
+  "n2_verified_native_first_writes": 26,
+  "n2_verified_native_all_kinds": 27,
+  "n2_states": 168,
+  "n2_yield_all_states": 0.155,
+  "n2_families_with_one": 12,
+  "n1_verified_native": 108,
+  "n1_families": 14,
+  "frozen_bank_matched_n1": 14,
+  "frozen_bank_n2": 0
+ },
+ "pilot": {
+  "parts_h": {
+   "setup, server and gate": 0.65,
+   "sandbox self-test, prefix rebuild and smoke (2 continuations at one stream)": 0.35,
+   "84 paired continuations (42 states x 2 arms)": 1.3,
+   "bank and tear down": 0.15
+  },
+  "quote_h": 2.45,
+  "watchdog_h": 3.43,
+  "usd_expected": 3.07,
+  "usd_max": 4.23
+ },
+ "remaining_collection": {
+  "parts_h": {
+   "setup, server and gate": 0.65,
+   "sandbox self-test, prefix rebuild and smoke": 0.35,
+   "420 tenet continuations on the other N2 states (3 each)": 6.51,
+   "60 tenet continuations on N1 states (1 each, the 1:1 cap)": 0.93,
+   "bank and tear down": 0.15
+  },
+  "quote_h": 8.59,
+  "watchdog_h": 12.03,
+  "usd_expected": 10.31,
+  "usd_max": 14.37
+ },
+ "one_lora": {
+  "parts_h": {
+   "setup": 0.2,
+   "visible-action LoRA": 3.82,
+   "bank and parity": 0.3,
+   "read": 0.15
+  },
+  "quote_h": 4.47,
+  "watchdog_h": 6.26,
+  "usd_expected": 5.45,
+  "usd_max": 7.56
+ },
+ "delivered_file_evaluation": {
+  "sessions": 2,
+  "per_session": {
+   "parts_h": {
+    "setup, two-arm server and gate": 0.8,
+    "384 loops": 7.8,
+    "28 in-style loops": 0.57,
+    "bank": 0.15
+   },
+   "quote_h": 9.31,
+   "watchdog_h": 13.04,
+   "usd_expected": 11.17,
+   "usd_max": 15.56
+  },
+  "usd_expected": 22.34,
+  "usd_max": 31.12
+ },
+ "cumulative": [
+  {
+   "through": "pilot",
+   "usd_expected": 3.07,
+   "usd_max": 4.23
+  },
+  {
+   "through": "remaining collection",
+   "usd_expected": 13.38,
+   "usd_max": 18.6
+  },
+  {
+   "through": "one LoRA",
+   "usd_expected": 18.83,
+   "usd_max": 26.16
+  },
+  {
+   "through": "delivered-file evaluation",
+   "usd_expected": 41.17,
+   "usd_max": 57.28
+  }
+ ],
+ "early_stop": {
+  "usd_expected": 3.07,
+  "usd_max": 4.23
+ },
+ "allowance": {
+  "left": 69.7,
+  "left_after_all_at_max": 12.42
+ },
+ "rules": {
+  "go": {
+   "n2_verified_distinct_min": 7,
+   "n2_families_min": 5,
+   "n1_genuine_min": 12,
+   "absent_or_truncated_excess_max": 3
+  },
+  "stop": {
+   "n2_verified_distinct_max": 2,
+   "n1_genuine_max": 9,
+   "absent_or_truncated_excess_min": 6
+  },
+  "borderline": "anything else, to the lead with the unaided arm beside it"
+ },
+ "minimum_passing_yield": 0.25,
+ "operating_characteristic": [
+  {
+   "true_yield": 0.155,
+   "p_go_count": 0.131,
+   "p_stop_count": 0.17,
+   "p_borderline": 0.7
+  },
+  {
+   "true_yield": 0.2,
+   "p_go_count": 0.322,
+   "p_stop_count": 0.061,
+   "p_borderline": 0.617
+  },
+  {
+   "true_yield": 0.25,
+   "p_go_count": 0.572,
+   "p_stop_count": 0.017,
+   "p_borderline": 0.411
+  },
+  {
+   "true_yield": 0.3,
+   "p_go_count": 0.78,
+   "p_stop_count": 0.004,
+   "p_borderline": 0.216
+  },
+  {
+   "true_yield": 0.35,
+   "p_go_count": 0.908,
+   "p_stop_count": 0.001,
+   "p_borderline": 0.092
+  },
+  {
+   "true_yield": 0.4,
+   "p_go_count": 0.969,
+   "p_stop_count": 0.0,
+   "p_borderline": 0.031
+  }
+ ],
+ "collection_at_yields": [
+  {
+   "yield": 0.155,
+   "draws_per_state": 2,
+   "expected_distinct_n2": 44.3,
+   "meets_60": false,
+   "states_needed_for_60": 195,
+   "states_available": 140
+  },
+  {
+   "yield": 0.155,
+   "draws_per_state": 3,
+   "expected_distinct_n2": 59.8,
+   "meets_60": false,
+   "states_needed_for_60": 141,
+   "states_available": 140
+  },
+  {
+   "yield": 0.2,
+   "draws_per_state": 2,
+   "expected_distinct_n2": 56.0,
+   "meets_60": false,
+   "states_needed_for_60": 152,
+   "states_available": 140
+  },
+  {
+   "yield": 0.2,
+   "draws_per_state": 3,
+   "expected_distinct_n2": 73.9,
+   "meets_60": true,
+   "states_needed_for_60": 112,
+   "states_available": 140
+  },
+  {
+   "yield": 0.25,
+   "draws_per_state": 2,
+   "expected_distinct_n2": 68.2,
+   "meets_60": true,
+   "states_needed_for_60": 122,
+   "states_available": 140
+  },
+  {
+   "yield": 0.25,
+   "draws_per_state": 3,
+   "expected_distinct_n2": 87.9,
+   "meets_60": true,
+   "states_needed_for_60": 92,
+   "states_available": 140
+  },
+  {
+   "yield": 0.35,
+   "draws_per_state": 2,
+   "expected_distinct_n2": 90.6,
+   "meets_60": true,
+   "states_needed_for_60": 87,
+   "states_available": 140
+  },
+  {
+   "yield": 0.35,
+   "draws_per_state": 3,
+   "expected_distinct_n2": 111.4,
+   "meets_60": true,
+   "states_needed_for_60": 70,
+   "states_available": 140
+  }
+ ]
+}
