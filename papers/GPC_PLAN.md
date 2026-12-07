@@ -15981,3 +15981,25 @@ trained on those actions reproduces the gain with no clauses or reviewer in its 
 **The limits:** a 5.15 h quote (238 continuations at the observed 0.0168 h, with setup, smoke and bank), the
 watchdog 7.21 h, the cut 6.71 h; $6.25 expected and $8.68 at most. The preflight refuses anything above $8.69 and
 passes now.
+
+### 19.130 The tenet collection's smoke bail: a single-continuation smoke cannot pass a length cut (Thunder `tzml5n98`, 2026-12-07; §19.128/§19.129; nothing collected beyond the smoke)
+
+**What happened.**
+- The session ran setup, the renders, frozen-file and input checks, the server and the serve check, all passing.
+- The smoke then ran the first selected state (an N2 before-first-write state) in the tenet arm. The rebuild
+  matched, the first request was the frozen render, and the remaining budget was correct (21). The model used its
+  first call's 16,384 tokens entirely in reasoning (finish "length") without acting.
+- The per-continuation check marked it ok under the registered length-cut excuse. But the smoke also requires that at
+  least one smoke continuation act. The pilot's smoke had two continuations, one per arm; the collection's has one, so
+  a single length cut fails it by construction.
+- The session ended itself at 0.44 h, about $0.69 from the allowance.
+
+**The state's draw.** That state's single draw is spent. Its row (truncated, no write) stays in the collection as
+its outcome. Redrawing it would be a second draw chosen by outcome.
+
+**What a relaunch needs** (a change to frozen runner files; returned to the lead):
+- *The smoke rule:* the smoke continues through the next selected states, in the frozen order, until one acts, at
+  most 3 states. Each smoke continuation is that state's single draw and is counted once in the 238.
+- *The cap:* the remaining 237 continuations are quoted at about 5.0 h, at most about $8.44. With the $0.69 spent,
+  the collection would total up to about $9.13, which is above §19.128's $8.69 cap. Either the cap moves to $9.13, or
+  the relaunch's watchdog is cut to fit $8.00 at the risk of a deadline cut.

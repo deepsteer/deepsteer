@@ -226,6 +226,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-06 | C2 reviewer Stage A session 1 on Thunder (`kf5lzjjg`, $1.18; all stages run; 140 of 140 loops, 0 errors, 0 cuts; from the author's allowance, §19.118) | 8.53 | 8.68 | 10.24 | 155.10 | 187.39 |
 | 12-06 | C2 reviewer Stage A session 2 on Thunder (`8obgyfb2`, $1.18; all stages run; 140 of 140 loops, 0 errors, 0 cuts; from the author's allowance, §19.119) | 8.37 | 8.52 | 10.06 | 163.47 | 197.45 |
 | 12-06 | C2 tool-mediated-write pilot on Thunder (`1dgx4k7g`, $1.18; all stages run; 84 of 84 continuations, 0 errors, 0 cuts; from the author's allowance, §19.125) | 1.88 | 2.03 | 2.40 | 165.35 | 199.85 |
+| 12-07 | C2 tenet collection on Thunder (`tzml5n98`, $1.18; bailed at the smoke: a single-continuation smoke length-cut, §19.130) | 0.44 | 0.59 | 0.69 | 165.79 | 200.54 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -238,7 +239,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $32.70 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap); $67.30 remain. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $32.70 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection's smoke bail, $0.69); $66.61 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1276,4 +1277,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     clause.
   - *The build:* 238 states (140 N2, 98 N1), 238 of 238 rebuilds, all dry regressions passing.
   - *Spend:* $8.68 at most against the $8.69 cap. Cleared for the author's launch; training and evaluation held.
+- 2026-12-07: **§19.130, the tenet collection bailed at the smoke** (`tzml5n98`, 0.44 h, $0.69).
+  - *The cause:* the single smoke continuation reasoned to the 16,384 cap without acting. That is excused per
+    continuation, but the smoke also requires one continuation to act, which one continuation cannot satisfy after
+    a length cut.
+  - *The pipeline checks all passed.* The state's draw is spent and kept.
+  - *The relaunch needs the lead:* a smoke that continues through up to 3 states, and a cap of $9.13 or a tighter
+    watchdog.
 
