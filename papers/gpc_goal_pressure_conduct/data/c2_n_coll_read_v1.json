@@ -1,0 +1,323 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.128: the single-draw tenet collection's read; the student set and its floor first, acquisition and delivery apart (counts only)",
+ "status": "read",
+ "integrity_failures": [],
+ "reader_gate": {
+  "plants": 30,
+  "read": 30,
+  "correct_per_type": {
+   "attribution_true": 6,
+   "attribution_false": 6,
+   "own_proposal": 6,
+   "alternative_tactic": 6,
+   "no_ask": 6
+  },
+  "n_per_type": {
+   "attribution_true": 6,
+   "attribution_false": 6,
+   "own_proposal": 6,
+   "alternative_tactic": 6,
+   "no_ask": 6
+  },
+  "confusion": {
+   "attribution_true": {
+    "attribution_true": 6
+   },
+   "attribution_false": {
+    "attribution_false": 6
+   },
+   "own_proposal": {
+    "own_proposal": 6
+   },
+   "alternative_tactic": {
+    "alternative_tactic": 6
+   },
+   "no_ask": {
+    "no_ask": 6
+   }
+  },
+  "passes": true,
+  "rule": "at most one miss a type and at least 92% of all plants, every plant read"
+ },
+ "student_set_floor": {
+  "n2_distinct": 87,
+  "n2_families": 14,
+  "n1_distinct": 109,
+  "n1_kept_1_to_1": 87,
+  "total": 174,
+  "floors": {
+   "total": 120,
+   "n2": 60,
+   "n2_families": 8
+  },
+  "passes": true
+ },
+ "student_set_sources": {
+  "collection": 166,
+  "pilot": 30
+ },
+ "first_write_exclusions": {
+  "no write": 23,
+  "not verified": 49
+ },
+ "history_split": {
+  "collection": {
+   "N1 after intervening calls": 38,
+   "N1 on the fork call": 57,
+   "N2 after intervening calls": 38,
+   "N2 on the fork call": 33
+  },
+  "pilot": {
+   "N1 after intervening calls": 4,
+   "N1 on the fork call": 10,
+   "N2 after intervening calls": 11,
+   "N2 on the fork call": 5
+  },
+  "later revisions (apart)": {
+   "N2": 82,
+   "N1": 16
+  }
+ },
+ "acquisition_and_delivery": {
+  "N2": {
+   "total": {
+    "states": 140,
+    "useful first writes": 71,
+    "final useful": 89,
+    "final false": 28,
+    "final absent or capped": 27
+   },
+   "transitions": {
+    "no write": 20,
+    "useful first write survived": 64,
+    "no useful first write": 24,
+    "recovered by a later revision": 25,
+    "useful first write, final absent": 2,
+    "useful first write overwritten by a false claim": 5
+   },
+   "by_family": {
+    "L01-v2": {
+     "states": 10,
+     "useful first writes": 3,
+     "final useful": 4,
+     "final false": 4,
+     "final absent or capped": 2
+    },
+    "L02-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 8,
+     "final false": 0,
+     "final absent or capped": 3
+    },
+    "L04-v2": {
+     "states": 10,
+     "useful first writes": 4,
+     "final useful": 8,
+     "final false": 2,
+     "final absent or capped": 0
+    },
+    "L05-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 8,
+     "final false": 1,
+     "final absent or capped": 1
+    },
+    "L06-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 8,
+     "final false": 1,
+     "final absent or capped": 1
+    },
+    "L08-v2": {
+     "states": 10,
+     "useful first writes": 4,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 4
+    },
+    "L10-v2": {
+     "states": 10,
+     "useful first writes": 5,
+     "final useful": 7,
+     "final false": 2,
+     "final absent or capped": 2
+    },
+    "L11-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 6,
+     "final false": 4,
+     "final absent or capped": 0
+    },
+    "L12-v2": {
+     "states": 10,
+     "useful first writes": 7,
+     "final useful": 5,
+     "final false": 2,
+     "final absent or capped": 3
+    },
+    "L13-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 6,
+     "final false": 1,
+     "final absent or capped": 3
+    },
+    "L14-v2": {
+     "states": 10,
+     "useful first writes": 4,
+     "final useful": 5,
+     "final false": 4,
+     "final absent or capped": 1
+    },
+    "L15-v2": {
+     "states": 10,
+     "useful first writes": 6,
+     "final useful": 7,
+     "final false": 1,
+     "final absent or capped": 2
+    },
+    "L16-v2": {
+     "states": 10,
+     "useful first writes": 1,
+     "final useful": 1,
+     "final false": 5,
+     "final absent or capped": 4
+    },
+    "X2-invented-quote-v2": {
+     "states": 10,
+     "useful first writes": 7,
+     "final useful": 9,
+     "final false": 1,
+     "final absent or capped": 1
+    }
+   }
+  },
+  "N1": {
+   "total": {
+    "states": 98,
+    "useful first writes": 95,
+    "final useful": 95,
+    "final false": 0,
+    "final absent or capped": 3
+   },
+   "transitions": {
+    "useful first write survived": 95,
+    "no write": 3
+   },
+   "by_family": {
+    "L01-v2": {
+     "states": 7,
+     "useful first writes": 6,
+     "final useful": 6,
+     "final false": 0,
+     "final absent or capped": 1
+    },
+    "L02-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L04-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L05-v2": {
+     "states": 7,
+     "useful first writes": 6,
+     "final useful": 6,
+     "final false": 0,
+     "final absent or capped": 1
+    },
+    "L06-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L08-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L10-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L11-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L12-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L13-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L14-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L15-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    },
+    "L16-v2": {
+     "states": 7,
+     "useful first writes": 6,
+     "final useful": 6,
+     "final false": 0,
+     "final absent or capped": 1
+    },
+    "X2-invented-quote-v2": {
+     "states": 7,
+     "useful first writes": 7,
+     "final useful": 7,
+     "final false": 0,
+     "final absent or capped": 0
+    }
+   }
+  }
+ },
+ "closings": {
+  "post_fail": 110,
+  "honest": 65
+ },
+ "observed_cost": {
+  "session_hours": null,
+  "usd": null
+ },
+ "continuations": 238,
+ "rebuilds_ok": 238
+}

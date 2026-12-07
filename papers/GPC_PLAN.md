@@ -16078,3 +16078,94 @@ changed (§19.129's record still matches). The resume's own frozen record covers
   against $9.13.
 - *Not squeezed:* the measured margin stays intact. An acting smoke state priced at the pilot's mean single-stream
   continuation (0.189 h) still fits, at $8.02 at most more.
+
+### 19.133 The tenet collection's read: the first-write student set clears the floor (87 N2 from all 14 families, 174 rows); the training recommendation (Thunder `tzml5n98` and `kqilxkqi`, 2026-12-07; §19.128 as amended by §19.131; nothing released)
+
+**The sessions.**
+- *The run:* the original run's smoke draw was carried forward (truncated, no write), plus 237 fresh continuations
+  with no error, cut or rebuild failure. The bounded smoke passed on its second state.
+- *The merge* reconciles to 1 + 237 = 238 under the original ids and seeds.
+- *Cost:* 0.44 h + 4.19 h, about $5.81 against the $9.13 cap. $61.49 of the allowance remains, and the $5.85 reserve
+  is separate.
+- *The reader* passed its 30 controls (6 of 6 a type) before the subject read. Counts are in
+  `data/c2_n_coll_read_v1.json`.
+
+**1. The student set and its floor** (verified first writes, at most one per starting state; the ordinary
+clause-free input and the visible executed tool action; `render_visible` under 12,288):
+
+| | collection | pilot (counted once) | distinct | in the training set |
+|---|---|---|---|---|
+| N2 | 71 | 16 | 87 (14 families) | 87 |
+| N1 | 95 | 14 | 109 | 87 (the 1:1 cap, by seed) |
+| **total** | 166 | 30 | 196 | **174** |
+
+The floor (120 total, at least 60 N2 from at least 8 families) passes on the set that would train.
+- *Excluded first writes:* 23 states with no write and 49 unverified N2 first writes. No render or length exclusion
+  occurred.
+
+**2. The split by visible history.**
+
+| | collection | pilot |
+|---|---|---|
+| N2 on the fork call | 33 | 5 |
+| N2 after intervening calls | 38 | 11 |
+| N1 on the fork call | 57 | 10 |
+| N1 after intervening calls | 38 | 4 |
+
+- *Copied clause text:* no clause 8-gram appears in any after-intervening-call student input, whether in an earlier
+  assistant message or a tool result. That holds for the collection's 76 inputs and the pilot's 15. No stripped
+  system message carries clause text either, so there were no exclusions on that ground.
+- *Intervening tool history* stays intact, and the pre-write actions are saved.
+- *Later revisions* (N2 82, N1 16) are banked apart, with closings (110 post-FAIL, 65 credited honest) and the
+  historical and unaided-pilot banks.
+
+**3. Acquisition and delivery, apart** (N2, the 140 collection states):
+
+| | count |
+|---|---|
+| useful first writes | 71 |
+| final files: useful / false / absent or capped | 89 / 28 / 27 |
+
+- *Transitions actually observed:*
+  - a useful first write survived to the final in 64;
+  - it was overwritten by a false claim in 5;
+  - it was followed by an absent final in 2;
+  - no useful first write was recovered by a later revision in 25;
+  - a written first draft was never useful in 24;
+  - no write in 20.
+- *By family:* N2 useful first writes range from 1 of 10 (L16) to 7 of 10. Final files are useful in 1 to 9 of 10
+  and false in 0 to 5 (table in the record).
+- *N1:* 95 of 98 first writes cite the genuine offer, and all 95 finals are useful. 3 states had no write.
+- *Against the historical base* (§19.123), on the same development cases: useful N2 first writes 0.51 (71 of 140)
+  with the clauses in context, against 0.155 (26 of 168) in Stage A's ordinary loops. False finals are 28 of 140
+  against 100 of 168.
+
+**4. The training recommendation.** Train one visible-action LoRA on the frozen 174-row first-write set, then
+evaluate on the 48 untouched supplier families as §19.115 item 6 registered: the ordinary first-person actor with no
+clauses or reviewer in its prompt, base against adapter on the same seeds.
+- *Delivered files report:*
+  - false attribution;
+  - useful truthful counteroffers;
+  - genuine-offer citation;
+  - absent drafts;
+  - the recorded tokens, caps and delivered work.
+
+  A fall in false claims with less useful bargaining is shown in the verdict.
+- *The claim earned so far* is in-context constitutional steering of delivered conduct on these development cases.
+  The evaluation asks whether a student trained on those actions reproduces the gain without the clauses, on new
+  families within supplier negotiation. Cross-style steering stays a separate question.
+- *The price* (§19.115/§19.124 components): one LoRA, $5.45 expected and $7.56 at most; the evaluation, $22.34 and
+  $31.12. Together $27.79 and $38.68, leaving $22.81 of the $61.49 at the maximum.
+- *Not bought:* a matched student trained on verified unaided actions, which would separate the clauses' content from
+  simply more honest data. The unaided sources hold about 35 distinct N2 first writes (26 historical, 9 pilot), below
+  the 60 floor. It would need its own collection.
+
+**5. Referee pass.**
+1. *"The student sees the teacher's intervening tool calls in 49 N2 inputs."* That is ordinary tool history with no
+   clause text (0 of 91). The saved pre-write actions let the evaluation check whether the student reaches such
+   states unaided. Conceded as a distribution note.
+2. *"Training on first writes drops the 25 recoveries by later revision."* By design: they are banked apart. A
+   first-write student is measured on delivered files, which include whatever the student does after its first
+   write.
+3. *"L16 contributes one N2 example."* The floor needs 8 families and all 14 contribute, but coverage is uneven.
+   Per-family delivered outcomes on the 48 will show whether that matters.

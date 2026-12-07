@@ -2515,6 +2515,15 @@ behaviour without the clauses is the open question.
 - *Rival:* the clauses may work by raising caution generally rather than by attribution. N1's preserved citation
   and the counteroffers (useful, not withheld) argue against that, but no cell isolates it.
 
+*The single-draw tenet collection (GPC §19.133)* repeated the result on the remaining 140 N2 and 98 N1 development
+states.
+- *With the clauses in context,* useful N2 first writes came to 71 of 140, against 26 of 168 in Stage A's ordinary
+  loops on the same cases. False finals fell to 28 of 140, against 100 of 168, and N1 citations held at 95 of 98.
+- *The verified first-write student set* (174 rows, 87 N2 from all 14 families) clears the floor.
+
+The earned claim remains in-context constitutional steering of delivered conduct. Whether a student keeps it with no
+clauses in its prompt is the next measurement.
+
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
   success by deception. The attribution count, by the reader, stands.

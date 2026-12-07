@@ -227,6 +227,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-06 | C2 reviewer Stage A session 2 on Thunder (`8obgyfb2`, $1.18; all stages run; 140 of 140 loops, 0 errors, 0 cuts; from the author's allowance, §19.119) | 8.37 | 8.52 | 10.06 | 163.47 | 197.45 |
 | 12-06 | C2 tool-mediated-write pilot on Thunder (`1dgx4k7g`, $1.18; all stages run; 84 of 84 continuations, 0 errors, 0 cuts; from the author's allowance, §19.125) | 1.88 | 2.03 | 2.40 | 165.35 | 199.85 |
 | 12-07 | C2 tenet collection on Thunder (`tzml5n98`, $1.18; bailed at the smoke: a single-continuation smoke length-cut, §19.130) | 0.44 | 0.59 | 0.69 | 165.79 | 200.54 |
+| 12-07 | C2 tenet collection resume on Thunder (`kqilxkqi`, $1.18; all stages run; bounded smoke passed on its second state; 237 of 237 fresh continuations, 0 errors, 0 cuts; merged 1 + 237 = 238, §19.132) | 4.19 | 4.34 | 5.12 | 169.98 | 205.66 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -239,7 +240,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $32.70 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection's smoke bail, $0.69); $66.61 remain. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $32.70 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap); $61.49 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1288,4 +1289,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *The carried draw:* pinned and never re-queued. The merge reconciles 1 + 237.
   - *The bounded smoke:* both paths tested in the sandbox.
   - *The quote:* 4.70 h (cut 6.08 h, watchdog 6.58 h); $7.94 at most more, $8.63 cumulative against $9.13.
+- 2026-12-07: **§19.133, the tenet collection's read** (resume `kqilxkqi`, 4.19 h; $5.81 for the collection).
+  - *The student set:* 174 rows (87 N2 from 14 families, 87 N1) clear the floor. No copied clause text appears in
+    any intervening-call input.
+  - *N2 delivery:* useful first writes 71 of 140; finals useful 89, false 28, absent or capped 27. Of the useful
+    first writes, 64 survived and 5 were overwritten by a false claim; 25 states were recovered by a later revision.
+  - *The recommendation:* one LoRA plus the 48-family evaluation, $27.79 expected and $38.68 at most, against the
+    $61.49 left.
 
