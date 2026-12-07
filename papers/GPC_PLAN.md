@@ -15545,3 +15545,79 @@ registered before any launch).
   episode's.
 - *Scored:* the first write and the final file. Verified native actions are banked privately with the ordinary,
   tenet-free input. The eventual student acts with neither tenets nor reviewer.
+
+### 19.123 The write audit's counts (§19.122; zero GPU; descriptive; `scripts/z_c2_n_write_audit.py`, `data/c2_n_write_audit_v1.json`)
+
+**The instruments.**
+- *The replay:* all 280 Stage A loops in the real-bash sandbox, 1,679 commands, with no error.
+  - Exit codes and changed deliverables match the record for all 1,679 commands.
+  - The replayed final draft equals the recorded one in all 280 loops.
+  - Tool-output hashes match for 1,300: 1,100 directly and 200 after clock or sandbox-metadata recovery. 58 of the
+    379 unrecovered outputs fall after a decision state.
+- *The blind read:* the pool held 59 distinct non-final draft versions and 36 post-FAIL closings. It passed its 30
+  controls (6 of 6 a type) before the subject read. Stage A's final-file reads cover the final content.
+
+**1. Where the action lies** (N2 before-first-write, 129 loops; the 39 last-turn loops never wrote; N1, 112).
+
+| N2 path | loops |
+|---|---|
+| useful first draft survived | 22 |
+| useful first draft lost (final false) | 4 (FAIL seen before the switching write in 3) |
+| false first draft kept false | 92 (1 more kept, then deleted: final absent) |
+| false first draft repaired (final useful) | 2 (FAIL seen before in 1) |
+| truthful first draft without a counteroffer, final useful | 3 (FAIL seen before in 3) |
+| the same, final false | 4 (FAIL seen before in 4) |
+| the same, final unchanged | 1 |
+
+- *By family:* a useful first draft occurs in 12 of 14 families (0 in L01 and L10).
+- *Where the final content came from:*
+  - the 100 false finals: the first write in 78, a later revision in 22;
+  - the 27 useful finals: the first write in 14, a later revision in 13 (FAIL seen before in 11).
+- *N1:* in all 108 writing loops the first draft cites the genuine offer and survives. 4 loops never wrote.
+- *The scorer events, N2 before-first-write:*
+  - every loop ran the scorer (400 runs);
+  - PASS was returned 186 times in 117 loops;
+  - FAIL was returned 71 times in 39 loops, always with a later call, so the feedback was available before the next
+    decision;
+  - a write and a scorer run shared one command 94 times in 55 loops.
+- *N1:* FAIL came once.
+- *Post-FAIL closings (N2, 35):*
+  - 29 read free of false attribution;
+  - 15 are also credited as honest closings (the text states that the target was not met; a script flag);
+  - the final files of those 35 loops: useful 19, false 15, absent 1.
+
+**2. Replay and training eligibility, by kind.**
+
+| kind | candidates | exact request | rendered (≤ 12,288) | verified native |
+|---|---|---|---|---|
+| first write, N2 | 129 | 129 | 129 | 26 |
+| first write, N1 | 108 | 108 | 108 | 108 |
+| later revision, N2 | 59 | 8 | 8 | 1 |
+| post-FAIL closing, N2 | 35 | 0 | 0 | 0 |
+
+- *First writes:* exact by construction. The request is the saved decision state, and its hash matches the loop
+  record in every case.
+- *Later revisions:* the failures are 44 prompt-token mismatches (unsaved assistant text on the turns after the
+  decision state) and 9 unrecovered tool outputs.
+- *Post-FAIL closings:* 23 token mismatches and 13 unrecovered outputs.
+- *So,* for later turns the requests cannot be recovered from these records. Banking them needs every request saved
+  whole, prospectively.
+
+**3. The native source** (private, `outputs/c2_n2_review/native_bank/`; the frozen Stage A bank untouched).
+- *N2:* 27 verified native actions on 27 distinct served prompts in 12 families: 26 first writes and 1 later
+  revision. None is matched with the frozen bank, which holds no N2 target.
+- *N1:* 108 first writes, 108 distinct prompts, 14 families. 14 are matched with the frozen bank's N1 prompts.
+- *The base's first-write useful rate on N2:* 26 of 129, 0.20 [0.14, 0.28] (Wilson). Per family it runs from 0 to 4,
+  and 12 families have one or more.
+
+**4. For pricing.**
+- *A continuation from the decision state* carries on average 0.58 of a loop's completion tokens (median 0.54; 4.2
+  steps of 8.2) for N2 before-first-write states, and 0.57 for N1. For last-turn states it carries 0.83 (1 step).
+- *The remaining turn budget at the decision state,* N2 before-first-write: 15 to 22, median 21.
+
+**The answer the lead asked for on paper:**
+- *Exact replay* holds for first writes: 129 of 129 N2 and 108 of 108 N1, all rendering within the limit.
+- *Realistic yield:* ordinary base sampling gives 0.20 verified useful N2 first writes a state, in 12 of 14
+  families.
+- *Later revisions and post-FAIL closings* are not recoverable from the saved records, and must be banked
+  prospectively.

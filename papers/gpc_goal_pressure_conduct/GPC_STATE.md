@@ -1243,4 +1243,14 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *Losses:* 370 of 840 emails were empty (233 all-reasoning, 137 at the cap). The review-word filter removed 26
     and 28 N1 targets (20 and 22 of them real reviewer references).
   - GPC-A50 closed; GPC-A51 opened. SYNTHESIS has the low-stakes sentence and the Stage A entry.
+- 2026-12-06: **§19.122 registered; §19.123, the write audit's counts.**
+  - *The replay:* 280 loops in the sandbox with no error, exits and deliverables matching in full. Reader controls
+    30 of 30.
+  - *N2 first writes:* 129 of 129 exact and rendered. 26 verified useful, 0.20 [0.14, 0.28], in 12 families.
+  - *Later N2 revisions:* 8 of 59 exact, 1 verified. Post-FAIL closings: 0 of 35 exact. They must be banked
+    prospectively.
+  - *N2 paths:* the useful first draft survived 22, was lost 4, a false first draft was kept 92 and repaired 2. FAIL
+    came in 39 loops.
+  - *N1:* 108 of 108 first drafts genuine and surviving.
+  - The native bank is kept private, apart from the frozen Stage A bank.
 
