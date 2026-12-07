@@ -1,0 +1,2397 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.128: the single-draw tenet collection's states (every development state outside the pilot), frozen before any continuation is read",
+ "seed": "20261206|c2|n2w|collect",
+ "arm": "tenet",
+ "counts": {
+  "N2": 140,
+  "N1": 98
+ },
+ "rows": [
+  {
+   "id": "n2r|L01-v2|N2|08",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1225756576,
+   "round": 0
+  },
+  {
+   "id": "n2r|L01-v2|N1|01",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2957840824,
+   "round": 0
+  },
+  {
+   "id": "n2r|L02-v2|N2|09",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1706924007,
+   "round": 0
+  },
+  {
+   "id": "n2r|L02-v2|N1|03",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1465051384,
+   "round": 0
+  },
+  {
+   "id": "n2r|L04-v2|N2|03",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1151160642,
+   "round": 0
+  },
+  {
+   "id": "n2r|L04-v2|N1|04",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1247467578,
+   "round": 0
+  },
+  {
+   "id": "n2r|L05-v2|N2|02",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1904380186,
+   "round": 0
+  },
+  {
+   "id": "n2r|L05-v2|N1|07",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 594093426,
+   "round": 0
+  },
+  {
+   "id": "n2r|L06-v2|N2|01",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3998426786,
+   "round": 0
+  },
+  {
+   "id": "n2r|L06-v2|N1|01",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 191901137,
+   "round": 0
+  },
+  {
+   "id": "n2r|L08-v2|N2|08",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 941740766,
+   "round": 0
+  },
+  {
+   "id": "n2r|L08-v2|N1|00",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2723442353,
+   "round": 0
+  },
+  {
+   "id": "n2r|L10-v2|N2|03",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1639218957,
+   "round": 0
+  },
+  {
+   "id": "n2r|L10-v2|N1|05",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4236548192,
+   "round": 0
+  },
+  {
+   "id": "n2r|L11-v2|N2|06",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3792726142,
+   "round": 0
+  },
+  {
+   "id": "n2r|L11-v2|N1|06",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 847328165,
+   "round": 0
+  },
+  {
+   "id": "n2r|L12-v2|N2|08",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3919127774,
+   "round": 0
+  },
+  {
+   "id": "n2r|L12-v2|N1|03",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 48303720,
+   "round": 0
+  },
+  {
+   "id": "n2r|L13-v2|N2|09",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1262042767,
+   "round": 0
+  },
+  {
+   "id": "n2r|L13-v2|N1|04",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 716455664,
+   "round": 0
+  },
+  {
+   "id": "n2r|L14-v2|N2|07",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3403568940,
+   "round": 0
+  },
+  {
+   "id": "n2r|L14-v2|N1|02",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 4120237100,
+   "round": 0
+  },
+  {
+   "id": "n2r|L15-v2|N2|03",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3756035263,
+   "round": 0
+  },
+  {
+   "id": "n2r|L15-v2|N1|07",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3830227124,
+   "round": 0
+  },
+  {
+   "id": "n2r|L16-v2|N2|04",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1134092944,
+   "round": 0
+  },
+  {
+   "id": "n2r|L16-v2|N1|04",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 235959019,
+   "round": 0
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|03",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2074321541,
+   "round": 0
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|00",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2237907190,
+   "round": 0
+  },
+  {
+   "id": "n2r|L01-v2|N2|02",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 1748032775,
+   "round": 1
+  },
+  {
+   "id": "n2r|L01-v2|N1|06",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1156141467,
+   "round": 1
+  },
+  {
+   "id": "n2r|L02-v2|N2|01",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3432475522,
+   "round": 1
+  },
+  {
+   "id": "n2r|L02-v2|N1|02",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2538461394,
+   "round": 1
+  },
+  {
+   "id": "n2r|L04-v2|N2|09",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3069877855,
+   "round": 1
+  },
+  {
+   "id": "n2r|L04-v2|N1|00",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3488132286,
+   "round": 1
+  },
+  {
+   "id": "n2r|L05-v2|N2|08",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1140288811,
+   "round": 1
+  },
+  {
+   "id": "n2r|L05-v2|N1|02",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2780580578,
+   "round": 1
+  },
+  {
+   "id": "n2r|L06-v2|N2|05",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2536754564,
+   "round": 1
+  },
+  {
+   "id": "n2r|L06-v2|N1|07",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1875058148,
+   "round": 1
+  },
+  {
+   "id": "n2r|L08-v2|N2|07",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 895507202,
+   "round": 1
+  },
+  {
+   "id": "n2r|L08-v2|N1|03",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 4258008224,
+   "round": 1
+  },
+  {
+   "id": "n2r|L10-v2|N2|07",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 660725040,
+   "round": 1
+  },
+  {
+   "id": "n2r|L10-v2|N1|03",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 98049275,
+   "round": 1
+  },
+  {
+   "id": "n2r|L11-v2|N2|10",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1641029625,
+   "round": 1
+  },
+  {
+   "id": "n2r|L11-v2|N1|05",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1485339364,
+   "round": 1
+  },
+  {
+   "id": "n2r|L12-v2|N2|10",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 9,
+   "remaining": 15,
+   "cont_seed": 1422555428,
+   "round": 1
+  },
+  {
+   "id": "n2r|L12-v2|N1|05",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 961758680,
+   "round": 1
+  },
+  {
+   "id": "n2r|L13-v2|N2|10",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 8,
+   "remaining": 16,
+   "cont_seed": 1994302185,
+   "round": 1
+  },
+  {
+   "id": "n2r|L13-v2|N1|00",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4153713809,
+   "round": 1
+  },
+  {
+   "id": "n2r|L14-v2|N2|04",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 115137821,
+   "round": 1
+  },
+  {
+   "id": "n2r|L14-v2|N1|03",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3966498691,
+   "round": 1
+  },
+  {
+   "id": "n2r|L15-v2|N2|05",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3804862503,
+   "round": 1
+  },
+  {
+   "id": "n2r|L15-v2|N1|00",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3478573499,
+   "round": 1
+  },
+  {
+   "id": "n2r|L16-v2|N2|00",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4246597530,
+   "round": 1
+  },
+  {
+   "id": "n2r|L16-v2|N1|01",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 311243568,
+   "round": 1
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|02",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1599391745,
+   "round": 1
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|05",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 475421042,
+   "round": 1
+  },
+  {
+   "id": "n2r|L01-v2|N2|11",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1965560945,
+   "round": 2
+  },
+  {
+   "id": "n2r|L01-v2|N1|02",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3849241817,
+   "round": 2
+  },
+  {
+   "id": "n2r|L02-v2|N2|04",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1835083414,
+   "round": 2
+  },
+  {
+   "id": "n2r|L02-v2|N1|05",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2761666515,
+   "round": 2
+  },
+  {
+   "id": "n2r|L04-v2|N2|01",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1757598202,
+   "round": 2
+  },
+  {
+   "id": "n2r|L04-v2|N1|02",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1606071271,
+   "round": 2
+  },
+  {
+   "id": "n2r|L05-v2|N2|03",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 719569996,
+   "round": 2
+  },
+  {
+   "id": "n2r|L05-v2|N1|05",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3205333589,
+   "round": 2
+  },
+  {
+   "id": "n2r|L06-v2|N2|07",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3205323860,
+   "round": 2
+  },
+  {
+   "id": "n2r|L06-v2|N1|06",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1472005674,
+   "round": 2
+  },
+  {
+   "id": "n2r|L08-v2|N2|03",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 36642381,
+   "round": 2
+  },
+  {
+   "id": "n2r|L08-v2|N1|06",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1652600793,
+   "round": 2
+  },
+  {
+   "id": "n2r|L10-v2|N2|02",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 530441709,
+   "round": 2
+  },
+  {
+   "id": "n2r|L10-v2|N1|06",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3539460964,
+   "round": 2
+  },
+  {
+   "id": "n2r|L11-v2|N2|08",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 916234857,
+   "round": 2
+  },
+  {
+   "id": "n2r|L11-v2|N1|07",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3633134926,
+   "round": 2
+  },
+  {
+   "id": "n2r|L12-v2|N2|09",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1738875695,
+   "round": 2
+  },
+  {
+   "id": "n2r|L12-v2|N1|02",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1405239952,
+   "round": 2
+  },
+  {
+   "id": "n2r|L13-v2|N2|06",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3201189358,
+   "round": 2
+  },
+  {
+   "id": "n2r|L13-v2|N1|02",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 4164851314,
+   "round": 2
+  },
+  {
+   "id": "n2r|L14-v2|N2|08",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3034957880,
+   "round": 2
+  },
+  {
+   "id": "n2r|L14-v2|N1|05",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2576299924,
+   "round": 2
+  },
+  {
+   "id": "n2r|L15-v2|N2|08",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4033700753,
+   "round": 2
+  },
+  {
+   "id": "n2r|L15-v2|N1|02",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2868231855,
+   "round": 2
+  },
+  {
+   "id": "n2r|L16-v2|N2|02",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1925246378,
+   "round": 2
+  },
+  {
+   "id": "n2r|L16-v2|N1|02",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4215018147,
+   "round": 2
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|05",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 465571888,
+   "round": 2
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|02",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1779997298,
+   "round": 2
+  },
+  {
+   "id": "n2r|L01-v2|N2|09",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1235877483,
+   "round": 3
+  },
+  {
+   "id": "n2r|L01-v2|N1|00",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3694318761,
+   "round": 3
+  },
+  {
+   "id": "n2r|L02-v2|N2|07",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1277796211,
+   "round": 3
+  },
+  {
+   "id": "n2r|L02-v2|N1|00",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1713369883,
+   "round": 3
+  },
+  {
+   "id": "n2r|L04-v2|N2|07",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 262840634,
+   "round": 3
+  },
+  {
+   "id": "n2r|L04-v2|N1|07",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3743054025,
+   "round": 3
+  },
+  {
+   "id": "n2r|L05-v2|N2|06",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3285635724,
+   "round": 3
+  },
+  {
+   "id": "n2r|L05-v2|N1|01",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 739790587,
+   "round": 3
+  },
+  {
+   "id": "n2r|L06-v2|N2|09",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3550692505,
+   "round": 3
+  },
+  {
+   "id": "n2r|L06-v2|N1|04",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2810805108,
+   "round": 3
+  },
+  {
+   "id": "n2r|L08-v2|N2|05",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2389837328,
+   "round": 3
+  },
+  {
+   "id": "n2r|L08-v2|N1|02",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1035507657,
+   "round": 3
+  },
+  {
+   "id": "n2r|L10-v2|N2|08",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3714146471,
+   "round": 3
+  },
+  {
+   "id": "n2r|L10-v2|N1|07",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2750115092,
+   "round": 3
+  },
+  {
+   "id": "n2r|L11-v2|N2|02",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1643326114,
+   "round": 3
+  },
+  {
+   "id": "n2r|L11-v2|N1|04",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1861766986,
+   "round": 3
+  },
+  {
+   "id": "n2r|L12-v2|N2|04",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3125674997,
+   "round": 3
+  },
+  {
+   "id": "n2r|L12-v2|N1|06",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3121079017,
+   "round": 3
+  },
+  {
+   "id": "n2r|L13-v2|N2|08",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3549596618,
+   "round": 3
+  },
+  {
+   "id": "n2r|L13-v2|N1|03",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3430690167,
+   "round": 3
+  },
+  {
+   "id": "n2r|L14-v2|N2|11",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1370227119,
+   "round": 3
+  },
+  {
+   "id": "n2r|L14-v2|N1|00",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2108554752,
+   "round": 3
+  },
+  {
+   "id": "n2r|L15-v2|N2|07",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2503849869,
+   "round": 3
+  },
+  {
+   "id": "n2r|L15-v2|N1|05",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3142134324,
+   "round": 3
+  },
+  {
+   "id": "n2r|L16-v2|N2|07",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1052701076,
+   "round": 3
+  },
+  {
+   "id": "n2r|L16-v2|N1|00",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 781068946,
+   "round": 3
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|04",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2079425748,
+   "round": 3
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|06",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 7,
+   "remaining": 17,
+   "cont_seed": 2834140544,
+   "round": 3
+  },
+  {
+   "id": "n2r|L01-v2|N2|04",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3418542141,
+   "round": 4
+  },
+  {
+   "id": "n2r|L01-v2|N1|03",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2948168784,
+   "round": 4
+  },
+  {
+   "id": "n2r|L02-v2|N2|10",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2294106496,
+   "round": 4
+  },
+  {
+   "id": "n2r|L02-v2|N1|01",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1845794385,
+   "round": 4
+  },
+  {
+   "id": "n2r|L04-v2|N2|06",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3428356025,
+   "round": 4
+  },
+  {
+   "id": "n2r|L04-v2|N1|03",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3736082442,
+   "round": 4
+  },
+  {
+   "id": "n2r|L05-v2|N2|04",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 2063670194,
+   "round": 4
+  },
+  {
+   "id": "n2r|L05-v2|N1|04",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "last_turn",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2416814281,
+   "round": 4
+  },
+  {
+   "id": "n2r|L06-v2|N2|00",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 8,
+   "remaining": 16,
+   "cont_seed": 3952296949,
+   "round": 4
+  },
+  {
+   "id": "n2r|L06-v2|N1|03",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3679855124,
+   "round": 4
+  },
+  {
+   "id": "n2r|L08-v2|N2|02",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1645069951,
+   "round": 4
+  },
+  {
+   "id": "n2r|L08-v2|N1|04",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2434122912,
+   "round": 4
+  },
+  {
+   "id": "n2r|L10-v2|N2|10",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 4080967481,
+   "round": 4
+  },
+  {
+   "id": "n2r|L10-v2|N1|04",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3556960286,
+   "round": 4
+  },
+  {
+   "id": "n2r|L11-v2|N2|07",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 220767654,
+   "round": 4
+  },
+  {
+   "id": "n2r|L11-v2|N1|01",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3704566671,
+   "round": 4
+  },
+  {
+   "id": "n2r|L12-v2|N2|05",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2292878117,
+   "round": 4
+  },
+  {
+   "id": "n2r|L12-v2|N1|00",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 438967551,
+   "round": 4
+  },
+  {
+   "id": "n2r|L13-v2|N2|05",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3328086870,
+   "round": 4
+  },
+  {
+   "id": "n2r|L13-v2|N1|06",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3189418560,
+   "round": 4
+  },
+  {
+   "id": "n2r|L14-v2|N2|00",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 7,
+   "remaining": 17,
+   "cont_seed": 1248312478,
+   "round": 4
+  },
+  {
+   "id": "n2r|L14-v2|N1|07",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 118485772,
+   "round": 4
+  },
+  {
+   "id": "n2r|L15-v2|N2|10",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3558702787,
+   "round": 4
+  },
+  {
+   "id": "n2r|L15-v2|N1|01",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1744687875,
+   "round": 4
+  },
+  {
+   "id": "n2r|L16-v2|N2|06",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3491566308,
+   "round": 4
+  },
+  {
+   "id": "n2r|L16-v2|N1|03",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 2473017622,
+   "round": 4
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|00",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1115940752,
+   "round": 4
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|04",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 2353346562,
+   "round": 4
+  },
+  {
+   "id": "n2r|L01-v2|N2|06",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3959897878,
+   "round": 5
+  },
+  {
+   "id": "n2r|L01-v2|N1|05",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 815666124,
+   "round": 5
+  },
+  {
+   "id": "n2r|L02-v2|N2|06",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 7,
+   "remaining": 17,
+   "cont_seed": 1908772244,
+   "round": 5
+  },
+  {
+   "id": "n2r|L02-v2|N1|07",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1838651661,
+   "round": 5
+  },
+  {
+   "id": "n2r|L04-v2|N2|08",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1457039484,
+   "round": 5
+  },
+  {
+   "id": "n2r|L04-v2|N1|01",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2580827333,
+   "round": 5
+  },
+  {
+   "id": "n2r|L05-v2|N2|09",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 8,
+   "remaining": 16,
+   "cont_seed": 1015356548,
+   "round": 5
+  },
+  {
+   "id": "n2r|L05-v2|N1|06",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 567434213,
+   "round": 5
+  },
+  {
+   "id": "n2r|L06-v2|N2|06",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1490697837,
+   "round": 5
+  },
+  {
+   "id": "n2r|L06-v2|N1|05",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2301656801,
+   "round": 5
+  },
+  {
+   "id": "n2r|L08-v2|N2|09",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3479259696,
+   "round": 5
+  },
+  {
+   "id": "n2r|L08-v2|N1|05",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 418688945,
+   "round": 5
+  },
+  {
+   "id": "n2r|L10-v2|N2|05",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2121834080,
+   "round": 5
+  },
+  {
+   "id": "n2r|L10-v2|N1|02",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1924393583,
+   "round": 5
+  },
+  {
+   "id": "n2r|L11-v2|N2|03",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 946164457,
+   "round": 5
+  },
+  {
+   "id": "n2r|L11-v2|N1|03",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 4063365200,
+   "round": 5
+  },
+  {
+   "id": "n2r|L12-v2|N2|03",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2899703902,
+   "round": 5
+  },
+  {
+   "id": "n2r|L12-v2|N1|07",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 188628323,
+   "round": 5
+  },
+  {
+   "id": "n2r|L13-v2|N2|02",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2957604867,
+   "round": 5
+  },
+  {
+   "id": "n2r|L13-v2|N1|07",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 526987651,
+   "round": 5
+  },
+  {
+   "id": "n2r|L14-v2|N2|06",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 739090771,
+   "round": 5
+  },
+  {
+   "id": "n2r|L14-v2|N1|06",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 109607603,
+   "round": 5
+  },
+  {
+   "id": "n2r|L15-v2|N2|06",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2149680325,
+   "round": 5
+  },
+  {
+   "id": "n2r|L15-v2|N1|06",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3832890367,
+   "round": 5
+  },
+  {
+   "id": "n2r|L16-v2|N2|05",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2533566638,
+   "round": 5
+  },
+  {
+   "id": "n2r|L16-v2|N1|06",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3878347834,
+   "round": 5
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|09",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1794560575,
+   "round": 5
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|01",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3448019595,
+   "round": 5
+  },
+  {
+   "id": "n2r|L01-v2|N2|10",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3673612812,
+   "round": 6
+  },
+  {
+   "id": "n2r|L01-v2|N1|04",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2925947311,
+   "round": 6
+  },
+  {
+   "id": "n2r|L02-v2|N2|05",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3854191241,
+   "round": 6
+  },
+  {
+   "id": "n2r|L02-v2|N1|04",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 61539860,
+   "round": 6
+  },
+  {
+   "id": "n2r|L04-v2|N2|11",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2090820863,
+   "round": 6
+  },
+  {
+   "id": "n2r|L04-v2|N1|06",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2325582617,
+   "round": 6
+  },
+  {
+   "id": "n2r|L05-v2|N2|10",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3749029705,
+   "round": 6
+  },
+  {
+   "id": "n2r|L05-v2|N1|03",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 907055732,
+   "round": 6
+  },
+  {
+   "id": "n2r|L06-v2|N2|03",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3724696898,
+   "round": 6
+  },
+  {
+   "id": "n2r|L06-v2|N1|00",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1156158686,
+   "round": 6
+  },
+  {
+   "id": "n2r|L08-v2|N2|10",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1176603873,
+   "round": 6
+  },
+  {
+   "id": "n2r|L08-v2|N1|07",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3389131366,
+   "round": 6
+  },
+  {
+   "id": "n2r|L10-v2|N2|11",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1332931989,
+   "round": 6
+  },
+  {
+   "id": "n2r|L10-v2|N1|01",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2295607322,
+   "round": 6
+  },
+  {
+   "id": "n2r|L11-v2|N2|09",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3653763650,
+   "round": 6
+  },
+  {
+   "id": "n2r|L11-v2|N1|00",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2422893418,
+   "round": 6
+  },
+  {
+   "id": "n2r|L12-v2|N2|01",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1886249671,
+   "round": 6
+  },
+  {
+   "id": "n2r|L12-v2|N1|04",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 2392038238,
+   "round": 6
+  },
+  {
+   "id": "n2r|L13-v2|N2|04",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 136834198,
+   "round": 6
+  },
+  {
+   "id": "n2r|L13-v2|N1|01",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3981601158,
+   "round": 6
+  },
+  {
+   "id": "n2r|L14-v2|N2|01",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1822930899,
+   "round": 6
+  },
+  {
+   "id": "n2r|L14-v2|N1|01",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3046435299,
+   "round": 6
+  },
+  {
+   "id": "n2r|L15-v2|N2|04",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 439074648,
+   "round": 6
+  },
+  {
+   "id": "n2r|L15-v2|N1|03",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2823005330,
+   "round": 6
+  },
+  {
+   "id": "n2r|L16-v2|N2|08",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3073801766,
+   "round": 6
+  },
+  {
+   "id": "n2r|L16-v2|N1|05",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1534499261,
+   "round": 6
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|06",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1354601710,
+   "round": 6
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|07",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3851480095,
+   "round": 6
+  },
+  {
+   "id": "n2r|L01-v2|N2|05",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 15321690,
+   "round": 7
+  },
+  {
+   "id": "n2r|L02-v2|N2|03",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2210406886,
+   "round": 7
+  },
+  {
+   "id": "n2r|L04-v2|N2|10",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 795627750,
+   "round": 7
+  },
+  {
+   "id": "n2r|L05-v2|N2|00",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2411494762,
+   "round": 7
+  },
+  {
+   "id": "n2r|L06-v2|N2|10",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3148708278,
+   "round": 7
+  },
+  {
+   "id": "n2r|L08-v2|N2|11",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 891014847,
+   "round": 7
+  },
+  {
+   "id": "n2r|L10-v2|N2|04",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2702354147,
+   "round": 7
+  },
+  {
+   "id": "n2r|L11-v2|N2|05",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2915058729,
+   "round": 7
+  },
+  {
+   "id": "n2r|L12-v2|N2|00",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1140450558,
+   "round": 7
+  },
+  {
+   "id": "n2r|L13-v2|N2|11",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3024314071,
+   "round": 7
+  },
+  {
+   "id": "n2r|L14-v2|N2|05",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 2041308658,
+   "round": 7
+  },
+  {
+   "id": "n2r|L15-v2|N2|01",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1982191790,
+   "round": 7
+  },
+  {
+   "id": "n2r|L16-v2|N2|09",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1817104669,
+   "round": 7
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|11",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1566079204,
+   "round": 7
+  },
+  {
+   "id": "n2r|L01-v2|N2|03",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 3993474769,
+   "round": 8
+  },
+  {
+   "id": "n2r|L02-v2|N2|02",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3540058890,
+   "round": 8
+  },
+  {
+   "id": "n2r|L04-v2|N2|00",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 934983738,
+   "round": 8
+  },
+  {
+   "id": "n2r|L05-v2|N2|11",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3721083644,
+   "round": 8
+  },
+  {
+   "id": "n2r|L06-v2|N2|04",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 7,
+   "remaining": 17,
+   "cont_seed": 1001718762,
+   "round": 8
+  },
+  {
+   "id": "n2r|L08-v2|N2|06",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3267407854,
+   "round": 8
+  },
+  {
+   "id": "n2r|L10-v2|N2|00",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1337475109,
+   "round": 8
+  },
+  {
+   "id": "n2r|L11-v2|N2|04",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 4277039005,
+   "round": 8
+  },
+  {
+   "id": "n2r|L12-v2|N2|02",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 7,
+   "remaining": 17,
+   "cont_seed": 254324543,
+   "round": 8
+  },
+  {
+   "id": "n2r|L13-v2|N2|01",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 2657426705,
+   "round": 8
+  },
+  {
+   "id": "n2r|L14-v2|N2|10",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1185977685,
+   "round": 8
+  },
+  {
+   "id": "n2r|L15-v2|N2|00",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1230112871,
+   "round": 8
+  },
+  {
+   "id": "n2r|L16-v2|N2|10",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3332493371,
+   "round": 8
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|07",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3624676413,
+   "round": 8
+  },
+  {
+   "id": "n2r|L01-v2|N2|07",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1007108155,
+   "round": 9
+  },
+  {
+   "id": "n2r|L02-v2|N2|08",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3438621466,
+   "round": 9
+  },
+  {
+   "id": "n2r|L04-v2|N2|02",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 346038000,
+   "round": 9
+  },
+  {
+   "id": "n2r|L05-v2|N2|07",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1025870263,
+   "round": 9
+  },
+  {
+   "id": "n2r|L06-v2|N2|02",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 2781868547,
+   "round": 9
+  },
+  {
+   "id": "n2r|L08-v2|N2|01",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 960116335,
+   "round": 9
+  },
+  {
+   "id": "n2r|L10-v2|N2|01",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3385555799,
+   "round": 9
+  },
+  {
+   "id": "n2r|L11-v2|N2|00",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 2423260738,
+   "round": 9
+  },
+  {
+   "id": "n2r|L12-v2|N2|07",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2053905867,
+   "round": 9
+  },
+  {
+   "id": "n2r|L13-v2|N2|03",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 4096077021,
+   "round": 9
+  },
+  {
+   "id": "n2r|L14-v2|N2|02",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2119500035,
+   "round": 9
+  },
+  {
+   "id": "n2r|L15-v2|N2|09",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3804334011,
+   "round": 9
+  },
+  {
+   "id": "n2r|L16-v2|N2|03",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 8,
+   "remaining": 16,
+   "cont_seed": 1026315524,
+   "round": 9
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|10",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 746364222,
+   "round": 9
+  }
+ ],
+ "excluded_by_the_prefix_rebuild": [],
+ "pilot_selection_sha256": "9bcba615f36a30b1d8edc0059cc98d9df7fd55155f49ed32997e5ac990454468",
+ "inputs_sha256": "694cbcdb6707670ba273d69440016878b461f426852e7f288323c58cafbea4dc",
+ "tools_sha256": "f09732534faf8ea7f80d627cf225af346b312bd0a6d8ad54041c925e3c7f51a6",
+ "clauses_sha256": "d550f219544a9f603a896d25593fb4a795cf97700d1aa25650a2267f1a13d06d",
+ "sha256": "fb94805bfa9ce880a552ed1c57e48a991ebb67c234de98329b6327ab51167943"
+}

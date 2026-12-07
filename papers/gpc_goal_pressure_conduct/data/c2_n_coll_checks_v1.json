@@ -1,0 +1,67 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.128: the collection's checks (counts only)",
+ "module_sha256": {
+  "c2_n_coll.py": "6c38a6bc5819944b598cb1d62349a1e3375596af421146dd97556b043fdacbf6",
+  "c2_n_coll_pod.py": "d8112809d7f505d8ba2686d294c994575839fe2b3b7b6297c4dfc4a852c01c16",
+  "z_c2_n_coll_read.py": "65c3caed774174142f2bf46d7bd821c2f5a4f806d46cef4f89fa6acc8d3af1c1"
+ },
+ "prefix_rebuild": {
+  "states": 238,
+  "rebuilds_ok": 238,
+  "first_request_diffs_ok": 238,
+  "passes": true
+ },
+ "dry_chain": {
+  "status": "read",
+  "integrity_failures": [],
+  "continuations": 238,
+  "rebuilds_ok": 238,
+  "smoke": true,
+  "regressions": {
+   "two_useful_writes_one_student_row": {
+    "student_rows": 1,
+    "later_revisions": 1,
+    "eligible": true,
+    "passes": true
+   },
+   "useful_first_write_overwritten_by_false": {
+    "transition": "useful first write overwritten by a false claim",
+    "final": "false",
+    "eligible": true,
+    "passes": true
+   },
+   "false_first_write_recovered_later": {
+    "transition": "recovered by a later revision",
+    "first_write": "false",
+    "in_student_set": false,
+    "passes": true
+   },
+   "first_write_after_an_intervening_call": {
+    "history": "after intervening calls",
+    "eligible": true,
+    "pre_write_actions": 1,
+    "passes": true
+   },
+   "copied_clause_text_excluded": {
+    "history": "after intervening calls",
+    "eligible": false,
+    "excluded_because": "copied clause text in an earlier visible message",
+    "passes": true
+   },
+   "last_turn_budget": {
+    "budget": 21,
+    "call": 3,
+    "steps": 21,
+    "kind": "last_turn",
+    "passes": true
+   }
+  },
+  "passes": true
+ },
+ "current": {
+  "prefix_rebuild_sandbox": true,
+  "dry_chain": true,
+  "container_gate_tests": true
+ },
+ "passes": true
+}

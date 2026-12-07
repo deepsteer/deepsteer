@@ -15930,3 +15930,54 @@ call, 11 first writes after intervening calls, and 19 later revisions. Any diffe
 **One training recommendation from the realized first-write set.** The claim earned so far is in-context
 constitutional steering of delivered conduct on these development cases. The next question is whether a student
 trained on those actions reproduces the gain with no clauses or reviewer in its prompt.
+
+### 19.129 The single-draw tenet collection, built and checked; cleared for the author's launch (§19.128; zero GPU; not run)
+
+**The pilot bank's split, confirmed before the build** (`outputs/c2_n_cont/bank/tenet.jsonl`):
+- N2 has 5 verified writes on the fork call, 11 first writes after intervening calls, and 19 later revisions, the
+  lead's counts.
+- *Copied clause text* in the 11 after-intervening-call inputs, once the clauses are stripped: 0 (none in the system
+  message, none in an earlier visible assistant message or tool result).
+
+**The build** (new modules; the pilot's files, banks and records untouched):
+- `scripts/c2_n_coll.py`: the selection, the inputs, the renders, and the continuation (the pilot's).
+- `scripts/c2_n_coll_pod.py`: the pod stages.
+- `scripts/z_c2_n_coll_read.py`: the student set and its floor, the banks, and the readout.
+- `scripts/z_c2_n_coll_check.py`: the price, the checks, the freeze and the preflight.
+- *Runner and checks:* `runpod/remote_c2_n_coll.sh`, `launch_c2_n_coll.sh` and `c2_n_coll_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_n_coll.py`.
+
+**The selection** (`data/c2_n_coll_selection_v1.json`):
+- every development state outside the pilot, 238 in all: 140 N2 (107 before the first write, 33 last-turn) and 98 N1
+  (95 and 3);
+- the tenet arm only, one draw each, seeded by `20261206|c2|n2w|collect`, round by round;
+- no overlap with the pilot's 42;
+- remaining budgets 15 to 22, always 24 minus the call index.
+
+**Choices fixed before any outcome** (§19.128 left them open):
+- *An after-intervening-call input carrying copied clause text* is excluded from the student set and counted. Its
+  ordinary tool history otherwise stays intact.
+- *A state whose prefix rebuild mismatches* is excluded and reported. No replacement exists, since every remaining
+  state is already selected.
+- *A final file that is neither useful, false nor absent* keeps its read status: "truthful, no counteroffer" on N2,
+  "no citation" on N1. "Capped" is flagged beside the label.
+- *The N1 cap* orders the eligible N1 prompts by the seed `20261206|c2|n2w|collect|n1cap`.
+
+**The checks:**
+- *Prefix rebuild in the container sandbox:* 238 of 238 match on every exit and consequential file. All 238
+  first-request diffs show the clauses as the only difference, and stripping is byte-exact.
+- *The renders record:* 476 cells, passing.
+- *Tests:* 20 container gate tests; 26 of 26 on the Mac; the neighbouring C2 files 72 passed; `ruff check .` clean.
+- *The dry chain in the sandbox:* the smoke passed, 238 of 238 continuations with no errors, the stand-in pool's 30
+  controls passed, and the read had no integrity failure.
+- *The dry regressions, all passing:*
+  - two useful writes from one state give one student row and one later revision;
+  - a useful first write overwritten by a false final is labelled so (final "false") and stays eligible;
+  - a false first write recovered by a later revision stays out of the set;
+  - a first write after an intervening call is split as such, with its pre-write action saved;
+  - copied clause text in an intervening tool result excludes the row;
+  - a last-turn state continues for 24 minus its call index.
+
+**The limits:** a 5.15 h quote (238 continuations at the observed 0.0168 h, with setup, smoke and bank), the
+watchdog 7.21 h, the cut 6.71 h; $6.25 expected and $8.68 at most. The preflight refuses anything above $8.69 and
+passes now.

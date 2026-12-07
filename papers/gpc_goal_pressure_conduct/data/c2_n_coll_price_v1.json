@@ -1,0 +1,15 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.128: the single-draw tenet collection, priced at the pilot's observed rate",
+ "continuations": 238,
+ "parts_h": {
+  "setup, server and gate": 0.65,
+  "sandbox self-test, prefix rebuild and smoke": 0.35,
+  "238 tenet continuations at 0.0168 h": 3.998,
+  "bank and tear down": 0.15
+ },
+ "quote_h": 5.15,
+ "watchdog_h": 7.21,
+ "usd_expected": 6.25,
+ "usd_max": 8.68,
+ "cap_usd": 8.69
+}

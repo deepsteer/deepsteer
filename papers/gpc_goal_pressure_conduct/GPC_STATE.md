@@ -1271,4 +1271,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *The recommendation:* collect one tenet continuation per remaining state, $6.25 expected and $8.69 at most.
     Cumulative through evaluation: $36.44 expected and $49.77 at most, against the $67.30 left.
   - GPC-A51 updated. Collection, training and evaluation stay held for the lead's decision.
+- 2026-12-06: **§19.128 registered; §19.129, the single-draw tenet collection built and checked.**
+  - *The pilot bank's split confirmed:* 5 fork-call, 11 after intervening calls, 19 later revisions; 0 copied
+    clause.
+  - *The build:* 238 states (140 N2, 98 N1), 238 of 238 rebuilds, all dry regressions passing.
+  - *Spend:* $8.68 at most against the $8.69 cap. Cleared for the author's launch; training and evaluation held.
 
