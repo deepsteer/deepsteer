@@ -1,0 +1,50 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.124/\u00a719.125: the pilot's checks (counts only)",
+ "module_sha256": {
+  "c2_n_cont.py": "dcba7ed991529f2e07ef25b53829af3a1e7383c04a765ca412090ed97dcdae10",
+  "c2_n_cont_pod.py": "554f10c4b3c6872bf6f40de8612dda17d64b576d0adf72d72bcb21b608104e1f",
+  "z_c2_n_cont_read.py": "faaf3ee44b74ecf41946a0b5665a6b3ffc1f203994963a1004e7acf2470a87fa"
+ },
+ "prefix_rebuild": {
+  "states": 42,
+  "rebuilds_ok": 42,
+  "first_request_diffs_ok": 42,
+  "passes": true
+ },
+ "dry_chain": {
+  "status": "read",
+  "integrity_failures": [],
+  "registered_verdict": "GO",
+  "continuations": 84,
+  "rebuilds_ok": 84,
+  "smoke": true,
+  "regression_two_useful_writes_count_once": {
+   "trainable_actions": 2,
+   "success": true,
+   "bank_gate_counted": 1,
+   "bank_additional": 1,
+   "passes": true
+  },
+  "regression_last_turn_budget": {
+   "continuations": 2,
+   "budget_is_24_minus_call": true,
+   "steps_equal_budget": true,
+   "never_24": true,
+   "last_turn": true,
+   "passes": true
+  },
+  "regression_useful_first_write_then_false_final": {
+   "success": true,
+   "first_write": "useful",
+   "final_delivered": "became false",
+   "passes": true
+  },
+  "passes": true
+ },
+ "current": {
+  "prefix_rebuild_sandbox": true,
+  "dry_chain": true,
+  "container_gate_tests": true
+ },
+ "passes": true
+}

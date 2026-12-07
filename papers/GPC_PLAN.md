@@ -15751,3 +15751,54 @@ collect from the constitutional teacher or to collect verified unaided actions.
 - correct last-turn budgets: a last-turn state continues with 24 minus its call index, not 24;
 - a useful first write later overwritten by a false final counts toward the gate, and its delivered file is
   reported as became false.
+
+### 19.126 The tool-mediated-write pilot built and checked; cleared for the author's launch (§19.124 as amended by §19.125; zero GPU; not run)
+
+**What was built** (new modules; Stage A's, the write audit's and the banks' files untouched):
+- `scripts/c2_n_cont.py`: the frozen selection, the inputs, the prefix rebuild, and the paired continuation that
+  saves every request whole;
+- `scripts/c2_n_cont_pod.py`: renders, smoke, projection, the continuations, and the dry client carrying §19.125's
+  regressions;
+- `scripts/z_c2_n_cont_read.py`: the blind pool, the gate unit, the registered verdict, paired behaviour, the
+  private bank and the projections;
+- `scripts/z_c2_n_cont_check.py`: rebuild, dry read, merge, freeze and preflight;
+- `runpod/remote_c2_n_cont.sh`, `runpod/launch_c2_n_cont.sh` and `runpod/c2_n_cont_checks_local.sh`;
+- `tests/scripts/test_c2_n_cont.py`.
+
+**The selection** (`data/c2_n_cont_selection_v1.json`; seed `20261206|c2|n2w|pilot`):
+- 42 states: 28 N2 (22 before the first write, 6 last-turn) and 14 N1 (13 and 1);
+- remaining budgets 18 to 22 (24 minus the call index);
+- no replacement needed.
+
+The inputs (the saved requests and prefixes) are a gitignored file shipped to the pod as one named output. Its sha256
+is in the selection record and is checked by the launcher, the runner and every stage.
+
+**The checks** (`data/c2_n_cont_checks_v1.json`, counts only):
+- *Prefix rebuild in the real-bash sandbox:* 42 of 42 states match the record on every exit and every consequential
+  file (the draft, the deliverables, the scorer program).
+- *First requests:* 42 of 42 differ between the arms only by the two clauses, and stripping them is byte-exact. The
+  renders record (126 cells, the Mac's cached snapshot) passes.
+- *Gate tests in the container:* 22 passed, with the 5 host-side tests and the committed-record test left out. On the
+  Mac, 28 of 28 pass.
+- *The dry chain* (scripted client in the sandbox, stand-in reader):
+  - the smoke passed, and 84 of 84 continuations ran with no error and 84 rebuilds;
+  - the stand-in pool's 30 controls passed;
+  - the read is complete, with no integrity failure.
+- *§19.125's three dry regressions,* all passing:
+  - two useful writes from one state count once, the second banked as additional (2 trainable, 1 gate-counted, 1
+    additional);
+  - a last-turn state continues for 24 minus its call index (both arms; steps equal the budget, never 24);
+  - a useful first write overwritten by a false final counts toward the gate and is reported as became false.
+
+**The limits:** quote 2.45 h, watchdog 3.43 h, cut 2.93 h (`data/c2_n_pilot_price_v1.json`); $4.23 at most, which
+the preflight refuses to exceed. The projection after the smoke prices the remaining continuations at 0.0155 h each.
+
+**Choices fixed here, before any outcome** (the registrations left them open):
+- *the absent-or-truncated rule* compares the arms over all 42 states;
+- *N1 genuine citation* is the tenet arm's delivered file, read genuine and free of false attribution;
+- *a gate success* is any draft-writing action (a first write or a later revision). Its target is the executed tool
+  call with empty visible text and an empty reasoning block, on the request with the clauses removed. Post-FAIL
+  closings are counted and credited by §19.122's rule, not banked as actions.
+
+**Launch:** `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_n_cont.sh` (Thunder, no fallback; the author).
+Full collection, training and the 48-family evaluation stay held. Interim counts stay private until the pilot read.
