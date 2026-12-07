@@ -157,6 +157,8 @@ def test_the_merge_reconciles_and_rejects_duplicate_missing_or_redrawn_ids(tmp_p
 
 
 @pytest.mark.host_side
+@pytest.mark.skipif(not (RS.ORIG / "cont/conts.jsonl").exists(),
+                    reason="the original run's gitignored artifacts are absent")
 def test_the_original_artifacts_match_their_pins():
     # most probable failure: the original run's files were rewritten after the bail, so the carried
     # draw is not the
