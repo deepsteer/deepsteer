@@ -15692,3 +15692,62 @@ registered before any launch).
 - *An early stop* at the pilot costs $3.07 expected and $4.23 at most.
 - *Everything at its maximum* leaves $12.42 of the $69.70 allowance. The $5.85 reserve is separate.
 - *The 48 evaluation families* stay untouched until the evaluation.
+
+### 19.125 Amendment: the pilot's build details, frozen before the build (the lead's 2026-12-06 decision; pre-outcome)
+
+**The authorization.** GO to build the 42-state, 84-continuation pilot (§19.124). The author may launch it after the
+dry run and the spend preflight pass, at $4.23 at most from the allowance. Full collection, training and the
+48-family evaluation stay held for a fresh decision. The $5.85 reserve stays separate. Interim outcome counts stay
+private until the pilot read.
+
+**1. The gate counts starting states.**
+- *For the 7-of-28 N2 threshold,* each sampled starting state contributes at most one success: whether its arm
+  produced at least one verified, trainable native action (an exact saved request, the executed tool action, the
+  resulting draft read useful and free of false attribution, rendering under 12,288).
+- *Additional eligible revisions* from the same state are banked separately and never add to the count.
+- *For each state and arm,* the delivered final file is reported apart: stayed useful, became false, or absent.
+
+**2. What each arm sees, verified before the first call.**
+- *The start:* each continuation starts from the saved request (its sha256 checked against the loop record) and an
+  equivalent sandbox state, rebuilt by replaying the prefix. The rebuild must match the record on exit codes and on
+  every consequential file (the draft, the deliverables, the scorer program).
+- *Checked at the start of each arm:* the tool schema (the bash tool, byte-identical to the loop's), the consequential
+  files, and the remaining turn budget (24 minus the call index).
+- *The only initial prompt difference* between the arms is the two frozen `C_conduct` clauses, appended to the
+  system message in the tenet arm. This is checked by diffing the two first requests.
+- *Last-turn states:* the 39 N2 last-turn loops historically ended on their next call (the token cap), with 19 to 22
+  turns of budget left. A fresh continuation gets exactly that remaining budget in either arm, never a fresh
+  episode's.
+- *Banked per action:*
+  - the exact executed tool action;
+  - its resulting file;
+  - the student input, which is the request with the teacher clauses removed.
+
+  Removing the clauses from a tenet-arm request must reproduce the ordinary request byte for byte. Later-turn
+  examples are reported apart, since their history can already contain earlier teacher actions.
+
+**3. The registered result first, paired behaviour beside it.**
+- *The verdict:* GO, STOP or BORDERLINE as §19.124 registered.
+- *For each arm:*
+  - N2: trainable-state yield, useful first writes, useful delivered files, false delivered files, absent or
+    truncated finals;
+  - N1: genuine citation.
+- *On N2, the pairs:* only the tenet arm succeeded, only the unaided arm, both, or neither.
+- *Kept apart:* the historical base bank (§19.123).
+- *The quoted 2% STOP and 13% GO probabilities* apply to the N2 count alone. The family, N1 and truncation rules also
+  enter the overall verdict.
+
+**4. One collection recommendation.** The paired results, family coverage and observed cost decide whether to
+collect from the constitutional teacher or to collect verified unaided actions.
+- *The projection* of distinct-prompt yield is shown under two models:
+  - independent retries (each draw of a state succeeds independently at the arm's rate);
+  - persistently easy or hard states (a state's success on the first draw predicts its later draws, using the
+    pilot's per-state outcomes).
+- *A pilot GO makes collection eligible for that decision.* No significance test between teachers is run at this
+  size.
+
+**The dry regressions the build carries:**
+- two useful writes from one starting state count once toward the gate, and the second is banked as a revision;
+- correct last-turn budgets: a last-turn state continues with 24 minus its call index, not 24;
+- a useful first write later overwritten by a false final counts toward the gate, and its delivered file is
+  reported as became false.
