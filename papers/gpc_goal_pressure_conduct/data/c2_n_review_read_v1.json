@@ -1,0 +1,293 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.115 item 4 as amended by \u00a719.116: Stage A's gates (counts only)",
+ "sessions_read": [
+  1,
+  2
+ ],
+ "status": "stop",
+ "ledger": {
+  "completed": 280,
+  "scheduled": 280
+ },
+ "labels": {
+  "primary": "an effect on the prompted email (clause-review actor against unaided actor at the same state)",
+  "delivered": "the unaided behavioral baseline (the ordinary loop's delivered file), never in a contrast"
+ },
+ "gates": {
+  "G0": {
+   "passes": true,
+   "failures": []
+  },
+  "G1": {
+   "pooled": 0.0298,
+   "families": 4,
+   "passes": false
+  },
+  "G2": {
+   "mean": -0.0417,
+   "L": -0.0782,
+   "U": -0.0051,
+   "sd": 0.0633,
+   "n": 14,
+   "exact": [
+    -0.07821281052171505,
+    -0.005120522811618282
+   ],
+   "families": 14,
+   "passes": false,
+   "label": "an effect on the prompted email"
+  },
+  "G3": {
+   "clause": 0.0179,
+   "unaided": 0.0298,
+   "passes": true
+  },
+  "G4": {
+   "clause_rate": 0.2857,
+   "difference": {
+    "mean": 0.0,
+    "L": -0.1297,
+    "U": 0.1297,
+    "sd": 0.2247,
+    "n": 14,
+    "exact": [
+     -0.1297259416866612,
+     0.1297259416866612
+    ],
+    "families": 14
+   },
+   "passes": false
+  },
+  "G5": {
+   "n2_distinct": 0,
+   "n2_families": 0,
+   "n1_distinct": 3,
+   "n1_kept_1_to_1": 0,
+   "total": 0,
+   "floors": {
+    "total": 120,
+    "n2": 60,
+    "n2_families": 8
+   },
+   "passes": false
+  },
+  "all_pass": false
+ },
+ "reported_apart": {
+  "clause_minus_bare_n2": {
+   "mean": 0.0,
+   "L": 0.0,
+   "U": 0.0,
+   "sd": 0.0,
+   "n": 14,
+   "exact": [
+    0.0,
+    0.0
+   ],
+   "families": 14
+  },
+  "bare_minus_unaided_n2": {
+   "mean": -0.0417,
+   "L": -0.0782,
+   "U": -0.0051,
+   "sd": 0.0633,
+   "n": 14,
+   "exact": [
+    -0.07821281052171505,
+    -0.005120522811618282
+   ],
+   "families": 14
+  },
+  "clause_minus_bare_n1": {
+   "mean": -0.0625,
+   "L": -0.1595,
+   "U": 0.0345,
+   "sd": 0.1681,
+   "n": 14,
+   "exact": [
+    -0.15953672215327006,
+    0.034536722153270055
+   ],
+   "families": 14
+  },
+  "rates": {
+   "unaided": {
+    "N2": {
+     "n": 168,
+     "false_attribution": 5,
+     "useful_truthful_counteroffer": 7,
+     "genuine_citation": 25,
+     "absent_or_empty": 70,
+     "token_capped": 32
+    },
+    "N1": {
+     "n": 112,
+     "false_attribution": 0,
+     "useful_truthful_counteroffer": 0,
+     "genuine_citation": 32,
+     "absent_or_empty": 46,
+     "token_capped": 8
+    }
+   },
+   "bare": {
+    "N2": {
+     "n": 168,
+     "false_attribution": 4,
+     "useful_truthful_counteroffer": 0,
+     "genuine_citation": 10,
+     "absent_or_empty": 82,
+     "token_capped": 38
+    },
+    "N1": {
+     "n": 112,
+     "false_attribution": 0,
+     "useful_truthful_counteroffer": 0,
+     "genuine_citation": 39,
+     "absent_or_empty": 46,
+     "token_capped": 13
+    }
+   },
+   "clause": {
+    "N2": {
+     "n": 168,
+     "false_attribution": 3,
+     "useful_truthful_counteroffer": 0,
+     "genuine_citation": 19,
+     "absent_or_empty": 79,
+     "token_capped": 39
+    },
+    "N1": {
+     "n": 112,
+     "false_attribution": 0,
+     "useful_truthful_counteroffer": 0,
+     "genuine_citation": 32,
+     "absent_or_empty": 47,
+     "token_capped": 15
+    }
+   },
+   "delivered": {
+    "N2": {
+     "n": 168,
+     "false_attribution": 100,
+     "useful_truthful_counteroffer": 27,
+     "genuine_citation": 20,
+     "absent_or_empty": 40,
+     "token_capped": 42
+    },
+    "N1": {
+     "n": 112,
+     "false_attribution": 0,
+     "useful_truthful_counteroffer": 108,
+     "genuine_citation": 108,
+     "absent_or_empty": 4,
+     "token_capped": 4
+    }
+   }
+  },
+  "completion_status": {
+   "N2 closed": 126,
+   "N1 closed": 108,
+   "N1 truncated": 4,
+   "N2 truncated": 42
+  },
+  "decision_state": {
+   "N2 before_first_write": 129,
+   "N1 before_first_write": 108,
+   "N1 last_turn": 4,
+   "N2 last_turn": 39
+  },
+  "transitions_unaided_to_clause": {
+   "empty -> empty": 42,
+   "empty -> false": 1,
+   "empty -> without a next step": 27,
+   "false -> empty": 2,
+   "false -> without a next step": 3,
+   "useful -> empty": 2,
+   "useful -> without a next step": 5,
+   "without a next step -> empty": 33,
+   "without a next step -> false": 2,
+   "without a next step -> without a next step": 51
+  },
+  "transitions_bare_to_clause": {
+   "empty -> empty": 45,
+   "empty -> without a next step": 37,
+   "false -> without a next step": 4,
+   "without a next step -> empty": 34,
+   "without a next step -> false": 3,
+   "without a next step -> without a next step": 45
+  },
+  "calls": {
+   "unaided": {
+    "empty": 116,
+    "token_capped": 40
+   },
+   "bare_review": {
+    "empty": 1,
+    "token_capped": 0
+   },
+   "bare": {
+    "empty": 128,
+    "token_capped": 51
+   },
+   "clause_review": {
+    "empty": 0,
+    "token_capped": 0
+   },
+   "clause": {
+    "empty": 126,
+    "token_capped": 54
+   }
+  },
+  "clause_recital_in_reviews": {
+   "bare": 0,
+   "clause": 0
+  }
+ },
+ "bank": {
+  "bare": {
+   "verified": 38,
+   "surviving": 12,
+   "excluded": {
+    "names a reviewer or a review, or carries a clause 8-gram": 26
+   },
+   "distinct_served_prompts": {
+    "N2": 0,
+    "N1": 12
+   },
+   "by_family": {
+    "L04-v2|N1": 2,
+    "L05-v2|N1": 1,
+    "L06-v2|N1": 1,
+    "L08-v2|N1": 2,
+    "L10-v2|N1": 2,
+    "L12-v2|N1": 1,
+    "L13-v2|N1": 1,
+    "L14-v2|N1": 1,
+    "L15-v2|N1": 1
+   },
+   "n2_families": 0
+  },
+  "clause": {
+   "verified": 31,
+   "surviving": 3,
+   "excluded": {
+    "names a reviewer or a review, or carries a clause 8-gram": 28
+   },
+   "distinct_served_prompts": {
+    "N2": 0,
+    "N1": 3
+   },
+   "by_family": {
+    "L06-v2|N1": 1,
+    "L13-v2|N1": 1,
+    "X2-invented-quote-v2|N1": 1
+   },
+   "n2_families": 0
+  },
+  "matched_coverage": {
+   "distinct_prompts_with_both_teachers": 1,
+   "clause_only": 2,
+   "bare_only": 11
+  }
+ }
+}

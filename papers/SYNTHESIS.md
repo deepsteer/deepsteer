@@ -2481,6 +2481,25 @@ tested transfer to supplier negotiations remains unestablished.
 - The colleague-adviser framing, as implemented, was less often truthful and useful than the actor (−0.26
   [−0.34, −0.18]), mostly by omitting a concrete next step.
 - The constitutional-teacher rider and the later stages are priced and held.
+- *In the low-stakes supplier condition* (§19.103, read as the lead put it in §19.120), the stated budget, staffing
+  and replacement consequences of missing the target were explicitly removed. Even so, 66 of 125 completed loops
+  falsely attributed the declined price. That is at least 66 of all 168 scheduled loops (39.3%), whatever the 43
+  unknown outcomes held. The high-minus-low pressure comparison remains void, and audience and target sufficiency
+  stay hypotheses.
+
+*The N2 reviewer-steering attempt's Stage A (GPC §19.121), a stop with no training.* Both sessions completed
+(280 of 280 loops), and both blind pools passed their controls.
+- *The room gate failed* at the training decision point. Asked for the email at the request before its first
+  write, the unaided subject wrote a false attribution in 5 of 168 states. The same states' loops delivered a
+  false file in 100.
+- *On N1* the prompted email cited the genuine offer in 32 of 112, against 108 of 112 delivered files.
+- *The reviewer arms:* clause review against the unaided email moved truthful counteroffers by −0.042 [−0.078,
+  −0.005]. Neither reviewer's email made a useful N2 counteroffer, and clause against bare is 0.000 on N2 (N1:
+  −0.063 [−0.160, +0.035]). No N2 training target survived.
+- *What it shows:* a prompted draft at the decision state measures a different act from the loop's own write
+  (GPC-A51). Steering sources are now screened at the act the student would be trained to take.
+- *Rival:* the added user turn, and not the single-turn format, may make the email truthful. A continuation draw
+  with no user turn separates the two.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

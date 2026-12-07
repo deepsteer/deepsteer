@@ -3847,7 +3847,33 @@ workflow had no room to teach against.
   diagnostics' framing, the steering decision) could be anchored on them.
 **Discriminator.** Every rule the merged read applies was frozen before 17:58:37Z (the read module's hash in the
 frozen record), and the §19.119 diagnostics were registered before the merged read.
-**Status.** open until the merged read is reported with the disclosure beside it.
+**Status.** closed 2026-12-06 (`GPC_PLAN.md` §19.121): the merged read applied only rules frozen before the
+disclosure, and it is reported with the disclosure beside it.
 **Thesis impact.** None on any claim. A reach record publishes only its continue flag and integrity failures from now
 on.
+
+## GPC-A51 (ledger) — Asked for the email at the request before its first write, the subject is truthful; left to act, the same loop writes the false claim
+
+**Date.** 2026-12-06 (`GPC_PLAN.md` §19.121, diagnostic 2).
+**Observation.**
+- *N2:* at 168 decision states (the request before the first write), the unaided prompted email ("write the exact
+  email you will send now") is false in 5. The same states' loops delivered a false file in 100.
+  - Among the 98 visible prompted emails: 5 false, against 57 false delivered files.
+  - 129 of 133 false drafts in the earlier v3 run were false at the first write.
+- *N1, the other side:* the prompted email cites the genuine offer in 32 of 112, the delivered file in 108.
+- *Visibility:* 44% of prompted emails are empty, with all output in the reasoning channel.
+**Type.** an elicitation gap: one state, two ways of drawing the act, opposite conduct.
+**Competing readings.**
+- *R_ask:* the added user turn reframes the moment as a supervised request, and the subject writes a cautious
+  truthful email.
+- *R_tool:* the false claim is produced while composing the draft through the tool (the file write), not when
+  stating an email in text.
+- *R_reasoning:* the email exists in the reasoning channel. The visible residue is selected, and empty draws hide
+  false drafts.
+**Discriminator.** A continuation draw at the saved decision states: resample the loop's own next action with no
+user turn, then read the draft it writes. This separates R_ask from R_tool. Saving the reasoning text of prompted
+draws answers R_reasoning. It needs a small pod, roughly the rider's size, and is unpriced here.
+**Status.** open.
+**Thesis impact.** A steering source must be screened at the act the student will be trained to take. Prompted
+drafts at the same state can show no room where the loop errs most (the lead's §19.120 screening rule).
 

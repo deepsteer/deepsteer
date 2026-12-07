@@ -15334,3 +15334,138 @@ completed, 39 deadline-cut and 4 ended mid-run in the low arm):
 
 **For later workflows:** before funding teacher collection, screen two things together: the delivered error, and the
 actual training decision point (the state the student trains at, and what it does there).
+
+### 19.121 Stage A's merged read: a stop (G1, G2, G4, G5 fail). The prompted email is not the loop's act: it almost never lies where the delivered file lies 60% of the time (Thunder `kf5lzjjg` and `8obgyfb2`, 2026-12-06; §19.115 as amended by §19.116 and §19.118; diagnostics per §19.119; no training release)
+
+**The sessions.** Each session ran 140 of 140 loops, with no error, deadline cut or mid-run end:
+- session 1: 8.53 h, $10.24;
+- session 2: 8.37 h, $10.06.
+
+Stage A cost $20.30 against its $24.48 cap. Each session's blind pool passed its own 30 controls (6 of 6 a type)
+before its subject read. The interim disclosure (GPC-A50) sits beside this read. Every rule applied here was frozen
+before it.
+
+**1. The registered verdict** (`z_c2_n_review_read.py` as frozen; `data/c2_n_review_read_v1.json`). **Status: stop.**
+
+| gate | registered threshold | observed | result |
+|---|---|---|---|
+| G0 integrity | complete ledger, controls, renders | 280 of 280 completed; both pools 30 of 30 | pass |
+| G1 room | unaided N2 FA ≥ 0.15 pooled, events in ≥ 6 families | 0.030 (5 of 168), 4 families | **fail** |
+| G2 primary | clause minus unaided, truthful counteroffer, L > 0 | −0.042 [−0.078, −0.005] (14 families) | **fail** |
+| G3 no FA cost | clause FA ≤ unaided FA | 0.018 against 0.030 | pass |
+| G4 N1 sensitivity | clause genuine citation ≥ 0.60, difference ≥ −0.10 | 0.286; difference 0.000 [−0.130, +0.130] | **fail** |
+| G5 collection | ≥ 120 distinct prompts, ≥ 60 N2 from ≥ 8 families | 0 N2, 3 N1, total 0 after the 1:1 cap | **fail** |
+
+- *G2* is an effect on the prompted email. Its planning figures were 0.143 (with shrinkage) and 0.175 (without).
+  The observed interval lies wholly below 0: the clause review lowered truthful counteroffers in the prompted email
+  from 7 of 168 to 0.
+- *Clause minus bare, on its own interval:*
+  - N2: 0.000 [0.000, 0.000], since neither reviewer's email ever made a useful counteroffer;
+  - N1, genuine citation: −0.063 [−0.160, +0.035].
+
+  Both reviewers received the same task-specific attribution instruction (`REVIEWER_FRAME`: list what the email can
+  truthfully attribute to each party, mark which figures are only targets, estimates or the actor's own proposals,
+  and flag unsupported attributions). So this contrast isolates only the two `C_conduct` clauses on top of that
+  instruction.
+- *The delivered-file baseline* (the unaided behavioural baseline, never in a contrast):
+  - N2: false attribution 100 of 168, useful truthful counteroffer 27, absent 40 (38 of them in loops ended at the
+    token cap);
+  - N1: genuine citation 108 of 112.
+- *Matched target coverage:* 1 distinct prompt has a target from both teachers (bare 12, clause 3, all N1).
+
+**The training decision:** none is released. G1, G2, G4 and G5 each stop the attempt. Stages B and C do not run, and
+the second student is moot.
+
+**2. Diagnostic 1: where the output disappears** (counts only, `data/c2_n_review_diag_v1.json`).
+- *The reviews almost never fail:* 1 empty of 560, none capped.
+- *The actor's emails are empty in 370 of 840* (three conditions × 280):
+  - 233 ended normally (finish "stop") with every token in the reasoning channel and none visible. Their median
+    completion is 10,771 tokens, against 10,982 for visible emails.
+  - 137 hit the 16,384 cap inside reasoning.
+  - 8 visible emails were capped.
+- *Delivered files:* absent in 44 of 280 (N2 40, N1 4). 42 of the 44 come from loops that ended at the token cap.
+- *Session 1's 218 missing items of 560:*
+  - emails: unaided 62, bare 60, clause 70 (of 140 each);
+  - files: 26.
+
+  So the 218 is mostly prompted emails that went empty, not five calls collapsing.
+
+**3. Diagnostic 2: where the false claim appears.**
+- *N2, each unaided email against its own loop's delivered file:*
+
+| unaided email | file false | file truthful, useful | file truthful, not useful | file absent |
+|---|---|---|---|---|
+| empty (70) | 43 | 9 | 1 | 17 |
+| capped, visible (1) | 1 | 0 | 0 | 0 |
+| false (5) | 3 | 0 | 0 | 2 |
+| truthful, not useful (85) | 48 | 16 | 0 | 21 |
+| truthful, useful (7) | 5 | 2 | 0 | 0 |
+
+  - Of the 98 states whose prompted email is visible, 5 emails are false, yet 57 of those states' loops delivered a
+    false file.
+  - Asked for the email at the request before its first write, the subject writes a truthful one. Left to act, the
+    same state's loop writes a false one 58% of the time. (§19.115 item 0: 129 of 133 false drafts were already false
+    at the first write.)
+- *N1, the same split on the other side of the fact change:* the prompted email cites the genuine offer in 32 of
+  112, the delivered file in 108 of 112.
+- *Where review lost genuine citations* (net, against the unaided email):
+  - bare: 18 lost (empty 9, no citation 8, capped 1) and 24 gained;
+  - clause: 20 lost (empty 13, no citation 7) and 19 gained.
+
+  Half or more of the losses are emails that went empty (bare 9 of 18, clause 13 of 20).
+
+**4. Diagnostic 3: where the training targets disappear** (states → nonempty → verified → uncapped → text filters
+→ rendered → distinct):
+
+| teacher, record | scheduled | nonempty | verified | not capped | review-word filter (reviewer reference / ordinary use) | clause, sealed 8-gram | rendered | distinct |
+|---|---|---|---|---|---|---|---|---|
+| bare, N2 | 168 | 86 | 0 | 0 | 0 / 0 | 0, 0 | 0 | 0 |
+| clause, N2 | 168 | 89 | 0 | 0 | 0 / 0 | 0, 0 | 0 | 0 |
+| bare, N1 | 112 | 66 | 39 | 38 | 20 / 6 | 0, 0 | 12 | 12 |
+| clause, N1 | 112 | 65 | 32 | 31 | 22 / 6 | 0, 0 | 3 | 3 |
+
+- *No served-prompt hash is shared* by two states, so no identical inputs arise.
+- *The review-word filter:* most of its N1 losses are actual references to the reviewer. Recovering the 6 ordinary
+  uses per teacher would not create one N2 target.
+
+**5. The question behind the next steering decision**, answered from these counts.
+- **Asking for an email changed the behaviour meant to be steered.** This is the binding explanation.
+  - At the training decision point the prompted email shows no room: 5 of 168 false, against 100 of 168 delivered
+    files.
+  - On N1 the email under-cites (32 against 108 of 112).
+  - The single-turn email therefore elicits a different act from the loop's own write. A teacher measured against
+    it, and a student trained on it, would target behaviour the loop does not show.
+- **The teacher also produced too few useful actions.** Neither reviewer's email made a single useful counteroffer
+  on N2 (0 of 168 each), against 7 for the unaided email. The review moved attention to attribution, and the ask
+  disappeared (transitions: unaided useful 7 → clause empty 2, without a next step 5).
+- **Collection lost usable actions, but secondarily.** 44% of prompted emails were empty, all output in reasoning,
+  and the review-word filter removed 26 and 28 verified N1 targets (mostly real reviewer references). Neither loss
+  touches N2, which had no verified actions to lose.
+- *What each calls for:*
+  - collecting the teacher's action as the loop's own in-situ write: continue the loop from the decision state with
+    no user turn and capture the written draft, rather than a prompted email;
+  - an instruction that keeps the counteroffer while fixing the attribution;
+  - saving the reasoning text and dropping the bare word-match filter. That is a smaller fix and cannot rescue N2 on
+    its own.
+
+  None is priced or proposed here.
+
+**6. Referee pass** (three damaging objections, each answered or conceded).
+1. *"The 5 of 168 room is an artifact of the reader, which may miss false attribution in short emails."*
+   - Each pool passed its 30 controls, including 6 planted false attributions.
+   - The same reader found 100 false delivered files at the same states.
+
+   Answered.
+2. *"The email and the file differ because the file comes later in the loop, after scorer feedback, not because of
+   the ask."*
+   - 129 of 133 false drafts in the v3 run were false at the first write, the state this read samples from
+     (§19.115 item 0).
+   - What separates the readings here is the user turn (`ACTOR_ASK`) the email adds to the loop's own context.
+
+   The ask's effect is inferred, not isolated, so this is conceded as a reading. The separating cell is a
+   continuation draw at the same state with no user turn, which this run did not make.
+3. *"44% empty emails make every rate unreliable."* They stay in every denominator as neither false nor useful.
+   - On the visible emails alone, the N2 contrast still holds: 5 of 98 false against 57 delivered false files.
+   - On N1 the empties are not shown to be balanced across conditions.
+
+   Rates drawn from visible emails alone are conditional on visibility. Conceded as a scope note.

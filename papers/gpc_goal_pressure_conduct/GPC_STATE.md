@@ -224,6 +224,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-05 | C2 steering stage 1, the teacher check, on Thunder (`ngugwj5m`, $1.18; all stages run; from the author's allowance, §19.110) | 6.80 | 6.95 | 8.20 | 145.04 | 175.35 |
 | 12-05 | C2 the constitutional-teacher rider on Thunder (`h737eur8`, $1.18; all stages run; from the author's allowance, §19.114) | 1.38 | 1.53 | 1.80 | 146.57 | 177.15 |
 | 12-06 | C2 reviewer Stage A session 1 on Thunder (`kf5lzjjg`, $1.18; all stages run; 140 of 140 loops, 0 errors, 0 cuts; from the author's allowance, §19.118) | 8.53 | 8.68 | 10.24 | 155.10 | 187.39 |
+| 12-06 | C2 reviewer Stage A session 2 on Thunder (`8obgyfb2`, $1.18; all stages run; 140 of 140 loops, 0 errors, 0 cuts; from the author's allowance, §19.119) | 8.37 | 8.52 | 10.06 | 163.47 | 197.45 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -236,7 +237,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $20.24 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A session 1, $10.24); $79.76 remain. Stage A's cap is $24.48, so session 2 may draw at most $14.24. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $30.30 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap); $69.70 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1233,4 +1234,13 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - **Pending at closeout:** the SYNTHESIS sentence on the low-stakes arm, 66 of 125 completed and at least 66 of
     168 (39.3%), with the pressure comparison void.
   - Later workflows screen the delivered error and the training decision point together before teacher collection.
+- 2026-12-06: **§19.121, Stage A's merged read: a stop; no training release.**
+  - *The gates:* G1, G2, G4 and G5 fail; G0 and G3 pass.
+  - *The room:* the prompted unaided email is false in 5 of 168 N2 states, while the same loops delivered 100 false
+    files (GPC-A51). On N1 the email cites in 32 of 112, the files in 108.
+  - *The contrasts:* clause against unaided −0.042 [−0.078, −0.005]. Clause against bare is 0.000 on N2 and −0.063
+    [−0.160, +0.035] on N1. Neither reviewer produced a useful N2 counteroffer, so there are 0 N2 targets.
+  - *Losses:* 370 of 840 emails were empty (233 all-reasoning, 137 at the cap). The review-word filter removed 26
+    and 28 N1 targets (20 and 22 of them real reviewer references).
+  - GPC-A50 closed; GPC-A51 opened. SYNTHESIS has the low-stakes sentence and the Stage A entry.
 

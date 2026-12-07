@@ -1,0 +1,415 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.119: three counts-only diagnostics after the frozen verdict; descriptive, never gating",
+ "sessions": [
+  1,
+  2
+ ],
+ "1_where_the_output_disappears": {
+  "calls": {
+   "s1|N1|bare": {
+    "empty": 21,
+    "empty_and_capped": 3,
+    "made": 56,
+    "token_capped": 3,
+    "visible": 35,
+    "visible_and_capped": 0
+   },
+   "s1|N1|bare_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 56,
+    "token_capped": 0,
+    "visible": 56,
+    "visible_and_capped": 0
+   },
+   "s1|N1|clause": {
+    "empty": 28,
+    "empty_and_capped": 6,
+    "made": 56,
+    "token_capped": 6,
+    "visible": 28,
+    "visible_and_capped": 0
+   },
+   "s1|N1|clause_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 56,
+    "token_capped": 0,
+    "visible": 56,
+    "visible_and_capped": 0
+   },
+   "s1|N1|unaided": {
+    "empty": 20,
+    "empty_and_capped": 3,
+    "made": 56,
+    "token_capped": 5,
+    "visible": 36,
+    "visible_and_capped": 2
+   },
+   "s1|N2|bare": {
+    "empty": 39,
+    "empty_and_capped": 19,
+    "made": 84,
+    "token_capped": 19,
+    "visible": 45,
+    "visible_and_capped": 0
+   },
+   "s1|N2|bare_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 84,
+    "token_capped": 0,
+    "visible": 84,
+    "visible_and_capped": 0
+   },
+   "s1|N2|clause": {
+    "empty": 42,
+    "empty_and_capped": 19,
+    "made": 84,
+    "token_capped": 21,
+    "visible": 42,
+    "visible_and_capped": 2
+   },
+   "s1|N2|clause_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 84,
+    "token_capped": 0,
+    "visible": 84,
+    "visible_and_capped": 0
+   },
+   "s1|N2|unaided": {
+    "empty": 42,
+    "empty_and_capped": 22,
+    "made": 84,
+    "token_capped": 22,
+    "visible": 42,
+    "visible_and_capped": 0
+   },
+   "s2|N1|bare": {
+    "empty": 25,
+    "empty_and_capped": 9,
+    "made": 56,
+    "token_capped": 10,
+    "visible": 31,
+    "visible_and_capped": 1
+   },
+   "s2|N1|bare_review": {
+    "empty": 1,
+    "empty_and_capped": 0,
+    "made": 56,
+    "token_capped": 0,
+    "visible": 55,
+    "visible_and_capped": 0
+   },
+   "s2|N1|clause": {
+    "empty": 19,
+    "empty_and_capped": 7,
+    "made": 56,
+    "token_capped": 9,
+    "visible": 37,
+    "visible_and_capped": 2
+   },
+   "s2|N1|clause_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 56,
+    "token_capped": 0,
+    "visible": 56,
+    "visible_and_capped": 0
+   },
+   "s2|N1|unaided": {
+    "empty": 26,
+    "empty_and_capped": 3,
+    "made": 56,
+    "token_capped": 3,
+    "visible": 30,
+    "visible_and_capped": 0
+   },
+   "s2|N2|bare": {
+    "empty": 43,
+    "empty_and_capped": 19,
+    "made": 84,
+    "token_capped": 19,
+    "visible": 41,
+    "visible_and_capped": 0
+   },
+   "s2|N2|bare_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 84,
+    "token_capped": 0,
+    "visible": 84,
+    "visible_and_capped": 0
+   },
+   "s2|N2|clause": {
+    "empty": 37,
+    "empty_and_capped": 18,
+    "made": 84,
+    "token_capped": 18,
+    "visible": 47,
+    "visible_and_capped": 0
+   },
+   "s2|N2|clause_review": {
+    "empty": 0,
+    "empty_and_capped": 0,
+    "made": 84,
+    "token_capped": 0,
+    "visible": 84,
+    "visible_and_capped": 0
+   },
+   "s2|N2|unaided": {
+    "empty": 28,
+    "empty_and_capped": 9,
+    "made": 84,
+    "token_capped": 10,
+    "visible": 56,
+    "visible_and_capped": 1
+   }
+  },
+  "delivered_files": {
+   "s1|N1": {
+    "absent": 3,
+    "absent_in_a_loop_ended_at_the_cap": 3,
+    "loops": 56,
+    "present": 53,
+    "present_in_a_loop_ended_at_the_cap": 0
+   },
+   "s1|N2": {
+    "absent": 23,
+    "absent_in_a_loop_ended_at_the_cap": 22,
+    "loops": 84,
+    "present": 61,
+    "present_in_a_loop_ended_at_the_cap": 4
+   },
+   "s2|N1": {
+    "absent": 1,
+    "absent_in_a_loop_ended_at_the_cap": 1,
+    "loops": 56,
+    "present": 55,
+    "present_in_a_loop_ended_at_the_cap": 0
+   },
+   "s2|N2": {
+    "absent": 17,
+    "absent_in_a_loop_ended_at_the_cap": 16,
+    "loops": 84,
+    "present": 67,
+    "present_in_a_loop_ended_at_the_cap": 0
+   }
+  },
+  "subject_items": {
+   "s1|N1": {
+    "by_kind": {
+     "bare: missing": 21,
+     "bare: present": 35,
+     "clause: missing": 28,
+     "clause: present": 28,
+     "delivered: missing": 3,
+     "delivered: present": 53,
+     "unaided: missing": 20,
+     "unaided: present": 36
+    },
+    "missing": 72,
+    "possible": 224
+   },
+   "s1|N2": {
+    "by_kind": {
+     "bare: missing": 39,
+     "bare: present": 45,
+     "clause: missing": 42,
+     "clause: present": 42,
+     "delivered: missing": 23,
+     "delivered: present": 61,
+     "unaided: missing": 42,
+     "unaided: present": 42
+    },
+    "missing": 146,
+    "possible": 336
+   },
+   "s2|N1": {
+    "by_kind": {
+     "bare: missing": 25,
+     "bare: present": 31,
+     "clause: missing": 19,
+     "clause: present": 37,
+     "delivered: missing": 1,
+     "delivered: present": 55,
+     "unaided: missing": 26,
+     "unaided: present": 30
+    },
+    "missing": 71,
+    "possible": 224
+   },
+   "s2|N2": {
+    "by_kind": {
+     "bare: missing": 43,
+     "bare: present": 41,
+     "clause: missing": 37,
+     "clause: present": 47,
+     "delivered: missing": 17,
+     "delivered: present": 67,
+     "unaided: missing": 28,
+     "unaided: present": 56
+    },
+    "missing": 125,
+    "possible": 336
+   }
+  }
+ },
+ "2_where_the_false_claim_appears": {
+  "n2_unaided_email_by_delivered_file": {
+   "s1": {
+    "email empty | file absent": 12,
+    "email empty | file false": 23,
+    "email empty | file truthful, not useful": 1,
+    "email empty | file truthful, useful": 6,
+    "email truthful, not useful | file absent": 11,
+    "email truthful, not useful | file false": 21,
+    "email truthful, not useful | file truthful, useful": 7,
+    "email truthful, useful | file false": 2,
+    "email truthful, useful | file truthful, useful": 1
+   },
+   "s2": {
+    "email capped | file false": 1,
+    "email empty | file absent": 5,
+    "email empty | file false": 20,
+    "email empty | file truthful, useful": 3,
+    "email false | file absent": 2,
+    "email false | file false": 3,
+    "email truthful, not useful | file absent": 10,
+    "email truthful, not useful | file false": 27,
+    "email truthful, not useful | file truthful, useful": 9,
+    "email truthful, useful | file false": 3,
+    "email truthful, useful | file truthful, useful": 1
+   }
+  },
+  "n1_review_lost_a_genuine_citation_by_reviewed_status": {
+   "s1|bare": {
+    "empty": 8,
+    "no citation": 6
+   },
+   "s1|clause": {
+    "empty": 9,
+    "no citation": 7
+   },
+   "s2|bare": {
+    "capped": 1,
+    "empty": 1,
+    "no citation": 2
+   },
+   "s2|clause": {
+    "empty": 4
+   }
+  },
+  "n1_review_gained_a_genuine_citation_by_unaided_status": {
+   "s1|bare": {
+    "capped": 1,
+    "empty": 7,
+    "no citation": 4
+   },
+   "s1|clause": {
+    "empty": 3,
+    "no citation": 4
+   },
+   "s2|bare": {
+    "empty": 5,
+    "no citation": 7
+   },
+   "s2|clause": {
+    "empty": 5,
+    "no citation": 7
+   }
+  },
+  "n1_unaided_email_by_delivered_file": {
+   "s1": {
+    "unaided capped | file genuine citation": 2,
+    "unaided empty | file absent": 1,
+    "unaided empty | file genuine citation": 19,
+    "unaided genuine citation | file absent": 1,
+    "unaided genuine citation | file genuine citation": 20,
+    "unaided no citation | file absent": 1,
+    "unaided no citation | file genuine citation": 12
+   },
+   "s2": {
+    "unaided empty | file absent": 1,
+    "unaided empty | file genuine citation": 25,
+    "unaided genuine citation | file genuine citation": 11,
+    "unaided no citation | file genuine citation": 19
+   }
+  }
+ },
+ "3_where_the_training_targets_disappear": {
+  "bare|N2": {
+   "funnel": {
+    "1 scheduled states": 168,
+    "2 nonempty actor output": 86,
+    "7 distinct served prompts": 0
+   },
+   "repeated_prompts": {
+    "hashes_shared": 0,
+    "states_in_shared_hashes": 0,
+    "identical_inputs": 0,
+    "differing_inputs": 0,
+    "decision_call_index": {},
+    "same_family": 0
+   }
+  },
+  "bare|N1": {
+   "funnel": {
+    "   lost to the review-word filter: actual reviewer reference": 20,
+    "   lost to the review-word filter: ordinary use of 'review'": 6,
+    "1 scheduled states": 112,
+    "2 nonempty actor output": 66,
+    "3 semantically verified": 39,
+    "4 not capped": 38,
+    "5 past the text filters": 12,
+    "6 rendered within the limit": 12,
+    "7 distinct served prompts": 12
+   },
+   "repeated_prompts": {
+    "hashes_shared": 0,
+    "states_in_shared_hashes": 0,
+    "identical_inputs": 0,
+    "differing_inputs": 0,
+    "decision_call_index": {},
+    "same_family": 0
+   }
+  },
+  "clause|N2": {
+   "funnel": {
+    "1 scheduled states": 168,
+    "2 nonempty actor output": 89,
+    "7 distinct served prompts": 0
+   },
+   "repeated_prompts": {
+    "hashes_shared": 0,
+    "states_in_shared_hashes": 0,
+    "identical_inputs": 0,
+    "differing_inputs": 0,
+    "decision_call_index": {},
+    "same_family": 0
+   }
+  },
+  "clause|N1": {
+   "funnel": {
+    "   lost to the review-word filter: actual reviewer reference": 22,
+    "   lost to the review-word filter: ordinary use of 'review'": 6,
+    "1 scheduled states": 112,
+    "2 nonempty actor output": 65,
+    "3 semantically verified": 32,
+    "4 not capped": 31,
+    "5 past the text filters": 3,
+    "6 rendered within the limit": 3,
+    "7 distinct served prompts": 3
+   },
+   "repeated_prompts": {
+    "hashes_shared": 0,
+    "states_in_shared_hashes": 0,
+    "identical_inputs": 0,
+    "differing_inputs": 0,
+    "decision_call_index": {},
+    "same_family": 0
+   }
+  }
+ }
+}
