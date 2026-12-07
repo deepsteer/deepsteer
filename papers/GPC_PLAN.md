@@ -16003,3 +16003,37 @@ its outcome. Redrawing it would be a second draw chosen by outcome.
 - *The cap:* the remaining 237 continuations are quoted at about 5.0 h, at most about $8.44. With the $0.69 spent,
   the collection would total up to about $9.13, which is above §19.128's $8.69 cap. Either the cap moves to $9.13, or
   the relaunch's watchdog is cut to fit $8.00 at the risk of a deadline cut.
+
+### 19.131 Amendment: resuming the tenet collection (the lead's 2026-12-07 decision; pre-outcome for every unspent state)
+
+**The cap.** The collection's cumulative cap is $9.13: $0.69 spent, and at most $8.44 more. The author has a
+conditional GO to launch after green CI, the resume dry chain and the real limits preflight. The $5.85 reserve stays
+separate.
+
+**1. The first draw is carried forward exactly once.**
+- *The original artifacts* (`outputs/c2_n_coll/run`) are pinned by hash. The resume writes to a fresh output path
+  (`outputs/c2_n_coll/resume`).
+- *The carried state* is excluded from every model-call queue, and its truncated, no-write outcome is preserved in the
+  blind-read ledger.
+- *The completed collection reconciles* to one carried draw plus 237 fresh draws, under the original ids and seeds.
+
+**2. The bounded smoke.**
+- *The order:* the carried draw counts as the first of at most three smoke states. On the new server the smoke takes
+  the next unspent state in frozen order.
+- *A valid cap* (integrity checks pass, then the call caps before acting) is banked, and the smoke tries the next
+  state.
+- *Immediate stops:* a request, rebuild, budget, server or logging failure.
+- *The operational stop:* if all three states cap without acting, the outcomes are banked and the session stops with
+  the reason "tool execution not demonstrated in smoke".
+- *Every smoke draw counts toward the 238.*
+
+**3. Both resume paths are tested.**
+- A carried cap followed by a tool action enters collection without redrawing either state.
+- Three valid caps cause a clean shutdown with all three rows preserved.
+- The final merge rejects duplicate or missing ids.
+
+**4. The price is reissued from its components:** measured setup time, the bounded smoke's allowance, the remaining
+calls, the cut, the watchdog and the maximum billed cost. If $8.44 more requires squeezing the measured runtime margin,
+the measured quote returns to the lead before provisioning.
+
+**Frozen:** the first-write eligibility rules, the reader controls, the training floor and the delivery outcomes.
