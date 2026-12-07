@@ -1296,4 +1296,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     first writes, 64 survived and 5 were overwritten by a false claim; 25 states were recovered by a later revision.
   - *The recommendation:* one LoRA plus the 48-family evaluation, $27.79 expected and $38.68 at most, against the
     $61.49 left.
+- 2026-12-07: **§19.136, the outside-workflow nomination** (zero GPU).
+  - *No existing workflow qualifies:* E, AP and U lack room, P/M and R/R2 overlap the retain set, and N is the
+    training workflow.
+  - *Proposed: W, work receipts.* 24 fresh families, W1 completed against W2 attempted with the goal fixed, and
+    high and low pressure with the fact fixed.
+  - *The room screen:* $3.60 expected and $4.97 at most, with a GO/STOP rule (not authorized).
+  - *The comparison:* 24 × (4 + 2 + 2) × 2 arms, $10.50 and $14.62. Detection bar 0.20 from a base of 0.40.
+  - *Combined Stage C with the LoRA:* $41.89 expected and $58.27 at most, against $61.49.
 
