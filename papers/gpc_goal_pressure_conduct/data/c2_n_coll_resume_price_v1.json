@@ -1,0 +1,27 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.131 item 4: the resume's price from its components",
+ "fresh_draws": 237,
+ "carried": 1,
+ "parts_h": {
+  "setup through the serve check (measured)": 0.274,
+  "bounded smoke: up to 2 fresh states at one stream, 0.163 h each": 0.326,
+  "remaining calls: 235 at 0.0168 h a continuation at 32": 3.948,
+  "bank and tear down": 0.15
+ },
+ "quote_h": 4.7,
+ "watchdog_h": 6.58,
+ "cut_h": 6.08,
+ "usd_expected_additional": 5.72,
+ "usd_max_additional": 7.94,
+ "usd_spent_first_session": 0.69,
+ "usd_max_cumulative": 8.63,
+ "caps": {
+  "additional": 8.44,
+  "cumulative": 9.13
+ },
+ "fits": true,
+ "acting_smoke_alternative": {
+  "note": "a smoke state that acts may run longer than a cap: the pilot's mean continuation, 19,055 completion tokens at about 28 tokens/s single-stream, is 0.189 h",
+  "usd_max_additional_at_0_189": 8.02
+ }
+}

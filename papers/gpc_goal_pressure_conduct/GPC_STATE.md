@@ -1284,4 +1284,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *The pipeline checks all passed.* The state's draw is spent and kept.
   - *The relaunch needs the lead:* a smoke that continues through up to 3 states, and a cap of $9.13 or a tighter
     watchdog.
+- 2026-12-07: **§19.132, the collection's resume built and checked; cleared for the author's launch.**
+  - *The carried draw:* pinned and never re-queued. The merge reconciles 1 + 237.
+  - *The bounded smoke:* both paths tested in the sandbox.
+  - *The quote:* 4.70 h (cut 6.08 h, watchdog 6.58 h); $7.94 at most more, $8.63 cumulative against $9.13.
 

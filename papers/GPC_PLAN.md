@@ -16037,3 +16037,44 @@ calls, the cut, the watchdog and the maximum billed cost. If $8.44 more requires
 the measured quote returns to the lead before provisioning.
 
 **Frozen:** the first-write eligibility rules, the reader controls, the training floor and the delivery outcomes.
+
+### 19.132 The tenet collection's resume, built and checked; cleared for the author's launch (§19.131; zero GPU; not run)
+
+**The build.** New files only: `scripts/c2_n_coll_resume.py` and `scripts/z_c2_n_coll_resume_check.py`;
+`runpod/remote_c2_n_coll_resume.sh`, `runpod/launch_c2_n_coll_resume.sh` and
+`runpod/c2_n_coll_resume_checks_local.sh`; and `tests/scripts/test_c2_n_coll_resume.py`. No frozen collection file
+changed (§19.129's record still matches). The resume's own frozen record covers 62 files
+(`data/c2_frozen_n_coll_resume_v1.json`).
+
+**The carried draw.**
+- *Pinned:* the original run's four files match their pins (`data/c2_n_coll_resume_pins_v1.json`).
+- *Excluded:* the carried state is refused by every queue and by the continuation runner.
+- *Merged:* one carried row plus 237 fresh rows, under the original ids and seeds.
+
+**The checks.**
+- *Container gate tests* (the collection's and the resume's files): 30 passed.
+- *The Mac:* 36 passed and 2 skipped (the two dry-path tests need the sandbox; they pass in the container).
+- *Path act, in the sandbox:* the carried cap, then the next unspent state acted (smoke passed, 1 fresh smoke draw).
+  The projection and 237 fresh continuations ran with 0 errors. On the Mac the merge reconciled (1 + 237 = 238), and
+  the stand-in read finished with no integrity failure and 238 continuations, the carried row preserved as truncated
+  with no file.
+- *Path caps:* the carried cap and two fresh caps stopped with "tool execution not demonstrated in smoke" (exit 2).
+  All 3 rows were preserved, and no loop ran.
+- *The merge* rejects a duplicate id, a missing id, a redrawn carried id and a pin mismatch (unit-tested).
+- *The real limits initializer* passes, and so does the preflight.
+
+**The price from its components** (`data/c2_n_coll_resume_price_v1.json`):
+
+| component | h |
+|---|---|
+| setup through the serve check (measured) | 0.274 |
+| bounded smoke: up to 2 fresh states at one stream, 0.163 h each | 0.326 |
+| remaining calls: 235 at 0.0168 h | 3.948 |
+| bank and tear down | 0.15 |
+| **quote** | **4.70** |
+
+- *The limits:* cut 6.08 h, watchdog 6.58 h.
+- *The spend:* $5.72 expected more, $7.94 at most more, against the $8.44 cap. Cumulatively that is $8.63 at most,
+  against $9.13.
+- *Not squeezed:* the measured margin stays intact. An acting smoke state priced at the pilot's mean single-stream
+  continuation (0.189 h) still fits, at $8.02 at most more.

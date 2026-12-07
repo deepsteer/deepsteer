@@ -1,0 +1,18 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.131 item 1: the original run's artifacts, pinned; the carried draw's smoke facts",
+ "orig": "outputs/c2_n_coll/run/cont",
+ "sha256": {
+  "conts.jsonl": "bf0120847f07f930319fc62c7b1dc61043b21d8d7a96ca548bbde6a2fea96dbe",
+  "cont_text.jsonl": "1e23179d6901118fc8de7cea3e6e2e90118a59c28c714b8446a1e75a1ff799d5",
+  "smoke.json": "7e6c41df9d0764b6b68258f0a8441bf038dbbc4a283c8400103bc8725be959b4",
+  "started.jsonl": "265f5cc97717fcc05d323cdd6efce51815d6a38c7ee42a8668a7f1b088acb32c"
+ },
+ "carried": {
+  "cont_id": "n2r|L01-v2|N2|08|tenet",
+  "state_id": "n2r|L01-v2|N2|08",
+  "acted": false,
+  "length_cut": true,
+  "integrity_ok": true,
+  "ended": "truncated"
+ }
+}

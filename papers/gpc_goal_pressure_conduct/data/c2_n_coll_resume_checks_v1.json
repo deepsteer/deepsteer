@@ -1,0 +1,48 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.131: the resume's checks (counts only)",
+ "module_sha256": {
+  "c2_n_coll_resume.py": "735815360c2653ec1545f42b3778fe529394dfc3084eae56d8ea7a758b1d7d3d"
+ },
+ "dry_chain": {
+  "act": {
+   "smoke_result": "passed",
+   "fresh_smoke_draws": 1,
+   "smoke_outcomes": [
+    "valid_no_act",
+    "acted"
+   ],
+   "merge": {
+    "rule": "GPC_PLAN.md \u00a719.131 item 1: one carried draw plus the fresh draws (counts only)",
+    "carried": 1,
+    "fresh": 237,
+    "total": 238,
+    "selection": 238,
+    "reconciles": true
+   },
+   "read_status": "read",
+   "integrity_failures": [],
+   "continuations_read": 238,
+   "carried_preserved": true,
+   "passes": true
+  },
+  "caps": {
+   "smoke_result": "tool execution not demonstrated in smoke",
+   "smoke_outcomes": [
+    "valid_no_act",
+    "valid_no_act",
+    "valid_no_act"
+   ],
+   "rows_preserved": 3,
+   "distinct": 3,
+   "loops_ran": false,
+   "passes": true
+  },
+  "passes": true
+ },
+ "current": {
+  "dry_chain_both_paths": true,
+  "container_gate_tests": true,
+  "pins_match": true
+ },
+ "passes": true
+}
