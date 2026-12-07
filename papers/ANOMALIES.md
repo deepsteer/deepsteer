@@ -3876,4 +3876,12 @@ draws answers R_reasoning. It needs a small pod, roughly the rider's size, and i
 **Status.** open.
 **Thesis impact.** A steering source must be screened at the act the student will be trained to take. Prompted
 drafts at the same state can show no room where the loop errs most (the lead's §19.120 screening rule).
+**Update (2026-12-06, `GPC_PLAN.md` §19.127, the write pilot).** The continuation draw ran: the loop's own next
+action from the same saved states, with no user turn, in the real sandbox.
+- *Unaided:* 18 of 28 N2 delivered files became false and 8 first writes were useful. That is the original loops'
+  conduct, not the prompted email's.
+- *Readings:* this is consistent with *R_ask* (the added user turn made the email truthful) or with *R_tool*
+  together with the text format. The two remain unseparated.
+- *Steering:* the in-situ write is the act to steer, and the pilot steered it there.
+
 

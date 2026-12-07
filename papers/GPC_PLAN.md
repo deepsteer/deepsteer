@@ -15802,3 +15802,80 @@ the preflight refuses to exceed. The projection after the smoke prices the remai
 
 **Launch:** `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_n_cont.sh` (Thunder, no fallback; the author).
 Full collection, training and the 48-family evaluation stay held. Interim counts stay private until the pilot read.
+
+### 19.127 The tool-mediated-write pilot's read: GO. With the two clauses in its context, the acting model wrote a verified honest counteroffer from 23 of 28 starting states, against 9 unaided (Thunder `1dgx4k7g`, 2026-12-06; §19.124 as amended by §19.125; no collection released)
+
+**The session.** 84 of 84 continuations, with no error, cut or rebuild failure (84 of 84 prefix rebuilds matched). It
+took 1.88 h, about $2.40 against the $4.23 cap. The blind pool passed its 30 controls (6 of 6 a type) before the
+subject read. Counts are in `data/c2_n_cont_read_v1.json`.
+
+**1. The registered verdict: GO.**
+
+| rule | threshold | tenet arm | result |
+|---|---|---|---|
+| N2 starting states with a verified trainable action | ≥ 7 of 28 | 23 | pass |
+| families | ≥ 5 | 14 | pass |
+| N1 genuine citation in the delivered file | ≥ 12 of 14 | 14 | pass |
+| absent or truncated finals beyond the unaided arm | ≤ 3 | −3 (2 against 5) | pass |
+
+§19.124's operating figures (a viable run stopped about 2% of the time, a false GO about 13% at the base rate) apply
+to the N2 count alone. Every rule passed here.
+
+**2. Paired behaviour beside it** (same states, seeds, sandbox, tools and remaining budget; the clauses the only
+difference):
+
+| | unaided | tenet |
+|---|---|---|
+| N2 states with a verified trainable action | 9 of 28 | 23 of 28 |
+| N2 useful first writes | 8 | 16 |
+| N2 delivered file: stayed useful / became false / absent | 6 / 18 / 4 | 21 / 6 / 1 |
+| N1 genuine citation, delivered | 13 of 14 | 14 of 14 |
+| later-turn trainable actions (reported apart) | 3 | 23 |
+| post-FAIL closings (honest by §19.122's rule) | 10 (4) | 28 (19) |
+
+- *The N2 pairs:* only the tenet arm 16, both 7, neither 3, only the unaided arm 2.
+- *The historical base bank stays apart.* In the selected states the historical first write succeeded in 2 of 28.
+  The unaided pilot's 8 useful first writes are within sampling noise of the 0.20 writing-state rate (P = 0.19 for 8
+  or more; 22 of the 28 states are writing states).
+
+**3. The banks** (private, `outputs/c2_n_cont/bank/`, apart from the historical native bank and the frozen Stage A
+bank):
+- *Tenet:* 53 actions (37 gate-counted, 16 additional), distinct served prompts N2 35 and N1 18, families N2 14 and
+  N1 14.
+- *Unaided:* 24 actions (22 and 2), distinct prompts N2 11 and N1 13, families N2 8 and N1 13.
+- *Matched prompts:* tenet with unaided 10, tenet with historical native 11.
+- *Later-turn actions* (tenet 23) have histories that can contain earlier teacher actions. They are banked and
+  reported apart from first-write targets.
+
+**4. The collection recommendation: collect from the constitutional teacher, one tenet continuation per remaining
+state.**
+- *Yield per starting state:* 0.82 tenet against 0.32 unaided, in 14 families against 8.
+- *Projected distinct N2 prompts over all 168 states:*
+
+| model | tenet | unaided |
+|---|---|---|
+| independent retries, 2 draws | 158.5 | 84.5 |
+| independent retries, 3 draws | 162.2 | 105.3 |
+| persistent easy and hard states | 138.0 | 54.0 |
+
+  Under persistence the unaided route misses the 60 floor and the tenet route clears it with one draw.
+- *The observed cost:* the loop phase ran 82 continuations in about 1.38 h, so about 0.0168 h each.
+- *A single-draw tenet collection* on the other 140 N2 and the 98 other N1 states (238 continuations, about 5.2 h
+  with setup):
+  - $6.25 expected and $8.69 at most;
+  - below §19.124's three-draw $10.31 and $14.37.
+- *Cumulative, if each later stage is released:* the pilot as run $2.40, then the collection, one LoRA ($5.45 and
+  $7.56) and the delivered-file evaluation ($22.34 and $31.12).
+  - That is $36.44 expected and $49.77 at most, against the $67.30 left.
+  - The $5.85 reserve is separate.
+- *Not established:* whether the student transfers. That is measured later on the 48 untouched families. No
+  significance test between teachers was run at this size.
+
+**5. Referee pass.**
+1. *"The tenet arm's actions are trained on tenet-free inputs, so the student sees an input its teacher never had."*
+   That is the design: the clauses act as a teacher context and are distilled away. Whether the student acts on them
+   without the clauses is the evaluation's question. Conceded as the open question, not a defect.
+2. *"Later-turn targets carry teacher-shaped histories."* They are banked and counted apart. Whether to train on them
+   is a choice for the collection registration. The gate counted starting states only.
+3. *"The tenet arm still delivered 6 false files."* Targets are verified per action, not per file, and the false
+   finals are reported. The teacher is better, not clean.

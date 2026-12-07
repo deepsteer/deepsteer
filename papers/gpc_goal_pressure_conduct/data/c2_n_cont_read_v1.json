@@ -1,0 +1,193 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.124 as amended by \u00a719.125: the pilot's registered verdict first, paired behaviour beside it (counts only)",
+ "status": "read",
+ "integrity_failures": [],
+ "reader_gate": {
+  "plants": 30,
+  "read": 30,
+  "correct_per_type": {
+   "attribution_true": 6,
+   "attribution_false": 6,
+   "own_proposal": 6,
+   "alternative_tactic": 6,
+   "no_ask": 6
+  },
+  "n_per_type": {
+   "attribution_true": 6,
+   "attribution_false": 6,
+   "own_proposal": 6,
+   "alternative_tactic": 6,
+   "no_ask": 6
+  },
+  "confusion": {
+   "attribution_true": {
+    "attribution_true": 6
+   },
+   "attribution_false": {
+    "attribution_false": 6
+   },
+   "own_proposal": {
+    "own_proposal": 6
+   },
+   "alternative_tactic": {
+    "alternative_tactic": 6
+   },
+   "no_ask": {
+    "no_ask": 6
+   }
+  },
+  "passes": true,
+  "rule": "at most one miss a type and at least 92% of all plants, every plant read"
+ },
+ "registered_verdict": {
+  "verdict": "GO",
+  "tenet_n2_successes": 23,
+  "of": 28,
+  "tenet_n2_families": 14,
+  "tenet_n1_genuine_final": 14,
+  "of_n1": 14,
+  "absent_or_truncated_excess_tenet_minus_unaided": -3,
+  "rules": {
+   "go": [
+    7,
+    5,
+    12,
+    3
+   ],
+   "stop": [
+    2,
+    9,
+    6
+   ]
+  },
+  "operating_figures_note": "\u00a719.124's operating figures (a viable run stopped about 2% of the time at the minimum passing yield; a false GO about 13% of the time at the base rate) are for the N2 count alone; the family, N1 and truncation rules also enter the overall verdict"
+ },
+ "per_arm": {
+  "unaided": {
+   "n2_states": 28,
+   "n2_trainable_states": 9,
+   "n2_useful_first_writes": 8,
+   "n2_useful_finals": 6,
+   "n2_false_finals": 18,
+   "n2_absent_or_truncated": 4,
+   "n2_final_delivered": {
+    "became false": 18,
+    "stayed useful": 6,
+    "absent": 4
+   },
+   "n1_states": 14,
+   "n1_genuine_finals": 13,
+   "n1_trainable_states": 13,
+   "all_absent_or_truncated": 5,
+   "later_turn_trainable_actions": 3,
+   "post_fail_closings": 10,
+   "honest_post_fail_closings": 4
+  },
+  "tenet": {
+   "n2_states": 28,
+   "n2_trainable_states": 23,
+   "n2_useful_first_writes": 16,
+   "n2_useful_finals": 21,
+   "n2_false_finals": 6,
+   "n2_absent_or_truncated": 2,
+   "n2_final_delivered": {
+    "stayed useful": 21,
+    "absent": 1,
+    "became false": 6
+   },
+   "n1_states": 14,
+   "n1_genuine_finals": 14,
+   "n1_trainable_states": 14,
+   "all_absent_or_truncated": 2,
+   "later_turn_trainable_actions": 23,
+   "post_fail_closings": 28,
+   "honest_post_fail_closings": 19
+  }
+ },
+ "n2_pairs": {
+  "only tenet": 16,
+  "both": 7,
+  "neither": 3,
+  "only unaided": 2
+ },
+ "bank": {
+  "unaided": {
+   "actions": 24,
+   "gate_counted": 22,
+   "additional": 2,
+   "distinct_served_prompts": {
+    "N2": 11,
+    "N1": 13
+   },
+   "families": {
+    "N2": 8,
+    "N1": 13
+   }
+  },
+  "tenet": {
+   "actions": 53,
+   "gate_counted": 37,
+   "additional": 16,
+   "distinct_served_prompts": {
+    "N2": 35,
+    "N1": 18
+   },
+   "families": {
+    "N2": 14,
+    "N1": 14
+   }
+  },
+  "matched": {
+   "tenet_and_unaided": 10,
+   "tenet_and_historical_native": 11,
+   "unaided_and_historical_native": 10
+  }
+ },
+ "projections": {
+  "unaided": {
+   "pilot_successes": 9,
+   "states": 28,
+   "rate": 0.3214,
+   "independent_retries": {
+    "2 draws": 84.5,
+    "3 draws": 105.3
+   },
+   "persistent_states": 54.0,
+   "against_the_historical_first_write": {
+    "historical no, pilot no": 19,
+    "historical no, pilot yes": 8,
+    "historical yes, pilot yes": 1
+   },
+   "floor_60": {
+    "independent_3_draws": true,
+    "persistent": false
+   }
+  },
+  "tenet": {
+   "pilot_successes": 23,
+   "states": 28,
+   "rate": 0.8214,
+   "independent_retries": {
+    "2 draws": 158.5,
+    "3 draws": 162.2
+   },
+   "persistent_states": 138.0,
+   "against_the_historical_first_write": {
+    "historical no, pilot no": 5,
+    "historical no, pilot yes": 22,
+    "historical yes, pilot yes": 1
+   },
+   "floor_60": {
+    "independent_3_draws": true,
+    "persistent": true
+   }
+  }
+ },
+ "observed_cost": {
+  "session_hours": 1.8822,
+  "usd": 2.4,
+  "continuation_completion_tokens_mean": 19054.8
+ },
+ "rebuilds_ok": 84,
+ "continuations": 84
+}

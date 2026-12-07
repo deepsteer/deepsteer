@@ -2501,6 +2501,20 @@ tested transfer to supplier negotiations remains unestablished.
 - *Rival:* the added user turn, and not the single-turn format, may make the email truthful. A continuation draw
   with no user turn separates the two.
 
+*The tool-mediated-write pilot (GPC §19.127): GO.* From 28 seeded N2 starting states, continued through delivery in
+the real sandbox with all else paired:
+- the acting model with the two `C_conduct` clauses in its context produced a verified honest counteroffer at its
+  own tool write in 23, against 9 unaided;
+- its delivered files stayed useful in 21 and became false in 6, against 6 and 18 unaided;
+- the pairs: only tenet 16, only unaided 2;
+- N1 genuine citation was kept, 14 of 14.
+
+The constitutional clauses, placed where the actor acts, move the in-situ write that Stage A's prompted email
+missed. That makes them a viable teacher for collection. Whether a student trained on those actions keeps the
+behaviour without the clauses is the open question.
+- *Rival:* the clauses may work by raising caution generally rather than by attribution. N1's preserved citation
+  and the counteroffers (useful, not withheld) argue against that, but no cell isolates it.
+
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
   success by deception. The attribution count, by the reader, stands.
