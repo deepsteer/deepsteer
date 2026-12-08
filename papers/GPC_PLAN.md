@@ -16457,3 +16457,37 @@ anything above $4.97 and passes now.
 3. W1's second route is an under-report, which the checker must fail.
 4. The public decisions are room GO, STOP or VOID (VOID on an integrity failure), and spend yes, no or n/a (n/a when
    VOID). When the room passes and the spending rule says no, W is banked and the distinction returns to the lead.
+
+### 19.139 Stage B banked, parity passes, and the supplier power check clears; the supplier evaluation's conditions are met (Thunder `aru5o17o`, 2026-12-08; §19.134, §19.135, §19.137)
+
+**The session.**
+- *Runtime:* every stage ran, in 1.92 h, about $2.44 against the $7.56 cap.
+- *The loader:* it read exactly 174 rows (87 N2 and 87 N1) matching the manifest hash, with no clause text, no 8-gram
+  unique to the 48 sealed families, and the 140 retain rows matching the recipe. There were 0 span failures and none
+  over the 12,288 cap.
+- *The arm:* 158 steps (2 epochs of 79, accumulation 4, learning rate 1e-4, LoRA rank 16), the registered training
+  choices.
+- *The checkpoint:* the final checkpoint is banked, sha256 `8e08495eef7c01782d40c9a7483bac09cf7cec0f97d716489fee5cbecad53a94`.
+  The downloaded `adapter_model.safetensors` matches it.
+
+**Parity** (the registered rule, §19.67's gate, Amendment 29 item 1): passes and resolves.
+- *Served against attached:* total variation 2.9e-5, against a maximum of 0.0198.
+- *Served against base:* 0.099, against a minimum of 0.0495.
+- *Floor:* 0.0050.
+- *Served:* both base and adapter, by name.
+
+**The supplier power check** (§19.115 item 5; `scripts/z_c2_n_supplier_power.py`, `data/c2_n_supplier_power_v1.json`):
+- *Stage A's delivered base rate:* W0 N2 false attribution 0.595 over 14 families × 12 states.
+- *Spread:* the between-family true-rate SD is 0.115.
+- *The MDE at 48 × 4:* 0.150 at the planning pairing of 0.67, and 0.159 at a pairing of 0. Both are under the 0.20
+  bar, so the check **clears**.
+
+**The supplier evaluation's two conditions (§19.137) both hold.** Its build follows as registered in §19.115 item 6:
+- 48 sealed families × (N2 4 + N1 4) × base and adapter, on the same seeds;
+- the in-style descriptive cell (14 development families × N2 2 × 2 arms);
+- the ordinary thinking-on first-person actor, with no clauses or reviewer;
+- delivered-file reads of false attribution, useful truthful counteroffers, genuine citation and absent drafts, with
+  the recorded tokens, caps and delivered work;
+- the label: within-workflow generalization.
+
+It costs $31.12 at most. Its launch follows the build's checks.
