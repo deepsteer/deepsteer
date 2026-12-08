@@ -1339,4 +1339,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   supplier verdict; supplier sessions 1 and 2 continue; a seller-side buyer-interest screen comes back only on a
   clean supplier win. The prior handoff's reconciliation and capped-file clarifications, and the buyer-interest task
   text, have not reached the session.
+- 2026-12-08: **§19.143, the lead's clarifications.**
+  - *Reconciliation:* session 2 waits until each of the 412 session-1 ids appears exactly once in loops, text and
+    requests, with no extras and no errors (`z_c2_n_eval_reconcile.py`, ids only).
+  - *Capped files:* the delivered file is scored, and caps are shown with and without a file.
+  - *The buyer-interest candidate* is designed and held for the favorable supplier branch.
 
