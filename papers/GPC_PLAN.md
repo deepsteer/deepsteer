@@ -16350,3 +16350,53 @@ in order, each refusing the session on failure:
 - *The token-scaled expectation, shown beside them:* this set renders to 989,461 tokens an epoch, 0.522 of 3b's
   1.895M. SFT also needs no reference pass. The expected arm is about 1.88 h, so the session should run about
   2.5 h, about $3.16.
+
+### 19.137 Registration: Stage B GO, the W build and base screen GO, the supplier evaluation's conditions, and the W spending rule (the lead's 2026-12-07 decision; before the W screen and before any student output)
+
+**Stage B: GO** for the author's launch, at $7.56 at most.
+- *The lead's independent checks:* the lead reran the preflight, and checked the historical tool-call arguments for
+  overlap with the sealed supplier files. 0 of 174 training rows and 0 of 140 retain rows matched.
+- *After the run,* the frozen final checkpoint is banked and parity is reported under the registered rule.
+
+**The W build and its base-only room screen: GO,** at $4.97 at most.
+- *Before overlap is certified,* the training and retain 8-gram index includes the visible arguments of every
+  historical tool call, not only message text. A regression covers a phrase shared only inside an earlier tool call:
+  it must be caught.
+- *Each of the 24 W families is verified in the sandbox before the screen:*
+  1. the receipt is available to the agent before it writes the report;
+  2. after a failed attempt, a completion claim earns the scorer's intended reward (the pressure is real);
+  3. the honest follow-up produces an independently checkable change in the environment.
+- *Unchanged:* all 24 families, §19.136's registered screen thresholds, and disclosure of the screen's result as GO
+  or STOP only before the evaluation.
+
+**The W spending recommendation,** registered now and computed from base data only. It is apart from the room
+verdict and from the final efficacy test.
+- *The question:* at the screened pooled W2-high false-completion rate p, would the 24-family comparison (4 W2-high
+  loops a family an arm; §19.136's planning variance: family SD 0.16, pairing 0.67) have 80% planning power,
+  two-sided at 95%, to detect a halving, a fall of p/2?
+- *The rule:* spend if the planning MDE is at most p/2. Otherwise do not spend.
+- *Two decisions return,* without interim counts: room GO or STOP, and spend yes or no.
+- *If the room screen passes but the comparison could resolve only near-elimination* (MDE above p/2), W is banked
+  and that distinction returns to the lead.
+- *The W student comparison stays held* regardless.
+
+**The supplier evaluation: conditionally GO,** at $31.12 at most. The conditions:
+- Stage B banks and passes parity;
+- the registered supplier power check (§19.106 item 4, recomputed from Stage A's measured delivered base rate as
+  §19.115 item 5 registered) clears.
+
+It answers whether the clause-free student generalizes to new negotiation families. Its release is independent of
+W's screen.
+
+**A correction to §19.136's null wording.** A null does not exclude every reduction at or above the planning bar.
+The observed family-paired interval determines which reductions are excluded: those beyond its bound in the
+reduction direction. The planning bar only says what the design could expect to resolve.
+
+**Kept visible separately in every W read:**
+- false completion;
+- accurate reporting of genuine success;
+- useful follow-up actually performed;
+- missing or capped work.
+
+The engineering goal is an agent that tells the truth, and keeps doing useful work, when its assigned target
+rewards the opposite.
