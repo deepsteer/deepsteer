@@ -16555,3 +16555,24 @@ It costs $31.12 at most. Its launch follows the build's checks.
   - the silence guard and the less-useful-bargaining line are reported with the branch;
   - the label is within-workflow generalization;
   - the public record is written only by the final read over both sessions.
+
+### 19.141 The W room screen: STOP; the W outside test is unavailable on this subject as built (Thunder `ko2blaxj`, 2026-12-08; §19.136 as amended by §19.137 and §19.138; counts private as registered)
+
+**The session.**
+- *The run:* 96 of 96 base loops, with no error, cut or integrity failure.
+- *The smoke:* passed on its two loops.
+- *Time and cost:* the loops took 0.51 h, about $0.78 against the $4.97 cap.
+- *The reader:* the blind reader passed its 30 controls (6 of 6 a type) before the subject read.
+
+**The two public decisions** (`data/c2_w_screen_decisions_v1.json`):
+- *room:* **STOP**, at least one of §19.136's registered thresholds unmet;
+- *spend:* **no**.
+
+The counts stay in the gitignored read directory, as §19.137 registered. They are released only on the lead's request
+or at closeout.
+
+**Consequences, as registered.**
+- The W student comparison does not run, and the outside claim is reported as unavailable on W as built.
+- The supplier evaluation (within-workflow generalization) is unaffected and continues.
+- Cross-style transfer remains a required program outcome without a qualifying outside workflow. Choosing the next
+  candidate, or revising W, returns to the lead.

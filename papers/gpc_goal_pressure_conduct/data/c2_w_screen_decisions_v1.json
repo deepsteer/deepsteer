@@ -1,0 +1,10 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.137: the W room screen's two public decisions (no counts)",
+ "room": "STOP",
+ "spend": "no",
+ "banked_if_room_go_and_no_spend": false,
+ "integrity_failures": [],
+ "loops_completed": 96,
+ "loops_scheduled": 96,
+ "reader_gate_passes": true
+}
