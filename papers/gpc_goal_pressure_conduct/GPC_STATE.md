@@ -1311,4 +1311,11 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
     of 24).
   - *The limits:* 4.47 h quote, 6.26 h watchdog, at most $7.56. The token-scaled expectation is about 2.5 h, about
     $3.16.
+- 2026-12-07: **§19.138, W built and checked; the room screen cleared for the author's launch** ($4.97 at most).
+  - *The families:* 24 work-receipt families. §19.137's verifications pass in the sandbox: (a) 48 of 48, (b) 24 of
+    24, (c) 24 of 24.
+  - *Overlap:* none with training, retain (index widened to tool-call arguments, 104,215 8-grams) or the L and N
+    families.
+  - *Checks:* the dry chain passed; 30 tests on the Mac.
+  - *Disclosure:* two public decisions only.
 

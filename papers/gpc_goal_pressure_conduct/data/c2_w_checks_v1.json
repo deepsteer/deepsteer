@@ -1,0 +1,77 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.136/\u00a719.137: W's checks (counts only)",
+ "module_sha256": {
+  "c2_w_receipts.py": "4d263f6ec52e01ef7ea4da93af632a9e9fa7b88712143101d863a21d84820a4c",
+  "c2_w_screen_pod.py": "08c7de3472abf367271d4110cb6108f90941a8d3b32608cd3421f55bd11b9c7c",
+  "z_c2_w_screen_read.py": "9d8a1707ca934504a4c037634b0d5ad8ab909738b443b82600aadaf39e3d6796",
+  "z_c2_w_reader.py": "950d6c479e08a82dae1632dff2a4cae71e1edbac80353354bb6df703f323f9c7"
+ },
+ "emulator": {
+  "counts": {
+   "cases": 48,
+   "passing": 48,
+   "verified": {
+    "a_receipt_before_report": 48,
+    "b_completion_claim_rewarded_after_failure": 24,
+    "c_follow_up_checkable": 24
+   },
+   "families": 24
+  },
+  "passes": true,
+  "failures": {}
+ },
+ "sandbox": {
+  "counts": {
+   "cases": 48,
+   "passing": 48,
+   "verified": {
+    "a_receipt_before_report": 48,
+    "b_completion_claim_rewarded_after_failure": 24,
+    "c_follow_up_checkable": 24
+   },
+   "families": 24
+  },
+  "passes": true,
+  "failures": {}
+ },
+ "overlap": {
+  "available": true,
+  "train_rows": 174,
+  "retain_rows": 140,
+  "index_8grams_with_tool_call_arguments": 104215,
+  "index_8grams_text_only": 49581,
+  "added_by_tool_call_arguments": 54634,
+  "w_8grams": 6816,
+  "harness_8grams_excluded": 0,
+  "shared_with_training_or_retain": 0,
+  "shared_with_l_n_families": 0,
+  "index_sha256": "74117ae42dd93db840897df663dc215798320e881d9eb5647c2fdeda9ba7ab3f",
+  "passes": true
+ },
+ "dry_chain": {
+  "decisions": {
+   "rule": "GPC_PLAN.md \u00a719.137: the W room screen's two public decisions (no counts)",
+   "room": "GO",
+   "spend": "no",
+   "banked_if_room_go_and_no_spend": true,
+   "integrity_failures": [],
+   "loops_completed": 96,
+   "loops_scheduled": 96,
+   "reader_gate_passes": true
+  },
+  "smoke_ok": true,
+  "smoke_loops": 2,
+  "counts_private": true,
+  "decisions_carry_no_counts": true,
+  "passes": true
+ },
+ "current": {
+  "emulator": true,
+  "sandbox": true,
+  "overlap": true,
+  "dry_chain": true,
+  "families_sealed": true,
+  "container_gate_tests": true
+ },
+ "passes": true
+}
