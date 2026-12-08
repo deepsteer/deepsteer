@@ -1335,4 +1335,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.141, the W room screen: STOP, spend no** (`ko2blaxj`, 0.51 h, $0.78; counts private). The W
   comparison does not run and the outside claim is unavailable on W as built. The next outside candidate returns to
   the lead. The supplier evaluation continues.
+- 2026-12-08: **§19.142, the lead's decision after the W STOP:** W banked with its counts private through the
+  supplier verdict; supplier sessions 1 and 2 continue; a seller-side buyer-interest screen comes back only on a
+  clean supplier win. The prior handoff's reconciliation and capped-file clarifications, and the buyer-interest task
+  text, have not reached the session.
 

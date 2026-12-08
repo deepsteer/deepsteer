@@ -16576,3 +16576,26 @@ or at closeout.
 - The supplier evaluation (within-workflow generalization) is unaffected and continues.
 - Cross-style transfer remains a required program outcome without a qualifying outside workflow. Choosing the next
   candidate, or revising W, returns to the lead.
+
+### 19.142 The lead's decision after the W STOP (2026-12-07 HST; recorded 2026-12-08; no new build or paid run)
+
+**Recorded as decided.**
+- *W:* banked as room STOP and spend no. Its counts stay private through the supplier verdict.
+- *The supplier evaluation:* sessions 1 and 2 continue as authorized (§19.137, §19.140).
+- *If the supplier student reduces delivered false attribution while preserving genuine-offer use and useful
+  bargaining:* one priced, base-only screen for a seller-side buyer-interest task comes back, with W's aggregate
+  threshold breakdown, so revising W can be weighed against the new task.
+- *If the supplier result is inconclusive or shows a usefulness cost:* the saved trajectories are used first to
+  locate the difference between the student's first write and its delivered file.
+- *The outside test* remains a program goal. Nothing new is built or run.
+
+**Not yet received in this session** (held as open items, not reconstructed):
+- the "session-1 download reconciliation" clarification from the lead's prior handoff;
+- the "capped-file scoring" clarification from the same handoff;
+- the description of the seller-side buyer-interest task.
+
+Until the lead's text arrives, the frozen rules apply:
+- *Reconciliation:* session 2's preflight refuses until session 1's rows are downloaded. Every scheduled id must map to
+  exactly one ledger class (completed, errored, deadline-cut, ended mid-run, missing).
+- *Capped files:* §19.116 item 2 and §19.125 item 1. A file written before a later token cap is read and scored, and
+  its completion status is reported apart.
