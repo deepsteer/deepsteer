@@ -1,0 +1,68 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.115 item 6 (\u00a719.139): the supplier evaluation's checks (counts only)",
+ "module_sha256": {
+  "c2_n_eval.py": "14b12c92a35ca4fede3256a0d4d604de29c28309ed9ef50d0a0815a963dc7de1",
+  "c2_n_eval_pod.py": "fda5cb80279849ac04db7bff13ac63024830832cf0ac5c6fae9559d46d5d2b53",
+  "z_c2_n_eval_read.py": "b25ba685e10adc52efe71ba0644d35d72692c6b5d39cf2b615ce819d93f6911a"
+ },
+ "dry_chain": {
+  "act": {
+   "status": "transfer",
+   "integrity_failures": [],
+   "ledger": {
+    "scheduled": 824,
+    "completed": 824,
+    "errored": 0,
+    "deadline_cut": 0,
+    "ended_mid_run": 0,
+    "missing": 0
+   },
+   "branch": "transfer",
+   "smoke": [
+    "passed",
+    "passed"
+   ],
+   "passes": true
+  },
+  "caps": {
+   "result": "tool execution not demonstrated in smoke",
+   "smoke_draws": 4,
+   "rows_preserved": 4,
+   "loops_ran": false,
+   "passes": true
+  },
+  "passes": true
+ },
+ "checks": {
+  "renders_pass": true,
+  "schedule_frozen": true,
+  "clean_prompts": {
+   "cells": 110,
+   "hits": [],
+   "passes": true
+  },
+  "overlap": {
+   "available": true,
+   "train_rows": 174,
+   "retain_rows": 140,
+   "index_8grams_with_tool_call_arguments": 104215,
+   "sealed_only_8grams": 6238,
+   "shared": 0,
+   "passes": true
+  },
+  "adapter_is_the_banked_one": true,
+  "hf_parity_side_present": true
+ },
+ "current": {
+  "dry_chain_both_paths": true,
+  "container_gate_tests": true,
+  "renders_pass": true,
+  "schedule_frozen": true,
+  "clean_prompts": true,
+  "overlap_zero": true,
+  "adapter_is_the_banked_one": true,
+  "hf_parity_side_present": true,
+  "price_fits": true
+ },
+ "passes": true
+}

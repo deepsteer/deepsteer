@@ -1325,4 +1325,10 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   - *The supplier power check clears:* MDE 0.150 (0.159 at a pairing of 0) against the 0.20 bar, from Stage A's
     0.595 delivered base rate.
   - The supplier evaluation's conditions hold, and its build is next ($31.12 at most).
+- 2026-12-08: **§19.140, the supplier evaluation built and checked; cleared for launch.**
+  - *The design:* 824 loops (the 48 sealed families × N2/N1 × base and adapter, plus the in-style cell) in two
+    balanced sessions.
+  - *The checks:* the adapter hash fails closed, no clause or reviewer text appears, and the sealed-only 8-gram
+    overlap is 0. The dry chain ran both smoke paths.
+  - *The price:* $15.08 at most a session, $30.16 for both (expected $20.94).
 

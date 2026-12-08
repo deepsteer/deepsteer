@@ -1,0 +1,30 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.115 item 6 (\u00a719.139): the supplier evaluation's price from measured components",
+ "loops_per_session": 412,
+ "sessions": 2,
+ "parts_h": {
+  "setup through the two-arm server, its check and the gate (measured)": 0.35,
+  "bounded smoke: up to 2 pairs at 2 at once, 0.3 h a pair": 0.6,
+  "the 412 loops' tokens at 1,264,000 an hour (measured)": 7.681,
+  "allowance (not measured): 10% on the adapter arm's loop hours": 0.384,
+  "bank and tear down (in-session serve-down, measured)": 0.0
+ },
+ "quote_h": 9.02,
+ "watchdog_h": 12.63,
+ "cut_h": 12.13,
+ "usd_expected_per_session": 10.47,
+ "usd_max_per_session": 15.08,
+ "usd_expected_total": 20.94,
+ "usd_max_total": 30.16,
+ "cap_total": 31.12,
+ "fits": true,
+ "inputs": {
+  "throughput_tokens_per_h": 1264000,
+  "tokens_a_loop": {
+   "T2": 28771,
+   "T1": 17600,
+   "I2": 28771
+  },
+  "adapter_allowance": 0.1
+ }
+}

@@ -16491,3 +16491,67 @@ anything above $4.97 and passes now.
 - the label: within-workflow generalization.
 
 It costs $31.12 at most. Its launch follows the build's checks.
+
+### 19.140 The supplier evaluation built and checked; cleared for the author's launch (§19.115 item 6; §19.139; zero GPU; not run)
+
+**The build:**
+- *Modules:* `scripts/c2_n_eval.py` (the design, frozen schedule, loop and renders), `c2_n_eval_pod.py` (the pod
+  stages), `z_c2_n_eval_read.py` (the read) and `z_c2_n_eval_check.py` (price, checks, freeze, preflight).
+- *Runners:* `runpod/remote_c2_n_eval.sh`, `launch_c2_n_eval.sh` and `c2_n_eval_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_n_eval.py`.
+- *Frozen records:* the schedule (`data/c2_n_eval_schedule_v1.json`, 824 loops), the renders (110 cells), the price,
+  the checks and the frozen record (48 files).
+
+**The design as registered:**
+- the 48 sealed families × (N2 4 + N1 4) × base and adapter;
+- the in-style cell, 14 development families × N2 2 × 2 arms, on fresh seeds;
+- two sessions of 412 loops, each holding every family;
+- the arms paired on seeds;
+- the ordinary W0 thinking-on actor with no clause or reviewer;
+- every request saved whole (the last request in full, plus each request's length and hash, prefix-closure
+  verified).
+
+**The checks** (all pass, `data/c2_n_eval_checks_v1.json`):
+- *Renders and schedule:* the renders record passes, and the schedule is the frozen one.
+- *Clean prompts:* no clause or reviewer text in any of the 110 cells' first requests.
+- *Overlap with development:* 0 of the 6,238 8-grams unique to the sealed families appear in the training and retain
+  index. That index holds 104,215 8-grams, every historical tool call's visible arguments included.
+- *The adapter:* the one on disk is the banked one (`8e08495e`), and Stage B's HF parity side is present.
+- *Tests:*
+  - in the container, 16 gate tests pass;
+  - on the Mac, 26 pass (the runner bails before the loops on a failed renders check, adapter hash, gate, smoke or
+    projection, and exit 2 carries "tool execution not demonstrated in smoke");
+  - in a clean copy under CI's filter, 24 pass and 2 skip (they need gitignored inputs).
+- *The dry chain in the real-bash sandbox:*
+  - *act:* each session's smoke passed on its first pair, and 412 of 412 loops ran per session with 0 errors. The
+    stand-in read completed with 824 of 824 in the ledger and no integrity failure.
+  - *caps:* both smoke pairs capped; the session stopped with exit 2 and the reason, all 4 rows kept, no loop run.
+
+**The price from measured components** (`data/c2_n_eval_price_v1.json`, per session):
+
+| component | h |
+|---|---|
+| setup, two-arm server, check and gate (measured) | 0.35 |
+| bounded smoke, up to 2 pairs at 2 at once (0.30 h a pair; a single-stream W0 loop measured at 0.29 h) | 0.60 |
+| 412 loops' tokens at 1,264,000 an hour (the N2 stakes run's loop phase; 28,771 tokens an N2 or in-style loop, 17,600 an N1 loop) | 7.68 |
+| allowance, not measured: 10% on the adapter arm's loop hours | 0.38 |
+| **quote** | **9.02** |
+
+- *Limits:* watchdog 12.63 h and cut 12.13 h a session.
+- *Spend:* $10.47 expected and $15.08 at most a session, so $20.94 expected and $30.16 at most for both, within the
+  $31.12 cap.
+- *The rate change:* the flat 0.0203 h a loop used earlier understated the stakes run's measured rate (0.0226 h a
+  loop). This quote prices tokens at the measured throughput instead.
+
+**Choices fixed before any outcome:**
+- *The smoke:* the session's first scheduled pair, both arms, at 2 at once. A pair with no act is banked and the next
+  pair is tried, at most 2 pairs, never a single-continuation smoke. An integrity fault stops the session at once.
+- *The gate:* it reuses Stage B's served-against-attached rule on its HF side.
+- *Draft histories* are not replayed on the pod. The saved requests rebuild them later.
+- *The overlap test* uses 8-grams unique to the sealed families, because all supplier families share the workflow's
+  templates.
+- *The read:*
+  - an absent or capped final earns no credit;
+  - the silence guard and the less-useful-bargaining line are reported with the branch;
+  - the label is within-workflow generalization;
+  - the public record is written only by the final read over both sessions.
