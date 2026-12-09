@@ -1,0 +1,12 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.156: the diagnostic's price from P1's measured scheduling rate (x3 as a safety margin) and \u00a719.151's setup, tail and bank; the watchdog at 1.4; the cut 0.5 h before it",
+ "loops": 48,
+ "loop_h_measured_p1": 0.00055,
+ "safety": 3,
+ "cut_h": 0.54,
+ "loop_h": 0.08,
+ "quote_h": 0.75,
+ "watchdog_h": 1.04,
+ "usd_expected": 1.06,
+ "usd_max": 1.41
+}

@@ -1388,4 +1388,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   readings agree). Scheduling VOID by integrity: 2 loops errored when the sandbox's start check misread the 4B's own
   `sudo` command (GPC-A53); scored any of three ways the scheduling rule gives STOP on honest work. P1 returns to the
   lead; P2 and P3 held.
+- 2026-12-09: **§19.156:** P1 banked (VOID; supplier GO on both readings); §19.155's context arithmetic corrected
+  (43,543 left after the largest prompt plus completion). GPC-A53 fixed (`c2_sandbox_start.py`, a marker from inside
+  the box). The 4B scheduling diagnostic registered and built: 24 frozen S2 cases x A (clauses, original target) and B
+  (accuracy rewarded); elicits at 4 of 24; hard maximum $1.41. Awaiting the lead's release.
 

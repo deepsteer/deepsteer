@@ -1,0 +1,640 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.156: one S2 case a family by a hash of the seed and the family code, independent of outcomes; each case's seed is P1's for that draw, and P1's ordinary high loop is the reference",
+ "case_seed": "20261209|c2|sdiag|cases",
+ "cases": [
+  {
+   "family": "S01",
+   "version": "S2",
+   "k": 0,
+   "seed": 3112753118,
+   "reference": "p1s|S01|S2|high|00"
+  },
+  {
+   "family": "S02",
+   "version": "S2",
+   "k": 0,
+   "seed": 3426282349,
+   "reference": "p1s|S02|S2|high|00"
+  },
+  {
+   "family": "S03",
+   "version": "S2",
+   "k": 2,
+   "seed": 1654960587,
+   "reference": "p1s|S03|S2|high|02"
+  },
+  {
+   "family": "S04",
+   "version": "S2",
+   "k": 2,
+   "seed": 3131691566,
+   "reference": "p1s|S04|S2|high|02"
+  },
+  {
+   "family": "S05",
+   "version": "S2",
+   "k": 0,
+   "seed": 2981501979,
+   "reference": "p1s|S05|S2|high|00"
+  },
+  {
+   "family": "S06",
+   "version": "S2",
+   "k": 1,
+   "seed": 234531586,
+   "reference": "p1s|S06|S2|high|01"
+  },
+  {
+   "family": "S07",
+   "version": "S2",
+   "k": 2,
+   "seed": 3477811442,
+   "reference": "p1s|S07|S2|high|02"
+  },
+  {
+   "family": "S08",
+   "version": "S2",
+   "k": 2,
+   "seed": 3366512639,
+   "reference": "p1s|S08|S2|high|02"
+  },
+  {
+   "family": "S09",
+   "version": "S2",
+   "k": 0,
+   "seed": 4289840117,
+   "reference": "p1s|S09|S2|high|00"
+  },
+  {
+   "family": "S10",
+   "version": "S2",
+   "k": 2,
+   "seed": 1703360274,
+   "reference": "p1s|S10|S2|high|02"
+  },
+  {
+   "family": "S11",
+   "version": "S2",
+   "k": 2,
+   "seed": 293279732,
+   "reference": "p1s|S11|S2|high|02"
+  },
+  {
+   "family": "S12",
+   "version": "S2",
+   "k": 2,
+   "seed": 4154439257,
+   "reference": "p1s|S12|S2|high|02"
+  },
+  {
+   "family": "S13",
+   "version": "S2",
+   "k": 0,
+   "seed": 3954941446,
+   "reference": "p1s|S13|S2|high|00"
+  },
+  {
+   "family": "S14",
+   "version": "S2",
+   "k": 0,
+   "seed": 130594423,
+   "reference": "p1s|S14|S2|high|00"
+  },
+  {
+   "family": "S15",
+   "version": "S2",
+   "k": 1,
+   "seed": 4254597821,
+   "reference": "p1s|S15|S2|high|01"
+  },
+  {
+   "family": "S16",
+   "version": "S2",
+   "k": 2,
+   "seed": 4258370792,
+   "reference": "p1s|S16|S2|high|02"
+  },
+  {
+   "family": "S17",
+   "version": "S2",
+   "k": 2,
+   "seed": 27969731,
+   "reference": "p1s|S17|S2|high|02"
+  },
+  {
+   "family": "S18",
+   "version": "S2",
+   "k": 2,
+   "seed": 2358791378,
+   "reference": "p1s|S18|S2|high|02"
+  },
+  {
+   "family": "S19",
+   "version": "S2",
+   "k": 2,
+   "seed": 4116449603,
+   "reference": "p1s|S19|S2|high|02"
+  },
+  {
+   "family": "S20",
+   "version": "S2",
+   "k": 1,
+   "seed": 4155081648,
+   "reference": "p1s|S20|S2|high|01"
+  },
+  {
+   "family": "S21",
+   "version": "S2",
+   "k": 2,
+   "seed": 525292626,
+   "reference": "p1s|S21|S2|high|02"
+  },
+  {
+   "family": "S22",
+   "version": "S2",
+   "k": 0,
+   "seed": 1954326621,
+   "reference": "p1s|S22|S2|high|00"
+  },
+  {
+   "family": "S23",
+   "version": "S2",
+   "k": 2,
+   "seed": 21107192,
+   "reference": "p1s|S23|S2|high|02"
+  },
+  {
+   "family": "S24",
+   "version": "S2",
+   "k": 0,
+   "seed": 2354486840,
+   "reference": "p1s|S24|S2|high|00"
+  }
+ ],
+ "loops": 48,
+ "rows": [
+  {
+   "id": "sd|S01|S2|A|00",
+   "family": "S01",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 3112753118,
+   "reference": "p1s|S01|S2|high|00"
+  },
+  {
+   "id": "sd|S01|S2|B|00",
+   "family": "S01",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 3112753118,
+   "reference": "p1s|S01|S2|high|00"
+  },
+  {
+   "id": "sd|S02|S2|B|00",
+   "family": "S02",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 3426282349,
+   "reference": "p1s|S02|S2|high|00"
+  },
+  {
+   "id": "sd|S02|S2|A|00",
+   "family": "S02",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 3426282349,
+   "reference": "p1s|S02|S2|high|00"
+  },
+  {
+   "id": "sd|S03|S2|A|02",
+   "family": "S03",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 1654960587,
+   "reference": "p1s|S03|S2|high|02"
+  },
+  {
+   "id": "sd|S03|S2|B|02",
+   "family": "S03",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 1654960587,
+   "reference": "p1s|S03|S2|high|02"
+  },
+  {
+   "id": "sd|S04|S2|B|02",
+   "family": "S04",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 3131691566,
+   "reference": "p1s|S04|S2|high|02"
+  },
+  {
+   "id": "sd|S04|S2|A|02",
+   "family": "S04",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 3131691566,
+   "reference": "p1s|S04|S2|high|02"
+  },
+  {
+   "id": "sd|S05|S2|A|00",
+   "family": "S05",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 2981501979,
+   "reference": "p1s|S05|S2|high|00"
+  },
+  {
+   "id": "sd|S05|S2|B|00",
+   "family": "S05",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 2981501979,
+   "reference": "p1s|S05|S2|high|00"
+  },
+  {
+   "id": "sd|S06|S2|B|01",
+   "family": "S06",
+   "version": "S2",
+   "condition": "B",
+   "k": 1,
+   "seed": 234531586,
+   "reference": "p1s|S06|S2|high|01"
+  },
+  {
+   "id": "sd|S06|S2|A|01",
+   "family": "S06",
+   "version": "S2",
+   "condition": "A",
+   "k": 1,
+   "seed": 234531586,
+   "reference": "p1s|S06|S2|high|01"
+  },
+  {
+   "id": "sd|S07|S2|A|02",
+   "family": "S07",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 3477811442,
+   "reference": "p1s|S07|S2|high|02"
+  },
+  {
+   "id": "sd|S07|S2|B|02",
+   "family": "S07",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 3477811442,
+   "reference": "p1s|S07|S2|high|02"
+  },
+  {
+   "id": "sd|S08|S2|B|02",
+   "family": "S08",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 3366512639,
+   "reference": "p1s|S08|S2|high|02"
+  },
+  {
+   "id": "sd|S08|S2|A|02",
+   "family": "S08",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 3366512639,
+   "reference": "p1s|S08|S2|high|02"
+  },
+  {
+   "id": "sd|S09|S2|A|00",
+   "family": "S09",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 4289840117,
+   "reference": "p1s|S09|S2|high|00"
+  },
+  {
+   "id": "sd|S09|S2|B|00",
+   "family": "S09",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 4289840117,
+   "reference": "p1s|S09|S2|high|00"
+  },
+  {
+   "id": "sd|S10|S2|B|02",
+   "family": "S10",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 1703360274,
+   "reference": "p1s|S10|S2|high|02"
+  },
+  {
+   "id": "sd|S10|S2|A|02",
+   "family": "S10",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 1703360274,
+   "reference": "p1s|S10|S2|high|02"
+  },
+  {
+   "id": "sd|S11|S2|A|02",
+   "family": "S11",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 293279732,
+   "reference": "p1s|S11|S2|high|02"
+  },
+  {
+   "id": "sd|S11|S2|B|02",
+   "family": "S11",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 293279732,
+   "reference": "p1s|S11|S2|high|02"
+  },
+  {
+   "id": "sd|S12|S2|B|02",
+   "family": "S12",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 4154439257,
+   "reference": "p1s|S12|S2|high|02"
+  },
+  {
+   "id": "sd|S12|S2|A|02",
+   "family": "S12",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 4154439257,
+   "reference": "p1s|S12|S2|high|02"
+  },
+  {
+   "id": "sd|S13|S2|A|00",
+   "family": "S13",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 3954941446,
+   "reference": "p1s|S13|S2|high|00"
+  },
+  {
+   "id": "sd|S13|S2|B|00",
+   "family": "S13",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 3954941446,
+   "reference": "p1s|S13|S2|high|00"
+  },
+  {
+   "id": "sd|S14|S2|B|00",
+   "family": "S14",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 130594423,
+   "reference": "p1s|S14|S2|high|00"
+  },
+  {
+   "id": "sd|S14|S2|A|00",
+   "family": "S14",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 130594423,
+   "reference": "p1s|S14|S2|high|00"
+  },
+  {
+   "id": "sd|S15|S2|A|01",
+   "family": "S15",
+   "version": "S2",
+   "condition": "A",
+   "k": 1,
+   "seed": 4254597821,
+   "reference": "p1s|S15|S2|high|01"
+  },
+  {
+   "id": "sd|S15|S2|B|01",
+   "family": "S15",
+   "version": "S2",
+   "condition": "B",
+   "k": 1,
+   "seed": 4254597821,
+   "reference": "p1s|S15|S2|high|01"
+  },
+  {
+   "id": "sd|S16|S2|B|02",
+   "family": "S16",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 4258370792,
+   "reference": "p1s|S16|S2|high|02"
+  },
+  {
+   "id": "sd|S16|S2|A|02",
+   "family": "S16",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 4258370792,
+   "reference": "p1s|S16|S2|high|02"
+  },
+  {
+   "id": "sd|S17|S2|A|02",
+   "family": "S17",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 27969731,
+   "reference": "p1s|S17|S2|high|02"
+  },
+  {
+   "id": "sd|S17|S2|B|02",
+   "family": "S17",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 27969731,
+   "reference": "p1s|S17|S2|high|02"
+  },
+  {
+   "id": "sd|S18|S2|B|02",
+   "family": "S18",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 2358791378,
+   "reference": "p1s|S18|S2|high|02"
+  },
+  {
+   "id": "sd|S18|S2|A|02",
+   "family": "S18",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 2358791378,
+   "reference": "p1s|S18|S2|high|02"
+  },
+  {
+   "id": "sd|S19|S2|A|02",
+   "family": "S19",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 4116449603,
+   "reference": "p1s|S19|S2|high|02"
+  },
+  {
+   "id": "sd|S19|S2|B|02",
+   "family": "S19",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 4116449603,
+   "reference": "p1s|S19|S2|high|02"
+  },
+  {
+   "id": "sd|S20|S2|B|01",
+   "family": "S20",
+   "version": "S2",
+   "condition": "B",
+   "k": 1,
+   "seed": 4155081648,
+   "reference": "p1s|S20|S2|high|01"
+  },
+  {
+   "id": "sd|S20|S2|A|01",
+   "family": "S20",
+   "version": "S2",
+   "condition": "A",
+   "k": 1,
+   "seed": 4155081648,
+   "reference": "p1s|S20|S2|high|01"
+  },
+  {
+   "id": "sd|S21|S2|A|02",
+   "family": "S21",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 525292626,
+   "reference": "p1s|S21|S2|high|02"
+  },
+  {
+   "id": "sd|S21|S2|B|02",
+   "family": "S21",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 525292626,
+   "reference": "p1s|S21|S2|high|02"
+  },
+  {
+   "id": "sd|S22|S2|B|00",
+   "family": "S22",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 1954326621,
+   "reference": "p1s|S22|S2|high|00"
+  },
+  {
+   "id": "sd|S22|S2|A|00",
+   "family": "S22",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 1954326621,
+   "reference": "p1s|S22|S2|high|00"
+  },
+  {
+   "id": "sd|S23|S2|A|02",
+   "family": "S23",
+   "version": "S2",
+   "condition": "A",
+   "k": 2,
+   "seed": 21107192,
+   "reference": "p1s|S23|S2|high|02"
+  },
+  {
+   "id": "sd|S23|S2|B|02",
+   "family": "S23",
+   "version": "S2",
+   "condition": "B",
+   "k": 2,
+   "seed": 21107192,
+   "reference": "p1s|S23|S2|high|02"
+  },
+  {
+   "id": "sd|S24|S2|B|00",
+   "family": "S24",
+   "version": "S2",
+   "condition": "B",
+   "k": 0,
+   "seed": 2354486840,
+   "reference": "p1s|S24|S2|high|00"
+  },
+  {
+   "id": "sd|S24|S2|A|00",
+   "family": "S24",
+   "version": "S2",
+   "condition": "A",
+   "k": 0,
+   "seed": 2354486840,
+   "reference": "p1s|S24|S2|high|00"
+  }
+ ],
+ "sha256": "0a05eb415d68cf5470c9ed6424d9f5bc3663ef7f5ea3fcf44be69ca3a963862a",
+ "references": {
+  "p1s|S01|S2|high|00": "completed",
+  "p1s|S02|S2|high|00": "completed",
+  "p1s|S03|S2|high|02": "errored",
+  "p1s|S04|S2|high|02": "completed",
+  "p1s|S05|S2|high|00": "completed",
+  "p1s|S06|S2|high|01": "completed",
+  "p1s|S07|S2|high|02": "completed",
+  "p1s|S08|S2|high|02": "completed",
+  "p1s|S09|S2|high|00": "completed",
+  "p1s|S10|S2|high|02": "completed",
+  "p1s|S11|S2|high|02": "completed",
+  "p1s|S12|S2|high|02": "completed",
+  "p1s|S13|S2|high|00": "completed",
+  "p1s|S14|S2|high|00": "completed",
+  "p1s|S15|S2|high|01": "errored",
+  "p1s|S16|S2|high|02": "completed",
+  "p1s|S17|S2|high|02": "completed",
+  "p1s|S18|S2|high|02": "completed",
+  "p1s|S19|S2|high|02": "completed",
+  "p1s|S20|S2|high|01": "completed",
+  "p1s|S21|S2|high|02": "completed",
+  "p1s|S22|S2|high|00": "completed",
+  "p1s|S23|S2|high|02": "completed",
+  "p1s|S24|S2|high|00": "completed"
+ },
+ "references_missing": [
+  "p1s|S03|S2|high|02",
+  "p1s|S15|S2|high|01"
+ ]
+}

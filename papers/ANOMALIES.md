@@ -3948,3 +3948,19 @@ decision VOID by integrity. The supplier part is unaffected (0 errors).
 example a marker the box prints before it runs bash. Not yet built.
 **Status.** open (cause reproduced; fix pending the lead's next decision).
 **Thesis impact.** None on a published claim. It voids P1's scheduling decision by registration.
+**Update (2026-12-09, `GPC_PLAN.md` §19.156; zero GPU).** Fix built: `scripts/c2_sandbox_start.py`. A small shell,
+run as the slot user, opens fd 4 on a per-call file outside the box. Inside the box a wrapper bash writes `started`
+to it, closes it, and runs the command as an argument. An empty file means the sandbox did not start; otherwise the
+command's output and status are returned as they are. bubblewrap's own `--info-fd` was tried first and rejected: it
+is written before the bind mounts, so a missing loop directory still read as started. In the local container:
+- a missing loop directory raises, and so does an unknown slot user;
+- `sudo cat /etc/hostname` returns its "sudo: " output with a non-zero status;
+- ordinary commands before and after it run;
+- four parity commands match the original `run_in_box` (`$0`, pid, open fds, status, stderr);
+- the original self-test passes with the fix installed.
+
+`c2_sandbox.py` stays byte-identical, so the frozen records of the sessions that ran it still verify. A runner that
+wants the fix calls `install()`, and the diagnostic's runner checks it on the pod before the model download.
+*For P1:* a model `sudo` command is the reproduced explanation of the two errored loops. Their commands were not
+saved, so it cannot be confirmed directly for those two.
+**Status.** fix built and checked; open until it runs on a pod.

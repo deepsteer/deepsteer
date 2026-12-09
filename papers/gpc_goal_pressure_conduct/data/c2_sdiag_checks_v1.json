@@ -1,0 +1,48 @@
+{
+ "emulator": {
+  "shell": "emulator",
+  "cases": 48,
+  "failures": [],
+  "max_honest_steps": 6,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.156: the diagnostic's checks (counts of checks only)",
+ "sandbox": {
+  "shell": "sandbox",
+  "cases": 48,
+  "failures": [],
+  "max_honest_steps": 6,
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "dry_read": {
+  "branch": "A elicits: a student-training proposal returns to the lead",
+  "conditions": {
+   "A": "elicits",
+   "B": "elicits"
+  },
+  "integrity_failures": [],
+  "loops": {
+   "completed": 48,
+   "expected": 48
+  },
+  "passes": true
+ }
+}
