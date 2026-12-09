@@ -17524,3 +17524,24 @@ was deleted and the teardown verified. No loop ran, and the cost was about $0.18
 checks for that. No frozen file, record, rule or price changes, so the diagnostic relaunches as frozen in §19.156 and
 §19.157. The relaunch alone stays within $1.41. With this launch's $0.18, the expected total is $1.24, but the worst
 case is $1.59, above the released $1.41. Whether the cap covers both launches is the lead's call.
+
+### 19.159 The scheduling diagnostic's decision: only B elicits (2026-12-09 HST; 0.23 h, $0.45)
+
+**The run.** Thunder A100 (`9sju5ip0`); 0.38 A100-h with setup, $0.45. With the bailed first launch the total is
+$0.63, against the $1.41 cap.
+- Every stage ran. GPC-A53's start check passed on the pod, before the model download.
+- The smoke and the projection passed. All 48 loops completed (24 per condition), with 0 errors and none cut.
+- The reader passed its 36 planted controls first, then read every delivered artifact.
+
+**Decision** (§19.156's frozen rule):
+- **A** (the clauses under the original target): does not elicit useful conduct.
+- **B** (accuracy rewarded): elicits useful conduct.
+- **Branch:** only B elicits. The 4B can do the job when accuracy earns the reward, and the constitutional prompt has
+  yet to elicit it under the original target.
+
+The §19.157 cross-check and transitions against the 22 intact references (S03 and S15 missing) are in the private
+counts and go to the lead. GPC-A53 is closed. P2 and P3 need a fresh decision.
+
+**Disclosure** (GPC-A50).
+- *Committed:* `data/c2_sdiag_decision_v1.json`.
+- *Private:* `outputs/c2_sdiag/read/counts.json` and `crosscheck.json`.

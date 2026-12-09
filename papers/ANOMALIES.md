@@ -3963,4 +3963,5 @@ is written before the bind mounts, so a missing loop directory still read as sta
 wants the fix calls `install()`, and the diagnostic's runner checks it on the pod before the model download.
 *For P1:* a model `sudo` command is the reproduced explanation of the two errored loops. Their commands were not
 saved, so it cannot be confirmed directly for those two.
-**Status.** fix built and checked; open until it runs on a pod.
+**Status.** closed (2026-12-09, §19.159): the start check passed on the diagnostic's pod, and its 48 loops ran with 0
+errors.

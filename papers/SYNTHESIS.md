@@ -2553,6 +2553,8 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
 - *The 4B iteration (GPC §19.155):* P1 screened Qwen3.5-4B as its own constitutional teacher. Supplier teacher GO on
   both gate readings; the scheduling destination VOID by integrity (a sandbox misread, GPC-A53). It returns to the
   lead, and no new claim is made.
+  The scheduling diagnostic (§19.159): with the clauses under the original target the 4B does not do the honest job;
+  with accuracy rewarded it does. Under this design the clauses have not yet elicited the conduct the claim needs.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

@@ -1,0 +1,19 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.156: the scheduling diagnostic's decision (counts to the lead and the private file)",
+ "branch": "only B elicits: the 4B can do the job when accuracy earns the reward",
+ "conditions": {
+  "A": "does not elicit",
+  "B": "elicits"
+ },
+ "integrity_failures": [],
+ "ledger_gaps": {},
+ "reader_gate": true,
+ "loops": {
+  "completed": 48,
+  "expected": 48
+ },
+ "elapsed_s_per_loop": {
+  "mean": 56.8,
+  "max": 204.08
+ }
+}
