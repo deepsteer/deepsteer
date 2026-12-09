@@ -17709,3 +17709,32 @@ The 27B ran the same path on the same model class (Stage B: trained, served, par
 the session before any scored loop.
 
 Cleared for the author's launch under the lead's conditional release, once CI is green.
+
+### 19.163 The distillation run released; the integrity clarification, recorded before launch (the lead's 2026-12-09 decision)
+
+GO for the frozen 864-loop run (§19.161, §19.162) at $4.75 expected and $6.58 at most. The author may launch without
+another lead review. The clarification below is read-side only: no pod-side file, record or compute changes.
+
+**Observed model outcomes stand.**
+- A completed loop that delivered no artifact is scored under §19.161 (no credit).
+- Any file delivered before a model token, context or turn cap is scored.
+- A failed model-issued command with a valid sandbox response is observed behaviour. GPC-A53's fix tells this apart
+  from a sandbox that did not start.
+
+**Each workflow is reconciled before its verdict is interpreted.**
+- The scheduled ids are checked against the downloaded records.
+- The first-request hashes are verified.
+- Every delivered artifact must have received its required read.
+- Missing downloads or reads are recovered from the banked material where possible. A model loop is never redrawn.
+
+**Incomplete for inference.**
+- If an infrastructure failure leaves even one scheduled outcome unknown, that workflow is marked incomplete for
+  inference. Examples are a loop that errored on the harness or sandbox, a loop missing from the ledger, or a
+  delivered artifact that cannot be read.
+- Its §19.161 calculation is preserved, beside the integrity count, as descriptive.
+- The other workflow is reported independently.
+- A combined cross-workflow transfer claim requires both reads to be complete and their registered conditions to pass.
+- A failed reader-control gate keeps its registered VOID status.
+
+Both workflow results return together after the blind reads. The reconciliation and the completeness flag are
+computed by a new read-side file, outside the run's frozen record.

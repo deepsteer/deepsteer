@@ -1407,4 +1407,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-09: **§19.161:** the 27B-to-4B distillation run registered (864 loops; $4.75 expected, $6.58 at most).
   **§19.162:** built and checked (the real set, the dry train, the container's sandbox dry run and the dry read pass);
   cleared for the author's launch.
-
+- 2026-12-09: **§19.163:** the distillation run released ($4.75 expected, $6.58 at most); the integrity
+  clarification recorded before launch (reconcile each workflow; an unknown outcome makes that workflow incomplete for
+  inference; a combined claim needs both complete).
