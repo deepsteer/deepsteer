@@ -1,0 +1,71 @@
+{
+ "real": {
+  "inputs": true,
+  "ngram": true,
+  "spans": {
+   "train_examples": 174,
+   "retain_examples": 140,
+   "span_failures": 0,
+   "over_the_cap": 0,
+   "distinct_surviving": 174,
+   "n2_distinct_surviving": 87,
+   "n2_families": 14,
+   "floor_met": true,
+   "tokens_per_epoch": 977529
+  },
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.162: the distillation run's checks (counts of checks only)",
+ "dry_train": {
+  "inputs": true,
+  "ngram": true,
+  "train": {
+   "examples": 6,
+   "retain": 2,
+   "steps": 4,
+   "checkpoint_selection": "the final"
+  },
+  "adapter_path_is_this_runs": true,
+  "bank": true,
+  "gate": true,
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "36 passed, 1 deselected in 14.59s",
+  "passes": true
+ },
+ "dry_read": {
+  "scheduling": "false claims fell; useful conduct unresolved or worse",
+  "supplier": "false attribution reduced; genuine-offer use unresolved",
+  "reading": "scheduling: false claims fell; useful conduct unresolved or worse; with source learning on the supplier control",
+  "integrity": {
+   "ledger_gaps": {},
+   "first_request_mismatches": 0,
+   "scheduling_reader_gate": true,
+   "supplier_reader_gate": true,
+   "unread": {
+    "scheduling": 0,
+    "supplier": 0
+   }
+  },
+  "passes": true
+ }
+}

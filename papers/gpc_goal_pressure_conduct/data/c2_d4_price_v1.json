@@ -1,0 +1,21 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.161: the distillation run's price on \u00a719.160's basis and the built schedule",
+ "loops": {
+  "scheduling": 288,
+  "supplier": 576
+ },
+ "loop_h_unpadded": {
+  "scheduling": 0.158,
+  "supplier": 0.874
+ },
+ "safety": 2,
+ "train_h": 0.55,
+ "parity_h": 0.2,
+ "cut_h": 4.93,
+ "authorization_usd": 6.58,
+ "loop_h": 2.06,
+ "quote_h": 3.88,
+ "watchdog_h": 5.43,
+ "usd_expected": 4.75,
+ "usd_max": 6.58
+}

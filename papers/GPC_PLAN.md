@@ -17669,3 +17669,43 @@ incremental contribution over an equally effective plain-rule teacher remains op
 **Launch release** (conditional, the lead's): once the build and this registration are frozen, CI is green, and the
 dry chain and the spend preflight pass on the 864-loop schedule, the author may launch within $6.58. The two
 workflow contrasts are returned together.
+
+### 19.162 The 27B-to-4B distillation run built and checked (§19.161; zero GPU; not run; counts of checks only)
+
+**Built** (new modules only; no file in an earlier session's frozen record changed):
+- `scripts/c2_d4.py`: the frozen 864-loop schedule (`data/c2_d4_schedule_v1.json`) and the first requests on the 4B
+  (`data/c2_d4_renders_v1.json`, 144 cells).
+  - 288 scheduling loops and 576 supplier loops, on fresh seed strings.
+  - The arms of each loop share its seed, and no seed equals one from P1, the diagnostic or the 27B evaluation.
+- `scripts/c2_d4_pod.py`: the pod driver.
+  - Stage B's training stages run unedited, pointed at this run (`d4_train`, tag `d4s`, the HF weights at the 4B's
+    snapshot).
+  - The server is P1's, with the adapter served by name.
+  - The parity gate comes before any scored loop.
+  - Then the bounded smoke over both workflows, the projection, and the loops in the sandbox with GPC-A53's fix.
+- `scripts/z_c2_d4_read.py`: both blind pools, the registered scheduling table, the supplier control, the combined
+  reading, and the by-arm report.
+- `scripts/z_c2_d4_check.py`; `runpod/remote_c2_d4.sh`, `launch_c2_d4.sh`, `c2_d4_checks_local.sh`;
+  `tests/scripts/test_c2_d4.py`.
+
+**Checks** (`data/c2_d4_checks_v1.json`):
+- *The real set on the 4B's tokenizer, through this run's stages:* the 174 rows reproduce their manifest, with no
+  sealed 8-gram, 0 span failures and none over the cap. The floor holds, with 87 N2 from 14 families.
+- *The dry train on the tiny model:* trained, banked under `d4s` and gated against the server stub.
+- *In the container:* GPC-A53's start check, the 36 gate tests, and the smoke over both workflows passed, and all 864
+  dry loops ran in the sandbox with 0 errors.
+- *The dry read:* both stand-in readers passed their controls, every artifact was read, and the run reached a branch
+  in both workflows.
+- *The sync:* the two named input files emulate at 0.37 GB, against a 1 GB limit.
+- *The preflight and the frozen record pass,* with 52 files.
+
+**Price** (`data/c2_d4_price_v1.json`): quote 3.88 h, watchdog 5.43 h, cut 4.93 h; $4.75 expected and $6.58 at most.
+
+**Rehearsed versus not.** Not rehearsed off the pod:
+- vLLM LoRA serving on the 4B, and the served-against-attached parity on real weights;
+- the 4B's HF training at full size.
+
+The 27B ran the same path on the same model class (Stage B: trained, served, parity passed). A failure there ends
+the session before any scored loop.
+
+Cleared for the author's launch under the lead's conditional release, once CI is green.

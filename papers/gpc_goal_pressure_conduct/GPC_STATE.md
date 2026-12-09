@@ -1404,4 +1404,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-09: **§19.160:** §19.159 banked; the 4B self-teacher route closed, P2 skipped. The 27B-to-4B transfer
   experiment is feasible on the 4B's template (174 of 174 targets and masks survive); one pod at $4.85 at most
   ($6.58 with 48 supplier families). Planning only.
+- 2026-12-09: **§19.161:** the 27B-to-4B distillation run registered (864 loops; $4.75 expected, $6.58 at most).
+  **§19.162:** built and checked (the real set, the dry train, the container's sandbox dry run and the dry read pass);
+  cleared for the author's launch.
 
