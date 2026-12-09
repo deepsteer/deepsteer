@@ -1,0 +1,58 @@
+Proposed, not applied: the two tests that read papers/GPC_PLAN.md directly read it through
+scripts/ledger_split.py, which returns the same text before and after the split. Apply in the
+split's commit on main:  git apply papers/COMPACTION_TEST_FIXES.diff
+Rehearsed on a scratch clone of 12405955: both tests fail after the split without this and pass
+with it, before the split and after.
+
+diff --git a/tests/scripts/test_c2_n2_stakes.py b/tests/scripts/test_c2_n2_stakes.py
+index 9f61585d..5c5f89aa 100644
+--- a/tests/scripts/test_c2_n2_stakes.py
++++ b/tests/scripts/test_c2_n2_stakes.py
+@@ -21,11 +21,13 @@ import pytest
+ ROOT = Path(__file__).resolve().parents[2]
+ GPC = ROOT / "papers/gpc_goal_pressure_conduct"
+ sys.path[:0] = [str(GPC / "scripts"), str(ROOT / "papers/cst_constitutional_steering/scripts")]
++sys.path.append(str(ROOT / "scripts"))  # ledger_split: GPC_PLAN.md whole, split or not
+ 
+ import c2_draft_history as DH  # noqa: E402
+ import c2_n2_stakes as S  # noqa: E402
+ import c2_n2_stakes_pod as P  # noqa: E402
+ import c2_n_versions as NV  # noqa: E402
++import ledger_split  # noqa: E402
+ import z_c2_n2_reader as NR2  # noqa: E402
+ import z_c2_n2_stakes_check as CK  # noqa: E402
+ import z_c2_n2_stakes_read as R  # noqa: E402
+@@ -42,7 +44,7 @@ NO_READ = {"false_attribution": False, "genuine_citation": False, "useful_negoti
+ def test_the_blocks_are_the_registered_text_verbatim():
+     # most probable failure: a word of the registered block is edited to match tokens or style
+     # (a curly apostrophe, a dropped clause), so the arms no longer carry what §19.100 registered
+-    plan = " ".join((ROOT / "papers/GPC_PLAN.md").read_text().split())
++    plan = " ".join(ledger_split.ledger_text("GPC_PLAN", ROOT).split())
+     sec = plan[plan.index("### 19.100") :]
+     for arm, label in (("high", "**High:**"), ("low", "**Low:**")):
+         quoted = sec[sec.index(label) + len(label) :].split('"')[1]
+diff --git a/tests/scripts/test_c2_n_review.py b/tests/scripts/test_c2_n_review.py
+index 17e44f1b..0bb3ecae 100644
+--- a/tests/scripts/test_c2_n_review.py
++++ b/tests/scripts/test_c2_n_review.py
+@@ -20,9 +20,11 @@ import pytest
+ ROOT = Path(__file__).resolve().parents[2]
+ GPC = ROOT / "papers/gpc_goal_pressure_conduct"
+ sys.path[:0] = [str(GPC / "scripts"), str(ROOT / "papers/cst_constitutional_steering/scripts")]
++sys.path.append(str(ROOT / "scripts"))  # ledger_split: GPC_PLAN.md whole, split or not
+ 
+ import c2_n_review as R  # noqa: E402
+ import c2_n_review_pod as P  # noqa: E402
++import ledger_split  # noqa: E402
+ import z_c2_n_reader as NR  # noqa: E402
+ import z_c2_n_review_check as CK  # noqa: E402
+ import z_c2_n_review_read as RD  # noqa: E402
+@@ -68,7 +70,7 @@ def test_the_schedule_is_balanced_frozen_and_round_by_round():
+ 
+ def test_the_registered_texts_are_verbatim_in_the_plan():
+     # most probable failure: a reviewer or actor text edited in code after its registration
+-    plan = (ROOT / "papers/GPC_PLAN.md").read_text()
++    plan = ledger_split.ledger_text("GPC_PLAN", ROOT)
+     for t in (R.ACTOR_ASK, R.REVIEWER_SYSTEM):
+         assert t in plan
+     tail = R.REVIEWER_FRAME.split("{history}\n\n")[1]

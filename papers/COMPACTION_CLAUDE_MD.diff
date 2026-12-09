@@ -1,0 +1,42 @@
+Proposed boot-sequence text for CLAUDE.md, not applied. For the author's gate.
+CLAUDE.md is 21,613 bytes now and 22,479 with this diff (limit 24,000).
+Apply on main with the split:  git apply papers/COMPACTION_CLAUDE_MD.diff
+
+diff --git a/CLAUDE.md b/CLAUDE.md
+index 6e4a5965..425330c0 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -158,9 +158,11 @@ OLMo is the primary target because Ai2 publishes intermediate training checkpoin
+ 
+ ## Research boot sequence (before any planning, code, or answer)
+ 
+-1. Read: `papers/SYNTHESIS.md` (thesis + standing claims), `papers/ANOMALIES.md` (open
+-   entries), `papers/MISSING_ARTIFACTS.md`, and the last ~10 commits (`git log --oneline -10`)
+-   plus the most recent RESULTS or amendment delta.
++1. Run `python scripts/ledger_split.py status`. If it reports a stale index, run `apply` first.
++   Read: `papers/SYNTHESIS.md` (thesis + standing claims, and the active line),
++   `papers/OPEN_ANOMALIES.md` (generated: every anomaly not closed, with status, discriminator and
++   cost), `papers/MISSING_ARTIFACTS.md`, and the last ~10 commits (`git log --oneline -10`) plus
++   the most recent RESULTS or amendment delta.
+ 2. Open the session with a five-line **program state**: current thesis sentence; verdicts
+    pending; top open anomalies with their cheapest discriminators; what the last session
+    banked; what today's work gates.
+@@ -170,6 +172,18 @@ OLMo is the primary target because Ai2 publishes intermediate training checkpoin
+ Rationale: sessions are stateless; the external reviewer's advantage is accumulated
+ context. This recreates it mechanically, every time.
+ 
++### Split ledgers
++
++SYNTHESIS, ANOMALIES, and the GPC, CST and ST plan and state files are split by
++`scripts/ledger_split.py`. Each keeps a short current file at its old path, and older sections are
++in `papers/ledger_archive/<line>/`. `papers/LEDGER_MAP.md` resolves a section id (`GPC_PLAN.md
++§19.144`, `CST-A43`) to its file and line. Read an archived section when the work cites it.
++
++- New sections and new anomaly entries go in the current file.
++- A note may be added inside an archived section. Its heading is never edited, and nothing is added
++  between the sections of an archive part.
++- At each stop, run `python scripts/ledger_split.py apply` and commit its moves alone.
++
+ ## Skill consultation points (mandatory, consult = apply the required artifact)
+ 
+ - Any experiment/phase/session plan → `compute-ordering`.
