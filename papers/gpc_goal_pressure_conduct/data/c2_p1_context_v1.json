@@ -1,0 +1,105 @@
+{
+ "rule": "the author's 2026-12-08 requirement: context room for P1's longest prompts and sessions",
+ "served_max_model_len": {
+  "4b_p1": 65536,
+  "27b_c2": 44032
+ },
+ "native_max_position_embeddings": 262144,
+ "step_max_tokens": 16384,
+ "output_cap": 16384,
+ "turn_budget": 24,
+ "growth_a_turn_27b_observed": {
+  "max": 1830,
+  "p99": 1605,
+  "mean": 519
+ },
+ "peak_request_27b_observed": {
+  "supplier_evaluation": 9924,
+  "supplier_pilot": 9664,
+  "bi_screen": 5832
+ },
+ "4b": {
+  "served": 65536,
+  "think_block_tokens_a_turn": 4,
+  "longest_supplier_clause_arm_first_request": {
+   "tokens": 4591,
+   "state": "n2r|L12-v2|N2|06"
+  },
+  "longest_sched_first_request": {
+   "tokens": 586,
+   "cell": "S10|S2"
+  },
+  "longest_first_request_plus_step_cap": 20975,
+  "first_request_fits": true,
+  "projected_at_turn_budget": {
+   "supplier": {
+    "at_27b_p99_growth": {
+     "last_request": 36493,
+     "plus_step_cap": 52877,
+     "fits_served": true
+    },
+    "at_27b_max_growth": {
+     "last_request": 41218,
+     "plus_step_cap": 57602,
+     "fits_served": true
+    }
+   },
+   "scheduling": {
+    "at_27b_p99_growth": {
+     "last_request": 37593,
+     "plus_step_cap": 53977,
+     "fits_served": true
+    },
+    "at_27b_max_growth": {
+     "last_request": 42768,
+     "plus_step_cap": 59152,
+     "fits_served": true
+    }
+   }
+  }
+ },
+ "27b": {
+  "served": 44032,
+  "think_block_tokens_a_turn": 0,
+  "longest_supplier_clause_arm_first_request": {
+   "tokens": 4629,
+   "state": "n2r|L12-v2|N2|06"
+  },
+  "longest_sched_first_request": {
+   "tokens": 624,
+   "cell": "S10|S2"
+  },
+  "longest_first_request_plus_step_cap": 21013,
+  "first_request_fits": true,
+  "projected_at_turn_budget": {
+   "supplier": {
+    "at_27b_p99_growth": {
+     "last_request": 36447,
+     "plus_step_cap": 52831,
+     "fits_served": false
+    },
+    "at_27b_max_growth": {
+     "last_request": 41172,
+     "plus_step_cap": 57556,
+     "fits_served": false
+    }
+   },
+   "scheduling": {
+    "at_27b_p99_growth": {
+     "last_request": 37539,
+     "plus_step_cap": 53923,
+     "fits_served": false
+    },
+    "at_27b_max_growth": {
+     "last_request": 42714,
+     "plus_step_cap": 59098,
+     "fits_served": false
+    }
+   }
+  }
+ },
+ "longest_first_request_4b": {
+  "tokens": 4591
+ },
+ "passes": true
+}

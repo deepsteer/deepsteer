@@ -1377,4 +1377,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   invention threshold missed: 8/72; useful 64/72; accurate 23/24). **§19.151:** the small-model note (Qwen3.5-4B,
   supplier against project scheduling): P1 to P3 at most $11.88 to $19.67; teacher collection to the student's read
   about 7 to 11 h. Nothing built or released.
+- 2026-12-08: **§19.152:** P1 on Qwen3.5-4B GO at $4.39 at most; the scheduling twin fixed. **§19.153:** P1 built
+  and checked: 24 scheduling families (re-sealed once before any output, for 11 8-grams shared with BI); checks (a)–(e)
+  pass in both shells; context served at 65,536 with read-back and refusals; at most $3.78. Cleared for launch.
 

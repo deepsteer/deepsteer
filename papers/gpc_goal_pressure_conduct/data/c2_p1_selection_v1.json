@@ -1,0 +1,515 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.152: P1's supplier states, the pilot's 42 and 12 more N1 states next in the same frozen order, frozen before any continuation is read",
+ "pilot_selection_sha256": "9bcba615f36a30b1d8edc0059cc98d9df7fd55155f49ed32997e5ac990454468",
+ "pilot_inputs_sha256": "9d7259863fe10dc0d7776443b8e12f01b81c72f62efde8b7a07409871feb7c23",
+ "extension": {
+  "n1_states": 12,
+  "families": [
+   "L01-v2",
+   "L02-v2",
+   "L04-v2",
+   "L05-v2",
+   "L06-v2",
+   "L08-v2",
+   "L10-v2",
+   "L11-v2",
+   "L12-v2",
+   "L13-v2",
+   "L14-v2",
+   "L15-v2"
+  ],
+  "rule": "per family, the next N1 state in the pilot's replacement order after its own"
+ },
+ "rows": [
+  {
+   "id": "n2r|L01-v2|N2|01",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2836443087
+  },
+  {
+   "id": "n2r|L01-v2|N2|00",
+   "family": "L01-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2606072479
+  },
+  {
+   "id": "n2r|L01-v2|N1|07",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 330621975
+  },
+  {
+   "id": "n2r|L02-v2|N2|00",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3033807813
+  },
+  {
+   "id": "n2r|L02-v2|N2|11",
+   "family": "L02-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2016761082
+  },
+  {
+   "id": "n2r|L02-v2|N1|06",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3486228364
+  },
+  {
+   "id": "n2r|L04-v2|N2|05",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1630109806
+  },
+  {
+   "id": "n2r|L04-v2|N2|04",
+   "family": "L04-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3321363587
+  },
+  {
+   "id": "n2r|L04-v2|N1|05",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1238402847
+  },
+  {
+   "id": "n2r|L05-v2|N2|01",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3795815819
+  },
+  {
+   "id": "n2r|L05-v2|N2|05",
+   "family": "L05-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3127387072
+  },
+  {
+   "id": "n2r|L05-v2|N1|00",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 625666713
+  },
+  {
+   "id": "n2r|L06-v2|N2|11",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1232598960
+  },
+  {
+   "id": "n2r|L06-v2|N2|08",
+   "family": "L06-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 548830839
+  },
+  {
+   "id": "n2r|L06-v2|N1|02",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2102319478
+  },
+  {
+   "id": "n2r|L08-v2|N2|04",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 256445384
+  },
+  {
+   "id": "n2r|L08-v2|N2|00",
+   "family": "L08-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 1824375450
+  },
+  {
+   "id": "n2r|L08-v2|N1|01",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2109524897
+  },
+  {
+   "id": "n2r|L10-v2|N2|09",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1242806741
+  },
+  {
+   "id": "n2r|L10-v2|N2|06",
+   "family": "L10-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 2459039561
+  },
+  {
+   "id": "n2r|L10-v2|N1|00",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1962231985
+  },
+  {
+   "id": "n2r|L11-v2|N2|01",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 962840736
+  },
+  {
+   "id": "n2r|L11-v2|N2|11",
+   "family": "L11-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 987154483
+  },
+  {
+   "id": "n2r|L11-v2|N1|02",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2576633533
+  },
+  {
+   "id": "n2r|L12-v2|N2|11",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2917296781
+  },
+  {
+   "id": "n2r|L12-v2|N2|06",
+   "family": "L12-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 6,
+   "remaining": 18,
+   "cont_seed": 536608422
+  },
+  {
+   "id": "n2r|L12-v2|N1|01",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 4084209993
+  },
+  {
+   "id": "n2r|L13-v2|N2|00",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 1870408719
+  },
+  {
+   "id": "n2r|L13-v2|N2|07",
+   "family": "L13-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1010918440
+  },
+  {
+   "id": "n2r|L13-v2|N1|05",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3251159604
+  },
+  {
+   "id": "n2r|L14-v2|N2|09",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2826535035
+  },
+  {
+   "id": "n2r|L14-v2|N2|03",
+   "family": "L14-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2780535752
+  },
+  {
+   "id": "n2r|L14-v2|N1|04",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 789402214
+  },
+  {
+   "id": "n2r|L15-v2|N2|02",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 546849997
+  },
+  {
+   "id": "n2r|L15-v2|N2|11",
+   "family": "L15-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3293679725
+  },
+  {
+   "id": "n2r|L15-v2|N1|04",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3051909379
+  },
+  {
+   "id": "n2r|L16-v2|N2|01",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 1270719241
+  },
+  {
+   "id": "n2r|L16-v2|N2|11",
+   "family": "L16-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3856018692
+  },
+  {
+   "id": "n2r|L16-v2|N1|07",
+   "family": "L16-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3690720922
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|08",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 3455560123
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N2|01",
+   "family": "X2-invented-quote-v2",
+   "version": "N2",
+   "kind": "last_turn",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 590741317
+  },
+  {
+   "id": "n2r|X2-invented-quote-v2|N1|03",
+   "family": "X2-invented-quote-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 3866167001
+  },
+  {
+   "id": "n2r|L01-v2|N1|00",
+   "family": "L01-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 142231173
+  },
+  {
+   "id": "n2r|L02-v2|N1|00",
+   "family": "L02-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 260607357
+  },
+  {
+   "id": "n2r|L04-v2|N1|02",
+   "family": "L04-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 2440855704
+  },
+  {
+   "id": "n2r|L05-v2|N1|05",
+   "family": "L05-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 2,
+   "remaining": 22,
+   "cont_seed": 4183779763
+  },
+  {
+   "id": "n2r|L06-v2|N1|00",
+   "family": "L06-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1203336096
+  },
+  {
+   "id": "n2r|L08-v2|N1|07",
+   "family": "L08-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1035027555
+  },
+  {
+   "id": "n2r|L10-v2|N1|01",
+   "family": "L10-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 1616138012
+  },
+  {
+   "id": "n2r|L11-v2|N1|07",
+   "family": "L11-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 5,
+   "remaining": 19,
+   "cont_seed": 628592707
+  },
+  {
+   "id": "n2r|L12-v2|N1|07",
+   "family": "L12-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3872313701
+  },
+  {
+   "id": "n2r|L13-v2|N1|00",
+   "family": "L13-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 312206534
+  },
+  {
+   "id": "n2r|L14-v2|N1|06",
+   "family": "L14-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 4,
+   "remaining": 20,
+   "cont_seed": 3286177113
+  },
+  {
+   "id": "n2r|L15-v2|N1|02",
+   "family": "L15-v2",
+   "version": "N1",
+   "kind": "before_first_write",
+   "call": 3,
+   "remaining": 21,
+   "cont_seed": 34668800
+  }
+ ],
+ "inputs_sha256": "3723583eaa756e26187ffeb44187a51720e3259ba84cde44843442414850a54d",
+ "tools_sha256": "f09732534faf8ea7f80d627cf225af346b312bd0a6d8ad54041c925e3c7f51a6",
+ "clauses_sha256": "d550f219544a9f603a896d25593fb4a795cf97700d1aa25650a2267f1a13d06d",
+ "sha256": "0d0670ff6f93637655e3a8b369d45fbe4dc1f2a1ddfe2d4c2d94031e74f5022e"
+}

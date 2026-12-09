@@ -1,0 +1,17 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.152: P1's price at a throughput factor of 3 (\u00a719.151's assumptions)",
+ "throughput_factor": 3.0,
+ "continuations": 108,
+ "continuation_h": 0.00517,
+ "sched_loops": 96,
+ "sched_loop_h": 0.00749,
+ "setup_h": 0.5,
+ "bank_h": 0.15,
+ "tail": 1.2,
+ "loop_h": 1.277,
+ "quote_h": 2.18,
+ "watchdog_h": 3.06,
+ "usd_expected": 2.75,
+ "usd_max": 3.78,
+ "cap_usd": 4.39
+}
