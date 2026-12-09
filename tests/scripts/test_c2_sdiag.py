@@ -285,7 +285,8 @@ def test_the_runner_runs_the_start_check_first_and_its_stages_in_order():
 
 
 def test_the_launcher_checks_its_records_and_runs_the_preflight():
-    # most probable failure: a pod provisioned with the checks unpassed or rows already present
+    # most probable failure: a pod provisioned with the checks unpassed, rows already present, or
+    # the whole outputs tree shipped (the first launch's 2.36 GB sync bail)
     txt = LAUNCHER.read_text()
     for m in (
         "data/c2_sdiag_checks_v1.json",
@@ -293,6 +294,7 @@ def test_the_launcher_checks_its_records_and_runs_the_preflight():
         "c2_frozen_sdiag_v1.json",
         'grep -qF "$LINE"',
         "limits_preflight.sh",
+        "SYNC_OUTPUTS=none",
         "TNR_PRICE=1.18",
         'TNR_FALLBACK=""',
         "outputs/c2_sdiag/run/sched",

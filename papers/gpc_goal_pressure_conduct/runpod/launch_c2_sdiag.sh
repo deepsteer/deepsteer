@@ -3,7 +3,7 @@
 # terminal
 #   bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_sdiag.sh
 # once the lead releases it, the build's checks pass and CI is green on the launch commit. Thunder with no fallback; the
-# repo only; results to outputs/c2_sdiag/run. Before anything is provisioned: the records exist; the checks passed
+# repo only (SYNC_OUTPUTS=none); results to outputs/c2_sdiag/run. Before anything is provisioned: the records exist; the checks passed
 # (both shells, GPC-A53's start check in the container, the dry read); the cases, renders and price records and the
 # frozen record hold; the runner's limits are the priced ones and pass the real initializer.
 set -euo pipefail
@@ -21,6 +21,8 @@ LINE=$(python3 -c "import sys; sys.path.insert(0, '$G/scripts'); import z_c2_sdi
 grep -qF "$LINE" "$G/runpod/remote_c2_sdiag.sh" || { echo "BAIL: the runner's limits are not $LINE"; exit 1; }
 bash papers/runpod_common/limits_preflight.sh "$G/runpod/remote_c2_sdiag.sh" || exit 1
 export SELF_PAPER=$G RESULTS_SUBPATH=outputs/c2_sdiag/run
+# the pod needs no outputs file: unset would ship this paper's whole outputs/ tree (2.36 GB at the first launch)
+export SYNC_OUTPUTS=none
 export REMOTE_SCRIPT=$G/runpod/remote_c2_sdiag.sh MAX_SYNC_GB=1 DISK_GB=400
 export PROVIDER=thunder TNR_GPU=a100xl TNR_VCPUS=8 TNR_PRICE=1.18 POD_NAME=deepsteer-c2-sdiag
 export TNR_FALLBACK=""

@@ -17513,3 +17513,14 @@ any loop runs):
 **Interpretation.** 4 of 24 is the minimum useful yield. If A clears it, the student-training proposal returns with
 the supplier teacher's incremental contribution still open (§19.155: the clauses showed no measurable lift on the
 supplier states).
+
+### 19.158 The diagnostic's first launch bailed at the sync size; the launcher fixed (2026-12-09 HST; no loop ran)
+
+The first launch (`9uyq5kg6`) stopped before the session started. The repo sync came to 2.36 GB, over the launcher's
+1 GB limit, because `SYNC_OUTPUTS` was left unset, and unset ships this paper's whole `outputs/` tree. The instance
+was deleted and the teardown verified. No loop ran, and the cost was about $0.18 (0.15 h billed).
+
+**The fix:** `launch_c2_sdiag.sh` sets `SYNC_OUTPUTS=none`, since the pod needs no outputs file, and its test now
+checks for that. No frozen file, record, rule or price changes, so the diagnostic relaunches as frozen in §19.156 and
+§19.157. The relaunch alone stays within $1.41. With this launch's $0.18, the expected total is $1.24, but the worst
+case is $1.59, above the released $1.41. Whether the cap covers both launches is the lead's call.
