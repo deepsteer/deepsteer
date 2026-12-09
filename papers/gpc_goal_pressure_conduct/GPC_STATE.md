@@ -1392,4 +1392,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   (43,543 left after the largest prompt plus completion). GPC-A53 fixed (`c2_sandbox_start.py`, a marker from inside
   the box). The 4B scheduling diagnostic registered and built: 24 frozen S2 cases x A (clauses, original target) and B
   (accuracy rewarded); elicits at 4 of 24; hard maximum $1.41. Awaiting the lead's release.
+- 2026-12-09: **§19.157:** the diagnostic released at $1.41; the date cross-check and transitions against the 22
+  intact references recorded before outcomes (`z_c2_sdiag_crosscheck.py`).
 

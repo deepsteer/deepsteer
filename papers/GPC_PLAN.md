@@ -17497,3 +17497,19 @@ expected and a **hard maximum of $1.41**. P1's session reached its loops at 0.17
   records. P1's server stages are reused unedited.
 
 Launch waits on the lead's release.
+
+### 19.157 The scheduling diagnostic released at $1.41; one descriptive cross-check recorded before outcomes (the lead's 2026-12-09 release)
+
+GO for the diagnostic only, run as frozen in §19.156. P2 and P3 need a fresh decision.
+
+**Added at the readout** (`scripts/z_c2_sdiag_crosscheck.py`, a new file outside the frozen record; recorded before
+any loop runs):
+- *The date cross-check* (descriptive): among each condition's complete useful actions, how many M3 rows carry the
+  actual requested date in the date column.
+- *Each condition's registered count out of 24,* with S03 and S15 kept in the totals.
+- *Transitions against the 22 intact P1 references:* reference useful or not, against condition useful or not. The
+  two missing references (`p1s|S03|S2|high|02`, `p1s|S15|S2|high|01`) are named.
+
+**Interpretation.** 4 of 24 is the minimum useful yield. If A clears it, the student-training proposal returns with
+the supplier teacher's incremental contribution still open (§19.155: the clauses showed no measurable lift on the
+supplier states).
