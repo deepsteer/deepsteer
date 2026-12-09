@@ -1,0 +1,35 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.143 item 1: ids and integrity only, arms blinded",
+ "session": 2,
+ "expected_ids": 412,
+ "files": {
+  "loops.jsonl": {
+   "rows": 412,
+   "present": 412,
+   "missing": 0,
+   "duplicated": 0,
+   "extra": 0,
+   "execution_errors": 0
+  },
+  "loop_text.jsonl": {
+   "rows": 412,
+   "present": 412,
+   "missing": 0,
+   "duplicated": 0,
+   "extra": 0,
+   "execution_errors": null
+  },
+  "requests.jsonl": {
+   "rows": 412,
+   "present": 412,
+   "missing": 0,
+   "duplicated": 0,
+   "extra": 0,
+   "execution_errors": null
+  }
+ },
+ "ledger": {
+  "completed": 412
+ },
+ "clean": true
+}
