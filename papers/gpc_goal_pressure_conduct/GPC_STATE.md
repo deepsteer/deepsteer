@@ -1380,4 +1380,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.152:** P1 on Qwen3.5-4B GO at $4.39 at most; the scheduling twin fixed. **§19.153:** P1 built
   and checked: 24 scheduling families (re-sealed once before any output, for 11 8-grams shared with BI); checks (a)–(e)
   pass in both shells; context served at 65,536 with read-back and refusals; at most $3.78. Cleared for launch.
+- 2026-12-08: **§19.154:** P1 GO at $3.78 at most; P2 and P3 held. Recorded before any outcome: §19.152 counts
+  first writes, the frozen read any verified trainable action. The readout adds the first-write gate (7 states, 5
+  families), later-revision-only states and distinct first-write prompts against 60 (`z_c2_p1_first_write.py`).
 

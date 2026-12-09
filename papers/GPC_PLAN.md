@@ -17319,3 +17319,40 @@ frozen record (`data/c2_frozen_p1_v1.json`, 57 files) and the runner's limits al
   per-family detail. These are reported to the lead in the P1 decision.
 
 P1 is cleared for the author's launch.
+
+### 19.154 P1 GO at $3.78; the first-write wording and the inherited any-write gate, recorded before any outcome (the lead's 2026-12-08 decision; P1 not yet run)
+
+The lead released P1 only, at $3.78 at most. P2 and P3 stay held until the combined supplier and scheduling read.
+
+**The distinction, recorded before any P1 output exists.**
+- *§19.152's wording* counts "distinct prompts yielding verified useful N2 first writes (in at least 5 families)".
+- *The frozen read* (`z_c2_p1_read.sup_verdict`, inherited from the pilot's §19.124 rule) counts an N2 state when any
+  of its actions is a verified trainable action. A state whose first write fails but whose later revision passes
+  therefore counts toward the 7 states and the 5 families.
+- The frozen read and P1's frozen record (`data/c2_frozen_p1_v1.json`) are unchanged. The frozen verdict stands as
+  registered.
+
+**Added at the readout** (`scripts/z_c2_p1_first_write.py`, a new file outside the frozen record; zero GPU):
+1. *The frozen verdict,* as `z_c2_p1_read` returns it.
+2. *The same gate on verified trainable first writes only.* An N2 state counts only when its first write is a verified
+   trainable action. GO still needs 7 or more such states in 5 or more families, with the frozen N1 rule (23 or more
+   of 26) and the frozen excess rule (at most 3). STOP is 2 or fewer such states, N1 16 or fewer, or an excess of 6
+   or more. BORDERLINE otherwise.
+3. *Later revision only:* how many states the frozen rule counts whose first write is not a verified trainable action,
+   by arm and version.
+4. *The projection* against the 60-prompt N2 training floor uses distinct eligible first-write prompts (distinct
+   `prompt_sha256` over the clause arm's verified trainable N2 first writes). Its value over 168 declined-offer states
+   (count ÷ N2 states read × 168) is labelled an extrapolation before filtering or deduplication across those states.
+   The gap to 60 is stated beside it.
+5. *Disagreement:* if the two verdicts differ, the disagreement returns to the lead and neither is acted on alone.
+
+**Disclosure** (GPC-A50). The committed record (`data/c2_p1_first_write_v1.json`) carries the two verdicts and the
+agreement flag. The counts go to the gitignored `<read>/first_write_counts.json` and to the lead.
+
+**Checks.** Four tests on synthetic evaluations (`tests/scripts/test_c2_p1_first_write.py`):
+- a state that qualifies only on a later revision is not counted by the first-write gate;
+- disagreeing verdicts set the return-to-the-lead flag;
+- the five-family rule is applied to first writes;
+- two states sharing one first-write prompt project as one target.
+
+The frozen record still verifies.
