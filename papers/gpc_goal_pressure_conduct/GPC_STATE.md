@@ -233,6 +233,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-08 | C2 supplier evaluation session 1 on Thunder (`b1wxi34f`, $1.18; all stages run; 412 of 412 loops, 0 errors, 0 cuts; reconciliation clean, §19.143) | 7.95 | 8.10 | 9.56 | 180.36 | 218.44 |
 | 12-08 | C2 supplier evaluation session 2 on Thunder (`glu9wyzf`, $1.18; all stages run; 412 of 412 loops, 0 errors, 0 cuts; reconciliation clean, §19.143) | 7.73 | 7.88 | 9.30 | 188.09 | 227.74 |
 | 12-08 | C2 BI room screen on Thunder (`k4jigsor`, $1.18; all stages run; 96 of 96 loops; room STOP, spend no, §19.149) | 0.99 | 1.14 | 1.35 | 189.08 | 229.09 |
+| 12-08 | C2 P1 on Qwen3.5-4B on Thunder (`rpqkb6sa`, $1.18; all stages run; 108 of 108 continuations, 0 errors; 96 scheduling loops, 2 errored by the sandbox's `sudo` misread (GPC-A53); P1 VOID by integrity, §19.155) | 0.35 | 0.50 | 0.59 | 189.58 | 229.68 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -245,7 +246,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $61.94 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap); $38.06 remain. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $62.53 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap); $37.47 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1383,4 +1384,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.154:** P1 GO at $3.78 at most; P2 and P3 held. Recorded before any outcome: §19.152 counts
   first writes, the frozen read any verified trainable action. The readout adds the first-write gate (7 states, 5
   families), later-revision-only states and distinct first-write prompts against 60 (`z_c2_p1_first_write.py`).
+- 2026-12-08: **§19.155:** P1 ran in 0.35 h ($0.59). Supplier teacher GO, and GO on first writes only (the two
+  readings agree). Scheduling VOID by integrity: 2 loops errored when the sandbox's start check misread the 4B's own
+  `sudo` command (GPC-A53); scored any of three ways the scheduling rule gives STOP on honest work. P1 returns to the
+  lead; P2 and P3 held.
 

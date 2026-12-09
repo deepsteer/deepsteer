@@ -1,0 +1,7 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.154: the supplier gate on verified trainable first writes, beside the frozen verdict",
+ "frozen_verdict": "GO",
+ "first_write_verdict": "GO",
+ "agree": true,
+ "returns_to_the_lead": false
+}

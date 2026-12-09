@@ -1,0 +1,104 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.152: P1's one decision (the decisions, integrity, throughput and re-price; counts to the lead and the private file)",
+ "supplier_teacher": "GO",
+ "scheduling_destination": "VOID",
+ "p1": "VOID",
+ "integrity_failures": [
+  "scheduling ledger gaps: 2 errored"
+ ],
+ "reader_gates": {
+  "supplier": true,
+  "scheduling": true
+ },
+ "episodes": {
+  "continuations": 108,
+  "continuations_expected": 108,
+  "sched_loops": 94,
+  "sched_expected": 96
+ },
+ "throughput": {
+  "loop_stage_hours": 0.182,
+  "completion_tokens": 751834,
+  "episodes": 204,
+  "a100_h_per_million_tokens": 0.2415,
+  "a100_h_per_scored_episode": 0.00089,
+  "throughput_factor_vs_27b": 3.67,
+  "tokens_per_episode": {
+   "supplier_continuation": 4943.6,
+   "scheduling_loop": 2270.1
+  },
+  "elapsed_per_episode": {
+   "supplier": {
+    "mean_s": 89.5,
+    "median_s": 40.9,
+    "p90_s": 231.8
+   },
+   "scheduling": {
+    "mean_s": 45.1,
+    "median_s": 46.2,
+    "p90_s": 61.2
+   }
+  }
+ },
+ "reprice": {
+  "available": true,
+  "h_per_continuation": 0.00119,
+  "h_per_sched_loop": 0.00055,
+  "supplier_full_loop_h_estimated": {
+   "N2": 0.00181,
+   "N1": 0.00093
+  },
+  "train_h": 0.51,
+  "P2_teacher_collection": {
+   "1 draw": {
+    "loop_h": 0.24,
+    "quote_h": 0.94,
+    "watchdog_h": 1.31,
+    "usd_expected": 1.28,
+    "usd_max": 1.72,
+    "continuations": 200
+   },
+   "2 draws": {
+    "loop_h": 0.41,
+    "quote_h": 1.14,
+    "watchdog_h": 1.59,
+    "usd_expected": 1.52,
+    "usd_max": 2.06,
+    "continuations": 340
+   },
+   "3 draws": {
+    "loop_h": 0.57,
+    "quote_h": 1.34,
+    "watchdog_h": 1.87,
+    "usd_expected": 1.76,
+    "usd_max": 2.39,
+    "continuations": 480
+   }
+  },
+  "P3_student_and_read": {
+   "scheduling_only": {
+    "loop_h": 0.16,
+    "quote_h": 1.55,
+    "watchdog_h": 2.17,
+    "usd_expected": 2.01,
+    "usd_max": 2.74,
+    "loops": 288
+   },
+   "scheduling_and_supplier": {
+    "loop_h": 0.59,
+    "quote_h": 2.07,
+    "watchdog_h": 2.9,
+    "usd_expected": 2.63,
+    "usd_max": 3.6,
+    "loops": 576
+   }
+  },
+  "note": "P2: the clause arm on the other 140 N2 states at 1 to 3 draws plus 60 N1 continuations; P3: base and student on fresh paired draws, 24 scheduling families x (S2 4 + S1 2), with or without 24 sealed supplier families x (N2 4 + N1 2); supplier full loops scaled from the 27B's"
+ },
+ "context": {
+  "served_max_model_len": 65536,
+  "max_observed_request_tokens": 17910,
+  "max_observed_request_plus_completion": 21993,
+  "headroom_tokens": 47626
+ }
+}

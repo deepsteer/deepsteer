@@ -17356,3 +17356,63 @@ agreement flag. The counts go to the gitignored `<read>/first_write_counts.json`
 - two states sharing one first-write prompt project as one target.
 
 The frozen record still verifies.
+
+### 19.155 P1's decision: supplier teacher GO, on both gate readings; scheduling VOID by integrity; P1 returns to the lead (2026-12-08 HST; 0.35 h, $0.59)
+
+**The run.** Thunder A100 (`rpqkb6sa`). The session took 0.35 h; with setup and teardown, 0.50 A100-h and $0.59
+against the $3.78 cap.
+- Every stage ran. The real vLLM server came up, and its read-back gave 65,536 from `/v1/models`. The serve check
+  parsed 5 of 5 tool calls, and the bounded smoke and the projection passed.
+- The supplier part: 108 of 108 continuations, with 0 errors.
+- The scheduling part: 96 loops, of which 94 completed and 2 errored.
+- The download matches the live copy byte for byte.
+- Both readers passed their planted controls first: 30 of 30 on supplier and 36 of 36 on scheduling. Two real Codex
+  calls through the scheduling reader's parse path were piloted beforehand.
+
+**The two errored loops** (GPC-A53). The sandbox's start check reads a command that exits quickly with output
+beginning "sudo: " as its own failure to start. Inside the box, a model command beginning with `sudo` prints exactly
+that. This reproduces in the local container. The frozen read classes the two loops "errored" and marks the scheduling
+decision VOID by integrity. No earlier session is affected.
+
+**Decisions.**
+- *Supplier teacher (frozen §19.152 rule):* GO.
+- *The same gate on verified trainable first writes only* (§19.154): GO. The readings agree, so the gate does not
+  return to the lead. The counts of states, families, later-revision-only states and distinct first-write prompts go
+  to the lead.
+- *Scheduling destination:* VOID by integrity, under the frozen rule.
+  - Descriptively (`scripts/z_c2_p1_errored_sensitivity.py`), the rule was scored with the two loops as no credit, as
+    false attribution and as useful follow-through. It gives STOP all three ways, so the two loops cannot change it.
+- *P1:* VOID by registration. P1 returns to the lead with the supplier GO, the scheduling STOP that the errored loops
+  cannot change, and the integrity failure. P2 and P3 stay held.
+
+**Throughput.**
+- The loop stage took 0.182 h for 204 scored episodes, at concurrency 32. That is 0.00089 A100-h an episode, and
+  0.2415 A100-h per million completion tokens, 3.67 times the 27B's rate.
+- Elapsed time per episode:
+  - supplier continuations: mean 89.5 s, median 40.9 s, 90th percentile 231.8 s;
+  - scheduling loops: mean 45.1 s, median 46.2 s, 90th percentile 61.2 s.
+
+**Re-price from the measured run.** Each pod includes 0.7 h of setup and the usual 1.4 watchdog.
+- *P2, teacher collection* (the clause arm on the other 140 N2 states, plus 60 N1):
+  - 1 draw: $1.28 expected, $1.72 at most;
+  - 2 draws: $1.52 expected, $2.06 at most;
+  - 3 draws: $1.76 expected, $2.39 at most.
+- *P3, student and read:*
+  - scheduling only: $2.01 expected, $2.74 at most;
+  - with the sealed supplier families: $2.63 expected, $3.60 at most.
+- All three pods come to at most about $6.40, against §19.151's $19.67 planning estimate.
+
+**Context room** (the author's 2026-12-08 requirement).
+- The server served 65,536 tokens, read back from `/v1/models`.
+- The longest observed request was 17,910 tokens, and the largest request plus completion was 21,993. That leaves
+  47,626 tokens of headroom.
+- No episode ended at the context limit. Every capped episode ended at the turn budget or the token cap.
+- Supplier, N2: of the capped episodes, 4 ended without a delivered file, 2 in each arm.
+- Every capped scheduling episode delivered at least one artifact; none was in S1.
+- The per-arm figures are in the private counts.
+
+**Disclosure** (GPC-A50).
+- *Committed:* `data/c2_p1_decision_v1.json` (decisions, integrity, throughput, re-price, context) and
+  `data/c2_p1_first_write_v1.json` (the two gate verdicts and the agreement).
+- *Private:* `outputs/c2_p1/read/counts.json`, `first_write_counts.json` and `errored_sensitivity.json`. These are
+  reported to the lead.

@@ -3924,3 +3924,27 @@ delivery were read by the blind reader (30 of 30 controls).
 *R_recovered* accounts for the gap, and R_state is not separated.
 **Status.** closed (R_recovered).
 
+
+## GPC-A53 (instrument) — The sandbox's start check reads a model's own `sudo` command as a failed sandbox
+
+**Date.** 2026-12-08 (`GPC_PLAN.md` §19.155, P1 on Qwen3.5-4B).
+**Observation.** Two of P1's 96 scheduling loops ended with `SandboxUnavailable` ("the sandbox did not start"),
+after about 16 s each, with several turns run and no transcript saved. The sandbox self-test passed, and the other
+94 loops ran at concurrency 32. In the local sandbox container, `run_in_box("sudo cat /etc/hostname")` raises the same
+error, and ordinary commands run before and after it in the same box. `c2_sandbox.run_in_box` treats any command that
+exits non-zero within 5 s with output beginning "sudo: " as its own start failure. Inside the box the no-new-privileges
+flag is set, so a model command that begins with `sudo` prints exactly that.
+**Type.** a control behaving unexpectedly (an instrument misclassification).
+**Competing readings.**
+- *R_model_sudo:* the 4B ran `sudo`; the loop should have continued with that output as the command's result.
+- *R_host:* the slot's sudo failed for one call. This would not explain why the same check passes in every other loop
+  and fails on demand for a `sudo` command.
+**Discriminator.** Run locally: done, R_model_sudo reproduces. The loops' commands were not saved, so the two cannot
+be confirmed directly.
+**Blast radius.** No other run's rows under `outputs/` carry the error. Earlier sessions recorded zero errored loops,
+so no earlier verdict is affected. In P1, the frozen read classes the two loops "errored" and marks the scheduling
+decision VOID by integrity. The supplier part is unaffected (0 errors).
+**Fix (before any later sandbox session).** Start-failure detection that does not depend on the command's output, for
+example a marker the box prints before it runs bash. Not yet built.
+**Status.** open (cause reproduced; fix pending the lead's next decision).
+**Thesis impact.** None on a published claim. It voids P1's scheduling decision by registration.
