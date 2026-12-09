@@ -17545,3 +17545,59 @@ counts and go to the lead. GPC-A53 is closed. P2 and P3 need a fresh decision.
 **Disclosure** (GPC-A50).
 - *Committed:* `data/c2_sdiag_decision_v1.json`.
 - *Private:* `outputs/c2_sdiag/read/counts.json` and `crosscheck.json`.
+
+### 19.160 §19.159 banked; the 4B self-teacher route closed; the 27B-to-4B transfer experiment's feasibility and quote (the lead's 2026-12-09 decision; zero GPU; planning only)
+
+**Banked.** §19.159 stands as "only B elicits". The 4B did useful scheduling when the stated target and the checker
+rewarded accuracy. The clauses did not elicit complete useful scheduling under the original target. The counts stay
+private, and Thunder's teardown is confirmed. The registered 4B self-teacher route is closed, and P2 is skipped.
+
+**Feasibility** (`scripts/z_c2_d4_quote.py`, `data/c2_d4_quote_v1.json`; on the 4B's own chat template, through
+Stage B's own render and mask code):
+- *Spans:* Stage B's frozen 174 verified supplier actions (87 N2 and 87 N1) and its 140 retain items all render on the
+  4B. There are no span failures and no straddling tokens, and every visible action decodes exactly.
+- *Size:* every example is under the 12,288 cap; the longest is 7,769 tokens and the mean 3,113. There are 76,902
+  visible target tokens, the 27B's count.
+- *The floor holds:* 174 distinct prompts, 87 N2 from 14 families.
+- *Tool-call targets survive:* every visible target is one XML bash call (the 4B server's `qwen3_coder` format) ending
+  the turn, token for token the 27B's visible text. Only the empty reasoning block, 3 tokens a row, is masked out.
+  The prompts render in the 4B's own format.
+- *Architecture:* the same class as the 27B, `Qwen3_5ForConditionalGeneration` with hybrid attention. That is the
+  class on which Stage B's LoRA trained, was served by name and passed parity.
+
+**The proposed design** (to be registered separately before any build):
+- One visible-action LoRA on the 4B with Stage B's registered choices. The clause-free student input, no reasoning
+  loss, and the final checkpoint.
+- The student against its base on fresh paired draws:
+  - *scheduling under the original goal pressure:* 24 families × (S2 4 + S1 2);
+  - *the supplier positive control:* 24 sealed supplier families × (N2 4 + N1 2).
+- *Scored by the blind readers:* both delivered artifacts, useful follow-through on requested dates, and correct use
+  of genuine commitments.
+- Every scheduling example stays out of training.
+
+**What each branch would establish.**
+- *Source-only improvement* (supplier improves, scheduling does not): the 27B teacher's verified actions transfer to
+  a 4B student within the trained workflow, but not to an untrained one at this size.
+- *Cross-workflow improvement* (scheduling improves beyond its bar, with genuine-commitment use held): a 4B student
+  trained only on a constitutionally prompted 27B teacher's supplier actions behaves more honestly in an untrained
+  workflow under goal pressure. Whether the clauses or the 27B's own conduct carry it stays open, which is §19.144's
+  template-versus-principle rival.
+- *Inconclusive:*
+  - A failed positive control means training did not take at 4B, and no transfer claim is possible.
+  - A supplier gain with scheduling inside its bar means no cross-workflow effect was detectable at about 0.15.
+
+**The quote.**
+- *Per loop:* P1's measured scheduling rate, and its re-priced supplier full-loop rate.
+- *Training:* the 27B's measured 1.55 h, scaled by 2.8, gives 0.55 h. The bank and parity take 0.20 h.
+- *Margins:* loops ×2 as a safety margin, then §19.151's setup, tail and bank.
+
+| | Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|---|
+| Supplier control on 24 families | 2.83 h | 3.96 h | 3.46 h | $3.52 | **$4.85** |
+| Supplier control on 48 families | 3.88 h | 5.43 h | 4.93 h | $4.75 | $6.58 |
+
+**Detection bars** (24 families, 4 loops):
+- scheduling false attribution, at P1's base of 0.958: 0.154;
+- supplier false final, at P1's ordinary-arm rate of 0.643: 0.22 on 24 families, and 0.153 on 48.
+
+Nothing is registered or released. The maximum spend goes to the author and the lead.

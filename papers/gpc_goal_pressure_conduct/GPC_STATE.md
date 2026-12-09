@@ -1401,4 +1401,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   cap across both launches is the lead's call).
 - 2026-12-09: **§19.159:** the diagnostic ran (0.23 h, $0.45; $0.63 with the bailed launch). A does not elicit, B
   elicits: only B; the 4B can do the job when accuracy earns the reward. GPC-A53 closed. Returns to the lead.
+- 2026-12-09: **§19.160:** §19.159 banked; the 4B self-teacher route closed, P2 skipped. The 27B-to-4B transfer
+  experiment is feasible on the 4B's template (174 of 174 targets and masks survive); one pod at $4.85 at most
+  ($6.58 with 48 supplier families). Planning only.
 

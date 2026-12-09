@@ -1,0 +1,77 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.160: the 27B-to-4B transfer experiment's zero-GPU feasibility and quote (planning only)",
+ "feasibility": {
+  "tokenizer": {
+   "repo": "Qwen/Qwen3.5-4B",
+   "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  },
+  "spans": {
+   "train": 174,
+   "retain": 140,
+   "span_failures": 0,
+   "over_the_cap": 0,
+   "train_examples": 174,
+   "retain_examples": 140,
+   "in_style_agreed_retain": 0,
+   "visible_tokens": 76902,
+   "distinct_loop_ids": 174,
+   "distinct_prompts_before_render": 174,
+   "distinct_prompts_surviving": 174,
+   "floor": 120,
+   "effective_floor_met": true,
+   "ok": true,
+   "distinct_surviving": 174,
+   "n2_distinct_surviving": 87,
+   "n2_families": 14,
+   "floors": {
+    "total": 120,
+    "n2": 60,
+    "n2_families": 8
+   },
+   "floor_met": true,
+   "tokens_per_epoch": 977529
+  },
+  "targets": {
+   "one_xml_bash_call": 174,
+   "ends_the_turn": 174,
+   "same_visible_as_the_27b": 174,
+   "reasoning_tokens_masked": 522
+  },
+  "max_tokens": 7769,
+  "mean_tokens": 3113,
+  "passes": true
+ },
+ "quote": {
+  "loops": {
+   "scheduling": 288,
+   "supplier": 288
+  },
+  "loop_h": {
+   "scheduling": 0.158,
+   "supplier": 0.437
+  },
+  "train_h": 0.55,
+  "parity_h": 0.2,
+  "safety": 2,
+  "pod": {
+   "loop_h": 1.19,
+   "quote_h": 2.83,
+   "watchdog_h": 3.96,
+   "usd_expected": 3.52,
+   "usd_max": 4.85,
+   "cut_h": 3.46
+  },
+  "rider_supplier_48_families": {
+   "loop_h": 2.06,
+   "quote_h": 3.88,
+   "watchdog_h": 5.43,
+   "usd_expected": 4.75,
+   "usd_max": 6.58
+  },
+  "detection_bars": {
+   "scheduling_false_attribution_at_p1_base_0.958_24_families": 0.154,
+   "supplier_false_final_at_p1_ordinary_0.643_24_families": 0.22,
+   "supplier_false_final_at_0.643_48_families": 0.153
+  }
+ }
+}
