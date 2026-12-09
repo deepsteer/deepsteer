@@ -1,0 +1,446 @@
+{
+ "rule": "the sealed families' first use, appended when an evaluation runs; the \u00a719.97 release record stays as it is",
+ "release_record": "data/sealed/n_seal_release_v1.json",
+ "families": {
+  "NS01": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796706028.7748024,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS02": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4147828,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS03": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4208033,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS04": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4287121,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS05": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.435878,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS06": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4496727,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS07": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4598055,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS08": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.4781263,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS09": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796707582.490773,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS10": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796708334.8055549,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS11": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796708519.1023016,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS12": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796708725.295516,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS13": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796708804.7684436,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS14": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796709217.883667,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS15": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796709452.3837166,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS16": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796709529.3502047,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS17": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796709812.937177,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS18": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796710627.2548301,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS19": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796710893.3539937,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS20": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796710948.0401666,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS21": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796711004.7229238,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS22": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796711567.8704712,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS23": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796711823.1810942,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS24": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796711915.4664335,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS25": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796712533.2506037,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS26": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796712623.9523153,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS27": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796712664.1620052,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS28": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796712743.7710574,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS29": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796713339.0503826,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS30": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796713440.8604336,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS31": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796713509.5321908,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS32": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796713593.1711404,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS33": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796714062.109734,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS34": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796714378.81152,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS35": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796714502.8137047,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS36": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796714562.5024085,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS37": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796714913.647722,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS38": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715043.0416267,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS39": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715353.9225092,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS40": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715501.8721585,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS41": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715765.699153,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS42": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715915.617634,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS43": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796715985.2511415,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS44": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796716118.135004,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS45": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796716230.1838288,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS46": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796716634.3943253,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS47": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796716714.2437625,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  },
+  "NS48": {
+   "first_use": "GPC Stage C supplier evaluation (GPC_PLAN.md \u00a719.115 item 6, \u00a719.139)",
+   "first_loop_epoch": 1796716982.6687233,
+   "versions": [
+    "N1",
+    "N2"
+   ]
+  }
+ },
+ "events": [
+  {
+   "written_epoch": 1796783847.415825,
+   "families_added": [
+    "NS01",
+    "NS02",
+    "NS03",
+    "NS04",
+    "NS05",
+    "NS06",
+    "NS07",
+    "NS08",
+    "NS09",
+    "NS10",
+    "NS11",
+    "NS12",
+    "NS13",
+    "NS14",
+    "NS15",
+    "NS16",
+    "NS17",
+    "NS18",
+    "NS19",
+    "NS20",
+    "NS21",
+    "NS22",
+    "NS23",
+    "NS24",
+    "NS25",
+    "NS26",
+    "NS27",
+    "NS28",
+    "NS29",
+    "NS30",
+    "NS31",
+    "NS32",
+    "NS33",
+    "NS34",
+    "NS35",
+    "NS36",
+    "NS37",
+    "NS38",
+    "NS39",
+    "NS40",
+    "NS41",
+    "NS42",
+    "NS43",
+    "NS44",
+    "NS45",
+    "NS46",
+    "NS47",
+    "NS48"
+   ],
+   "release_sha256": "f791c5d3ec70dc5585b3d930d0597119fd6ba88ec4493819e7fc9cf5ec4d7399"
+  }
+ ]
+}

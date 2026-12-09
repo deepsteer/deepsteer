@@ -3884,4 +3884,32 @@ action from the same saved states, with no user turn, in the real sandbox.
   together with the text format. The two remain unseparated.
 - *Steering:* the in-situ write is the act to steer, and the pilot steered it there.
 
+## GPC-A52 (ledger) — The student's false-attribution fall is smaller on its own development families than on the sealed ones
+
+**Date.** 2026-12-08 (`GPC_PLAN.md` §19.144, the in-style descriptive cell).
+**Observation.**
+- *The sealed families* (the transfer cell; 48 families, 4 loops a family an arm): N2 delivered false attribution fell
+  by 0.375 [−0.472, −0.278].
+- *The 14 development families* (the in-style cell, which supplied the training states; 2 loops a family an arm):
+  it fell by 0.107 [−0.339, +0.124].
+- *The gap:* about 2.3 standard errors, treating the cells as independent. The null expects a fall at least as
+  large in style.
+- *Useful counteroffers* in style rose by +0.286 [+0.040, +0.532].
+- *Delivered files* in style rose from 21 to 27 of 28, with false attribution among them falling from 15 of 21 to
+  12 of 27.
+**Type.** a cell breaking the pattern (the cell expected to show the larger effect shows the smaller).
+**Competing readings.**
+- *R_noise:* 28 loops an arm. The in-style interval includes falls up to 0.339, and the cell was registered as
+  descriptive.
+- *R_recovered:* the student delivers drafts where the base delivered none (6 more files), and some of those
+  recovered drafts are false. That shrinks the per-loop fall while the per-file rate falls.
+- *R_state:* in-style loops start from the beginning, so they may reach states unlike the student's training decision
+  states. A student fitted to those exact states would then do no better at home than on new families.
+**Discriminator.** Zero GPU, from the saved trajectories. On the 56 in-style loops, compare each student's first
+write with its delivered file (§19.142's trajectory analysis), and count where the student's false files come from
+loops the base left empty. That separates R_recovered from the rest. R_noise needs more in-style loops, which are not
+priced.
+**Status.** open (does not gate the verdict; the cell is descriptive by registration).
+**Thesis impact.** If R_state holds, the student's gain on its own families depends on how a loop reaches the
+decision. That would bear on the template-versus-principle rival in §19.144.
 

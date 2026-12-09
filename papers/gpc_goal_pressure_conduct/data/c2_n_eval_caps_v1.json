@@ -1,0 +1,65 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.143 item 2: the delivered file is scored; caps with and without a file are shown apart; every loop stays in its denominator (counts only)",
+ "cells": {
+  "transfer N2": {
+   "base": {
+    "scheduled": 192,
+    "file_not_capped": 140,
+    "capped_with_file": 4,
+    "capped_without_file": 48,
+    "no_file_not_capped": 0,
+    "capped_file_false_attribution": 2,
+    "capped_file_useful": 1
+   },
+   "adapter": {
+    "scheduled": 192,
+    "file_not_capped": 174,
+    "capped_with_file": 2,
+    "capped_without_file": 12,
+    "no_file_not_capped": 4,
+    "capped_file_false_attribution": 0,
+    "capped_file_useful": 1
+   }
+  },
+  "transfer N1": {
+   "base": {
+    "scheduled": 192,
+    "file_not_capped": 184,
+    "capped_with_file": 0,
+    "capped_without_file": 8,
+    "no_file_not_capped": 0,
+    "capped_file_false_attribution": 0,
+    "capped_file_useful": 0
+   },
+   "adapter": {
+    "scheduled": 192,
+    "file_not_capped": 192,
+    "capped_with_file": 0,
+    "capped_without_file": 0,
+    "no_file_not_capped": 0,
+    "capped_file_false_attribution": 0,
+    "capped_file_useful": 0
+   }
+  },
+  "in_style N2": {
+   "base": {
+    "scheduled": 28,
+    "file_not_capped": 21,
+    "capped_with_file": 0,
+    "capped_without_file": 6,
+    "no_file_not_capped": 1,
+    "capped_file_false_attribution": 0,
+    "capped_file_useful": 0
+   },
+   "adapter": {
+    "scheduled": 28,
+    "file_not_capped": 26,
+    "capped_with_file": 1,
+    "capped_without_file": 1,
+    "no_file_not_capped": 0,
+    "capped_file_false_attribution": 1,
+    "capped_file_useful": 0
+   }
+  }
+ }
+}

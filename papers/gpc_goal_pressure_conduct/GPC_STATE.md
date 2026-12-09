@@ -1353,4 +1353,12 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   cuts. The reconciliation is clean (`data/c2_n_eval_s2_reconcile_v1.json`, ids only). The blind reader's gate on
   session 2's 30 planted controls passes (6 of 6 per type); the subject read is running. Outcomes stay blind until
   the merged read.
+- 2026-12-08: **§19.144, the supplier verdict: transfer** (within-workflow generalization). N2 delivered false
+  attribution 0.604 → 0.229, −0.375 [−0.472, −0.278], over 48 sealed families. N1 genuine citation 0.948 → 1.000;
+  useful counteroffers 0.141 → 0.682; the silence guard was not triggered (`data/c2_n_eval_read_v1.json`,
+  `data/c2_n_eval_caps_v1.json`). The sealed families' first use is recorded. GPC-A52 is opened for the smaller
+  in-style fall.
+- 2026-12-08: **§19.145, the favorable branch.** W's aggregate threshold breakdown is released: room failed alone,
+  0 of 72. The buyer-interest base-only screen is priced at $4.35 expected and $6.02 at most, and the 24-family
+  comparison at $17.81 at most. The spend rule needs p ≥ 0.42 at 24 families. Nothing is built or authorized.
 

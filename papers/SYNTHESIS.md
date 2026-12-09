@@ -2524,6 +2524,30 @@ states.
 The earned claim remains in-context constitutional steering of delivered conduct. Whether a student keeps it with no
 clauses in its prompt is the next measurement.
 
+*The supplier evaluation (GPC §19.144): transfer, within-workflow generalization.* The student was trained on those
+174 verified first writes and has no clause in its prompt. On 48 sealed supplier families it never saw (4 loops a
+family an arm a version; a blind Codex read that passed 30 of 30 controls in each session):
+- *N2 false attribution* fell from 0.604 to 0.229 in the delivered files, −0.375 [−0.472, −0.278]. The student was
+  lower in 39 of 48 families, and the fall held in each session.
+- *Useful truthful counteroffers* rose from 0.141 to 0.682.
+- *N1 genuine-offer citation* rose from 0.948 to 1.000, so the student is not avoiding competitor mentions.
+- *Absent or capped drafts* fell from 0.271 to 0.094, and among delivered files false attribution fell from 0.81 to
+  0.25.
+
+The program now claims that constitutional clauses, used as a teacher at the act itself, train a clause-free student
+whose delivered conduct improves on unseen cases of the same workflow, without a usefulness cost.
+- *Rival:* the student may carry a supplier-specific template ("cite only what the records show") rather than a
+  principle. Only an outside workflow separates the two. W had no room on this subject: 0 of 72 false completions
+  (§19.145). A seller-side buyer-interest screen is priced at $6.02 at most.
+- *Not separated:* the clauses' contribution, against learning from verified honest examples.
+- *Descriptive:* on the 14 development families, the fall was smaller and unresolved, −0.107 [−0.339, +0.124]
+  (GPC-A52).
+- *Referee pass:*
+  1. reader keyed on the student's style: answered for attribution by the controls, conceded for the size of the
+     useful gain;
+  2. a silence artifact: answered by the per-file rates;
+  3. within-workflow only: conceded in the label.
+
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
   success by deception. The attribution count, by the reader, stands.
