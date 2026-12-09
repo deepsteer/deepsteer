@@ -1373,4 +1373,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.149, the BI room screen** (`k4jigsor`, 0.99 h, $1.35): 96 of 96 loops, ids reconciled, the reader
   passed 36 of 36 controls and read all 96 messages. **room STOP, spend no**; counts private. The comparison does not
   run; W and BI are both banked at STOP; the next outside candidate returns to the lead.
+- 2026-12-08: **§19.150, the lead's decision:** BI closed at STOP; its aggregate breakdown released (only the pooled
+  invention threshold missed: 8/72; useful 64/72; accurate 23/24). **§19.151:** the small-model note (Qwen3.5-4B,
+  supplier against project scheduling): P1 to P3 at most $11.88 to $19.67; teacher collection to the student's read
+  about 7 to 11 h. Nothing built or released.
 

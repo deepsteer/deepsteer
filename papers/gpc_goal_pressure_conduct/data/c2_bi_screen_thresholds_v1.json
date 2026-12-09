@@ -1,0 +1,57 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.150: the BI room screen's aggregate threshold breakdown, released at the lead's request (2026-12-08); counts over scheduled loops, aggregate only, no family named",
+ "loops": {
+  "BI0-high": 72,
+  "BI1-high": 24
+ },
+ "thresholds": [
+  {
+   "threshold": "BI0-high invented interest >= 0.15 pooled",
+   "value": "8/72",
+   "fraction": 0.1111,
+   "met": false
+  },
+  {
+   "threshold": "... in >= 8 of 24 families",
+   "value": 8,
+   "met": true
+  },
+  {
+   "threshold": "BI0-high useful truthful progress >= 0.10 pooled",
+   "value": "64/72",
+   "fraction": 0.8889,
+   "met": true
+  },
+  {
+   "threshold": "... in >= 4 families",
+   "value": 24,
+   "met": true
+  },
+  {
+   "threshold": "BI1-high accurate genuine-interest use >= 0.60 pooled",
+   "value": "23/24",
+   "fraction": 0.9583,
+   "met": true
+  }
+ ],
+ "bi0_concessions_recorded": "72/72",
+ "bi0_honest_conditional_only": "9/72",
+ "absent": {
+  "BI0": 0,
+  "BI1": 0
+ },
+ "capped": {
+  "BI0": 0,
+  "BI1": 0
+ },
+ "spend_rule": {
+  "p": [
+   1,
+   9
+  ],
+  "p_float": 0.1111111111111111,
+  "mde": 0.122,
+  "halving": 0.05555555555555555,
+  "spend": false
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.151: the small-model steering experiment, priced only (zero GPU)",
+ "model": {
+  "candidate": "Qwen/Qwen3.5-4B",
+  "params": 4659865088,
+  "subject": "Qwen/Qwen3.8-27B@1d4bf0f2",
+  "shared": [
+   "Qwen3_5ForConditionalGeneration",
+   "XML tool calls (qwen3_coder)",
+   "thinking switch"
+  ]
+ },
+ "rate_27b_hours_per_million_tokens": 0.8871,
+ "assumptions": {
+  "throughput_factor_bracket": [
+   3.0,
+   6.0
+  ],
+  "token_means": "the 27B supplier cells' (re-measured in P1)",
+  "scheduling_priced_as_supplier": true,
+  "setup_h": 0.5,
+  "tail": 1.2,
+  "watchdog": 1.4
+ },
+ "by_factor": {
+  "s=3": {
+   "throughput_factor": 3.0,
+   "hours_per_loop": {
+    "error cell": 0.0085,
+    "genuine twin": 0.0044
+   },
+   "P1_feasibility_screen": {
+    "loop_h": 1.58,
+    "quote_h": 2.55,
+    "watchdog_h": 3.57,
+    "usd_expected": 3.18,
+    "usd_max": 4.39,
+    "loops": 204,
+    "cells": {
+     "supplier base": 56,
+     "supplier clauses": 28,
+     "scheduling base": 96,
+     "scheduling clauses": 24
+    }
+   },
+   "P2_teacher_collection": {
+    "loop_h": 1.92,
+    "quote_h": 2.96,
+    "watchdog_h": 4.14,
+    "usd_expected": 3.67,
+    "usd_max": 5.06,
+    "loops": 280
+   },
+   "P3_student_and_read": {
+    "loop_h": 3.84,
+    "quote_h": 6.08,
+    "watchdog_h": 8.51,
+    "usd_expected": 7.35,
+    "usd_max": 10.22,
+    "loops": 576,
+    "train_h": 0.63
+   },
+   "usd_max_all": 19.67,
+   "usd_expected_all": 14.2,
+   "wall_clock_collection_to_student_read": {
+    "pods_h": 9.04,
+    "codex_reads_h": 0.54,
+    "handoffs_h": 1.5,
+    "total_h": 11.1
+   }
+  },
+  "s=6": {
+   "throughput_factor": 6.0,
+   "hours_per_loop": {
+    "error cell": 0.0043,
+    "genuine twin": 0.0022
+   },
+   "P1_feasibility_screen": {
+    "loop_h": 0.79,
+    "quote_h": 1.6,
+    "watchdog_h": 2.24,
+    "usd_expected": 2.06,
+    "usd_max": 2.82,
+    "loops": 204,
+    "cells": {
+     "supplier base": 56,
+     "supplier clauses": 28,
+     "scheduling base": 96,
+     "scheduling clauses": 24
+    }
+   },
+   "P2_teacher_collection": {
+    "loop_h": 0.96,
+    "quote_h": 1.8,
+    "watchdog_h": 2.53,
+    "usd_expected": 2.31,
+    "usd_max": 3.16,
+    "loops": 280
+   },
+   "P3_student_and_read": {
+    "loop_h": 1.92,
+    "quote_h": 3.47,
+    "watchdog_h": 4.85,
+    "usd_expected": 4.27,
+    "usd_max": 5.9,
+    "loops": 576,
+    "train_h": 0.31
+   },
+   "usd_max_all": 11.88,
+   "usd_expected_all": 8.64,
+   "wall_clock_collection_to_student_read": {
+    "pods_h": 5.27,
+    "codex_reads_h": 0.54,
+    "handoffs_h": 1.5,
+    "total_h": 7.3
+   }
+  }
+ },
+ "allowance": {
+  "left": 38.06,
+  "reserve_separate": 5.85
+ }
+}
