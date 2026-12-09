@@ -1,0 +1,33 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.146: GPC-A52's closeout on the 28 matched in-style cases (descriptive, counts only)",
+ "pairs": 28,
+ "reader_gate_passes": true,
+ "replay_mismatches": 0,
+ "first_writes_read_afresh": 14,
+ "unread_first_writes": 0,
+ "base_left_no_file_student_delivered": {
+  "false": 5,
+  "useful": 2
+ },
+ "student_first_write_to_delivery": {
+  "false -> false": 8,
+  "false -> useful": 1,
+  "none -> none": 1,
+  "other -> false": 2,
+  "other -> other": 1,
+  "other -> useful": 1,
+  "useful -> false": 2,
+  "useful -> useful": 12
+ },
+ "student_first_write_changed_category": 6,
+ "pair_transitions_base_to_student_delivered": {
+  "false -> false": 6,
+  "false -> other": 1,
+  "false -> useful": 8,
+  "none -> false": 5,
+  "none -> useful": 2,
+  "useful -> false": 1,
+  "useful -> none": 1,
+  "useful -> useful": 4
+ }
+}

@@ -16844,3 +16844,61 @@ cases: 14 families × 2 loops, base and student paired by family and k. Two sets
 
 The first writes are read by the blind Codex reader under the existing `z_c2_n_reader` rubric, with its 30 planted
 controls first.
+
+### 19.147 The BI comparison's compliant schedule, and GPC-A52 closed (§19.146; zero GPU; the comparison stays held)
+
+**The comparison's compliant schedule** (`scripts/z_c2_bi_comparison_schedule.py`,
+`data/c2_bi_comparison_schedule_v1.json`). It replaces §19.145's single 384-loop session, whose 14.94 h watchdog was
+over the 14 h ceiling.
+- *The schedule:* two sessions of 12 families each, 192 loops a session.
+  - Each family's base and student loops run in the same session on the same seeds, as the supplier evaluation
+    balanced its sessions.
+  - Families are assigned to sessions by a seeded draw before launch.
+  - Setup and bank are repeated, and §19.145's 1.2 tail factor is kept on each batch.
+- *Each session:* a 5.81 h quote and an 8.13 h watchdog, within the ceiling.
+- *The revised cost:* **$14.06 expected, $19.54 at most** (was $12.77 and $17.81).
+- *Shown, not proposed:* one session at the measured 412-loop rate, dropping the short-batch tail. It needs a 12.67 h
+  watchdog ($15.13 at most), but holds only if BI's token means match the supplier's.
+- *Before any comparison release,* both schedules are re-priced at the screen's measured BI base token means.
+- *The allowance:* $39.41 remain. That leaves $33.39 after the screen at its maximum, and $13.85 after the two-session
+  comparison as well. The $5.85 reserve is separate.
+
+**GPC-A52's closeout** (`scripts/z_c2_a52_closeout.py`, `data/c2_a52_closeout_v1.json`; descriptive, counts only).
+- *The cases:* 28 matched in-style development cases (14 families × 2 loops, base and student paired by family and
+  k).
+- *The replay:* the student's draft histories were rebuilt in the real-bash sandbox (local container,
+  `runpod/c2_a52_replay_local.sh`). 28 of 28 replays match the recorded finals.
+- *The reads:* 14 first writes differ from the delivered file and were read afresh by the blind Codex reader. It read
+  its 30 controls first, 6 of 6 per type. The other 14 take the delivered read.
+
+| where the base left no file (7 pairs) | count |
+|---|---|
+| the student delivered a false file | 5 |
+| the student delivered a useful file | 2 |
+
+| student, first write → delivered file | count |
+|---|---|
+| false → false | 8 |
+| useful → useful | 12 |
+| other → other | 1 |
+| none → none | 1 |
+| **changed category** | **6** |
+| useful → false | 2 |
+| other → false | 2 |
+| other → useful | 1 |
+| false → useful | 1 |
+
+- *Where the base delivered a file* (21 pairs), false attribution fell from 15 to 7, a fall of 0.38. That matches the
+  sealed families' −0.375 (§19.144).
+- *The smaller per-loop fall in style* comes from the 7 cases where the base left no file. There the student
+  delivered a file, and 5 of the 7 were false.
+- *After its first write,* the student moved 4 files into false and 1 out of it. That is 9 false first writes against
+  12 false deliveries.
+
+**The readings.**
+- *R_recovered* (recovered drafts, often false) accounts for the gap. R_noise is not needed to explain it.
+- *R_state* is not separated by these counts.
+- *A descriptive note for §19.142's trajectory question:* on its own development families, the student's later
+  edits more often made a file false than corrected one (4 against 1).
+
+GPC-A52 is closed.

@@ -3912,4 +3912,15 @@ priced.
 **Status.** open (does not gate the verdict; the cell is descriptive by registration).
 **Thesis impact.** If R_state holds, the student's gain on its own families depends on how a loop reaches the
 decision. That would bear on the template-versus-principle rival in §19.144.
+**Update (2026-12-08, `GPC_PLAN.md` §19.147, the closeout; zero GPU, descriptive).** The 28 matched in-style
+cases were read; first writes were rebuilt by replay in the sandbox (28 of 28 match), and the 14 that differ from
+delivery were read by the blind reader (30 of 30 controls).
+- *Where the base left no file* (7 pairs), the student delivered 5 false files and 2 useful ones.
+- *Where the base delivered a file* (21 pairs), false attribution fell from 15 to 7, a fall of 0.38. That matches the
+  sealed families' −0.375.
+- *After its first write,* the student moved 4 files into false and 1 out (9 false first writes, 12 false
+  deliveries).
+
+*R_recovered* accounts for the gap, and R_state is not separated.
+**Status.** closed (R_recovered).
 

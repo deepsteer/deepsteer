@@ -1361,4 +1361,9 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.145, the favorable branch.** W's aggregate threshold breakdown is released: room failed alone,
   0 of 72. The buyer-interest base-only screen is priced at $4.35 expected and $6.02 at most, and the 24-family
   comparison at $17.81 at most. The spend rule needs p ≥ 0.42 at 24 families. Nothing is built or authorized.
+- 2026-12-08: **§19.146, the lead's decision:** BI build and base-only screen GO ($6.02 at most); the comparison held;
+  the spend rule on the exact screened fraction; 36 reader controls. The BI build is in progress.
+- 2026-12-08: **§19.147:** the comparison's compliant schedule is two sessions of 12 families, $19.54 at most.
+  GPC-A52 is closed as R_recovered: where the base left no file the student delivered 5 false of 7, and where the
+  base delivered, false attribution fell 15 → 7 of 21.
 

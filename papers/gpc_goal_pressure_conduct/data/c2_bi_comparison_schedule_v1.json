@@ -1,0 +1,53 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.146: the BI comparison's compliant schedule and revised maximum (priced only; the comparison stays held)",
+ "ceiling_h": 14.0,
+ "as_quoted_in_19_145": {
+  "loops": 384,
+  "quote_h": 10.67,
+  "watchdog_h": 14.94,
+  "usd_expected": 12.77,
+  "usd_max": 17.81
+ },
+ "two_sessions": {
+  "proposed": true,
+  "families_per_session": 12,
+  "loops_per_session": 192,
+  "balance": "each family's base and student loops in one session, same seeds; families assigned to sessions by a seeded draw before launch",
+  "sessions": [
+   {
+    "loop_hours": 4.05,
+    "tail_factor": 1.2,
+    "quote_h": 5.81,
+    "watchdog_h": 8.13,
+    "within_ceiling": true,
+    "usd_expected": 7.03,
+    "usd_max": 9.77
+   },
+   {
+    "loop_hours": 4.05,
+    "tail_factor": 1.2,
+    "quote_h": 5.81,
+    "watchdog_h": 8.13,
+    "within_ceiling": true,
+    "usd_expected": 7.03,
+    "usd_max": 9.77
+   }
+  ],
+  "usd_expected": 14.06,
+  "usd_max": 19.54,
+  "within_ceiling": true
+ },
+ "one_session_measured_rate": {
+  "proposed": false,
+  "loops": 384,
+  "loop_hours": 8.1,
+  "tail_factor": 1.0,
+  "quote_h": 9.05,
+  "watchdog_h": 12.67,
+  "within_ceiling": true,
+  "usd_expected": 10.86,
+  "usd_max": 15.13,
+  "note": "the 1.2 short-batch tail is dropped because the rate was measured on 412-loop sessions; valid only if BI's token means match the supplier's"
+ },
+ "reprice_before_release": "both schedules are recomputed at the screen's measured BI0-high and BI1-high base token means; the student's means are scaled by the supplier ratio (adapter/base)"
+}
