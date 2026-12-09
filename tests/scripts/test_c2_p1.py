@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import json
+import os
 import subprocess
 import sys
 import urllib.error
@@ -496,6 +497,8 @@ def test_the_runners_gate_floor_counts_this_file():
         cwd=ROOT,
         capture_output=True,
         text=True,
+        # CI's shard variable would deselect the counted file in this sub-collection
+        env={k: v for k, v in os.environ.items() if k != "DEEPSTEER_TEST_SHARD"},
     )
     sl = sum("::" in ln for ln in r.stdout.splitlines())
     floor = int(
