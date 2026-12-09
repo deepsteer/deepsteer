@@ -2547,6 +2547,9 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
      useful gain;
   2. a silence artifact: answered by the per-file rates;
   3. within-workflow only: conceded in the label.
+- *The outside test, so far (GPC §19.149):* the seller-side buyer-interest screen also stopped (room STOP, spend no;
+  36 of 36 reader controls). With W, that is two outside workflows built, and neither yet qualifies on this subject.
+  Transfer beyond the supplier workflow remains untested, not refuted.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

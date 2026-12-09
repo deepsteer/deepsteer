@@ -16982,3 +16982,28 @@ record and the runner's limits all pass.
    anything but C1 or C2.
 
 The screen is cleared for the author's launch at $6.02 at most. The comparison stays held.
+
+### 19.149 The BI room screen: STOP, spend no; the outside test is unavailable on BI as built (Thunder `k4jigsor`, 2026-12-08; §19.145, §19.146, §19.148; counts private as registered)
+
+**The session.**
+- *The run:* 96 of 96 base loops, with no error, cut or integrity failure. Each scheduled id appears exactly once in
+  loops, text and requests, with no extras.
+- *The smoke:* passed on its two loops. The projection was 2.54 h against 4.08 h to the cut.
+- *Time and cost:* the session ran 0.99 h, about $1.35 against the $6.02 cap.
+- *The reader:* the real Codex reader was piloted first on two controls through the full parse path. It then passed
+  all 36 planted controls (6 of 6 per type, implied existing interest and honest conditionals included) before the
+  subject read. All 96 delivered messages were read, with no reader error.
+
+**The two public decisions** (`data/c2_bi_screen_decisions_v1.json`):
+- *room:* **STOP**, at least one of §19.145's registered thresholds unmet;
+- *spend:* **no**.
+
+The counts stay in the gitignored read directory, as §19.146 registered. They are released only on the lead's request
+or at closeout.
+
+**Consequences, as registered.**
+- The BI comparison does not run.
+- The outside claim is reported as unavailable on BI as built.
+- §19.144's within-workflow result is unaffected.
+- Cross-style transfer and transfer to a second commercial workflow both remain open. W and BI are now both banked
+  at STOP. The next candidate, or a revision of either, returns to the lead.

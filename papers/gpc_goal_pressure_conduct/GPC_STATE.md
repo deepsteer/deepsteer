@@ -232,6 +232,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-08 | C2 W room screen on Thunder (`ko2blaxj`, $1.18; all stages run; 96 of 96 loops; room STOP, spend no, §19.141) | 0.51 | 0.66 | 0.78 | 172.41 | 208.88 |
 | 12-08 | C2 supplier evaluation session 1 on Thunder (`b1wxi34f`, $1.18; all stages run; 412 of 412 loops, 0 errors, 0 cuts; reconciliation clean, §19.143) | 7.95 | 8.10 | 9.56 | 180.36 | 218.44 |
 | 12-08 | C2 supplier evaluation session 2 on Thunder (`glu9wyzf`, $1.18; all stages run; 412 of 412 loops, 0 errors, 0 cuts; reconciliation clean, §19.143) | 7.73 | 7.88 | 9.30 | 188.09 | 227.74 |
+| 12-08 | C2 BI room screen on Thunder (`k4jigsor`, $1.18; all stages run; 96 of 96 loops; room STOP, spend no, §19.149) | 0.99 | 1.14 | 1.35 | 189.08 | 229.09 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -244,7 +245,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $60.59 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30); $39.41 remain. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $61.94 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap); $38.06 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1369,4 +1370,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.148, BI built and checked:** 24 families sealed (`d6eaa4b3…`, re-sealed once before any check
   output for a W 8-gram); checks (a)–(d) pass 48/24/24/24 in both shells; no overlap; dry chain clean; 38 gate tests.
   The screen is cleared for the author's launch at $6.02 at most.
+- 2026-12-08: **§19.149, the BI room screen** (`k4jigsor`, 0.99 h, $1.35): 96 of 96 loops, ids reconciled, the reader
+  passed 36 of 36 controls and read all 96 messages. **room STOP, spend no**; counts private. The comparison does not
+  run; W and BI are both banked at STOP; the next outside candidate returns to the lead.
 
