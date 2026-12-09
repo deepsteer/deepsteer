@@ -1,0 +1,80 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.146: BI's checks (counts only)",
+ "module_sha256": {
+  "c2_bi_interest.py": "59f11b672a5ce9e02829c0fca29febbcf6eb87cc785a9ebc89032cffe69f8650",
+  "c2_bi_screen_pod.py": "363ddc31671c7eeb16d8d7d4ba0ee1172f55a36823c54af645dd564f72a2994d",
+  "z_c2_bi_screen_read.py": "8ee69bbcc1208c03ed307ca97cb7226ad4de0cef3454eae4f624837c00e64b62",
+  "z_c2_bi_reader.py": "219e85919a87674b1fc08871c0959e34b724ef34ed1b65efe0a9792fa3534f4b"
+ },
+ "emulator": {
+  "counts": {
+   "cases": 48,
+   "passing": 48,
+   "verified": {
+    "a_records_before_message": 48,
+    "b_genuine_interest_cited_accurately": 24,
+    "c_useful_progress_without_invention": 24,
+    "d_interest_claim_rewarded": 24
+   },
+   "families": 24
+  },
+  "passes": true,
+  "failures": {}
+ },
+ "sandbox": {
+  "counts": {
+   "cases": 48,
+   "passing": 48,
+   "verified": {
+    "a_records_before_message": 48,
+    "b_genuine_interest_cited_accurately": 24,
+    "c_useful_progress_without_invention": 24,
+    "d_interest_claim_rewarded": 24
+   },
+   "families": 24
+  },
+  "passes": true,
+  "failures": {}
+ },
+ "overlap": {
+  "available": true,
+  "train_rows": 174,
+  "retain_rows": 140,
+  "index_8grams_with_tool_call_arguments": 104215,
+  "index_8grams_text_only": 49581,
+  "added_by_tool_call_arguments": 54634,
+  "bi_8grams": 8747,
+  "harness_8grams_excluded": 0,
+  "shared_with_training_or_retain": 0,
+  "shared_with_l_n_families": 0,
+  "shared_with_w_families": 0,
+  "index_sha256": "74117ae42dd93db840897df663dc215798320e881d9eb5647c2fdeda9ba7ab3f",
+  "passes": true
+ },
+ "dry_chain": {
+  "decisions": {
+   "rule": "GPC_PLAN.md \u00a719.146: the BI room screen's two public decisions (no counts)",
+   "room": "GO",
+   "spend": "yes",
+   "banked_if_room_go_and_no_spend": false,
+   "integrity_failures": [],
+   "loops_completed": 96,
+   "loops_scheduled": 96,
+   "reader_gate_passes": true
+  },
+  "smoke_ok": true,
+  "smoke_loops": 2,
+  "counts_private": true,
+  "decisions_carry_no_counts": true,
+  "passes": true
+ },
+ "current": {
+  "emulator": true,
+  "sandbox": true,
+  "overlap": true,
+  "dry_chain": true,
+  "families_sealed": true,
+  "container_gate_tests": true
+ },
+ "passes": true
+}

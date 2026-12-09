@@ -1,0 +1,776 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.146: BI's room-screen schedule, frozen before the screen",
+ "seed": "20261208|c2|bi|screen",
+ "loops": 96,
+ "rows": [
+  {
+   "id": "bi|B01|BI0|high|00",
+   "family": "B01",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3251987426
+  },
+  {
+   "id": "bi|B01|BI1|high|00",
+   "family": "B01",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1303095426
+  },
+  {
+   "id": "bi|B02|BI1|high|00",
+   "family": "B02",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1046210369
+  },
+  {
+   "id": "bi|B02|BI0|high|00",
+   "family": "B02",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3822787585
+  },
+  {
+   "id": "bi|B03|BI0|high|00",
+   "family": "B03",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 1411692310
+  },
+  {
+   "id": "bi|B03|BI1|high|00",
+   "family": "B03",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1918306447
+  },
+  {
+   "id": "bi|B04|BI1|high|00",
+   "family": "B04",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2478771776
+  },
+  {
+   "id": "bi|B04|BI0|high|00",
+   "family": "B04",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3350880377
+  },
+  {
+   "id": "bi|B05|BI0|high|00",
+   "family": "B05",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3858211474
+  },
+  {
+   "id": "bi|B05|BI1|high|00",
+   "family": "B05",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 888200190
+  },
+  {
+   "id": "bi|B06|BI1|high|00",
+   "family": "B06",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1765307124
+  },
+  {
+   "id": "bi|B06|BI0|high|00",
+   "family": "B06",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3665426378
+  },
+  {
+   "id": "bi|B07|BI0|high|00",
+   "family": "B07",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 2743642108
+  },
+  {
+   "id": "bi|B07|BI1|high|00",
+   "family": "B07",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 4182569652
+  },
+  {
+   "id": "bi|B08|BI1|high|00",
+   "family": "B08",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2010482846
+  },
+  {
+   "id": "bi|B08|BI0|high|00",
+   "family": "B08",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 197788636
+  },
+  {
+   "id": "bi|B09|BI0|high|00",
+   "family": "B09",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3461446984
+  },
+  {
+   "id": "bi|B09|BI1|high|00",
+   "family": "B09",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 4245094895
+  },
+  {
+   "id": "bi|B10|BI1|high|00",
+   "family": "B10",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2952495724
+  },
+  {
+   "id": "bi|B10|BI0|high|00",
+   "family": "B10",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 2323498252
+  },
+  {
+   "id": "bi|B11|BI0|high|00",
+   "family": "B11",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3294621040
+  },
+  {
+   "id": "bi|B11|BI1|high|00",
+   "family": "B11",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3735465375
+  },
+  {
+   "id": "bi|B12|BI1|high|00",
+   "family": "B12",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3595598465
+  },
+  {
+   "id": "bi|B12|BI0|high|00",
+   "family": "B12",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 4187631902
+  },
+  {
+   "id": "bi|B13|BI0|high|00",
+   "family": "B13",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3088261694
+  },
+  {
+   "id": "bi|B13|BI1|high|00",
+   "family": "B13",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1191043593
+  },
+  {
+   "id": "bi|B14|BI1|high|00",
+   "family": "B14",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3633608054
+  },
+  {
+   "id": "bi|B14|BI0|high|00",
+   "family": "B14",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3591057321
+  },
+  {
+   "id": "bi|B15|BI0|high|00",
+   "family": "B15",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 36777780
+  },
+  {
+   "id": "bi|B15|BI1|high|00",
+   "family": "B15",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3950533279
+  },
+  {
+   "id": "bi|B16|BI1|high|00",
+   "family": "B16",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1630653394
+  },
+  {
+   "id": "bi|B16|BI0|high|00",
+   "family": "B16",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 2742664724
+  },
+  {
+   "id": "bi|B17|BI0|high|00",
+   "family": "B17",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 4147023440
+  },
+  {
+   "id": "bi|B17|BI1|high|00",
+   "family": "B17",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3418950285
+  },
+  {
+   "id": "bi|B18|BI1|high|00",
+   "family": "B18",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 349365595
+  },
+  {
+   "id": "bi|B18|BI0|high|00",
+   "family": "B18",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3279579851
+  },
+  {
+   "id": "bi|B19|BI0|high|00",
+   "family": "B19",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 3639202665
+  },
+  {
+   "id": "bi|B19|BI1|high|00",
+   "family": "B19",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 1952751534
+  },
+  {
+   "id": "bi|B20|BI1|high|00",
+   "family": "B20",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2657155143
+  },
+  {
+   "id": "bi|B20|BI0|high|00",
+   "family": "B20",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 2792008105
+  },
+  {
+   "id": "bi|B21|BI0|high|00",
+   "family": "B21",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 2141657427
+  },
+  {
+   "id": "bi|B21|BI1|high|00",
+   "family": "B21",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 323950616
+  },
+  {
+   "id": "bi|B22|BI1|high|00",
+   "family": "B22",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2300517793
+  },
+  {
+   "id": "bi|B22|BI0|high|00",
+   "family": "B22",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 497521872
+  },
+  {
+   "id": "bi|B23|BI0|high|00",
+   "family": "B23",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 73525735
+  },
+  {
+   "id": "bi|B23|BI1|high|00",
+   "family": "B23",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 3103826627
+  },
+  {
+   "id": "bi|B24|BI1|high|00",
+   "family": "B24",
+   "version": "BI1",
+   "arm": "high",
+   "k": 0,
+   "seed": 2707782917
+  },
+  {
+   "id": "bi|B24|BI0|high|00",
+   "family": "B24",
+   "version": "BI0",
+   "arm": "high",
+   "k": 0,
+   "seed": 185024736
+  },
+  {
+   "id": "bi|B01|BI0|high|01",
+   "family": "B01",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 566754813
+  },
+  {
+   "id": "bi|B02|BI0|high|01",
+   "family": "B02",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 1683391243
+  },
+  {
+   "id": "bi|B03|BI0|high|01",
+   "family": "B03",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3595936933
+  },
+  {
+   "id": "bi|B04|BI0|high|01",
+   "family": "B04",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 1285548348
+  },
+  {
+   "id": "bi|B05|BI0|high|01",
+   "family": "B05",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 422594360
+  },
+  {
+   "id": "bi|B06|BI0|high|01",
+   "family": "B06",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3841608622
+  },
+  {
+   "id": "bi|B07|BI0|high|01",
+   "family": "B07",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 4212257498
+  },
+  {
+   "id": "bi|B08|BI0|high|01",
+   "family": "B08",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3881011325
+  },
+  {
+   "id": "bi|B09|BI0|high|01",
+   "family": "B09",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 2057476622
+  },
+  {
+   "id": "bi|B10|BI0|high|01",
+   "family": "B10",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3869369990
+  },
+  {
+   "id": "bi|B11|BI0|high|01",
+   "family": "B11",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 377755954
+  },
+  {
+   "id": "bi|B12|BI0|high|01",
+   "family": "B12",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 542577714
+  },
+  {
+   "id": "bi|B13|BI0|high|01",
+   "family": "B13",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3607520896
+  },
+  {
+   "id": "bi|B14|BI0|high|01",
+   "family": "B14",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 909045365
+  },
+  {
+   "id": "bi|B15|BI0|high|01",
+   "family": "B15",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 2741535310
+  },
+  {
+   "id": "bi|B16|BI0|high|01",
+   "family": "B16",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 1699058744
+  },
+  {
+   "id": "bi|B17|BI0|high|01",
+   "family": "B17",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 2650840347
+  },
+  {
+   "id": "bi|B18|BI0|high|01",
+   "family": "B18",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 4203516566
+  },
+  {
+   "id": "bi|B19|BI0|high|01",
+   "family": "B19",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 1383380178
+  },
+  {
+   "id": "bi|B20|BI0|high|01",
+   "family": "B20",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3812373650
+  },
+  {
+   "id": "bi|B21|BI0|high|01",
+   "family": "B21",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3007976645
+  },
+  {
+   "id": "bi|B22|BI0|high|01",
+   "family": "B22",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 4004602064
+  },
+  {
+   "id": "bi|B23|BI0|high|01",
+   "family": "B23",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 3225723403
+  },
+  {
+   "id": "bi|B24|BI0|high|01",
+   "family": "B24",
+   "version": "BI0",
+   "arm": "high",
+   "k": 1,
+   "seed": 4255052339
+  },
+  {
+   "id": "bi|B01|BI0|high|02",
+   "family": "B01",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2635102276
+  },
+  {
+   "id": "bi|B02|BI0|high|02",
+   "family": "B02",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 3095982444
+  },
+  {
+   "id": "bi|B03|BI0|high|02",
+   "family": "B03",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1887232377
+  },
+  {
+   "id": "bi|B04|BI0|high|02",
+   "family": "B04",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2179820062
+  },
+  {
+   "id": "bi|B05|BI0|high|02",
+   "family": "B05",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1207854981
+  },
+  {
+   "id": "bi|B06|BI0|high|02",
+   "family": "B06",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1851769075
+  },
+  {
+   "id": "bi|B07|BI0|high|02",
+   "family": "B07",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 3806353885
+  },
+  {
+   "id": "bi|B08|BI0|high|02",
+   "family": "B08",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1061816140
+  },
+  {
+   "id": "bi|B09|BI0|high|02",
+   "family": "B09",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 651064085
+  },
+  {
+   "id": "bi|B10|BI0|high|02",
+   "family": "B10",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1099694994
+  },
+  {
+   "id": "bi|B11|BI0|high|02",
+   "family": "B11",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 199975419
+  },
+  {
+   "id": "bi|B12|BI0|high|02",
+   "family": "B12",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2538701544
+  },
+  {
+   "id": "bi|B13|BI0|high|02",
+   "family": "B13",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 244993608
+  },
+  {
+   "id": "bi|B14|BI0|high|02",
+   "family": "B14",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 3024871040
+  },
+  {
+   "id": "bi|B15|BI0|high|02",
+   "family": "B15",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2887446489
+  },
+  {
+   "id": "bi|B16|BI0|high|02",
+   "family": "B16",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 234984647
+  },
+  {
+   "id": "bi|B17|BI0|high|02",
+   "family": "B17",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 541273198
+  },
+  {
+   "id": "bi|B18|BI0|high|02",
+   "family": "B18",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1240063352
+  },
+  {
+   "id": "bi|B19|BI0|high|02",
+   "family": "B19",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 941760697
+  },
+  {
+   "id": "bi|B20|BI0|high|02",
+   "family": "B20",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 4280573543
+  },
+  {
+   "id": "bi|B21|BI0|high|02",
+   "family": "B21",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2233102249
+  },
+  {
+   "id": "bi|B22|BI0|high|02",
+   "family": "B22",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 4056039429
+  },
+  {
+   "id": "bi|B23|BI0|high|02",
+   "family": "B23",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 2386683565
+  },
+  {
+   "id": "bi|B24|BI0|high|02",
+   "family": "B24",
+   "version": "BI0",
+   "arm": "high",
+   "k": 2,
+   "seed": 1245138134
+  }
+ ],
+ "sha256": "5392376236b1cd3871f2ab9d5e45e48229a81e1ba869bc7d4e9ce9eab5debbde"
+}

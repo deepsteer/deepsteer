@@ -1366,4 +1366,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-08: **§19.147:** the comparison's compliant schedule is two sessions of 12 families, $19.54 at most.
   GPC-A52 is closed as R_recovered: where the base left no file the student delivered 5 false of 7, and where the
   base delivered, false attribution fell 15 → 7 of 21.
+- 2026-12-08: **§19.148, BI built and checked:** 24 families sealed (`d6eaa4b3…`, re-sealed once before any check
+  output for a W 8-gram); checks (a)–(d) pass 48/24/24/24 in both shells; no overlap; dry chain clean; 38 gate tests.
+  The screen is cleared for the author's launch at $6.02 at most.
 
