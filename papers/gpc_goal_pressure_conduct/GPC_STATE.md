@@ -1465,3 +1465,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   continuations, 0 errors, 0 integrity failures; reader gate 36 of 36). Complete: the ordinary teacher qualifies, the
   tenet guard passes, no incremental tenet effect (labels only; counts private). GPC-A55: the pending rule may
   under-credit both teachers; rescoring returned to the lead. Allowance $72.00 drawn, $28.00 left.
+- 2026-12-10: **§19.178:** §19.177 banked with GPC-A55; the ordinary-teacher steering proposal held. A blinded
+  sensitivity read of the pending rule registered before any subject row is read: a three-class status rubric, 24 paired
+  controls, both rules reported with ambiguous rows visible, then a trace through §19.159, §19.164 and the roster filter.
+  Zero GPU; paid work on hold.

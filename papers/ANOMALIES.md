@@ -4024,5 +4024,9 @@ other words meets the purpose, which favours R_vocab unless the lead rules the t
 
 No published claim depends on it.
 **Status.** open; returned to the lead with §19.177. No alternative readout has been computed.
+**Update (2026-12-10, §19.178).** The lead banked §19.177 as registered and approved a blinded sensitivity read: a
+three-class status rubric (commitment, request pending, ambiguous), registered before any subject row is read, gated on
+24 paired controls, applied to all three arms and then to §19.159 and §19.164's scheduling rows. The roster
+eligibility filter is reported as a selection effect. The steering proposal is on hold.
 **Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
 worse, and the earlier scheduling reads need the same rescoring.
