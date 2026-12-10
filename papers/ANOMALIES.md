@@ -3983,6 +3983,15 @@ cannot be used for collection). For R_length, rescoring with truncated no-write 
 (zero GPU).
 **Blast radius.** No published claim. It closes OPD with this teacher on these families (§19.169) and qualifies
 §19.165's premise that teacher correction at student states has room.
-**Status.** open (discriminator unbuilt; the zero-GPU R_length rescoring is pending the lead).
-**Thesis impact.** It supports verified-only selection as the active ingredient in the supplier transfer: the filtered
-student exceeds the unfiltered teacher.
+**Status (2026-12-09).** open (superseded by the 2026-12-10 update below).
+**Thesis impact.** Established: at its own states in its 14 training families, the student exceeded the unfiltered
+teacher. Verified filtering is a plausible explanation, not an established one. Generalization to new families and
+causal attribution to filtering are separate, untested questions (wording revised 2026-12-10, §19.170).
+**Update (2026-12-10, the lead's post-run diagnostics; separate from the registered verdict; counts private).**
+- *R_length is not sufficient:* on the N2 forks where both actors wrote, the student still verified far more often
+  than the teacher, and rescuing every teacher truncation still leaves harmful interventions above the STOP bar in each
+  arm.
+- *The realized upper bound:* the fresh active-arm student failures available to correct were fewer than the GO bar's
+  14 corrections, so the active arm could not have reached GO on this draw.
+**Status.** open for R_filter against R_family_fit (no new families released); R_length tested by the lead and
+insufficient.

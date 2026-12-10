@@ -1441,3 +1441,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-09: **§19.169, the OPD pilot: STOP** (P-b `5yfedrnq`, 2.64 h, $3.29; the pilot $4.16 of $7.93). Complete
   under §19.168 (0 unknown). Both STOP conditions hold; training held. At its own states on its training families the
   student acted better than the unfiltered teacher (GPC-A54). Counts private; to the lead.
+- 2026-12-10: **§19.170:** §19.169 banked as a complete STOP; the supplier correction pilot closed, artifacts kept.
+  The lead's length and upper-bound diagnostics recorded apart from the verdict (counts private); A54 and §19.169's
+  causal wording revised. The scheduling teacher comparison (ordinary versus tenet 27B at `d4s`'s failing S2 states,
+  with S1 controls) priced at $3.72 expected, $5.13 at most; the justification table proposed. Planning only.

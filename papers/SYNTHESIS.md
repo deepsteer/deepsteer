@@ -2561,7 +2561,8 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The checkpoint's experiment is closed (§19.165); teacher-in-the-loop on-policy distillation from it is priced,
   not released.
   The on-policy pilot (§19.169) stopped: at the student's own states on its training families, `d4s` acted better
-  than the unfiltered constitutional teacher, so correction found little to fix (GPC-A54).
+  than the unfiltered constitutional teacher, so correction found little to fix (GPC-A54). Why (filtering is
+  plausible) and whether it holds on new families are untested.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

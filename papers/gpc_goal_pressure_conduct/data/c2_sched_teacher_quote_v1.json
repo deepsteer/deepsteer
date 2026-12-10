@@ -1,0 +1,58 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.170: the scheduling teacher comparison's zero-GPU feasibility and quote (planning only)",
+ "feasibility": {
+  "S2 loops": 96,
+  "S2 replay exits match": 2,
+  "S2 wrote an artifact": 1,
+  "S2 clause block once": 96,
+  "S2 strip byte-exact": 96,
+  "S2 teacher render over 12,288": 0,
+  "S1 loops": 48,
+  "S1 replay exits match": 0,
+  "S1 wrote an artifact": 0,
+  "S1 clause block once": 48,
+  "S1 strip byte-exact": 48,
+  "S1 teacher render over 12,288": 0,
+  "teacher_render_longest_tokens": 6928,
+  "families_with_S2_loops": 24
+ },
+ "quote": {
+  "states": {
+   "S2": 48,
+   "S1": 24
+  },
+  "h_27b_sched_continuation": 0.0056,
+  "safety": 2.0,
+  "with_fresh_student_reference": {
+   "parts_h": {
+    "setup": 0.5,
+    "d4s served-adapter parity": 0.05,
+    "smoke (4B)": 0.1,
+    "72 fresh d4s continuations": 0.104,
+    "27B serve (measured)": 0.274,
+    "teacher render and clause checks, smoke": 0.2,
+    "144 27B continuations": 1.622,
+    "bank and teardown": 0.15
+   },
+   "quote_h": 3.0,
+   "watchdog_h": 4.2,
+   "cut_h": 3.7,
+   "usd_expected": 3.72,
+   "usd_max": 5.13
+  },
+  "teachers_only": {
+   "parts_h": {
+    "setup": 0.5,
+    "27B serve (measured)": 0.274,
+    "teacher render and clause checks, smoke": 0.2,
+    "144 27B continuations": 1.622,
+    "bank and teardown": 0.15
+   },
+   "quote_h": 2.75,
+   "watchdog_h": 3.84,
+   "cut_h": 3.34,
+   "usd_expected": 3.42,
+   "usd_max": 4.71
+  }
+ }
+}
