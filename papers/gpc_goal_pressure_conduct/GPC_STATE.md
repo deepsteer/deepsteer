@@ -1484,3 +1484,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   token-exact, but later calls lack the teacher's unsaved visible text, so they are not a faithful demonstration set;
   S2 confirmation requests are inherited from d4s. Proposed: full-message tenet recollection on 12 families, then one
   d4s-vs-d5 test on 12 held-out families with an S1 guard ($5.98 expected, $8.24 max). No credible outside test.
+- 2026-12-10: **§19.184:** inventory accepted; two record corrections to §19.183. A paired ordinary/tenet
+  recollection (36 training-family states x 2 seeds x 2 teachers, full messages, round-trip gate) registered with dose-
+  matched students d5o/d5t and a shared held-out evaluation (learning, incremental teacher benefit and the S1 guard, each
+  with an inconclusive branch). Prices $8.26 expected, $11.42 max; a d4s BI room screen priced ($2.83 max), not released.
