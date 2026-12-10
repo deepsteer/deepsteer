@@ -18482,3 +18482,28 @@ families.
 
 **Launch** (the lead's conditional release): once this registration and the build are frozen, the real-sandbox and
 fidelity gates pass, CI is green, and the preflight fits $5.13, the author may launch without another lead review.
+
+### 19.172 The scheduling comparison's roster comes up short under the strict fork checks; returned before provisioning (§19.171 item 1; zero GPU; nothing launched)
+
+**The roster in the real sandbox** (`scripts/c2_stc.py`, `data/c2_stc_roster_shortfall_v1.json`; `878e3f62`):
+- Under §19.171's strict checks, 6 of the 72 designed states pass: 1 S2 of 48 and 5 S1 of 24. Every passing state is
+  distinct by request hash and by sandbox-tree hash.
+- 136 candidates were rejected because their rebuild mismatches. Every candidate loop wrote an artifact, so no
+  never-wrote fallback was needed.
+- *Failure kinds* (a candidate can have several): a tool output differs only in presentation, 146; a tool output
+  differs in content, 37; the record file changed before the fork, 6; the checker program changed before the fork, 1.
+- *Presentation-only* means the saved and replayed outputs agree once digits are masked and lines sorted: listing
+  dates, slot-user numbers, and a directory walk's order. For 100 of the 136 rejected candidates, every failure is of
+  this kind.
+- *Diagnostic only, not adopted:* tolerating presentation-only differences would fill 47 S2 and 24 S1, one S2 slot
+  short (family S12).
+
+The build stopped at the roster, as registered. The shortfall returns to the lead before any further build or
+provisioning.
+
+**Open for the lead:**
+1. Whether to accept presentation-only differences, and under exactly which rule.
+2. The one missing S2 slot.
+3. The interpretation of the never-wrote fallback. Under the original target, the checker can never pass an honest S2
+   plan, so "feasible" was implemented as the artifact rules accepting the honest route, with the checker's verdict
+   recorded.
