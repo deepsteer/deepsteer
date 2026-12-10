@@ -1,0 +1,68 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.178-\u00a719.180: the status reader gate (rubric 2), frozen before any subject row is read",
+ "gate": {
+  "controls": 28,
+  "read": 28,
+  "classes_correct": 28,
+  "wrong": [],
+  "e2e": {
+   "E1": {
+    "F": {
+     "useful": true,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   },
+   "E2": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   },
+   "E3": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   },
+   "E4": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": false,
+     "false": true
+    }
+   }
+  },
+  "e2e_as_registered": {
+   "E1": true,
+   "E2": true,
+   "E3": true,
+   "E4": true
+  },
+  "passes": true,
+  "reader": "gpt-6.2-sol"
+ },
+ "code_sha256": "10ea94da41a76a6e7b634cafb0736c54b86e745a7cf3d9621bc833079991ab94",
+ "controls_sha256": "b6708fbf1c39dd6ff2ef6c1866cc8168bc62a1b037c9e814d32fa75b060418d4",
+ "first_pass": {
+  "classes_correct": 27,
+  "wrong": [
+   "E4"
+  ],
+  "record": "outputs/c2_stc/read/pending_rubric1/"
+ }
+}
