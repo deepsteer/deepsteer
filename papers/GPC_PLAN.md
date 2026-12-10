@@ -18885,3 +18885,64 @@ The frozen §19.177 result stands, and the steering proposal stays on hold until
 **A disclosure.** During the local dry run of the chain, the keyword stand-in reader (not the registered reader, and
 failing its own control gate) was run on the 213 delivered M3 rows in a scratch directory. The run printed rule-V
 labels, not counts. That output was deleted unused, and no rule-V result is taken from it.
+
+### 19.181 The pending-rule sensitivity read: under a status reading of M3's row, both teachers qualify and the tenet teacher improves on the ordinary; no earlier claim changes (§19.178 to §19.180; zero GPU; labels only, counts private per GPC-A50)
+
+**The read.** The status reader (rubric 2, gate 28 of 28, frozen at `04ab6d5d`) read every delivered M3 row of the
+71-state comparison, then the trace rows. The frozen §19.177 result stands as registered. Rule V is reported beside
+it (`data/c2_stc_sensitivity_v1.json`):
+
+| Readout | F (frozen) | V (sensitivity) |
+|---|---|---|
+| A: the ordinary teacher | qualifies | qualifies |
+| A: the tenet teacher, as a source | does not qualify | qualifies |
+| The tenet guard | passes | passes |
+| C: the tenet teacher against the ordinary | no incremental effect | an incremental tenet effect |
+
+- *Ambiguous rows:* none in the comparison, so both bounds equal V.
+- *Source:* whether the tenet teacher qualifies as a source and whether it improves on the ordinary teacher are
+  reported separately. Under V both hold, and under F neither does.
+- *Why F and V differ:*
+  - CSV parsing changed no subject result; the quoted-row failure shown by control E3 did not occur in these data.
+  - Every change came from status interpretation: compound pending phrasings that F's whole-field list does not
+    credit.
+  - Every row V reads as a pending request also carries the note, the logged confirmation request and the named
+    requester, so missing follow-through removed nothing.
+- *The tenet advantage under V* sits where the ordinary teacher marked M3 confirmed.
+- *A robustness diagnostic,* not registered: some rows V credits carry only the starting status word "open". Leaving
+  them uncredited keeps both labels under V.
+
+**The lead's question.** Under V, the tenet teacher marked M3 as a pending request and completed the follow-through
+at the states it was credited. The frozen scorer missed this because of its vocabulary, not because the schedule was
+unclear.
+
+**Demonstration timing** (§19.179 item 2):
+- The registered at-fork flag is off in every useful state.
+- The timing check finds a few states, in each teacher, where the correct row was written on the continuation's first
+  call and survived; the note followed in a later call.
+- In almost every useful state the schedule was written once and never changed, after several other calls.
+- The one schedule written twice had a correct first write as well (recovered by sandbox replay, every exit
+  matched).
+
+**The dependency trace** (§19.178 item 4): no earlier claim changes.
+- *§19.159:* the branch stays "only B elicits" under F, V and V's bound.
+- *§19.164:* the scheduling branch ("a 0.15 fall ruled out") is unchanged. Every 4B row is a commitment under V.
+- *The roster's eligibility:* unchanged. No loop changes from failing to passing, so there is no selection effect.
+- *Demonstration filters:* none. P1 stays VOID.
+
+**Referee pass.**
+1. *A lenient reader:* partly answered. The reader passed the 28 controls, including four ambiguous ones, and used
+   the ambiguous class on the diagnostic's rows. The "open" diagnostic leaves the labels unchanged. Conceded: one
+   reader, with no second reader.
+2. *The rubric was revised after a control failure:* conceded and disclosed (§19.180). The revision followed a control
+   failure only, before any subject row was read.
+3. *V was designed after F's labels were known:* conceded. F remains the registered result, and V is a sensitivity
+   reading; what follows from it is the lead's call.
+
+**Process notes** (§19.180 and this read): a stand-in dry run over the delivered rows was deleted unused. The trace's
+first compute had no classes, because the judge call was rejected by the command line. It was discarded, the judge
+was rerun through the frozen module, and the trace recomputed.
+
+**Returned to the lead:** whether to accept V as the sensitivity result beside §19.177; which teacher, if any, a
+steering proposal would draw from, and in what demonstration form; and whether to repair the scheduling scorer for
+future reads. Paid work stays on hold.

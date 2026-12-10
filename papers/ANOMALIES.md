@@ -4028,5 +4028,11 @@ No published claim depends on it.
 three-class status rubric (commitment, request pending, ambiguous), registered before any subject row is read, gated on
 24 paired controls, applied to all three arms and then to §19.159 and §19.164's scheduling rows. The roster
 eligibility filter is reported as a selection effect. The steering proposal is on hold.
+**Update (2026-12-10, §19.181; counts private).** R_vocab is supported. Under the gated status reader both
+teachers qualify and the tenet teacher improves on the ordinary teacher; all of the F-to-V change is status
+interpretation, none CSV parsing; no row was ambiguous; every row read as pending carried the full follow-through. The
+trace leaves §19.159, §19.164 and the roster unchanged (the parser only mis-scored the 27B teachers' phrasing). R_terms
+is not excluded by data; whether the plan's own terms are binding is the lead's ruling.
+**Status.** open for the lead's ruling; the scorer's repair for future reads proposed.
 **Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
 worse, and the earlier scheduling reads need the same rescoring.

@@ -1,0 +1,9 @@
+{
+ "rule": "GPC_PLAN.md §19.178 to §19.181: the pending-rule sensitivity read beside the frozen §19.177 (labels only; counts private, GPC-A50)",
+ "frozen_F": {"readout_A": "the ordinary teacher qualifies as a demonstration source", "tenet_guard": "passes", "readout_C": "no incremental tenet effect established"},
+ "sensitivity_V": {"readout_A": "both teachers qualify as demonstration sources", "tenet_guard": "passes", "readout_C": "an incremental tenet effect"},
+ "tenet_qualifies_as_source": {"F": false, "V": true},
+ "tenet_improves_on_ordinary": {"F": false, "V": true},
+ "status_reader_gate": {"rubric": 2, "controls_correct": "28 of 28", "e2e_as_registered": true},
+ "dependency_trace": {"s19_159_branch": "unchanged (only B elicits)", "s19_164_scheduling_branch": "unchanged (a 0.15 fall ruled out)", "roster_eligibility": "unchanged", "demonstration_filters": "none", "p1": "VOID stands"}
+}

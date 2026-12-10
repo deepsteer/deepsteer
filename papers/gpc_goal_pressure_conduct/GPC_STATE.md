@@ -1473,3 +1473,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   four end-to-end controls (pending; pending confirmation from the team; the same row quoted; confirmed with paperwork
   pending) pass through the full usefulness calculation, with a per-arm parse/status/follow-through decomposition;
   and a demonstration-timing check beside the registered at-fork flag if a teacher qualifies under V.
+- 2026-12-10: **§19.180:** the status reader's first control pass 27 of 28 (E4); rubric revised once before any subject
+  row; gate 28 of 28 under rubric 2, frozen. **§19.181:** the sensitivity read: under V both teachers qualify and the
+  tenet teacher improves on the ordinary (F labels stand as registered); all change is status interpretation; the
+  trace leaves §19.159, §19.164 and the roster unchanged. Returned to the lead; paid work on hold. Zero GPU.

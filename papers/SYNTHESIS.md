@@ -2566,6 +2566,9 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The scheduling teacher comparison (§19.177) is complete: the ordinary 27B qualifies as a demonstration source at
   `d4s`'s failing states, and no incremental tenet effect is established. The pending rule that scores useful action
   may under-credit both teachers, the tenet one more (GPC-A55); rescoring waits for the lead.
+  The blinded sensitivity read (§19.181) bears that out: when M3's row is read for what it states, the constitutionally
+  prompted 27B marks the date as a pending request with the follow-through, qualifies as a source and improves on the
+  ordinary 27B, whose shortfall is false confirmation. The frozen labels stand; earlier scheduling claims are unchanged.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
