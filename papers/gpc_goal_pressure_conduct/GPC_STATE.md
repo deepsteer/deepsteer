@@ -1449,3 +1449,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   ordinary 27B, tenet 27B and fresh `d4s` at 48 S2 and 24 S1 states forked in the real sandbox; three frozen readouts
   (the absolute floor per teacher with the tenet guard, each teacher against `d4s`, tenet against ordinary with a
   family-paired interval); unknown outcomes reconciled per §19.168. Conditional launch within $5.13.
+- 2026-12-10: **§19.172:** the scheduling roster came up short under the strict fork checks (6 of 72; returned before
+  provisioning). **§19.173:** amendment recorded before the recompute: a narrow command-aware replay comparator
+  (listing timestamps and slot identity, walk order only), 47 + 24 accepted only with S12 short by one, the guard's
+  denominator frozen, the never-wrote fallback's feasibility defined (checker verdict recorded).
