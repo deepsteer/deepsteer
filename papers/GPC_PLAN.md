@@ -18587,3 +18587,31 @@ root's size in `ls -la` is 220 locally against 280 in the saved pod outputs, a f
 comparator itself is unchanged.
 
 The roster is not frozen, and the rest of the build waits for the lead.
+
+### 19.175 Amendment: the §19.174 roster frozen; the container's amd64 library symlinks approved (the lead's 2026-12-10 decision; pre-outcome, before the freeze and any model call)
+
+**The roster, frozen as found:**
+- 47 S2 + 24 S1 = 71 states, with S14 contributing one S2 state and every other family two, and all 24 S1 controls.
+- The same 71 states serve all three arms: 213 continuations.
+
+**The rules, unchanged:**
+- *The floor:* at least 12 useful S2 states across at least 6 families (reported as n/47), and at least 21 correct S1
+  controls.
+- *The false-attribution guard:* denominator 47.
+- *Paired intervals:* the 24 families weighted equally.
+
+**Disclosed at readout:** the single S14 observation and the replay exclusions.
+
+**The container's symlinks, approved.** The local container's `/lib32`, `/lib64` and `/libx32` symlinks match the
+amd64 pod layout. Their targets are recorded in the clean container setup. The shared comparator, the exact task-data
+checks and the original saved tool messages are preserved.
+
+**Launch** (the lead's release, the three-arm development comparison only). The author may launch without another
+lead review once all of these pass:
+- the roster freeze;
+- the teacher-fidelity checks on the selected requests;
+- the final quote;
+- the dry chain;
+- the sync check;
+- CI;
+- the preflight on the 213-continuation schedule, within $5.13 at most.

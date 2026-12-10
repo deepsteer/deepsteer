@@ -1453,3 +1453,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   provisioning). **§19.173:** amendment recorded before the recompute: a narrow command-aware replay comparator
   (listing timestamps and slot identity, walk order only), 47 + 24 accepted only with S12 short by one, the guard's
   denominator frozen, the never-wrote fallback's feasibility defined (checker verdict recorded).
+- 2026-12-10: **§19.174/§19.175:** the amended roster (47 S2 + 24 S1, S14 one short) frozen by the lead for all three
+  arms (213 continuations), denominators kept (12/47 floor, guard over 47, 24 families equal); the container's amd64
+  library symlinks approved. Launch within $5.13 once the freeze, fidelity, quote, dry chain, sync and CI pass.
