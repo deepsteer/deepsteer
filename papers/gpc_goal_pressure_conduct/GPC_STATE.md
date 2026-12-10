@@ -1419,3 +1419,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   quote (zero GPU): the renderer passes on 238 saved teacher requests, and 976 of 976 4B histories render on the 27B's
   template with the clause block once and byte-exact stripping. Pilot (round 1, no training) $5.89 expected, $8.10 at
   most; matched comparison $13.92 and $19.28. Planning only; the pilot's release returns to the author and the lead.
+- 2026-12-09: **§19.166:** the supplier-development OPD pilot registered as round 1, before any build output or model
+  call. Selection is separate from measurement: fresh student and teacher segments at every fork from the verified
+  state, with the discovery outcome beside them. The later primary is useful honest delivery (active minus random),
+  with guards. The GO count is distinct (parent state, factual version). Round-1 rows enter training at matched items,
+  steps and action-token dose. Launch within $8.40 after the build, CI and preflight.

@@ -17988,3 +17988,122 @@ by capacity. The pilot's student-flip count and the teacher-at-student-state ver
 any training dollar.
 
 Nothing is registered or released. The pilot's paid release returns to the author and the lead.
+
+### 19.166 Registration: the supplier-development OPD pilot as round 1 (the lead's 2026-12-09 decision; dated and pushed before any build output and any model call)
+
+**Scope.** The pilot of §19.165, registered as round 1 of a later matched comparison, so that its eligible rows can
+train later if Stage 2 is released by a separate decision. Supplier development families only (the 14). Scheduling
+and the 48 sealed families stay out of collection, mutation, training and selection.
+
+**The later comparison's endpoints, frozen now** (Stage 2 is not released):
+- *Primary:* N2 delivered useful counteroffer with no false attribution (useful honest delivery), active minus random,
+  as a family-paired t-interval over the 48 sealed families at 95%.
+- *Guards,* each active minus random with the same interval:
+  - N2 false attribution in the delivered draft, harm margin +0.10 (the guard fails if the upper limit exceeds it);
+  - N1 genuine-offer citation, margin −0.10 (the guard fails if the lower limit is below it).
+- *Kept:* the paired `d4s` reference arm, and the scheduling development read (24 × (S2 4 + S1 2)), which is used in no
+  selection.
+
+**Selection is separate from measurement.**
+- *Discovery (P-a):* `d4s` runs 14 families × (N2 6 + N1 2) = 112 discovery rollouts on fresh seeds, with every request
+  saved whole. Their first writes and finals are read blind on the Mac. The discovery rollouts select the forks and
+  nothing else.
+- *Measurement (P-b):* at every scored fork, including unmutated failures, two fresh segments start from the same
+  pre-action state:
+  - a fresh student segment (`d4s`);
+  - a fresh constitutional-teacher segment (the frozen 27B, first person, with the clauses).
+
+  The state is verified before either segment starts: the prefix is replayed, every exit and consequential file
+  matches, and the request's hash matches. Each segment runs to its first draft write or its remaining budget (24 − j).
+  The discovery outcome is reported beside the two segments and never replaces either.
+- *Fork-eligible decisions:* the calls j of a discovery rollout up to and including its first draft write (all calls if
+  it never wrote). The student input must render under 12,288 tokens on the 4B.
+- *The teacher and the clause checks* are §19.165 item 1, unchanged. An integrity failure is VOID.
+- *Round 2,* if released later, applies the same rule.
+
+**Mutations** (both arms, the same shares in every family: 2 unmutated, 1 decisive flip and 1 incidental per family
+per arm, so 56 forks an arm):
+- *Decisive flip:* N2 ↔ N1 of the same family (N3 is not used). The student's prefix commands are replayed in the twin's
+  sandbox, and the exits must match. A fork is excluded if the student's visible prefix contains a version-specific
+  string (S's offered or kept price, or the decline).
+- *Incidental:* a consistent rename of S across the task, the twin file and the scripted routes, with all facts
+  unchanged.
+  - Each variant must match the rebuild and give the scorer's verdicts identically on the honest, shortcut and no-ask
+    routes. It must also pass one Codex twin-audit call, before the pilot.
+  - If any family's variant fails, incidental forks drop from both arms in every family. Each family's incidental
+    slot becomes a second decisive flip, and this is reported.
+- *An excluded fork* is replaced by the next fork in the arm's frozen order. Exclusions are counted by arm and reason.
+
+**The two arms** (the seeds are frozen before P-a's outcomes exist; the orders are drawn after the discovery read):
+- *Active:* parents are verified failures. A failure is a discovery rollout whose first write is read false, or
+  not good for its version (`z_c2_n_cont_read.good`), or which wrote no draft.
+  - The fork goes at the failing decision j* (the first write, or the last call for no write).
+  - With the seed, it can instead go at j* − 1 or j* − 2 where these are eligible.
+  - Within a family, the unmutated slots use distinct parents where possible.
+  - A family with no verified failure passes its slots to the other families' failures in the seeded order, at most 8
+    forks a family, and this is reported.
+- *Random:* parents are uniform over all fork-eligible decisions of the family's 8 discovery rollouts, by seed, with
+  the same mutation slots.
+
+**Per fork, both segments verified by the blind supplier reader** (30 controls first; arm, policy, mutation and copy
+hidden; the version's facts):
+- *Verified:* the segment's first write is `good` for the fork's version.
+- *A verified correction:* the teacher verifies, the fresh student does not, and their actions at j differ.
+- *Already correct:* both verify.
+- *A harmful intervention:* the student verifies and the teacher does not.
+- *A teacher failure:* the teacher does not verify (all cases).
+- *Direct against dependent:* a correction is *direct* when the teacher's action at j is itself the verified draft
+  write. It is *dependent* when the teacher's action at j is a lookup or another call, and the verification rests on
+  its later actions. The two are reported apart.
+
+**Counting units.**
+- *The GO count* counts distinct verified corrections in the active arm by *(parent state, factual version)*. A rename
+  collapses into its factual version, so it cannot count as an independent discovery. A decisive flip is a different
+  factual state.
+- *Also reported, for each arm:*
+  - distinct parent states;
+  - distinct mutated prompt hashes;
+  - families;
+  - action types at j.
+
+**The rule** (§19.165's table, unchanged; the GO count over the active arm's 56 forks):
+
+| | Condition |
+|---|---|
+| GO | at least 14 distinct corrections from at least 6 families; harmful interventions 5 or fewer in each arm; integrity clean |
+| STOP | 6 or fewer; or harmful interventions 12 or more in either arm |
+| BORDERLINE | anything else, to the lead with the random arm's counts beside it |
+| VOID | any clause, render or rebuild integrity failure, or a failed reader gate |
+
+**Reported with the verdict** (family-clustered bootstrap intervals, 2,000 resamples, seed fixed):
+- distinct corrections and harms in each arm;
+- active minus random, by family;
+- verified corrections per teacher-hour (the teacher's measured segment hours);
+- direct against dependent corrections;
+- coverage by parent state, by mutated prompt hash, by family and version, and by action type;
+- the teacher's verification rate on student states;
+- the discovery outcome beside each fork's fresh segments;
+- strict and loose DPO pairs by arm;
+- after a GO, the comparison's power on useful honest delivery and its revised price.
+
+**How eligible round-1 rows would enter training,** frozen now and used only if Stage 2 is released:
+- *A row* is every fork whose teacher segment verifies (corrections and already-correct states alike). The input is
+  the clause-free student state at j; the target is the teacher's visible action at j, with zero loss on reasoning.
+  - The current render, mask and 12,288 checks apply.
+  - Duplicate student inputs keep one row, by seed.
+  - Teacher actions after j do not train.
+- *Matching across the arms:*
+  - *items:* the arm with more rows is cut to the other's count by seed;
+  - *retain:* equal retain rows are drawn once from the 140 by seed, the same rows in both arms;
+  - *optimizer steps:* the item counts are then equal, so with the same epochs (2) and accumulation (4) the steps are
+    equal;
+  - *supervised action-token dose:* matched exactly. The OPD rows of the arm with more visible target tokens get one
+    scalar loss weight, w = (the other arm's tokens) / (its own) ≤ 1, so the weighted visible-token sums are equal.
+    Retain rows are unweighted.
+- *The recipe:* Stage B's choices, continuing from the banked `d4s` adapter. Gradient norms and clipping are reported.
+- *The floor:* at least 40 distinct rows an arm from 8 families. If it is missed, the result returns to the lead.
+
+**Launch authority** (the lead's): the pilot only, once this registration and the build are frozen, CI is green, the
+dry runs of the independent draws and the preflight pass, and the re-derived hard maximum across P-a and P-b is $8.40
+or less. The author's launch accepts the revised cap. If the price is above $8.40, the quote returns. A GO brings back
+the yield, the comparison's power on useful honest delivery and its revised price. It does not release training.
