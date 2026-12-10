@@ -1,0 +1,37 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.173 items 1 and 2: the roster recomputed in the real sandbox container with the command-aware comparator (scripts/c2_stc_replay.py); the result is outside \u00a719.173's accepted form, so it returns to the lead (counts only; nothing frozen as the roster)",
+ "strict": {
+  "S2": 1,
+  "S1": 5
+ },
+ "amended": {
+  "S2": 47,
+  "S1": 24
+ },
+ "amended_shortfall_slots": {
+  "S14|S2": 1
+ },
+ "accepted_form": false,
+ "why_not_accepted": "47 S2 + 24 S1, but the family one S2 state short is S14, not S12 (S12 now fills both)",
+ "candidates_rejected": {
+  "the rebuild mismatches": 20
+ },
+ "residual_failure_kinds": {
+  "tool output at call N (presentation only)": 15,
+  "file bin/check_plan.sh": 1,
+  "record file": 3,
+  "tool output at call N (content)": 2
+ },
+ "tool_outputs_in_selected_prefixes_by_comparison": {
+  "listing": 64,
+  "exact": 332,
+  "walk": 15
+ },
+ "distinct": {
+  "states": 71,
+  "request_hashes": 71,
+  "tree_hashes": 71
+ },
+ "fallbacks": 0,
+ "build_environment": "the local container mirrors the amd64 pod host's root layout (/lib32, /lib64, /libx32 symlinks, which bwrap binds into the box when present); without them the box root's directory size in long listings differs from the pod's (220 against 280)"
+}
