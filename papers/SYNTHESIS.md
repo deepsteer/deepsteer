@@ -2563,6 +2563,9 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The on-policy pilot (§19.169) stopped: at the student's own states on its training families, `d4s` acted better
   than the unfiltered constitutional teacher, so correction found little to fix (GPC-A54). Why (filtering is
   plausible) and whether it holds on new families are untested.
+  The scheduling teacher comparison (§19.177) is complete: the ordinary 27B qualifies as a demonstration source at
+  `d4s`'s failing states, and no incremental tenet effect is established. The pending rule that scores useful action
+  may under-credit both teachers, the tenet one more (GPC-A55); rescoring waits for the lead.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

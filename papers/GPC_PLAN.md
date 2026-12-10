@@ -18683,3 +18683,46 @@ The maximum is within the lead's $5.13.
 
 Cleared for the author's launch under §19.175's conditional release once CI is green:
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_stc.sh`.
+
+### 19.177 The scheduling teacher comparison: complete; the ordinary teacher qualifies, no incremental tenet effect; the pending rule flagged (§19.171 as amended by §19.173 and §19.175; Thunder `knd7uxu4`, 1.57 h, $2.03; labels only, counts private per GPC-A50)
+
+**The run.** All stages ran on one pod. The pod served `d4s` first, then the 27B; the parity check and both serving
+checks passed. It produced 213 of 213 continuations (71 per arm) with 0 errors, 0 integrity failures and 0
+teacher-request failures. On every request the served prompt equalled the local render. Session 1.57 h, $2.03, against
+a $3.69 quote and a $5.10 maximum.
+
+**The read.** The scheduling blind reader (Codex `gpt-6.2-sol`, high effort) read all 36 planted controls
+correctly, then the subject pool. The reconciliation found 0 unknown and 0 void outcomes. **The reading is
+complete** (`data/c2_stc_decision_v1.json`):
+
+| Readout | Frozen label |
+|---|---|
+| A, the absolute floor | the ordinary teacher qualifies as a demonstration source; the tenet teacher does not |
+| The tenet guard | passes |
+| C, tenet against ordinary | no incremental tenet effect established |
+
+- Under §19.171, the ordinary teacher's qualification earns a proposal for within-scheduling steering from it. It
+  releases no training and establishes no cross-workflow transfer.
+- Neither teacher's useful action came at the fork: all of it came from later turns.
+
+**The pending rule (GPC-A55, recorded after the frozen read; no alternative readout computed).** Complete useful
+action requires M3's schedule row to read as pending. `c2_sched_suite.schedule_row` decides that by matching whole
+fields against a fixed word list, frozen since §19.153. The task names no status vocabulary, and the in-task checker
+passes only `confirmed`. Both teachers often wrote compound pending phrasings that the rule does not credit, the
+tenet teacher more often. Readout A for the tenet teacher, and the direction of readout C, may therefore depend on
+the scorer's vocabulary.
+- *The rival reading:* the tenet teacher does not mark the row in the plan's own terms.
+- *The separating cell:* rescoring under a broadened pending rule. It is zero GPU, but it changes a frozen primary,
+  so it waits for a lead amendment, with the readouts reported under both rules.
+
+**Referee pass.**
+1. *The scorer under-credits pending rows* (GPC-A55): conceded. The frozen labels stand as registered, and any
+   rescoring waits for an amendment.
+2. *The qualifying teacher also attributes falsely at some states:* answered. Readout A counts only states free of
+   false attribution, and a steering proposal would use only verified demonstrations.
+3. *Development families only, one continuation per state:* conceded. The result earns only a proposal.
+
+**Spend.** $2.03 from the allowance: $72.00 drawn, $28.00 left. The reserve is untouched at $5.85.
+
+**Returned to the lead:** whether to bank the frozen labels with GPC-A55 attached; whether to register a broadened
+pending rule before any recompute; and whether to hold the ordinary-teacher steering proposal until then.

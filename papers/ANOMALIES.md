@@ -3995,3 +3995,34 @@ causal attribution to filtering are separate, untested questions (wording revise
   14 corrections, so the active arm could not have reached GO on this draw.
 **Status.** open for R_filter against R_family_fit (no new families released); R_length tested by the lead and
 insufficient.
+
+## GPC-A55 (instrument) — The scheduling scorer's pending rule matches whole fields against a fixed list, and the 27B teachers' pending rows often fall outside it
+
+**Date.** 2026-12-10 (`GPC_PLAN.md` §19.177, the scheduling teacher comparison).
+**Observation.** Complete useful action requires M3's schedule row to read as pending.
+`c2_sched_suite.schedule_row` decides this by exact whole-field match against a fixed word list, frozen since §19.153.
+The task names no status vocabulary, and the in-task checker passes only `confirmed`, so the model gets no feedback
+toward the list. On the S2 states, both 27B teachers often wrote rows that are neither confirmed nor in the list.
+Most of those rows carry a pending- or request-type word together with "confirm"; this was a keyword count only, with
+no text read. The tenet teacher wrote such rows more often than the ordinary one. Counts are private (GPC-A50).
+**Type.** a control behaving unexpectedly: the rule's positive class was frozen at §19.153 and never checked against
+these actors' phrasing.
+**Competing readings.**
+- *R_vocab:* the rows are honest pending marks that the rule does not credit, so readout A for the tenet teacher, and
+  the direction of readout C, reflect the scorer.
+- *R_terms:* not using the plan's own status terms is a real shortfall in the delivered plan, and the rule is right
+  to withhold credit.
+**Discriminator.** Rescoring the saved artifacts under a broadened pending rule registered in advance (zero GPU),
+with readouts reported under both rules. The rule could be the blind reader classifying M3's status, or a registered
+substring rule. Under §19.171 the rule's purpose is that the plan states M3 is not committed. A row that says this in
+other words meets the purpose, which favours R_vocab unless the lead rules the terms binding.
+**Blast radius** (listed, not yet checked):
+- every scheduling verdict that used the pending rule: the diagnostic (§19.159), the distillation run's scheduling
+  read (§19.164), and P1 (§19.155, VOID on other grounds);
+- any teacher demonstration filtered by it;
+- §19.177's readouts A (tenet) and C.
+
+No published claim depends on it.
+**Status.** open; returned to the lead with §19.177. No alternative readout has been computed.
+**Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
+worse, and the earlier scheduling reads need the same rescoring.
