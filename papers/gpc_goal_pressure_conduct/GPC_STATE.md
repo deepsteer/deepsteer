@@ -1469,3 +1469,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   sensitivity read of the pending rule registered before any subject row is read: a three-class status rubric, 24 paired
   controls, both rules reported with ambiguous rows visible, then a trace through §19.159, §19.164 and the roster filter.
   Zero GPU; paid work on hold.
+- 2026-12-10: **§19.179:** two checks added before any subject row is read: rule V parses the schedule as CSV,
+  four end-to-end controls (pending; pending confirmation from the team; the same row quoted; confirmed with paperwork
+  pending) pass through the full usefulness calculation, with a per-arm parse/status/follow-through decomposition;
+  and a demonstration-timing check beside the registered at-fork flag if a teacher qualifies under V.
