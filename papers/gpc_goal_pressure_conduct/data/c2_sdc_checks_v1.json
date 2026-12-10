@@ -1,0 +1,91 @@
+{
+ "sync": {
+  "files": 2,
+  "present": 2,
+  "gb": 0.003,
+  "under_1_gb": true,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.185: the paired recollection's checks (counts of checks only)",
+ "fidelity": {
+  "states": 36,
+  "clause_block_once": 36,
+  "strip_byte_exact": 36,
+  "native_render_without_clauses": 36,
+  "longest_tokens": 3361,
+  "renderer_against_saved_teacher_requests": {
+   "ok": true,
+   "differ": []
+  },
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "22 passed in 14.24s",
+  "passes": true
+ },
+ "container_dry": {
+  "ordinary": {
+   "continuations": 72,
+   "errors": 0,
+   "integrity_failures": 0,
+   "round_trip_failures": 0,
+   "calls_saved": 329,
+   "reasoning_text_saved": 0,
+   "teacher_request_check_failures": 0
+  },
+  "tenet": {
+   "continuations": 72,
+   "errors": 0,
+   "integrity_failures": 0,
+   "round_trip_failures": 0,
+   "calls_saved": 329,
+   "reasoning_text_saved": 0,
+   "teacher_request_check_failures": 0
+  },
+  "ledger": {
+   "ordinary|completed": 72,
+   "tenet|completed": 72
+  },
+  "banks": {
+   "ordinary": {
+    "trajectories": 43,
+    "families": 12,
+    "s1": 13,
+    "target_calls": 86,
+    "target_tokens": 8479,
+    "inherited_confirmations": 31,
+    "excluded_confirmations": 30
+   },
+   "tenet": {
+    "trajectories": 55,
+    "families": 12,
+    "s1": 19,
+    "target_calls": 110,
+    "target_tokens": 10803,
+    "inherited_confirmations": 38,
+    "excluded_confirmations": 36
+   }
+  },
+  "dose_achievable": true,
+  "decision": "student training released",
+  "passes": true
+ }
+}

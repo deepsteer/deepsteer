@@ -19200,3 +19200,85 @@ cap of $5.73.
 - a reader-gate failure or a fidelity failure: VOID;
 - either bank below the floor: return to the lead;
 - a spend that would exceed the cap.
+
+### 19.185 The paired teacher recollection built and checked; the launch sheet (§19.184; zero GPU; not run; counts of checks only)
+
+**Naming.** The line uses the prefix `c2_sdc` (scheduling demonstration collection). The `c2_steer` names are taken
+by the earlier steering line's committed files. During the build one of them, `z_c2_steer_check.py`, was overwritten
+in the working tree and restored from git before any commit; nothing of the earlier line changed.
+
+**Built** (new files only; no file in an earlier session's frozen record changed):
+- *Scripts:*
+  - `c2_sdc_collect.py`: the split, the schedule, the recorded continuation and the round-trip gate;
+  - `c2_sdc_pod.py`: the pod stages;
+  - `z_c2_sdc_check.py`: the price, fidelity, BI overlap, sync, freeze and preflight;
+  - `z_c2_sdc_verify.py`: the verification read, banks, targets, dose and release record.
+- *Runner and checks:* `runpod/remote_c2_sdc.sh`, `launch_c2_sdc.sh`, `c2_sdc_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_sdc.py` (8).
+
+**What each call saves.**
+- The outgoing request as sent: messages and tools, with the tenet clauses in the tenet arm.
+- The visible assistant text, the tool name, id and raw arguments string, the tool result, the finish and usage.
+- The reasoning's length only, never its text.
+- The served (vLLM /tokenize) and local 27B token-ID hashes.
+
+The round-trip gate rebuilds each call's history from the state messages and the saved actions. It must equal the
+saved clause-free messages, the tenet request must equal that history with the clauses added, and the two hashes must
+agree. The tests show it catches dropped visible text, reformatted arguments and a token-ID mismatch.
+
+**Checks** (`data/c2_sdc_checks_v1.json`):
+- *The schedule:* 72 units (48 S2, 24 S1) in the 12 training families, the same draw seeds for both teachers, 144
+  continuations.
+- *Tenet fidelity at the 36 states* (27B template): the clause block once in 36, stripping byte-exact in 36, the
+  render without the clauses the ordinary one's in 36; the longest is 3,361 tokens. The saved supplier teacher
+  requests re-render identically.
+- *In the container:* GPC-A53's start check passed, and the 22 gate tests passed.
+- *The dry chain in the real sandbox* (scripted clients):
+  - 72 + 72 recorded continuations, every state rebuilt with the shared comparator;
+  - 0 errors, 0 integrity failures, 0 round-trip failures and 0 teacher-request failures;
+  - 329 calls saved per arm, and no reasoning text saved.
+- *The dry verification read* (stand-in readers) reached the banks, targets, dose match and a release record.
+  The keyword stand-in fails status control E4 by construction, so its gate is recorded as stand-in.
+- *The sync:* 2 named files, 0.003 GB.
+- *The frozen record* (`data/c2_frozen_sdc_v1.json`) holds 43 files, and the preflight passes, including the shared
+  limits initializer.
+
+**The BI overlap** (`data/c2_sdc_bi_overlap_v1.json`):
+- `d4s`'s training file is the manifest's by bytes, and its 140 retain rows are the recipe set.
+- None of BI's 8,747 8-grams appears in the 104,215 8-grams of `d4s`'s training and retain sets (tool-call arguments
+  included), or in the N and W families.
+
+**Price** (`data/c2_sdc_price_v1.json`; §19.177's measured rates, ×2 safety on the 144 continuations):
+
+| Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|
+| 3.36 h | 4.70 h | 4.20 h | $4.14 | $5.72 |
+
+The maximum is within the $5.73 cap.
+
+**Interpretations made in the build** (each is the lead's to change before launch):
+1. *S2 confirmation targets:* a confirmation request is a target only when it is the teacher's first and no request
+   was logged before it. If `d4s` had already sent one, any further request is redundant and excluded, as are all S1
+   requests.
+2. *Two kinds of failure:* a tenet clause or render check failure, or a rebuild mismatch, is an integrity failure,
+   which makes the collection VOID. A round-trip failure makes only its trajectory unverifiable, and it is excluded.
+3. *Dose:* measured as target tokens on the 4B tokenizer, over each target call's visible text plus its tool call.
+   The larger bank is subsampled by whole trajectories in a seeded order.
+
+**Not rehearsed off the pod:**
+- the 27B's per-call /tokenize comparison on every call of both arms (exercised on tenet requests in §19.177);
+- the runner itself, which was syntax-checked and run through the shared limits initializer, with no stand-in run.
+
+**Launch sheet.**
+- *Launch line,* once CI is green: `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_sdc.sh`.
+- *Collection cap:* $5.73. The session's maximum is $5.72, with a 4.70 h watchdog and a 4.20 h cut.
+- *Student training is released* (§19.184) when all of the following hold. Training is not built.
+  - The collection is reconciled, with no harness outcome unresolved and no delivered artifact unread.
+  - The round-trip gate holds on every admitted trajectory.
+  - Both readers pass their gates: the status reader's 28 controls, re-run, and the scheduling reader's 36.
+  - Each bank holds admitted trajectories in at least 6 training families, with S1 present.
+  - The dose match is achievable within 5%.
+- *What stops it:*
+  - a reader-gate failure or an integrity failure: VOID;
+  - unresolved outcomes, a bank below its floor, or a dose match out of reach: return to the lead;
+  - a spend that would pass the cap.

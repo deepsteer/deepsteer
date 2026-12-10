@@ -1488,3 +1488,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   recollection (36 training-family states x 2 seeds x 2 teachers, full messages, round-trip gate) registered with dose-
   matched students d5o/d5t and a shared held-out evaluation (learning, incremental teacher benefit and the S1 guard, each
   with an inconclusive branch). Prices $8.26 expected, $11.42 max; a d4s BI room screen priced ($2.83 max), not released.
+- 2026-12-10: **§19.185:** the paired recollection built and checked (prefix `c2_sdc`): 144 recorded continuations
+  with a per-call round-trip gate; tenet fidelity 36 of 36; container start check, 22 gate tests and the sandbox dry
+  chain pass; BI shares no 8-gram with d4s's training or retain sets; $4.14 expected, $5.72 max (cap $5.73). Cleared
+  for the author's launch once CI is green; student training gated on the verification record.

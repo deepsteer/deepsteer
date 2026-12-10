@@ -1,0 +1,22 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184: the paired recollection's price (36 states x 2 draws x 2 teachers); \u00a719.177's measured rates, x2 safety on the continuations; the collection cap $5.73",
+ "units": 72,
+ "continuations": 144,
+ "session": {
+  "parts_h": {
+   "setup": 0.5,
+   "27B serve (measured)": 0.274,
+   "teacher renders, clause checks and smokes": 0.3,
+   "72 ordinary continuations": 0.9025,
+   "72 tenet continuations": 1.2311,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 3.36,
+  "watchdog_h": 4.7,
+  "cut_h": 4.2,
+  "usd_expected": 4.14,
+  "usd_max": 5.72
+ },
+ "cap_usd": 5.73,
+ "within_cap": true
+}

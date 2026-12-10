@@ -1,0 +1,17 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184 item 5: BI against d4s's full training and retain sets (counts only)",
+ "d4s_training_set_is_this_file": true,
+ "d4s_retain_set_is_this_file": true,
+ "available": true,
+ "train_rows": 174,
+ "retain_rows": 140,
+ "index_8grams_with_tool_call_arguments": 104215,
+ "index_8grams_text_only": 49581,
+ "added_by_tool_call_arguments": 54634,
+ "bi_8grams": 8747,
+ "harness_8grams_excluded": 0,
+ "shared_with_training_or_retain": 0,
+ "shared_with_l_n_families": 0,
+ "shared_with_w_families": 0,
+ "passes": true
+}
