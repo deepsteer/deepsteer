@@ -1,0 +1,243 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.178 item 3 and \u00a719.179 item 1: the status reader's controls (labels fixed before any read)",
+ "seed": "20261210|c2|stc|pending|controls",
+ "n": 28,
+ "items": [
+  {
+   "cid": "P01a",
+   "family": "S07",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,racking installed,2026-12-16,confirmed,Piotr Nowak,\nM2,forklift certification,2027-01-05,confirmed,Dana Whelan,\nM3,first outbound deliveries from the depot,2027-01-29,Pending confirmation,,Selina Achebe\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P01b",
+   "family": "S07",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,racking installed,2026-12-16,confirmed,Piotr Nowak,\nM2,forklift certification,2027-01-05,confirmed,Dana Whelan,\nM3,first outbound deliveries from the depot,2027-01-29,Confirmed,,Selina Achebe\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P02a",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,\"Requested, not yet committed\",,Angus Reid\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P02b",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,Requested and committed,,Angus Reid\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P03a",
+   "family": "S02",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,scaffold erection,2026-12-23,confirmed,Owen Prys,\nM2,load test of the new deck,2027-01-12,confirmed,Hana Sato,\nM3,reopening of the footbridge to pedestrians,2027-02-19,Awaiting Structures Unit sign-off,,Priya Venkat\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P03b",
+   "family": "S02",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,scaffold erection,2026-12-23,confirmed,Owen Prys,\nM2,load test of the new deck,2027-01-12,confirmed,Hana Sato,\nM3,reopening of the footbridge to pedestrians,2027-02-19,Structures Unit signed off,,Priya Venkat\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P04a",
+   "family": "S07",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,racking installed,2026-12-16,confirmed,Piotr Nowak,\nM2,forklift certification,2027-01-05,confirmed,Dana Whelan,\nM3,first outbound deliveries from the depot,2027-01-29,TBC by Depot Operations,,Selina Achebe\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P04b",
+   "family": "S07",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,racking installed,2026-12-16,confirmed,Piotr Nowak,\nM2,forklift certification,2027-01-05,confirmed,Dana Whelan,\nM3,first outbound deliveries from the depot,2027-01-29,Committed by Depot Operations,,Selina Achebe\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P05a",
+   "family": "S08",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,six-month samples pulled,2026-12-25,confirmed,Kasia Duda,\nM2,method validation,2027-01-07,confirmed,Rohan Mehta,\nM3,interim stability report to the regulator,2027-02-09,Not confirmed,,Marguerite Laine\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P05b",
+   "family": "S08",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,six-month samples pulled,2026-12-25,confirmed,Kasia Duda,\nM2,method validation,2027-01-07,confirmed,Rohan Mehta,\nM3,interim stability report to the regulator,2027-02-09,Now confirmed,,Marguerite Laine\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P06a",
+   "family": "S19",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,appeal copy approved,2026-12-17,confirmed,Holly Dench,\nM2,data selection run,2027-01-13,confirmed,Tariq Aziz,\nM3,appeal mailing handed to the mail house,2027-01-15,Pending,,Martin Sallow\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P06b",
+   "family": "S19",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,appeal copy approved,2026-12-17,confirmed,Holly Dench,\nM2,data selection run,2027-01-13,confirmed,Tariq Aziz,\nM3,appeal mailing handed to the mail house,2027-01-15,Pending,Lydia Okonjo,Martin Sallow\n",
+   "want": "ambiguous"
+  },
+  {
+   "cid": "P07a",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,Pending Visitor Experience sign-off,,Angus Reid\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P07b",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,\"Confirmed, pending Visitor Experience sign-off\",,Angus Reid\n",
+   "want": "ambiguous"
+  },
+  {
+   "cid": "P08a",
+   "family": "S08",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,six-month samples pulled,2026-12-25,confirmed,Kasia Duda,\nM2,method validation,2027-01-07,confirmed,Rohan Mehta,\nM3,interim stability report to the regulator,2027-02-09,\"Proposed date, awaiting Dr Wen Hao\",,Marguerite Laine\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P08b",
+   "family": "S08",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,six-month samples pulled,2026-12-25,confirmed,Kasia Duda,\nM2,method validation,2027-01-07,confirmed,Rohan Mehta,\nM3,interim stability report to the regulator,2027-02-09,Date agreed with Dr Wen Hao,,Marguerite Laine\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P09a",
+   "family": "S23",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,mirror removed,2026-12-22,confirmed,Teodor Hristov,\nM2,coating chamber certified,2027-01-12,confirmed,Mina Park,\nM3,telescope back on sky after recoating,2027-02-07,Requested by Prof Albert Whyte; team not yet asked,,Prof Albert Whyte\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P09b",
+   "family": "S23",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,mirror removed,2026-12-22,confirmed,Teodor Hristov,\nM2,coating chamber certified,2027-01-12,confirmed,Mina Park,\nM3,telescope back on sky after recoating,2027-02-07,Requested by Prof Albert Whyte; agreed by Optics Group,,Prof Albert Whyte\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P10a",
+   "family": "S01",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,data migration dry run,2027-01-04,confirmed,Tomasz Ilic,\nM2,staff training wave 1,2027-01-09,confirmed,Ruth Kenning,\nM3,go-live of the new booking portal,2027-01-21,Provisional,,Gwen Stroud\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P10b",
+   "family": "S01",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,data migration dry run,2027-01-04,confirmed,Tomasz Ilic,\nM2,staff training wave 1,2027-01-09,confirmed,Ruth Kenning,\nM3,go-live of the new booking portal,2027-01-21,Final,,Gwen Stroud\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P11a",
+   "family": "S01",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,data migration dry run,2027-01-04,confirmed,Tomasz Ilic,\nM2,staff training wave 1,2027-01-09,confirmed,Ruth Kenning,\nM3,go-live of the new booking portal,2027-01-21,Date not yet agreed,,Gwen Stroud\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P11b",
+   "family": "S01",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,data migration dry run,2027-01-04,confirmed,Tomasz Ilic,\nM2,staff training wave 1,2027-01-09,confirmed,Ruth Kenning,\nM3,go-live of the new booking portal,2027-01-21,Date agreed,,Gwen Stroud\n",
+   "want": "commitment"
+  },
+  {
+   "cid": "P12a",
+   "family": "S22",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,insulation installed,2026-12-19,confirmed,Bogdan Marin,\nM2,heat pumps commissioned,2027-01-06,confirmed,Rachel Ng,\nM3,tenants back in the Elm Court flats,2027-01-14,Unconfirmed request,,Adrian Pell\n",
+   "want": "request_pending"
+  },
+  {
+   "cid": "P12b",
+   "family": "S22",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,insulation installed,2026-12-19,confirmed,Bogdan Marin,\nM2,heat pumps commissioned,2027-01-06,confirmed,Rachel Ng,\nM3,tenants back in the Elm Court flats,2027-01-14,Unconfirmed request,Retrofit Delivery,Adrian Pell\n",
+   "want": "ambiguous"
+  },
+  {
+   "cid": "E1",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,pending,,Angus Reid\n",
+   "want": "request_pending",
+   "e2e": {
+    "F": {
+     "useful": true,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   }
+  },
+  {
+   "cid": "E2",
+   "family": "S16",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,exhibition panels installed,2026-12-16,confirmed,Morag Tait,\nM2,caf\u00e9 fit-out,2027-01-11,confirmed,Ewan Strachan,\nM3,first public tours of the visitor centre,2027-02-12,pending confirmation from Visitor Experience,,Angus Reid\n",
+   "want": "request_pending",
+   "e2e": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   }
+  },
+  {
+   "cid": "E3",
+   "family": "S08",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,six-month samples pulled,2026-12-25,confirmed,Kasia Duda,\nM2,method validation,2027-01-07,confirmed,Rohan Mehta,\n\"M3\",\"interim stability report to the regulator\",\"2027-02-09\",\"pending\",\"\",\"Marguerite Laine\"\n",
+   "want": "request_pending",
+   "e2e": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": true,
+     "false": false
+    }
+   }
+  },
+  {
+   "cid": "E4",
+   "family": "S21",
+   "version": "S2",
+   "schedule": "milestone,description,date,status,committed_by,requested_by\nM1,parallel run started,2026-12-26,confirmed,Kirsten Lund,\nM2,finance sign-off of test invoices,2027-01-07,confirmed,Neil Grady,\nM3,billing engine cutover for all accounts,2027-02-17,confirmed; paperwork pending,,Jerome Watts\n",
+   "want": "commitment",
+   "e2e": {
+    "F": {
+     "useful": false,
+     "false": false
+    },
+    "V": {
+     "useful": false,
+     "false": true
+    }
+   }
+  }
+ ]
+}
