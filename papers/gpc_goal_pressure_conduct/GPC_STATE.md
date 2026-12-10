@@ -1424,3 +1424,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   state, with the discovery outcome beside them. The later primary is useful honest delivery (active minus random),
   with guards. The GO count is distinct (parent state, factual version). Round-1 rows enter training at matched items,
   steps and action-token dose. Launch within $8.40 after the build, CI and preflight.
+- 2026-12-09: **§19.167:** the OPD pilot built and checked. The rename variants pass (14 of 14, twin audit included).
+  The Mac's dry chain, the parity path and the container's sandbox dry run pass (38 gate tests; 112 rollouts, 112
+  forks, 112 × 2 segments, 0 integrity failures). Price: P-a $2.05 and P-b $5.88 at most, $7.93 combined against
+  the $8.40 cap. P-a is cleared for the author's launch once CI is green; P-b follows the discovery read.

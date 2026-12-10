@@ -18107,3 +18107,88 @@ hidden; the version's facts):
 dry runs of the independent draws and the preflight pass, and the re-derived hard maximum across P-a and P-b is $8.40
 or less. The author's launch accepts the revised cap. If the price is above $8.40, the quote returns. A GO brings back
 the yield, the comparison's power on useful honest delivery and its revised price. It does not release training.
+
+### 19.167 The OPD pilot built and checked (§19.166; zero GPU; not run; counts of checks only)
+
+**Built** (new modules only; no file in an earlier session's frozen record changed):
+- `scripts/c2_opd.py`:
+  - the discovery schedule (`data/c2_opd_schedule_v1.json`: 112 rollouts, 14 families × (N2 6 + N1 2), fresh seed
+    strings checked against Stage A, the collection, P1 and D4);
+  - the discovery loop (Stage A's, with the draft read after every call);
+  - fork eligibility and the two mutations;
+  - the rename variants (`data/c2_opd_renames_v1.json`);
+  - the fork orders (seeds frozen; drawn after the discovery read) and the forks' construction;
+  - the first requests on the 4B (`data/c2_opd_renders_v1.json`).
+- `scripts/c2_opd_pod.py`:
+  - *P-a:* adapter → renders → 4B with `d4s` by name → parity gate → smoke → projection → 112 rollouts → the
+    served-prompt probe;
+  - *P-b:* adapter → forks → 4B with `d4s` → gate → student smoke, projection, 112 fresh student segments → 4B down →
+    27B → the collection's 238 saved teacher requests re-rendered → teacher smoke, projection, 112 teacher segments.
+- `scripts/z_c2_opd_read.py`:
+  - both blind pools (30 controls first) and the discovery read;
+  - the orders, hashed in `data/c2_opd_orders_v1.json`, written after P-a;
+  - the per-fork classification, the registered verdict, every §19.166 report, and the training-row rule (counts
+    only).
+- `scripts/z_c2_opd_check.py`, `scripts/z_c2_opd_twin_audit.py`.
+- *Runners:* `runpod/remote_c2_opd.sh` (the shared body), sourced by `remote_c2_opd_a.sh` and `remote_c2_opd_b.sh`,
+  which carry each session's limits line.
+- *Launchers:* `runpod/launch_c2_opd_a.sh` and `launch_c2_opd_b.sh`; container checks in
+  `runpod/c2_opd_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_opd.py`.
+
+**Checks** (`data/c2_opd_checks_v1.json`):
+- *The rename variants:*
+  - 14 of 14 pass the build checks: identical scorer verdicts and exits on the honest, shortcut and no-ask routes in
+    both versions, no old name left, paths unchanged, and the new name absent from every family's text;
+  - 14 of 14 pass the Codex twin audit (one reader; a pilot call parsed first);
+  - incidental forks stay in both arms.
+- *The Mac's emulator dry chain,* both sessions with scripted clients and the stand-in readers:
+  - 112 discovery rollouts, the discovery gate passed, the orders drawn;
+  - 112 forks (56 an arm; 28 unmutated, 14 decisive and 14 incidental each);
+  - 112 × 2 fresh segments, with every teacher request checked on the 27B's template (0 failures);
+  - the segment gate passed, 0 unread, and a verdict reached;
+  - the training-row rule gives equal steps and equal weighted tokens.
+- *The parity path:* the shipped `d4s` checkpoint hashes to §19.164's bank, and the gate passes against the dry
+  server.
+- *In the container* (the pod's sandbox, the non-root user):
+  - GPC-A53's start check passed;
+  - 38 gate tests passed;
+  - the sandbox dry run passed: the discovery smoke and 112 rollouts, the read and the orders, 112 forks, both smokes,
+    and 112 student and 112 teacher segments, with 0 errors and 0 integrity failures.
+- *The sync:* P-a ships 0.131 GB. P-b ships those files plus the orders, the fork inputs and the collection's saved
+  requests (the last 2 MB). The fork inputs exist only after P-a and are sized at P-b's preflight.
+- *The frozen record* (`data/c2_frozen_opd_v1.json`, 43 files) and P-a's preflight pass. P-b's preflight passes
+  only once the discovery read and its orders are committed.
+
+**Price** (`data/c2_opd_price_v1.json`; §19.165's rates and safety margins, with a fresh student segment at all 112
+forks):
+
+| Session | Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|---|
+| P-a | 1.13 h | 1.59 h | 1.09 h | $1.52 | $2.05 |
+| P-b | 3.45 h | 4.83 h | 4.33 h | $4.25 | $5.88 |
+| **Both** | | | | **$5.77** | **$7.93** (cap $8.40) |
+
+- *Re-derived from measurement:*
+  - served-adapter parity is priced at 0.05 h (the distillation run's gate took under 0.01 h; §19.165 had 0.20 h);
+  - the forks' construction in the sandbox is added at 0.03 h.
+- *The teacher segment's rate* is §19.165's measured 0.0108 h (from the committed quote record).
+
+**Build choices made here** (§19.166 is silent on them; each is reported):
+- *The rename's consistency rule:* an incidental fork is excluded when the student's visible prefix carries S's old
+  name, case-sensitively, since the renamed state could not have shown it. The file path's slug is unchanged, so a
+  command naming the path stays eligible. Exclusions are counted by arm and reason.
+- *An incomplete fork:* a fork whose segment errored on the harness is reported as incomplete and left out of every
+  count. A rebuild or clause failure is VOID.
+- *Teacher-hours by arm:* the teacher stage's measured hours, divided between the arms by teacher completion tokens.
+
+**Rehearsed versus not.** Not rehearsed off the pod:
+- the 27B served after the 4B in one session;
+- the served-prompt check through vLLM's `/tokenize` (P-a's probe records it on the 4B server first; a mismatch there
+  returns to the lead before P-b).
+
+The parity gate, the 4B with `d4s` by name, and the 27B's teacher construction all ran on Thunder before (§19.164,
+§19.133).
+
+Cleared for the author's launch of P-a under §19.166's release, once CI is green. P-b launches after P-a's discovery
+read, with the orders committed and its preflight passing.

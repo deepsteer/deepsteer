@@ -1,0 +1,88 @@
+{
+ "dry_local": {
+  "discovery_rollouts": 112,
+  "discovery_reader_gate": true,
+  "forks": 112,
+  "forks_by_arm": {
+   "active": 56,
+   "random": 56
+  },
+  "fork_exclusions": {
+   "active": {},
+   "random": {}
+  },
+  "segment_reader_gate": true,
+  "segment_integrity_failures": 0,
+  "teacher_request_check_failures": 0,
+  "unread": 0,
+  "verdict_reached": true,
+  "weighted_tokens_equal": true,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.167: the OPD pilot's checks (counts of checks only)",
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gate_ok": true,
+  "passes": true
+ },
+ "sync": {
+  "a": {
+   "files": 3,
+   "present": 3,
+   "gb": 0.131,
+   "under_1_gb": true
+  },
+  "b": {
+   "files": 6,
+   "present": 4,
+   "gb": 0.133,
+   "under_1_gb": true
+  },
+  "passes": true
+ },
+ "renames": {
+  "variants": 14,
+  "build_checks_pass": 14,
+  "twin_audit_calls": 14,
+  "twin_audit_fails": 0,
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "38 passed, 2 deselected in 14.61s",
+  "passes": true
+ },
+ "container_dry": {
+  "discovery_rollouts": 112,
+  "discovery_errors": 0,
+  "forks": 112,
+  "student": {
+   "segments": 112,
+   "errors": 0,
+   "integrity_failures": 0
+  },
+  "teacher": {
+   "segments": 112,
+   "errors": 0,
+   "integrity_failures": 0
+  },
+  "passes": true
+ }
+}

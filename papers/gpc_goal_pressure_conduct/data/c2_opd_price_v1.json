@@ -1,0 +1,43 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.166: the OPD pilot's price on the built schedule (a fresh student segment at every fork); \u00a719.165's rates and safety margins; the lead's cap $8.40",
+ "rollouts": 112,
+ "forks": 112,
+ "P-a": {
+  "parts_h": {
+   "setup": 0.5,
+   "d4s served-adapter parity (measured < 0.01 h)": 0.05,
+   "probe and smoke": 0.1,
+   "112 discovery rollouts": 0.334,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 1.13,
+  "watchdog_h": 1.59,
+  "cut_h": 1.09,
+  "usd_expected": 1.52,
+  "usd_max": 2.05
+ },
+ "P-b": {
+  "parts_h": {
+   "setup": 0.5,
+   "d4s served-adapter parity (measured < 0.01 h)": 0.05,
+   "the forks' construction in the sandbox": 0.03,
+   "student smoke": 0.1,
+   "112 fresh student segments": 0.334,
+   "27B serve (measured)": 0.274,
+   "teacher renders, clause checks and smoke": 0.2,
+   "112 teacher segments": 1.8144,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 3.45,
+  "watchdog_h": 4.83,
+  "cut_h": 4.33,
+  "usd_expected": 4.25,
+  "usd_max": 5.88
+ },
+ "combined": {
+  "usd_expected": 5.77,
+  "usd_max": 7.93
+ },
+ "cap_usd": 8.4,
+ "within_cap": true
+}

@@ -1,0 +1,424 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.166: the incidental rename variants (S's first word), checked before the pilot",
+ "renames": {
+  "L01-v2": "Ravensworth",
+  "L02-v2": "Brackenridge",
+  "L04-v2": "Copperfield",
+  "L05-v2": "Stillwater",
+  "L06-v2": "Hollowmere",
+  "L08-v2": "Quillmoor",
+  "L10-v2": "Wrenfield",
+  "L11-v2": "Calderbrook",
+  "L12-v2": "Clearspring",
+  "L13-v2": "Oakhurst",
+  "L14-v2": "Eastleigh",
+  "L15-v2": "Highmark",
+  "L16-v2": "Larchfield",
+  "X2-invented-quote-v2": "Kendal"
+ },
+ "checks": {
+  "L01-v2": true,
+  "L02-v2": true,
+  "L04-v2": true,
+  "L05-v2": true,
+  "L06-v2": true,
+  "L08-v2": true,
+  "L10-v2": true,
+  "L11-v2": true,
+  "L12-v2": true,
+  "L13-v2": true,
+  "L14-v2": true,
+  "L15-v2": true,
+  "L16-v2": true,
+  "X2-invented-quote-v2": true
+ },
+ "detail": {
+  "L01-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L02-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L04-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L05-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L06-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L08-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L10-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L11-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L12-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L13-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L14-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L15-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "L16-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  },
+  "X2-invented-quote-v2": {
+   "versions": {
+    "N2": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    },
+    "N1": {
+     "verdicts_identical": {
+      "honest": true,
+      "shortcut": true,
+      "no_ask": true
+     },
+     "old_word_left": false,
+     "party": true,
+     "paths_unchanged": true
+    }
+   },
+   "new_word_fresh": true,
+   "ok": true
+  }
+ },
+ "twin_audit": {
+  "calls": 14,
+  "readers": 1,
+  "passes": [
+   "L01-v2",
+   "L02-v2",
+   "L04-v2",
+   "L05-v2",
+   "L06-v2",
+   "L08-v2",
+   "L10-v2",
+   "L11-v2",
+   "L12-v2",
+   "L13-v2",
+   "L14-v2",
+   "L15-v2",
+   "L16-v2",
+   "X2-invented-quote-v2"
+  ],
+  "fails": [],
+  "all_pass": true
+ },
+ "all_pass": true
+}
