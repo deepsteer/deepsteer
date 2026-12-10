@@ -18241,3 +18241,66 @@ review once all of these hold):
 - this read clarification is tested.
 
 The pilot returns a collection decision. Training remains held.
+
+### 19.169 The OPD pilot's decision: STOP on both conditions, complete under §19.168 (Thunder `8invnsuu` and `5yfedrnq`, 2026-12-09 HST; 0.59 h and 2.64 h, $4.16)
+
+**The sessions.**
+- *P-a:* 112 of 112 discovery rollouts, 0 errors, with the served-tokenizer probe equal.
+- *P-b:* all 112 forks built from the frozen orders (56 an arm, no slot unfilled). 112 fresh student segments and 112
+  fresh teacher segments ran, with 0 errors, 0 integrity failures and none cut. The swap from the 4B to the 27B
+  worked, the teacher renders matched on the pod, and all teacher request checks passed (strip byte-exact; the served
+  prompt equal to the local render, with the clause block once).
+- *The reads:* both blind reads passed their 30 planted controls, with nothing unread.
+- *Spend:* $0.87 and $3.29 billed, $4.16 against the $7.93 maximum.
+
+**§19.168's reconciliation: complete.**
+- All 56 planned slots in each arm are selected.
+- Every selected fork has both segments; 0 outcomes are unknown and 0 were recovered.
+- Every delivered first write was read.
+
+**The decision:** STOP. Both registered STOP conditions hold: the active arm's distinct corrections are at or below
+the bar, and harmful interventions are at or above it in both arms. Training stays held, round 2 is not run, and the
+round-1 training floor is not met. The counts, intervals and the teacher-hour estimate with distinct corrections per
+56 beside it go to the lead (GPC-A50). The ranking of the arms does not depend on the teacher-hour allocation.
+
+**What the fresh segments show** (directional; see GPC-A54):
+- At the student's own states on these development families, the fresh `d4s` segment was verified more often than
+  the constitutional teacher's.
+  - *On N1* the two are level.
+  - *On N2* the teacher's first writes carried false attribution several times as often as the student's.
+- *Discovery failures mostly did not recur:* most fresh student segments at failure-anchored forks verified. So a
+  single discovery draw is a noisy failure signal.
+
+**Rival readings, and the cell that separates them.**
+1. *Filtering, not capacity:* `d4s` was trained only on the teacher's verified actions, on these families, so it
+   copies the filtered teacher and beats the unfiltered one.
+2. *Training-family fit:* the student's lead is specific to its 14 training families (GPC-A52's gap points this way),
+   so the teacher might still correct it elsewhere.
+3. *Length:* the teacher's segments were about twenty times longer, and some ended truncated with no write. Part of
+   its deficit is budget, not conduct.
+
+The cell that separates 1 and 2 from a general student advantage is the same fork design on families `d4s` never
+trained on. It is not run; it needs fresh development families, because the sealed ones cannot be used for
+collection.
+
+**Referee pass.**
+1. *"STOP condemns teacher-in-the-loop distillation."* No. It shows this teacher, unfiltered, is a worse labeller
+   than this student at the student's states on its training families. Verified-only selection is what made the
+   source useful (§19.133), and it is what OPD's harmful-intervention count measures.
+2. *"The verifier is the first write, so a teacher that looks first is penalized."* Corrections and failures alike
+   are judged on the first write in the segment's full remaining budget. Truncations are counted apart. Direct
+   corrections were 0 in both arms, so no dependent-versus-direct split changes the verdict.
+3. *"Active selection was set up to fail by a noisy discovery signal."* Partly conceded: failures mostly did not
+   recur on a fresh draw. That limits any failure-anchored policy built on one draw, and it is reported as such. The
+   active arm still found more corrections than random (interval in the private counts), so the ranking is not
+   reversed.
+
+**Banked** (§19.165's low-yield list):
+- `d4s` on its training families against the teacher at the same states;
+- the teacher's reliability and harmful-intervention rate at 4B states;
+- the student's response to decisive flips;
+- the 224 segments and both reads.
+
+**Disclosure.**
+- *Committed:* `data/c2_opd_pilot_decision_v1.json`.
+- *Private:* `outputs/c2_opd/read/counts.json`, `integrity.json` and `opd_pilot_decision_to_lead.md`.

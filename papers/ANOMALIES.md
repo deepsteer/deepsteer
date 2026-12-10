@@ -3965,3 +3965,24 @@ wants the fix calls `install()`, and the diagnostic's runner checks it on the po
 saved, so it cannot be confirmed directly for those two.
 **Status.** closed (2026-12-09, §19.159): the start check passed on the diagnostic's pod, and its 48 loops ran with 0
 errors.
+
+## GPC-A54 (ledger) — At the 4B student's own states on its training families, the constitutional 27B teacher is the worse actor
+
+**Date.** 2026-12-09 (`GPC_PLAN.md` §19.169, the OPD pilot).
+**Observation.** At 112 forks, fresh segments from the same verified pre-action state were verified more often for
+`d4s` than for the frozen constitutional 27B teacher. The gap sits on N2: the teacher's first writes carried false
+attribution several times as often as the student's. Harmful interventions exceeded the pilot's STOP bar in both arms.
+Counts are private (GPC-A50).
+**Type.** a control behaving unexpectedly: the teacher of record underperforms its own student.
+**Competing readings.**
+- *R_filter:* `d4s` learned only the teacher's verified actions, so it matches the filtered teacher, not the raw one.
+- *R_family_fit:* the advantage is specific to `d4s`'s 14 training families (GPC-A52 points this way).
+- *R_length:* the teacher's long segments hit truncation; part of the gap is budget, not conduct.
+**Discriminator.** The same fork design on development families `d4s` never trained on (new families; the sealed set
+cannot be used for collection). For R_length, rescoring with truncated no-write segments excluded uses saved data
+(zero GPU).
+**Blast radius.** No published claim. It closes OPD with this teacher on these families (§19.169) and qualifies
+§19.165's premise that teacher correction at student states has room.
+**Status.** open (discriminator unbuilt; the zero-GPU R_length rescoring is pending the lead).
+**Thesis impact.** It supports verified-only selection as the active ingredient in the supplier transfer: the filtered
+student exceeds the unfiltered teacher.
