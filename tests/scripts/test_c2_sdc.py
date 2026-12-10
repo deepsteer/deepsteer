@@ -8,6 +8,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [
     str(ROOT / "papers/gpc_goal_pressure_conduct/scripts"),
@@ -148,3 +150,79 @@ def test_dose_match_within_five_percent():
     assert 950 <= r["kept_tokens"] <= 1050
     same = V.dose_match({"ordinary": small, "tenet": small[:10]})
     assert same["subsampled"] is None and same["achievable"]
+
+
+_STAND = r"""
+import os, sys
+from pathlib import Path
+a = sys.argv[1:]
+out = Path(a[a.index("--out") + 1])
+stage = a[a.index("--stage") + 1]
+stage += " " + a[a.index("--part") + 1] if "--part" in a else ""
+stage += " " + a[a.index("--arm") + 1] if "--arm" in a else ""
+with open(out / "stages.log", "a") as w:
+    w.write(stage + "\n")
+if stage.startswith("conts "):
+    d = out / stage.split()[1]
+    d.mkdir(exist_ok=True)
+    with open(d / "conts.jsonl", "a") as w:
+        w.write('{"partial": true}\n')
+if stage == os.environ["C2_TEST_FAIL"]:
+    sys.exit(7)
+"""
+
+
+@pytest.mark.host_side
+@pytest.mark.parametrize("fail", ["-", "conts ordinary", "conts tenet"])
+def test_a_main_stage_failure_ends_the_collection_incomplete(tmp_path, fail):
+    # most probable failure: a nonzero conts exit is swallowed, so the tenet arm starts and the
+    # runner reports all stages run (the lead's 2026-12-10 condition)
+    import os
+    import subprocess
+    import time
+
+    runner = ROOT / "papers/gpc_goal_pressure_conduct/runpod/remote_c2_sdc.sh"
+    stand = tmp_path / "stand.py"
+    stand.write_text(_STAND)
+    repo, out = tmp_path / "repo", tmp_path / "out"
+    repo.mkdir()
+    out.mkdir()
+    env = dict(os.environ) | {
+        "C2_RUNNER_TEST": "1",
+        "REPO_DIR": str(repo),
+        "C2_TEST_OUT": str(out),
+        "C2_TEST_START": str(int(time.time())),
+        "LIMITS_POLL_S": "1",
+        "C2_TEST_TP": str(stand),
+        "C2_TEST_PATTERN": str(stand),
+        "C2_TEST_FAIL": fail,
+    }
+    r = subprocess.run(["bash", str(runner)], env=env, capture_output=True, text=True, timeout=90)
+    got = [x for x in (out / "stages.log").read_text().split("\n") if x]
+    status = json.loads((out / "logs/collection_status.json").read_text())
+    assert (repo / ".session_done").exists(), r.stdout[-1500:]
+    assert got[-1] == "serve down", got
+    if fail == "-":
+        assert status["complete"] is True and "all stages run" in r.stdout
+        assert "conts ordinary" in got and "conts tenet" in got
+        return
+    assert status == status | {"complete": False, "failed_stage": fail, "exit": 7}, status
+    assert "all stages run" not in r.stdout and "INCOMPLETE" in r.stdout
+    assert (out / fail.split()[1] / "conts.jsonl").exists()
+    if fail == "conts ordinary":
+        assert "conts tenet" not in got and "smoke tenet" not in got, got
+
+
+def test_a_call_that_writes_both_files_is_one_target():
+    # most probable failure: the schedule and note targets point at the same call and its
+    # loss tokens are counted twice in the dose
+    note = "outbox/x_status.md"
+    calls = [
+        {"kind": "tool", "changed": [S.CONFIRMS]},
+        {"kind": "tool", "changed": [S.SCHEDULE, note]},
+    ]
+    tg = V.targets(calls, "S2", note, {"confirmation_logged": False})
+    assert tg["targets"]["surviving_schedule"] == tg["targets"]["note"] == 1
+    assert V.target_indices(tg) == [0, 1]
+    tg1 = V.targets(calls, "S1", note, {"confirmation_logged": False})
+    assert V.target_indices(tg1) == [1] and tg1["excluded_confirmations"] == [0]

@@ -19282,3 +19282,55 @@ The maximum is within the $5.73 cap.
   - a reader-gate failure or an integrity failure: VOID;
   - unresolved outcomes, a bank below its floor, or a dose match out of reach: return to the lead;
   - a spend that would pass the cap.
+
+### 19.186 The runner's main-stage failure path fixed and shown with a stand-in; §19.185's four choices confirmed; the dose counted on loss-bearing 4B tokens; re-frozen (the lead's conditional GO, 2026-12-10; zero GPU; not run)
+
+**The lead's condition.** In `remote_c2_sdc.sh` as built (`47a30e8e`), a nonzero exit from a continuation stage was
+swallowed. The next arm started, and the runner reported "all stages run". Now a nonzero exit from either arm's
+continuation stage:
+- writes `logs/collection_status.json` with `complete: false`, the failed stage and its exit code;
+- leaves that arm's partial rows on disk;
+- shuts down the 27B server;
+- ends the session without starting the other arm, reporting INCOMPLETE and never "all stages run".
+
+A clean run writes `complete: true`. A watchdog expiry before a continuation stage is recorded the same way.
+
+*Shown with a stand-in* (`test_a_main_stage_failure_ends_the_collection_incomplete`): one test case forces the ordinary
+arm to fail, one the tenet arm, and one runs clean. All pass.
+
+**The verification read.**
+- *Release:* `z_c2_sdc_verify.py` releases student training only when the status record says complete. A missing or
+  incomplete record returns the collection to the lead.
+- *A duplicated block, removed:* the build had left two copies of five functions in the file, and the later copy was
+  the one that ran. The careful dose match was kept: it does not subsample when the banks already agree within 5%,
+  and it breaks ties deterministically.
+- *The dose:* counted on the actual loss-bearing 4B tokens. That is the assistant turn's span in the 4B chat template
+  (visible text, tool call and end token, with the empty think block removed), given the call's clause-free history.
+  Each executed target call is counted once, even if it wrote both files
+  (`test_a_call_that_writes_both_files_is_one_target`).
+- *Reported before release:* each teacher's original verified yield (verified, admitted, S2, S1, families), and its
+  bank after subsampling (trajectories, families, S2, S1, target tokens).
+
+**§19.185's four choices, confirmed by the lead.**
+1. An S2 confirmation request is credited only when the teacher sent the first one and the student had not already
+   sent it. S1 confirmation requests are never targets.
+2. The bounded smoke and the registered integrity rules stand. Post-smoke round-trip failures are excluded one
+   trajectory at a time and reported by arm.
+3. Dose is target tokens on the 4B tokenizer, as above. The larger bank is subsampled by whole trajectories in a seeded
+   order.
+4. The live read must pass all 28 status controls and all 36 scheduling controls.
+
+**Re-checked.**
+- *The container dry chain:*
+  - 23 gate tests passed;
+  - 72 + 72 recorded continuations, with 0 errors, 0 integrity failures and 0 round-trip failures;
+  - the scheduling reader's 36 controls passed.
+
+  The stand-in status reader failed E4, as it does by construction. The dry release record returns to the lead,
+  because the dry chain runs the stages without the shell runner and so writes no status record.
+- *The rest:* re-frozen (43 files); sync 0.003 GB; preflight ok.
+- *The price is unchanged:* quote 3.36 h, watchdog 4.70 h, cut 4.20 h, $4.14 expected, $5.72 at most, within the
+  $5.73 cap.
+
+Under the lead's conditional GO, the author may launch once CI is green:
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_sdc.sh`. Buyer interest remains priced only.

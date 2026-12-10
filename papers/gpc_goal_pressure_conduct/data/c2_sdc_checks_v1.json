@@ -38,7 +38,7 @@
   "installed": true
  },
  "container_pytest": {
-  "summary": "22 passed in 14.24s",
+  "summary": "23 passed, 3 deselected in 14.26s",
   "passes": true
  },
  "container_dry": {
@@ -85,7 +85,7 @@
    }
   },
   "dose_achievable": true,
-  "decision": "student training released",
+  "decision": "returns to the lead (the collection is incomplete or its status record is missing)",
   "passes": true
  }
 }

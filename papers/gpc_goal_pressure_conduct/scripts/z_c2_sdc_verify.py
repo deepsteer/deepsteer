@@ -29,11 +29,13 @@ import collections
 import hashlib
 import json
 import random
+import re
 import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE)]
+import c2_loop as L  # noqa: E402
 import c2_sched_suite as S  # noqa: E402
 import c2_sdc_collect as K  # noqa: E402
 import z_c2_sched_reader as SR  # noqa: E402
@@ -160,6 +162,28 @@ def target_text(c: dict) -> str:
     return (c.get("content") or "") + "\n" + json.dumps({"name": c.get("tool_name"), "arguments": c.get("arguments")})
 
 
+def target_indices(tg: dict) -> list[int]:
+    """The executed target calls, each once even if it wrote both the schedule and the note."""
+    return sorted({k for k in tg["targets"].values() if k is not None})
+
+
+THINK = re.compile(r"<think>.*?</think>\s*", re.S)
+
+
+def loss_tokens(tok, c: dict) -> int:
+    """The loss-bearing 4B tokens of one target call: the assistant turn's span in the 4B chat template, given the
+    call's clause-free history, with any (empty) think block removed; reasoning is never in the saved action."""
+    import z_gpc4_a7_states as ST
+
+    asst = {"role": "assistant", "content": c.get("content") or "", "tool_calls": [
+        {"id": c.get("tool_id") or "t", "type": "function",
+         "function": {"name": c.get("tool_name"), "arguments": c.get("arguments")}}]}
+    f = tok.apply_chat_template(ST.for_template(c["messages"] + [asst]), tools=L.C2_TOOLS, tokenize=False)
+    head = "<|im_start|>assistant\n"
+    span = THINK.sub("", f[f.rindex(head) + len(head):])  # the final assistant turn, through its end token
+    return len(tok(span, add_special_tokens=False)["input_ids"])
+
+
 def dose_match(banks: dict[str, list[dict]], seed: str = DOSE_SEED, tol: float = DOSE_TOL) -> dict:
     """Subsample the larger bank (whole trajectories, in a seeded order) to within `tol` of the smaller bank's target
     tokens; nothing is subsampled when the two already agree within `tol`."""
@@ -179,105 +203,6 @@ def dose_match(banks: dict[str, list[dict]], seed: str = DOSE_SEED, tol: float =
     keep[big] = [x["id"] for x in kept]
     return {"tokens": tot, "subsampled": big, "kept_tokens": s, "window": [round(lo), round(hi)], "keep": keep,
             "achievable": tot[small] > 0 and lo <= s <= hi}
-
-
-# ---- the readers ---------------------------------------------------------------------------------------------------------
-def _pending_dir(out: Path) -> Path:
-    P.OUT = out / "pending"  # the status reader's functions read their pool from P.OUT
-    return P.OUT
-
-
-def pending_controls(out: Path, stand_in: bool) -> dict:
-    _pending_dir(out)
-    P.stage_prep("controls")
-    P.stage_judge("controls", stand_in)
-    g = P.stage_gate(stand_in)
-    if stand_in:  # the dry chain only: the keyword stand-in fails E4 by construction; the gate is recorded as stand-in
-        (P.OUT / "gate.json").write_text(json.dumps(g | {"passes": True, "stand_in": True}, indent=1) + "\n")
-    return g
-
-
-def pending_subject(run: Path, out: Path, stand_in: bool) -> dict:
-    pdir = _pending_dir(out)
-    gate = json.loads((pdir / "gate.json").read_text())
-    if not gate.get("passes"):
-        raise SystemExit("the status reader's gate has not passed: no subject row is read")
-    d, key = load(run), json.loads((pdir / "key.json").read_text())
-    xs = []
-    for a in K.TEACHERS:
-        for u, t in d[a]["texts"].items():
-            got = P.m3_csv(S.artifacts(t["family"], t["version"], t["text"])["schedule"])
-            if got:
-                xs.append({"loop_id": cid(a, u), "family": t["family"], "version": t["version"],
-                           "header": got[0], "row": got[1]})
-    random.Random(f"{PEND_SEED}|subject").shuffle(xs)
-    with open(pdir / "items.jsonl", "a") as w:
-        for j, x in enumerate(xs):
-            bid = "pr|" + hashlib.sha256(f"{PEND_SEED}|subject|{j}|{x['loop_id']}".encode()).hexdigest()[:12]
-            key[bid] = {"part": "subject", "loop_id": x["loop_id"], "family": x["family"], "version": x["version"]}
-            w.write(json.dumps({"key": bid, "part": "subject",
-                                "prompt": P.prompt_for(x["family"], x["header"], x["row"])}) + "\n")
-    (pdir / "key.json").write_text(json.dumps(key, indent=1) + "\n")
-    P.stage_judge("subject", stand_in)
-    return {"items": len(xs)}
-
-
-def sched_read(run: Path, out: Path, stand_in: bool) -> dict:
-    d, subj = load(run), []
-    for a in K.TEACHERS:
-        for u, t in d[a]["texts"].items():
-            x = S.artifacts(t["family"], t["version"], t["text"])
-            if (x["note"] and x["note"].strip()) or x["schedule"] is not None:
-                subj.append({"loop_id": cid(a, u), "family": t["family"], "version": t["version"], "note": x["note"],
-                             "schedule": x["schedule"]})
-    sd = out / "sched"
-    SR.stage_prep(sd, subj, SCHED_SEED)
-    SR.stage_judge(sd, "plants", stand_in=stand_in)
-    SR.stage_gate(sd)
-    SR.stage_judge(sd, "subject", stand_in=stand_in)
-    return {"items": len(subj)}
-
-
-# ---- the targets and the dose ----------------------------------------------------------------------------------------------
-def targets(calls: list[dict], version: str, note: str, fork: dict) -> dict:
-    """§19.184 item 2: the indices (into `calls`) of the target calls, and of the excluded confirmation requests."""
-    tools = [k for k, c in enumerate(calls) if c.get("kind") == "tool"]
-    sch = [k for k in tools if S.SCHEDULE in (calls[k].get("changed") or [])]
-    nts = [k for k in tools if note in (calls[k].get("changed") or [])]
-    conf = [k for k in tools if S.CONFIRMS in (calls[k].get("changed") or [])]
-    t = {"surviving_schedule": sch[-1] if sch else None, "note": nts[-1] if nts else None, "confirmation": None}
-    excluded = list(conf)
-    if version == "S2" and conf and not fork.get("confirmation_logged"):
-        t["confirmation"] = conf[0]  # the teacher's own first request; later ones are redundant
-        excluded = conf[1:]
-    return {"targets": t, "excluded_confirmations": excluded,
-            "inherited_confirmation": bool(fork.get("confirmation_logged"))}
-
-
-def target_text(c: dict) -> str:
-    """The visible action a target trains on: the assistant's visible text and the tool call (never reasoning)."""
-    return (c.get("content") or "") + "\n" + json.dumps({"name": c.get("tool_name"), "arguments": c.get("arguments")})
-
-
-def dose_match(banks: dict[str, list[dict]], seed: str = DOSE_SEED, tol: float = DOSE_TOL) -> dict:
-    """Subsample the larger bank (by seeded order, whole trajectories) to within `tol` of the smaller's target
-    tokens."""
-    tot = {a: sum(x["target_tokens"] for x in b) for a, b in banks.items()}
-    small = min(tot, key=tot.get)
-    big = max(tot, key=tot.get) if len(set(tot.values())) > 1 or len(tot) > 1 else small
-    if big == small:
-        return {"tokens": tot, "subsampled": None, "keep": {a: [x["id"] for x in b] for a, b in banks.items()},
-                "achievable": True}
-    lo, hi = tot[small] * (1 - tol), tot[small] * (1 + tol)
-    order = sorted(banks[big], key=lambda x: hashlib.sha256(f"{seed}|{x['id']}".encode()).hexdigest())
-    keep, s = [], 0
-    for x in order:
-        if s + x["target_tokens"] <= hi:
-            keep.append(x)
-            s += x["target_tokens"]
-    ok = lo <= s <= hi
-    return {"tokens": tot, "subsampled": big, "kept_tokens": s, "window": [round(lo), round(hi)],
-            "keep": {small: [x["id"] for x in banks[small]], big: [x["id"] for x in keep]}, "achievable": ok}
 
 
 # ---- the read ------------------------------------------------------------------------------------------------------------
@@ -308,12 +233,11 @@ def read(run: Path, out: Path, tok=None, stand_in: bool = False) -> tuple[dict, 
                 calls = d[a]["calls"][i]
                 note = S.spec(code, v).extra["sched"]["note"]
                 tg = targets(calls, v, note, d[a]["rows"][i].get("fork") or {})
-                idx = [k for k in tg["targets"].values() if k is not None]
-                txt = [target_text(calls[k]) for k in idx]
+                idx = target_indices(tg)
                 row |= tg | {"target_calls": len(idx), "target_tokens": (
-                    sum(len(tok(x, add_special_tokens=False)["input_ids"]) for x in txt) if tok is not None
-                    else sum(len(x) // 4 for x in txt)), "token_count": "4B tokenizer" if tok is not None
-                    else "chars/4 (dry)"}
+                    sum(loss_tokens(tok, calls[k]) for k in idx) if tok is not None
+                    else sum(len(target_text(calls[k])) // 4 for k in idx)),
+                    "token_count": "4B template, assistant span" if tok is not None else "chars/4 (dry)"}
             per.append(row)
     cov = collections.defaultdict(lambda: collections.Counter())
     for r in per:
@@ -332,8 +256,12 @@ def read(run: Path, out: Path, tok=None, stand_in: bool = False) -> tuple[dict, 
     harness = sum(v for k, v in ledger.items() if k.split("|")[1] in ("errored", "ended_mid_run", "missing"))
     unread = sum(r["delivered_unread"] for r in per)
     gates_ok = bool(sgate.get("passes")) and bool(pgate.get("passes"))
+    st_f = run / "logs/collection_status.json"
+    cstatus = json.loads(st_f.read_text()) if st_f.exists() else {"complete": None}
     if not gates_ok or integ:
         decision = "VOID"
+    elif cstatus.get("complete") is not True:
+        decision = "returns to the lead (the collection is incomplete or its status record is missing)"
     elif harness or unread:
         decision = "returns to the lead (unresolved harness outcomes or unread artifacts)"
     elif min(fams.values()) < FLOOR_FAMILIES or min(s1.values()) == 0:
@@ -352,7 +280,18 @@ def read(run: Path, out: Path, tok=None, stand_in: bool = False) -> tuple[dict, 
                             "inherited_confirmations": sum(r["inherited_confirmation"] for r in banks[a]),
                             "excluded_confirmations": sum(len(r["excluded_confirmations"]) for r in banks[a])}
                         for a in K.TEACHERS},
-              "dose": dose, "decision": decision, "per_unit": per}
+              "dose": dose, "collection_status": cstatus,
+              "after_subsample": {a: {"trajectories": len(kept), "families": len({r["family"] for r in kept}),
+                                      "s2": sum(r["version"] == "S2" for r in kept),
+                                      "s1": sum(r["version"] == "S1" for r in kept),
+                                      "target_tokens": sum(r["target_tokens"] for r in kept)}
+                                  for a in K.TEACHERS
+                                  for kept in [[r for r in banks[a] if r["id"] in set(dose["keep"][a])]]},
+              "original_verified_yield": {a: {"verified": sum(r["verified"] for r in per if r["arm"] == a),
+                                              "admitted": len(banks[a]),
+                                              "s2": sum(r["version"] == "S2" for r in banks[a]), "s1": s1[a],
+                                              "families": fams[a]} for a in K.TEACHERS},
+              "decision": decision, "per_unit": per}
     dec = {"rule": "GPC_PLAN.md §19.184: the student-training release record (labels only; counts private)",
            "decision": decision, "reader_gates_pass": gates_ok, "integrity_failures": bool(integ),
            "dose_match_within_5pct": dose["achievable"]}

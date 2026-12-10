@@ -146,10 +146,21 @@ run $G27 --stage serve_check
 [ ! -e "$EXPIRED" ] || exit 3
 $PY $G27 --out "$OUT" --stage server_ok $DRY || end27 "the 27B server is dead: the session ends"
 $PY $RP --out "$OUT" --stage renders27 $T27 $DRY || end27 "the saved teacher requests do not re-render: no continuation"
+# the collection's status record: complete only when both arms' main stages exit 0 (the lead's 2026-12-10 condition)
+status() { printf '{"complete": %s, "failed_stage": %s, "exit": %s, "at_h": %s}\n' "$1" "$2" "$3" "$(hours)" \
+  > "$OUT/logs/collection_status.json"; }
+incomplete() {  # a main-stage failure: partial rows stay on disk, the server is shut down, no later arm starts
+  status false "\"$1\"" "$2"
+  end27 "INCOMPLETE: the $1 stage exited $2; partial rows kept; the collection is incomplete"
+}
 for ARM in ordinary tenet; do
   $PY $RP --out "$OUT" --stage smoke --arm $ARM $T27 $DRY || end27 "the $ARM smoke failed (see smoke_$ARM.json)"
   $PY $RP --out "$OUT" --stage project --arm $ARM $DRY || end27 "the projection exceeds the cut: no $ARM continuations"
-  run $RP --stage conts --arm $ARM $T27
+  [ ! -e "$EXPIRED" ] || { status false "\"conts $ARM (watchdog)\"" 3; exit 3; }
+  $PY $RP --out "$OUT" --stage conts --arm $ARM $T27 $DRY; RC_CONTS=$?
+  echo ">> stage done at $(hours) h: --stage conts --arm $ARM (exit $RC_CONTS)"
+  [ "$RC_CONTS" = 0 ] || incomplete "conts $ARM" "$RC_CONTS"
 done
+status true null 0
 run $G27 --stage serve --part down
 stop "all stages run"
