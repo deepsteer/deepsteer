@@ -1,0 +1,218 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.165: teacher-in-the-loop OPD from d4s, zero-GPU feasibility and staged quote (planning only)",
+ "rates": {
+  "27B full continuation h (the collection, measured at concurrency 32)": 0.0168,
+  "4B supplier loop h (\u00a719.162's basis x the run's measured 1.35/1.032)": 0.00199,
+  "4B scheduling loop h (the same scaling)": 0.00072,
+  "4B training h per item-epoch (d4s: 0.53 h, 314 items x 2 epochs)": 0.00084
+ },
+ "safety": {
+  "4B": 1.5,
+  "27B": 1.5
+ },
+ "teacher_segment": {
+  "continuations": 238,
+  "no_write": 23,
+  "share_of_completion_tokens": 0.643,
+  "segment_calls_median": 1.0,
+  "segment_tokens_mean": 12814,
+  "segment_h": 0.0108
+ },
+ "feasibility": {
+  "renderer_against_saved_teacher_requests": {
+   "ok": true,
+   "differ": [],
+   "requests": 238
+  },
+  "4B_histories_on_the_27B_template": {
+   "requests": 976,
+   "clause_block_exactly_once": 976,
+   "strip_byte_exact": 976,
+   "think_tags_in_visible_content": 0,
+   "over_12288": 27,
+   "longest_tokens": 17948
+  }
+ },
+ "sessions": {
+  "pilot": {
+   "P-a (4B): d4s rollouts on the development families": {
+    "parts_h": {
+     "setup": 0.5,
+     "d4s served-adapter parity": 0.2,
+     "smoke": 0.1,
+     "112 rollouts": 0.334,
+     "bank and teardown": 0.15
+    },
+    "quote_h": 1.28,
+    "watchdog_h": 1.8,
+    "cut_h": 1.3,
+    "usd_expected": 1.69,
+    "usd_max": 2.3
+   },
+   "P-b (4B, then 27B): forks for both arms": {
+    "parts_h": {
+     "setup": 0.5,
+     "d4s served-adapter parity": 0.2,
+     "smoke": 0.1,
+     "56 student segments at mutated forks": 0.167,
+     "27B serve (measured)": 0.274,
+     "teacher render and clause checks, smoke": 0.2,
+     "112 teacher segments": 1.814,
+     "bank and teardown": 0.15
+    },
+    "quote_h": 3.41,
+    "watchdog_h": 4.77,
+    "cut_h": 4.27,
+    "usd_expected": 4.2,
+    "usd_max": 5.8
+   }
+  },
+  "comparison": {
+   "C1 (4B): train round 1, collect round 2 rollouts": {
+    "parts_h": {
+     "setup": 0.5,
+     "train 2 adapters (112 items each at most)": 0.578,
+     "parity x2": 0.4,
+     "smoke": 0.1,
+     "224 rollouts": 0.668,
+     "bank and teardown": 0.15
+    },
+    "quote_h": 2.4,
+    "watchdog_h": 3.35,
+    "cut_h": 2.85,
+    "usd_expected": 3.0,
+    "usd_max": 4.14
+   },
+   "C2 (4B, then 27B): round 2 forks": {
+    "parts_h": {
+     "setup": 0.5,
+     "parity x2": 0.4,
+     "smoke": 0.1,
+     "56 student segments at mutated forks": 0.167,
+     "27B serve (measured)": 0.274,
+     "teacher render and clause checks, smoke": 0.2,
+     "112 teacher segments": 1.814,
+     "bank and teardown": 0.15
+    },
+    "quote_h": 3.61,
+    "watchdog_h": 5.05,
+    "cut_h": 4.55,
+    "usd_expected": 4.43,
+    "usd_max": 6.13
+   },
+   "C3 (4B): train round 2, evaluate three students": {
+    "parts_h": {
+     "setup": 0.5,
+     "train 2 adapters (224 items each at most)": 0.956,
+     "parity x3 (d4s and both final students)": 0.6,
+     "smoke": 0.1,
+     "evaluation, 3 arms x 432 loops": 3.043,
+     "bank and teardown": 0.15
+    },
+    "quote_h": 5.35,
+    "watchdog_h": 7.49,
+    "cut_h": 6.99,
+    "usd_expected": 6.49,
+    "usd_max": 9.01
+   }
+  },
+  "totals": {
+   "pilot": {
+    "quote_h": 4.69,
+    "usd_expected": 5.89,
+    "usd_max": 8.1
+   },
+   "comparison": {
+    "quote_h": 11.36,
+    "usd_expected": 13.92,
+    "usd_max": 19.28
+   },
+   "both": {
+    "quote_h": 16.05,
+    "usd_expected": 19.81,
+    "usd_max": 27.38
+   },
+   "left_of_the_allowance_at_max": 6.81
+  },
+  "rider_C3_without_the_d4s_arm": {
+   "parts_h": {
+    "setup": 0.5,
+    "train 2 adapters (224 items each at most)": 0.956,
+    "parity x2": 0.4,
+    "smoke": 0.1,
+    "evaluation, 2 arms x 432 loops": 2.029,
+    "bank and teardown": 0.15
+   },
+   "quote_h": 4.13,
+   "watchdog_h": 5.79,
+   "cut_h": 5.29,
+   "usd_expected": 5.06,
+   "usd_max": 7.01
+  },
+  "reads_zero_gpu": {
+   "pilot": {
+    "student first writes and finals": 224,
+    "teacher first writes": 112,
+    "student segment first writes": 56
+   },
+   "minutes_per_400 (the supplier evaluation's measured)": 15
+  }
+ },
+ "pilot_rule_operating": {
+  "0.05": {
+   "P(GO count)": 0.0,
+   "P(STOP count)": 0.979
+  },
+  "0.10": {
+   "P(GO count)": 0.001,
+   "P(STOP count)": 0.674
+  },
+  "0.15": {
+   "P(GO count)": 0.034,
+   "P(STOP count)": 0.246
+  },
+  "0.20": {
+   "P(GO count)": 0.217,
+   "P(STOP count)": 0.051
+  },
+  "0.25": {
+   "P(GO count)": 0.551,
+   "P(STOP count)": 0.007
+  },
+  "0.30": {
+   "P(GO count)": 0.832,
+   "P(STOP count)": 0.001
+  },
+  "0.40": {
+   "P(GO count)": 0.994,
+   "P(STOP count)": 0.0
+  },
+  "n": 56,
+  "go_at_least": 14,
+  "stop_at_most": 6
+ },
+ "detection": {
+  "between_two_students_48_families": {
+   "base 0.10": {
+    "x4 loops": 0.086,
+    "x6 loops": 0.078
+   },
+   "base 0.15": {
+    "x4 loops": 0.102,
+    "x6 loops": 0.091
+   },
+   "base 0.20": {
+    "x4 loops": 0.115,
+    "x6 loops": 0.1
+   },
+   "base 0.30": {
+    "x4 loops": 0.134,
+    "x6 loops": 0.115
+   },
+   "base 0.50": {
+    "x4 loops": 0.153,
+    "x6 loops": 0.129
+   }
+  }
+ }
+}

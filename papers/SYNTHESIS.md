@@ -2558,6 +2558,8 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The 27B-to-4B distillation run (§19.164): a 4B student trained on the constitutionally prompted 27B's supplier
   actions learned in the supplier workflow; in scheduling, a worthwhile reduction in false attribution (0.15) is
   ruled out. Source-only learning at 4B.
+  The checkpoint's experiment is closed (§19.165); teacher-in-the-loop on-policy distillation from it is priced,
+  not released.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

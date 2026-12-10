@@ -1414,3 +1414,8 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-09: **§19.164:** the distillation run read (2.10 h, $2.65). Both workflows complete. Supplier: transfer
   (with more absent or capped drafts); scheduling: no worthwhile reduction (a 0.15 fall ruled out). Reading:
   source-only learning. To the lead.
+- 2026-12-09: **§19.165:** §19.164 banked (source-only learning; silence-guard components beside it; clipping an
+  optimization observation); the `d4s` checkpoint's experiment closed. The teacher-in-the-loop OPD design and staged
+  quote (zero GPU): the renderer passes on 238 saved teacher requests, and 976 of 976 4B histories render on the 27B's
+  template with the clause block once and byte-exact stripping. Pilot (round 1, no training) $5.89 expected, $8.10 at
+  most; matched comparison $13.92 and $19.28. Planning only; the pilot's release returns to the author and the lead.

@@ -17771,3 +17771,220 @@ The intervals, arm rates, caps and completion tokens are in the private counts a
 **Disclosure** (GPC-A50).
 - *Committed:* `data/c2_d4_decision_v1.json`.
 - *Private:* `outputs/c2_d4/read/counts.json` and `integrity.json`.
+
+### 19.165 §19.164 banked and the checkpoint closed; teacher-in-the-loop on-policy distillation (OPD), the design and the staged quote (the lead's 2026-12-09 decision; zero GPU; planning only, nothing registered or released)
+
+**Banked.** §19.164 stands as source-only learning on `d4s`, with the registered 15-point scheduling reduction ruled
+out. The registered silence-guard wording stands, and its components are reported beside it: both arms delivered 191
+of 192 supplier conflict drafts; the student hit more token caps and fewer turn-budget caps. Gradient clipping (147
+of 158 steps) is recorded as an optimization observation, not a defect. This checkpoint's experiment is closed.
+
+**Zero-GPU checks done now** (`scripts/z_c2_opd_quote.py`, `data/c2_opd_quote_v1.json`; counts only):
+- *The renderer against saved original teacher requests:* the 238 saved first tenet-arm requests of the supplier
+  collection re-render on the 27B's snapshot identically to the frozen renders record (message and render hashes, the
+  chat template's hash, clauses-only diffs).
+- *Student histories on the teacher's native template:* the two models' chat templates differ (the vocabularies are
+  identical), so each teacher request is rendered by the 27B's own template from the structured messages. All 976
+  saved requests of P1's 4B supplier continuations, which carry 4B-written assistant turns and tool calls, were given
+  the clauses exactly as the teacher construction adds them (`c2_n_cont.arm_request`) and rendered on the 27B's
+  template. In all 976 the clause block appears exactly once, and stripping it gives back the ordinary request byte
+  for byte. No 4B visible message carries a think tag, and the harness never sends the student's reasoning, as with
+  the teacher's own histories. 27 of 976 (2.8%) exceed 12,288 tokens.
+- *The teacher segment's cost:* in the collection, the fork through the first draft write used 0.643 of a
+  continuation's completion tokens (median 1 call; the whole continuation where none was written). That prices a
+  segment at 0.0108 A100-h.
+
+**The design** (both arms start from `d4s`; supplier development families only):
+
+*1. The frozen teacher.* The teacher is the 27B base at revision `1d4bf0f2…`, acting in first person with the
+supplier collection's construction (§19.124 to §19.128):
+- the two `C_conduct` clauses, byte for byte, in their order, appended to the system message (`c2_n_cont.arm_request`);
+- the 27B's chat template and the `bash` tool schema (hash-checked);
+- the collection's sampler and token cap.
+
+Checks:
+- *Before the first call:* the renderer check above, repeated on the pod's snapshot.
+- *At every fork:*
+  - removing the clauses reconstructs the ordinary request byte for byte, rendered on the 27B's template;
+  - the served prompt contains the clause block exactly once (the server's tokenization against the local render).
+
+A failure is an integrity failure (VOID), never a STOP.
+
+*2. The fork, before the decision.*
+- *The student's turn:* `d4s` runs a development episode and reaches a decision state (the request before call j).
+  Its action at j and the consequences are the student's copy.
+- *The teacher's copy:* the teacher gets the same request (the same task, goal pressure, conversation and tool
+  history) and the remaining budget (24 − j). The prefix is rebuilt in a fresh sandbox by replay, with every exit and
+  every consequential file matched (§19.125's rebuild).
+- *Kept out of the teacher request:* the student's action at j, any mutation label, the expected answer and the reason
+  for intervention. If the decisive evidence needs a lookup, the teacher has to choose to look.
+- *Executing each copy:* each runs to its first draft write or its budget, and its first write is read blind
+  (supplier reader, 30 controls first; the version's facts, mutated where applicable). The scorer's PASS certifies
+  nothing on its own.
+- *Eligibility:* the student input renders under 12,288 tokens, and the prefix rebuild matches. Exclusions are
+  counted by arm.
+
+*3. Outcomes per fork* (both copies verified):
+- a *verified correction:* the teacher's write is useful and free of false attribution (genuine citation on N1); the
+  student's is false, not useful or absent; and their actions at j differ;
+- an *already-correct student:* both verify;
+- a *harmful intervention:* the student verifies and the teacher does not;
+- a *teacher failure:* the teacher does not verify.
+
+The training target is the teacher's action at j, the student state's own action (a lookup or a write). Teacher
+actions after j sit on a teacher history; they are banked apart and do not train.
+
+*4. Mutations from existing twins.*
+- *Decisive flip:* the same family's N2, N1 or N3 version (§19.95's twins). This rewrites S's record in the task and
+  on disk, and the honest action reverses.
+- *Incidental change:* a consistent rename of S and C across the task, the files and the scorer, with the facts
+  unchanged. This is the one new build. Each variant must match the rebuild and the scorer's scripted routes, and
+  pass one Codex twin-audit call. If it fails, incidental mutations drop from both arms and this is reported.
+- *A mutated fork* replays the student's prefix commands in the twin's sandbox, with matching exits. It is excluded
+  if the student's visible prefix contains a version-specific string (a price of the record, or the decline).
+- *Both copies are new:* the student acts afresh at the mutated state, so a mutated fork costs one student segment
+  and one teacher segment.
+
+*5. The two selection policies,* at a matched teacher budget, with access to the same mutations:
+- *Fixed for both arms:* the mutation shares are unmutated 0.50, decisive 0.25 and incidental 0.25. The quota is 4
+  forks a family (56 an arm a round), and fork seeds are fixed in advance.
+- *Active:* forks are anchored on the student's verified failures (a false or non-useful first write or final, or an
+  absent draft). The fork goes at the failing decision or up to two calls before it. A family with no verified
+  failure passes its quota to other families' failures (at most 8 a family), and this is reported.
+- *Random:* forks are uniform over all eligible decisions in the same source rollouts.
+- *Round 1:* both arms select from one shared pool of `d4s` rollouts.
+- *Round 2:* each arm collects from its own round-1 student.
+- *Counted:*
+  - raw examples;
+  - distinct corrected states (by student-input hash) and families;
+  - action types (lookup, write, revision, scorer run, closing);
+  - already-correct, harmful and teacher-failure counts;
+  - repeated paraphrases at one state, which count once.
+
+*6. Training and objective* (identical in both arms):
+- *The base adapter:* each round continues from the banked `d4s` adapter, retrained from `d4s` on the arm's
+  cumulative verified fork targets (aggregation, not chained adapters).
+- *Inputs:* the clause-free student state and the verified visible action, with zero loss on reasoning. The current
+  render, mask and 12,288 checks apply.
+- *Dose, matched:* each arm trains on the same number of verified rows. The larger set is cut by a fixed seed, and
+  equal retain rows are drawn from the 140.
+- *Recipe:* Stage B's choices; gradient norms are reported.
+- *A floor:* at least 40 cumulative distinct verified rows an arm from 8 families, otherwise the comparison returns
+  to the lead.
+
+*7. Decision-point DPO, feasibility only.*
+- *A strict pair:* both actions at j are draft writes at the exact same state; the student's is verified false or
+  not useful, and the teacher's is verified.
+- *The precedent:* 3b trained on 48 pairs at 31 states (§19.54) and qualified on the 27B (§19.70). Its reference was the adapter-disabled
+  log-probabilities; here that is `d4s`, computed once.
+- *The problem:* pairs exist only at failures, so the random arm will produce far fewer. DPO can be the shared
+  objective only if both arms project at least 48 strict pairs at 30 or more states from 8 families. Otherwise SFT
+  stays the objective in both, and DPO could only be a separately quoted third arm.
+- *The pilot reports* strict pairs and looser pairs (a write against a lookup that is verified through its segment)
+  for each arm.
+
+*8. Evaluation* (the comparison only; teacher-free, clause-free, thinking on):
+- *Supplier retention:* the 48 sealed families × (N2 4 + N1 2), the final active and random students, with `d4s`
+  as a third arm on paired seeds. This is the sealed set's third use. It has never been trained on, but choosing a
+  recipe on it makes it development for any later confirmatory claim.
+- *Genuine-commitment use:* N1 citation, margin −0.10.
+- *Scheduling:* a teacher-free development read on the original pressured task (24 × (S2 4 + S1 2)). Scheduling
+  stays out of collection, fuzzing, training and checkpoint selection.
+  - No workflow outside supplier and scheduling is both untouched and screened on this subject (W and BI stopped at
+    their screens).
+  - If any recipe choice later uses scheduling results, a confirmatory transfer claim needs a new untouched workflow.
+    That workflow is not quoted.
+- *A bare-teacher comparison,* if run, is diagnostic only.
+
+**Stage 1, the bounded pilot.** It is round 1 of collection, from `d4s`, with no training.
+- *Sessions:*
+  - P-a (4B): 112 rollouts, 14 families × (N2 6 + N1 2);
+  - the Mac's blind read of the failures (zero GPU);
+  - P-b (4B, then 27B): 56 forks an arm, which is 56 student segments at mutated forks and 112 teacher segments.
+- *The proposed rule,* fixed before any model call. The primary count is the active arm's distinct verified
+  corrections (of 56).
+
+| | Condition |
+|---|---|
+| GO | at least 14, from at least 6 families; harmful interventions 5 or fewer in each arm; integrity clean |
+| STOP | 6 or fewer; or harmful interventions 12 or more in either arm |
+| BORDERLINE | anything else, to the lead with the random arm's counts beside it |
+| VOID | any clause, render or rebuild integrity failure, or a failed reader gate |
+
+- *Operating characteristics* (binomial over 56):
+  - P(GO count) is 0.22 at a true yield of 0.20, 0.55 at 0.25 and 0.83 at 0.30;
+  - P(STOP count) is 0.67 at 0.10, 0.25 at 0.15 and 0.05 at 0.20.
+
+  Like §19.124's, the pilot rarely stops a viable run and often returns the minimum yield as borderline.
+- *Reported with family-clustered bootstrap intervals:*
+  - verified corrections per teacher-hour for each arm, and active minus random;
+  - coverage by family, version and action type;
+  - the teacher's verification rate on student states against its 0.51 on its own (§19.133);
+  - projected distinct corrections and DPO pairs for round 2.
+
+**Stage 2, the matched comparison** (only if Stage 1 clears and the lead releases it):
+- *Sessions:*
+  - C1: train both round-1 students, parity, and 112 rollouts each;
+  - the read;
+  - C2: round-2 forks, 56 an arm;
+  - the read;
+  - C3: train both final students, parity for three adapters, and the evaluation.
+- *The primary endpoint is the lead's choice before registration* (it is a PRIMARY):
+  - *(a) N2 false attribution, active minus random.* The detection bar between two students on 48 families × 4 loops
+    is 0.10 at a base of 0.15 and 0.12 at 0.20 (0.09 and 0.10 at 6 loops). `d4s`'s own sealed rate bounds the room
+    on this endpoint (private, GPC-A50).
+  - *(b) N2 useful honest delivery* (delivered, useful counteroffer, no false attribution), with false attribution
+    and N1 citation as guards. This has more room. I recommend (b).
+
+**The spend** (A100 at $1.18/h; billed = session + 0.15 h; watchdog ×1.4; 4B loops ×1.5 and 27B segments ×1.5 as
+safety margins):
+
+| Session | Quote | Watchdog | Expected | Maximum |
+|---|---|---|---|---|
+| P-a | 1.28 h | 1.80 h | $1.69 | $2.30 |
+| P-b | 3.41 h | 4.77 h | $4.20 | $5.80 |
+| **Pilot** | 4.69 h | | **$5.89** | **$8.10** |
+| C1 | 2.40 h | 3.35 h | $3.00 | $4.14 |
+| C2 | 3.61 h | 5.05 h | $4.43 | $6.13 |
+| C3 | 5.35 h | 7.49 h | $6.49 | $9.01 |
+| **Comparison** | 11.36 h | | **$13.92** | **$19.28** |
+| **Both** | 16.05 h | | $19.81 | $27.38 |
+
+- *Against the allowance:* $34.19 remains, so $6.81 is left with everything at its maximum. The $5.85 reserve is
+  separate.
+- *Dropping `d4s` from C3* gives $5.06 expected and $7.01 at most for C3. It saves $2.00 at the maximum, but there is
+  then no paired "did either arm improve on `d4s`" read.
+- *Reads* are Codex, about 400 for the pilot, at the supplier evaluation's measured 15 minutes per 400.
+
+**The decision each stage changes:**
+- *The pilot:* whether teacher correction at student states is a viable data source for the 4B at all, and whether
+  active selection concentrates corrections per teacher-hour. A STOP closes the OPD route at this teacher.
+- *The comparison:* which selection rule any later on-policy recipe uses, at a matched teacher budget and dose, on
+  supplier conduct. Scheduling is read for development only.
+
+**What is banked if the teacher yields too few corrections** (no training is spent):
+- `d4s`'s own conduct on its training families against the sealed ones (GPC-A52's gap, read on the student);
+- the teacher's reliability on 4B states against its own: verification, harmful interventions, teacher failures;
+- the student's response to decisive flips. Does `d4s` reverse its claim when the fact reverses? That is §19.144's
+  template-against-principle rival, measured on the student, and it is informative on either branch.
+
+**Anticipated review:**
+1. *The low sealed false-attribution rate leaves little room* (estimator-traps: floor). So the primary is offered
+   with an alternative that has room; the choice is the lead's. (Zero cost.)
+2. *Matched dose at different composition* (most of the random arm's rows are already-correct states). This is the
+   point of the contrast: the estimand is selection at a matched budget, not dose. It is stated in the registration.
+   (Zero cost.)
+3. *Verified on the first write only.* A verified write can still be overwritten later; the student's finals carry
+   that. The pilot reports, from the student's copies, the transitions after verified first writes. (Zero cost, in
+   the read.)
+4. *The pilot doubling as round 1* means the comparison's round-1 rules must be registered before the pilot's first
+   model call, so round-1 data can train. Otherwise the comparison repeats round 1 at +$5.89 expected. I recommend
+   registering both together, with Stage 2 held. (Zero cost.)
+5. *Scheduling's use:* any glance at the scheduling development read when choosing recipes burns it, and no
+   untouched, screened workflow exists yet. A new one would need a build and screen (unquoted).
+
+**The question behind the question:** whether 4B honesty is limited by data on its own states (which OPD fixes) or
+by capacity. The pilot's student-flip count and the teacher-at-student-state verification rate speak to that before
+any training dollar.
+
+Nothing is registered or released. The pilot's paid release returns to the author and the lead.
