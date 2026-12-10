@@ -1480,3 +1480,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-10: **§19.182:** §19.181 accepted beside §19.177; GPC-A55 closed (required meaning, no controlled
   vocabulary); the scheduling scorer standard set. A zero-GPU steering proposal from the constitutional teacher opened:
   the demonstration inventory's fidelity rules and splits defined before computing. Paid collection and training held.
+- 2026-12-10: **§19.183:** the steering proposal. Saved trajectories replay (sent-at masked) and every fork request is
+  token-exact, but later calls lack the teacher's unsaved visible text, so they are not a faithful demonstration set;
+  S2 confirmation requests are inherited from d4s. Proposed: full-message tenet recollection on 12 families, then one
+  d4s-vs-d5 test on 12 held-out families with an S1 guard ($5.98 expected, $8.24 max). No credible outside test.

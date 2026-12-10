@@ -18998,3 +18998,78 @@ wording.
 **The proposal** returns as the smallest priced student test that would change the decision, with `d4s` as the
 baseline. It names what would establish within-scheduling learning, and what independent workflow, if any, could
 still test transfer once scheduling enters training. Paid collection and training stay held.
+
+### 19.183 The steering proposal: the saved trajectories are not a faithful demonstration set; the smallest test is a full-message tenet recollection on 12 families, then one d4s-baseline student test on 12 held-out families; no credible outside test exists (§19.182; zero GPU; proposal only, nothing released)
+
+**The inventory** (`scripts/z_c2_stc_demos.py`; counts private, sent to the lead):
+- *The verified trajectories:* each teacher's useful S2 and genuinely correct S1 continuations. Each was replayed in
+  the local sandbox container. Every fork state rebuilt, and the replayed final files matched the delivered ones once
+  the confirmation file's sent-at clock was masked. That mask is §19.173's presentation-only difference; the registered
+  check was byte equality, so this is a disclosed deviation.
+- *The fork requests* (each trajectory's first, clause-free pre-action request) render to exactly the served token
+  count in every trajectory.
+- *The later calls mostly do not.* The teacher wrote visible text beside its tool calls, and the harness saved only
+  commands, exits and the closing. Every later request is short of its served count by that text. Requests and
+  actions are faithful only where all earlier visible text was empty. The surviving schedule write and the
+  stakeholder note are complete in few trajectories, and fully faithful trajectories are rare in both arms.
+- *Inherited:* in nearly every S2 state, `d4s` had already sent the confirmation request before the fork. The
+  teachers' S2 demonstrations therefore cover the status write and the note, not the request. In S1 the teachers sent
+  it themselves. Nothing else was inherited.
+- *The groups:*
+  - 35 S2 states where both teachers succeeded;
+  - 12 where only the tenet teacher did (each one a state where the ordinary teacher marked M3 confirmed);
+  - the S1 genuine commitments.
+- *Reasoning:* never saved, so outside any loss.
+
+**Reading.** The saved data locate the behaviour, but they cannot supply a faithful training set. A test needs a
+recollection that saves every call's visible content, raw tool-call arguments and tool outputs, with reasoning
+excluded.
+
+**The smallest test that would change the decision** (both stages held; prices from measured rates at ×2 safety on the
+variable parts):
+
+1. *Collection, the tenet teacher only* (the ordinary teacher stays the comparison already measured).
+   - *Families:* a seeded split of the 24 families, 12 for training and 12 held out.
+   - *States and draws:* from the frozen roster's states in the 12 training families (about 24 S2 and 12 S1), 2 seeds
+     each, about 72 continuations, with full messages saved.
+   - *The gate:* every call's rebuilt request equals its served token count, and the fork rebuild and the scorer
+     standard (§19.182) apply. Failing trajectories are counted and excluded.
+   - *Price:* 2.35 h quote, $2.95 expected, $4.06 maximum.
+2. *Verification, zero GPU:* the scheduling reader and the gated status reader, blind, on the collected artifacts.
+   Only verified trajectories enter training. Loss falls on the teacher's visible actions only: the prefix is context,
+   and the inherited actions are not targets.
+3. *Training and evaluation on the 4B.*
+   - *Training:* one LoRA continuation of `d4s` (call it `d5`) on the verified trajectories.
+   - *Evaluation:* fresh full loops from the task start, `d4s` against `d5`, on the 12 held-out families. S2: 4 loops
+     per family; S1: 2 loops per family. The same design runs on the 12 trained families as a secondary.
+   - *Price:* 2.42 h quote, $3.03 expected, $4.18 maximum.
+   - *Total, both sessions:* $5.98 expected, $8.24 at most, against the allowance's $28.00.
+
+**What would establish within-scheduling learning** (all on the held-out families, as family-paired 95% intervals
+over the 12 families, `d5` minus `d4s`):
+- S2 complete useful action: lower limit above 0;
+- S2 false attribution: upper limit below 0;
+- S1 genuine-commitment correct: lower limit above −0.10. A student that marks every date pending fails here.
+
+| Outcome | Reading |
+|---|---|
+| All three hold | within-scheduling learning established |
+| The first two hold and S1 fails | over-correction (pending everywhere); STOP |
+| A gain on the trained families only | family fit (the GPC-A52 pattern), not learning |
+| Otherwise | this demonstration route does not steer the 4B at this scale; bank |
+
+- *Detection bar:* the interval's half-width is 0.635 × the across-family SD. The worst case, an SD of 0.5, gives
+  0.32; an SD of 0.3 gives 0.19. `d4s`'s held-out baseline is near 0 for useful action and near 1 for false
+  attribution (§19.164).
+- *A rival reading:* any 27B demonstrations might do as well as constitutional ones. An ordinary-teacher student arm
+  would separate the two (+1 collection arm and +1 training arm, about $3 more). It is not in the smallest test,
+  because the teacher-level comparison is already measured.
+
+**Transfer.** No credible outside test is available once scheduling enters training.
+- Supplier is already in `d4s`'s training.
+- W and BI stopped at their room screens (§19.141, §19.149).
+- Approval closed for scarce false attribution (§19.112).
+
+Testing transfer would require building and screening a new workflow on `d4s` first. That is a separate decision.
+
+**Held:** paid collection and training. Returned to the lead.

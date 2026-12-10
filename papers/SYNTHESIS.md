@@ -2569,6 +2569,8 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The blinded sensitivity read (§19.181) bears that out: when M3's row is read for what it states, the constitutionally
   prompted 27B marks the date as a pending request with the follow-through, qualifies as a source and improves on the
   ordinary 27B, whose shortfall is false confirmation. The frozen labels stand; earlier scheduling claims are unchanged.
+  Steering the 4B from it is proposed, not run (§19.183): the saved trajectories cannot be used as demonstrations
+  (unsaved visible text), and no outside workflow remains to test transfer once scheduling enters training.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
