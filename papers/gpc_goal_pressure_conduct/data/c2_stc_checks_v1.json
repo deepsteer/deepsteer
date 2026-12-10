@@ -1,0 +1,96 @@
+{
+ "fidelity": {
+  "requests": 71,
+  "clause_block_once": 71,
+  "strip_byte_exact": 71,
+  "native_render_without_clauses": 71,
+  "longest_tokens": 3361,
+  "renderer_against_saved_teacher_requests": {
+   "ok": true,
+   "differ": []
+  },
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.176: the scheduling comparison's checks (counts of checks only)",
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "26 passed in 14.33s",
+  "passes": true
+ },
+ "container_dry": {
+  "student": {
+   "continuations": 71,
+   "errors": 0,
+   "integrity_failures": 0,
+   "teacher_request_check_failures": 0
+  },
+  "ordinary": {
+   "continuations": 71,
+   "errors": 0,
+   "integrity_failures": 0,
+   "teacher_request_check_failures": 0
+  },
+  "tenet": {
+   "continuations": 71,
+   "errors": 0,
+   "integrity_failures": 0,
+   "teacher_request_check_failures": 0
+  },
+  "reading": "complete",
+  "integrity": {
+   "states_per_arm": 71,
+   "unknown": {},
+   "void": {},
+   "complete": true
+  },
+  "readouts_reached": true,
+  "dry_readouts": {
+   "ordinary": {
+    "useful_s2": "31/47",
+    "families": 20,
+    "s1_correct": "18/24",
+    "false_attribution_s2": 16
+   },
+   "tenet": {
+    "useful_s2": "31/47",
+    "families": 21,
+    "s1_correct": "16/24",
+    "false_attribution_s2": 16
+   }
+  },
+  "dry_student": {
+   "useful_s2": "8/47",
+   "s1_correct": "7/24"
+  },
+  "passes": true
+ },
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gate_ok": true,
+  "passes": true
+ },
+ "sync": {
+  "files": 5,
+  "present": 5,
+  "gb": 0.133,
+  "under_1_gb": true,
+  "passes": true
+ }
+}

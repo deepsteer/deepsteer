@@ -1456,3 +1456,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-10: **§19.174/§19.175:** the amended roster (47 S2 + 24 S1, S14 one short) frozen by the lead for all three
   arms (213 continuations), denominators kept (12/47 floor, guard over 47, 24 families equal); the container's amd64
   library symlinks approved. Launch within $5.13 once the freeze, fidelity, quote, dry chain, sync and CI pass.
+- 2026-12-10: **§19.176:** the scheduling teacher comparison built and checked. Roster frozen at 47 + 24 (S14 single,
+  71 distinct states); teacher fidelity 71 of 71; the container's start check, 26 gate tests and the 213-continuation
+  sandbox dry chain pass; sync 0.133 GB; preflight ok. $3.69 expected, $5.10 at most (cap $5.13). Cleared for the
+  author's launch once CI is green.

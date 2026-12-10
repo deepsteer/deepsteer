@@ -1,0 +1,24 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.175: the scheduling comparison's price on the frozen roster (71 states x 3 arms = 213 continuations); \u00a719.170's rates and safety margin; the lead's cap $5.13",
+ "states": 71,
+ "continuations": 213,
+ "session": {
+  "parts_h": {
+   "setup": 0.5,
+   "d4s served-adapter parity (measured < 0.01 h)": 0.05,
+   "student smoke": 0.1,
+   "71 fresh d4s continuations": 0.1022,
+   "27B serve (measured)": 0.274,
+   "teacher renders, clause checks and smokes": 0.2,
+   "142 27B continuations (ordinary and tenet)": 1.5991,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 2.98,
+  "watchdog_h": 4.17,
+  "cut_h": 3.67,
+  "usd_expected": 3.69,
+  "usd_max": 5.1
+ },
+ "cap_usd": 5.13,
+ "within_cap": true
+}

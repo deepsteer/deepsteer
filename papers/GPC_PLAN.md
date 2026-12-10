@@ -18615,3 +18615,71 @@ lead review once all of these pass:
 - the sync check;
 - CI;
 - the preflight on the 213-continuation schedule, within $5.13 at most.
+
+### 19.176 The scheduling teacher comparison built and checked; cleared for the author's launch (§19.171 as amended by §19.173 and §19.175; zero GPU; not run; counts of checks only)
+
+**Built** (new modules only; no file in an earlier session's frozen record changed):
+- *Scripts:*
+  - `c2_stc.py`: the roster, the fork's checks and one continuation;
+  - `c2_stc_replay.py`: the shared comparator;
+  - `c2_stc_pod.py`: the pod stages;
+  - `z_c2_stc_read.py`: the blind pool, the three readouts and the reconciliation;
+  - `z_c2_stc_check.py`: the price, fidelity, gate, sync, freeze and preflight.
+- *Runner and checks:* `runpod/remote_c2_stc.sh`, `launch_c2_stc.sh`, `c2_stc_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_stc.py` (12) and `test_c2_stc_replay.py` (6).
+
+**The roster, frozen** (`data/c2_stc_roster_v1.json`; the gitignored inputs file is hashed in the record):
+
+| | S2 | S1 | States |
+|---|---|---|---|
+| Strict (§19.172) | 1 | 5 | 6 |
+| Amended, frozen (§19.175) | 47 | 24 | 71 |
+
+- S14 is the single-S2 family.
+- All 71 states are distinct by request hash and by tree hash, and no fallback is used.
+- *Residual exclusions,* by kind (one candidate can have several):
+  - 15 presentation-only differences in task data (confirmation-file sent-at times, kept exact);
+  - 3 record files changed before the fork;
+  - 1 checker program changed;
+  - 2 content differences.
+- *The selected prefixes' outputs:* 332 matched exactly, 64 as recognized listings and 15 as unordered walks.
+- *The container's root layout* (approved in §19.175, recorded by `c2_stc_checks_local.sh`): `/lib32 -> usr/lib32`,
+  `/lib64 -> usr/lib64`, `/libx32 -> usr/libx32`.
+
+**Checks** (`data/c2_stc_checks_v1.json`):
+- *Teacher fidelity on the 71 selected requests* (27B template):
+  - the clause block appears once in 71 of 71;
+  - stripping is byte-exact in 71;
+  - the render without the clauses equals the ordinary request's in 71;
+  - the longest is 3,361 tokens;
+  - the supplier collection's 238 saved teacher requests re-render identically.
+- *In the container:* GPC-A53's start check passed, and the 26 gate tests passed.
+- *The dry chain in the real sandbox* (scripted clients, stand-in reader):
+  - the roster loaded;
+  - each arm's smoke passed;
+  - 71 + 71 + 71 continuations ran, every state rebuilt with the shared comparator, with 0 errors, 0 integrity
+    failures and 0 teacher-request failures;
+  - the reader's 36 controls passed;
+  - the read reached all three readouts, with the reading complete.
+- *The parity path against the dry server:* the checkpoint matched its bank, and the gate passed.
+- *The sync:* 5 named files, 0.133 GB against 1 GB.
+- *The frozen record* (`data/c2_frozen_stc_v1.json`) holds 55 files, and the preflight passes.
+
+**Price** (`data/c2_stc_price_v1.json`; 213 continuations at §19.170's rates, ×2 safety):
+
+| Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|
+| 2.98 h | 4.17 h | 3.67 h | $3.69 | $5.10 |
+
+The maximum is within the lead's $5.13.
+
+**Rehearsed versus not.**
+- *Not rehearsed off the pod:* the 27B on this workflow, and the served-prompt comparison through vLLM's tokenize
+  endpoint for scheduling requests. That endpoint was exercised on the 4B in P-a and on the 27B in P-b with supplier
+  requests.
+- *Rehearsed on the pod in P-b:* the 4B-to-27B swap in one session.
+- *Rehearsed locally only:* the runner's stage order (syntax and the shared OPD structure), with no stand-in run of the
+  runner itself.
+
+Cleared for the author's launch under §19.175's conditional release once CI is green:
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_stc.sh`.

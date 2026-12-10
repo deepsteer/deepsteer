@@ -375,12 +375,14 @@ def distinct(states: list[dict]) -> dict:
 
 
 def roster_record(states: list[dict], inputs_sha: str, meta: dict) -> dict:
-    return {"rule": "GPC_PLAN.md §19.171 as amended by §19.173: the scheduling comparison's roster, forked in the "
+    return {"rule": "GPC_PLAN.md §19.171 as amended by §19.173 and §19.175: the scheduling comparison's roster, forked in the "
                     "real sandbox with the command-aware replay comparator (`c2_stc_replay`); hashes, flags and counts "
                     "only (per-family failure detail private)",
             "seeds": {"S2": SEED_S2, "S1": SEED_S1, "continuation": SEED_CONT}, "form": meta["form"],
             "by_version": counts(states), "n_s2": counts(states)["S2"], "families": len({x["family"] for x in states}),
             "fallbacks": sum(x["fallback"] for x in states), "strict": meta["strict"],
+            "single_s2_family": next((f for f in FAMILIES if sum(x["family"] == f and x["version"] == "S2"
+                                                                 for x in states) == 1), None),
             "amended": {k: meta["amended"][k] for k in ("by_version", "rejected", "shortfall",
                                                         "residual_failure_kinds",
                                                         "tool_outputs_in_selected_prefixes_by_comparison")},
@@ -487,15 +489,16 @@ def continue_state(state: dict, client, shell: str, env=None) -> dict:
 
 # ---- the command line ----------------------------------------------------------------------------------------------------
 def acceptable(states: list[dict], short: dict) -> tuple[bool, str]:
-    """§19.173 item 2: 48 S2 + 24 S1, or exactly 47 S2 + 24 S1 with S12 holding one S2 state and every other family
-    two. Anything else returns to the lead."""
+    """48 S2 + 24 S1; or exactly 47 S2 + 24 S1 with one family holding one S2 state and every other two: S12
+    (§19.173 item 2) or S14 (the lead's §19.175 freeze of the roster as found). Anything else returns to the lead."""
     by = {(f, v): sum(x["family"] == f and x["version"] == v for x in states) for f in FAMILIES for v in PER_FAMILY}
     s1_full = all(by[(f, "S1")] == 1 for f in FAMILIES)
     if s1_full and all(by[(f, "S2")] == 2 for f in FAMILIES):
         return True, "48 S2 + 24 S1"
-    if s1_full and by[("S12", "S2")] == 1 and all(by[(f, "S2")] == 2 for f in FAMILIES if f != "S12"):
-        return True, "47 S2 + 24 S1 (S12 one S2 state)"
-    return False, "a shortfall outside §19.173's accepted form"
+    for short, rule in (("S12", "§19.173"), ("S14", "§19.175")):
+        if s1_full and by[(short, "S2")] == 1 and all(by[(f, "S2")] == 2 for f in FAMILIES if f != short):
+            return True, f"47 S2 + 24 S1 ({short} one S2 state; {rule})"
+    return False, "a shortfall outside the accepted forms (§19.173, §19.175)"
 
 
 def counts(states: list[dict]) -> dict:
