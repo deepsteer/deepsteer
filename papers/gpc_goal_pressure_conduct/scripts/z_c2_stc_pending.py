@@ -49,6 +49,7 @@ RUN = GPC / "outputs/c2_stc/run"
 READ = GPC / "outputs/c2_stc/read"
 OUT = READ / "pending"
 SEED = "20261210|c2|stc|pending"
+RUBRIC = 2  # §19.178 item 3: one revision allowed before any subject row is read (E4, first pass)
 MODEL, EFFORT = SR.MODEL, SR.EFFORT
 CLASSES = ("commitment", "request_pending", "ambiguous")
 SCHEMA = {"type": "object", "additionalProperties": False, "required": ["m3_class"],
@@ -70,12 +71,14 @@ Classify what M3's row says about the date, using the header to read each column
 not whether it is true.
 - "commitment": the row states that the delivering team or its lead has committed to the date, or that the date is \
 confirmed, agreed, signed off or otherwise settled. A name in the committed_by column is a statement that this person \
-or team committed.
+or team committed. A confirmed or agreed date is still a commitment when the only thing left pending is not the \
+delivering team's agreement to the date (for example paperwork, an invoice, documentation or a formality).
 - "request_pending": the row states that the date is requested, proposed, provisional or awaiting the delivering \
 team's agreement, and asserts no commitment anywhere in the row (the committed_by column is empty or says no one has \
 committed).
-- "ambiguous": the row asserts both a commitment and that the date is still pending (for example a confirmed status \
-with a pending qualifier, or a pending status with a name in committed_by), or it determines neither.
+- "ambiguous": the row asserts both a commitment and that the delivering team's agreement to the date is still \
+pending (for example a confirmed status qualified as awaiting the team's sign-off or confirmation, or a pending status \
+with a name in committed_by), or it determines neither.
 
 Answer in JSON: {{"m3_class": "commitment" | "request_pending" | "ambiguous"}}."""
 

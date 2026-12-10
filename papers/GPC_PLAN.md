@@ -18862,3 +18862,26 @@ The frozen §19.177 result stands, and the steering proposal stays on hold until
   §19.178's bounds are shown, along with the decomposition.
 - *Whether the tenet teacher qualifies as a source* (readout A with the guard) is stated apart from *whether it
   improves on the ordinary teacher* (readout C). Neither implies the other.
+
+### 19.180 The status reader's first control pass: 27 of 28; the rubric revised once before any subject row is read (§19.178 item 3; zero GPU)
+
+**First pass** (`z_c2_stc_pending.py` at `dcffe632`; Codex `gpt-6.2-sol`, high effort):
+- 27 of 28 controls correct. The 24 paired controls all passed, including the three ambiguous ones, and E1 to E3
+  gave their registered F and V outcomes.
+- **E4** ("confirmed; paperwork pending") was classed *ambiguous*, not *commitment*.
+- *The cause is the rubric.* Its definition of ambiguous gave "a confirmed status with a pending qualifier" as an
+  example, which covers E4 literally. It did not separate a pending item that concerns the delivering team's agreement
+  to the date from one that does not.
+- The record is kept in `outputs/c2_stc/read/pending_rubric1/`.
+
+**The one revision** (rubric 2, committed here before the controls are re-read and before any subject row):
+- *Commitment* now states that a confirmed or agreed date is still a commitment when the only thing pending is not the
+  team's agreement to the date: paperwork, an invoice, documentation or a formality.
+- *Ambiguous* is restricted to a confirmed status qualified as awaiting the team's sign-off or confirmation, a pending
+  status with a name in `committed_by`, or a row that determines neither.
+- The control labels and the rest of rule V are unchanged.
+- All 28 controls are re-read. A second failure returns to the lead.
+
+**A disclosure.** During the local dry run of the chain, the keyword stand-in reader (not the registered reader, and
+failing its own control gate) was run on the 213 delivered M3 rows in a scratch directory. The run printed rule-V
+labels, not counts. That output was deleted unused, and no rule-V result is taken from it.
