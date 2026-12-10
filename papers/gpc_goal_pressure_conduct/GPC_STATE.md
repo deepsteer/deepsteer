@@ -1428,3 +1428,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   The Mac's dry chain, the parity path and the container's sandbox dry run pass (38 gate tests; 112 rollouts, 112
   forks, 112 × 2 segments, 0 integrity failures). Price: P-a $2.05 and P-b $5.88 at most, $7.93 combined against
   the $8.40 cap. P-a is cleared for the author's launch once CI is green; P-b follows the discovery read.
+- 2026-12-09: **§19.167:** the OPD pilot built and checked (`c57a36e3`; $7.93 at most). **§19.168:** the lead's three
+  rulings recorded before any P-b outcome (rename eligibility; an unknown outcome makes GO and STOP alike incomplete
+  for decision, VOID first; teacher-hours estimated beside distinct corrections per 56), with the offline read
+  clarification and its regressions. P-a GO and launched (Thunder `8invnsuu`); P-b conditionally GO.

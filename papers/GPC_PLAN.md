@@ -18192,3 +18192,52 @@ The parity gate, the 4B with `d4s` by name, and the 27B's teacher construction a
 
 Cleared for the author's launch of P-a under §19.166's release, once CI is green. P-b launches after P-a's discovery
 read, with the orders committed and its preflight passing.
+
+### 19.168 The lead's three rulings on §19.167's build choices; P-a GO, P-b conditionally GO (the lead's 2026-12-09 decision; recorded during P-a, before any P-b outcome exists)
+
+**P-a** is GO on `c57a36e3` and was launched by the author (Thunder `8invnsuu`).
+
+**Ruling 1, rename eligibility: approved.**
+- A candidate is excluded before selection if its prior visible history carries the old supplier name in a way that
+  contradicts the renamed facts. The build's test is S's old first word, case-sensitive, in the student's visible
+  prefix; an unchanged lowercase file-path slug is allowed.
+- Candidates are taken in the frozen candidate order. Exclusions are reported by arm and reason.
+- Once a fork is selected, its ID stays in the ledger, whatever its segments do.
+
+**Ruling 2, an unknown outcome** (an offline read clarification, `scripts/z_c2_opd_integrity.py`; the frozen read is
+imported, not edited):
+- *Reconciled:* all 56 planned slots per arm, both fresh segments at every selected fork, and the blind read of every
+  delivered first write.
+- *Recovery:* missing files or reads come from banked artifacts where possible. A segment is never redrawn.
+- *Incomplete for decision:* if a required outcome remains unknown (a harness crash, a missing segment, a segment not
+  started before the deadline, or an unread delivered write), the frozen calculation is reported beside "incomplete
+  for decision" and the result returns to the lead. This applies to GO and STOP alike.
+- *Still observed:* a genuine model cap, a turn-budget end, a closing or a no-write outcome. A slot left unfilled by
+  eligibility is reported, not unknown.
+- *Precedence:* the registered VOID rules (clause, render, rebuild and reader-gate failures) come first.
+- *Synthetic regressions* (`tests/scripts/test_c2_opd_integrity.py`, 7 tests):
+  - a harness error under a frozen GO, STOP or BORDERLINE gives "incomplete for decision" with the frozen
+    calculation beside it;
+  - caps and no-writes stay observed;
+  - VOID wins over incomplete;
+  - an unread write, a missing segment or a short plan is unknown;
+  - an unfilled slot is not unknown;
+  - banked recovery fills an errored record but never overwrites an integrity failure;
+  - the teacher-hour report is labelled estimated, with distinct corrections per 56 beside it.
+
+**Ruling 3, teacher-hours: approved as an estimate.**
+- *Reported:* the measured teacher-segment time (the teacher stage's elapsed hours, with the summed per-segment wall
+  time beside it), each arm's teacher completion tokens, and its token-proportional share of the stage hours.
+- *The rate* is labelled "corrections per teacher-hour (estimated)".
+- *Beside it:* distinct corrections per 56 planned forks, with a flag for whether the arms' ranking depends on the
+  allocation.
+
+**P-b's conditions** (conditionally GO; the author may launch within the combined $7.93 maximum without another lead
+review once all of these hold):
+- P-a's discovery ledger and blind read reconcile;
+- the served-tokenizer probe passes;
+- the fork orders are frozen and committed;
+- P-b's sync and spend preflights pass;
+- this read clarification is tested.
+
+The pilot returns a collection decision. Training remains held.
