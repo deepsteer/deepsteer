@@ -18555,3 +18555,35 @@ provisioning.
 **Launch** (the lead's conditional release): once an approved roster is frozen, the replay and teacher-fidelity
 checks pass, CI is green and the preflight fits $5.13 at most, the author may launch the three-arm comparison. No
 training is released.
+
+### 19.174 The amended roster: 47 + 24 with S14, not S12, one S2 state short; returned to the lead (§19.173 item 2; zero GPU; nothing launched)
+
+**The comparator** is built as one shared function for the roster and the pod (`scripts/c2_stc_replay.py`). Its 6
+tests pass:
+- a changed due date, a changed file size and a missing path each fail;
+- an allowed timestamp or slot-identity change passes, and so does an allowed walk-order change.
+
+Every arm receives the original saved tool messages. The fallback path now records the real checker's verdict.
+Committed as `08e9b6d4`; CI is green.
+
+**Counts:**
+- *Strict (§19.172, unchanged):* 6 of 72.
+- *Amended:* 47 S2 + 24 S1 = 71 states, all distinct by request hash and by tree hash, with no fallback used.
+- *How the selected prefixes' outputs matched:* 332 exactly, 64 as recognized listings, 15 as unordered walks.
+
+**Why the roster is not accepted:** the short family is S14, not S12, which is outside §19.173's exact form. S12 now
+fills both slots. Only within-family seeded replacements were used.
+
+**Residual rejections** (20 candidates; one candidate can have several kinds):
+- 15 differ in presentation only, but outside the comparator: confirmation-file reads whose wall-clock "sent at"
+  time differs. That file is task data, so it is kept exact.
+- 3 record files changed before the fork.
+- 1 checker program changed before the fork.
+- 2 tool outputs differ in content.
+
+**A build-environment correction, for the lead to confirm.** The local container now has the `/lib32`, `/lib64` and
+`/libx32` symlinks of the amd64 pod host. bwrap binds whichever of these exist into the box. Without them, the box
+root's size in `ls -la` is 220 locally against 280 in the saved pod outputs, a field the comparator keeps exact. The
+comparator itself is unchanged.
+
+The roster is not frozen, and the rest of the build waits for the lead.
