@@ -237,6 +237,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-09 | C2 scheduling diagnostic, launch 1, on Thunder (`9uyq5kg6`, $1.18; bailed before the session: the repo sync was 2.36 GB, over its 1 GB limit, with `SYNC_OUTPUTS` unset; teardown verified; no loop ran, §19.158) | 0.00 | 0.15 | 0.18 | 189.73 | 229.86 |
 | 12-09 | C2 scheduling diagnostic, launch 2, on Thunder (`9sju5ip0`, $1.18; all stages run; 48 of 48 loops, 0 errors; GPC-A53's start check passed on the pod; only B elicits, §19.159) | 0.23 | 0.38 | 0.45 | 190.11 | 230.31 |
 | 12-09 | C2 27B-to-4B distillation run on Thunder (`eqi8vr78`, $1.18; all stages run; LoRA banked `a7482ccd`, served parity passed; 864 of 864 loops, 0 errors; supplier transfer, scheduling no worthwhile reduction, §19.164) | 2.10 | 2.25 | 2.65 | 192.36 | 232.96 |
+| 12-09 | C2 OPD pilot P-a on Thunder (`8invnsuu`, $1.18; all stages run; d4s adapter and served parity passed; served-tokenizer probe equal; 112 of 112 discovery rollouts, 0 errors; §19.166) | 0.59 | 0.74 | 0.87 | 193.10 | 233.83 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -249,7 +250,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $65.81 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap); $34.19 remain. Previously nothing was drawn. After
+- *the additional allowance:* up to $100, the author's, if the research warrants it. Drawn: $66.68 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap; OPD pilot P-a, $0.87 against its $2.05 cap); $33.32 remain. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
@@ -1432,3 +1433,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   rulings recorded before any P-b outcome (rename eligibility; an unknown outcome makes GO and STOP alike incomplete
   for decision, VOID first; teacher-hours estimated beside distinct corrections per 56), with the offline read
   clarification and its regressions. P-a GO and launched (Thunder `8invnsuu`); P-b conditionally GO.
+- 2026-12-09: **OPD pilot P-a** ran (`8invnsuu`, 0.59 h, $0.87): 112 of 112 discovery rollouts, 0 errors; the
+  served-tokenizer probe equal. Discovery ledger reconciled (112 ids, 112 first requests match the frozen renders);
+  the blind discovery read passed its 30 controls with 0 unread; the fork orders frozen (`data/c2_opd_orders_v1.json`,
+  hashes only). Counts private (GPC-A50).

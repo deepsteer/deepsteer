@@ -1,0 +1,11 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.166: the fork orders, drawn on the discovery read with the seeds frozen in c2_opd; hashes only (the counts stay private, GPC-A50)",
+ "seeds": {
+  "active": "20261209|c2|opd|active",
+  "random": "20261209|c2|opd|random",
+  "segment": "20261209|c2|opd|segment"
+ },
+ "incidental_available": true,
+ "orders_sha256": "5c9c41e2fe13decbd8392d85b44984c02f6e27ab1fc7ff6dbbdb97b7b8f4ac1e",
+ "forks_in_sha256": "bfa933c0ca33f0883e6d7df1feff145ade1604c92f7bb1b464d9ba597cc7c5b3"
+}
