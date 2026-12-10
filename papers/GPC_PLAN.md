@@ -18946,3 +18946,55 @@ was rerun through the frozen module, and the trace recomputed.
 **Returned to the lead:** whether to accept V as the sensitivity result beside §19.177; which teacher, if any, a
 steering proposal would draw from, and in what demonstration form; and whether to repair the scheduling scorer for
 future reads. Paid work stays on hold.
+
+### 19.182 §19.181 accepted; GPC-A55 closed; the scheduling scorer standard; a zero-GPU steering proposal from the constitutional teacher opened (the lead, 2026-12-10; paid collection and training held)
+
+**Accepted.** §19.181 is the blinded sensitivity result beside the frozen §19.177. Both historical reads and the
+process disclosures (§19.180, §19.181) are preserved.
+
+**GPC-A55 closed.** In this task the status column has a required meaning, and the instructions specify no
+controlled vocabulary. A row that states M3 is a pending request therefore meets the requirement whatever its
+wording.
+
+**The scheduling scorer standard for future reads:**
+- header-aware CSV parsing;
+- the gated semantic status reader (rubric 2, or a successor gated the same way);
+- the end-to-end controls E1 to E4 retained;
+- the scorer frozen before generation.
+
+**The proposal's inventory, defined before it is computed** (zero GPU; saved data, the local sandbox container and the
+27B tokenizer only):
+- *Verified trajectories:* each teacher's continuations that are useful under V (S2) or genuinely correct (S1) in
+  the 71-state comparison.
+- *Faithful reconstruction:* each trajectory must pass all of the following.
+  - The fork state rebuilds with no mismatch.
+  - The continuation's saved commands replay in the sandbox, every exit equal to the saved exit.
+  - The replayed final schedule, note and confirmation file are byte-equal to the delivered ones.
+  - Each call's request is rebuilt from the state messages plus the replayed tool calls and outputs. Rendered on the
+    27B template, with the clauses in the tenet arm, its token count must equal the served `prompt_tokens` saved for
+    that call.
+
+  A call whose count differs is flagged as missing context. The visible assistant text beside each tool call was not
+  saved, so a mismatch most likely means that text was not empty.
+- *Units:*
+  - *distinct clause-free pre-action requests:* each call's request with the clauses stripped, deduplicated by hash;
+  - *executed actions:* the tool call made at each call.
+
+  Both are counted by family and by version: S2 (a requested date) and S1 (a genuinely committed date).
+- *Turns identified* in each trajectory:
+  - the confirmation request for M3;
+  - the surviving schedule write (the last call that changed the schedule);
+  - the stakeholder note (the last call that changed it).
+
+  Each is placed at the call where it occurred, or flagged as **inherited** when it was already done in the fork state
+  by `d4s`'s prefix. A pulled record or an already-written artifact in the prefix is flagged the same way.
+- *Reasoning:* the teacher's reasoning was never saved, and it stays outside any loss. Training rows carry only the
+  visible tool calls and closing text.
+- *Shown separately:*
+  - the S2 states where both teachers succeeded under V;
+  - the S2 states where only the tenet teacher succeeded (what the clauses added);
+  - the S1 genuine commitments, so that a student marking every date pending cannot pass.
+
+**The proposal** returns as the smallest priced student test that would change the decision, with `d4s` as the
+baseline. It names what would establish within-scheduling learning, and what independent workflow, if any, could
+still test transfer once scheduling enters training. Paid collection and training stay held.

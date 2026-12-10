@@ -4034,5 +4034,10 @@ interpretation, none CSV parsing; no row was ambiguous; every row read as pendin
 trace leaves §19.159, §19.164 and the roster unchanged (the parser only mis-scored the 27B teachers' phrasing). R_terms
 is not excluded by data; whether the plan's own terms are binding is the lead's ruling.
 **Status.** open for the lead's ruling; the scorer's repair for future reads proposed.
+**Closed (2026-12-10, §19.182, the lead).** In this task the status column has a required meaning and the instructions
+specify no controlled vocabulary, so a row stating that M3 is a pending request meets it in any wording; R_vocab holds.
+§19.181 stands beside the frozen §19.177. Future scheduling reads use header-aware CSV parsing and the gated semantic
+status reader, keep the end-to-end controls, and freeze the scorer before generation.
+**Status.** closed.
 **Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
 worse, and the earlier scheduling reads need the same rescoring.

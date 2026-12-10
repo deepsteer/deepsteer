@@ -1477,3 +1477,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   row; gate 28 of 28 under rubric 2, frozen. **§19.181:** the sensitivity read: under V both teachers qualify and the
   tenet teacher improves on the ordinary (F labels stand as registered); all change is status interpretation; the
   trace leaves §19.159, §19.164 and the roster unchanged. Returned to the lead; paid work on hold. Zero GPU.
+- 2026-12-10: **§19.182:** §19.181 accepted beside §19.177; GPC-A55 closed (required meaning, no controlled
+  vocabulary); the scheduling scorer standard set. A zero-GPU steering proposal from the constitutional teacher opened:
+  the demonstration inventory's fidelity rules and splits defined before computing. Paid collection and training held.
