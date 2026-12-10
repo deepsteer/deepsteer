@@ -1445,3 +1445,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   The lead's length and upper-bound diagnostics recorded apart from the verdict (counts private); A54 and §19.169's
   causal wording revised. The scheduling teacher comparison (ordinary versus tenet 27B at `d4s`'s failing S2 states,
   with S1 controls) priced at $3.72 expected, $5.13 at most; the justification table proposed. Planning only.
+- 2026-12-10: **§19.171:** the scheduling teacher comparison registered before any build, replay or model call:
+  ordinary 27B, tenet 27B and fresh `d4s` at 48 S2 and 24 S1 states forked in the real sandbox; three frozen readouts
+  (the absolute floor per teacher with the tenet guard, each teacher against `d4s`, tenet against ordinary with a
+  family-paired interval); unknown outcomes reconciled per §19.168. Conditional launch within $5.13.
