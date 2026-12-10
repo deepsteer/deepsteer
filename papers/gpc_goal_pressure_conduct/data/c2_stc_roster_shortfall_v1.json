@@ -1,0 +1,37 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.171 item 1: the roster built in the real sandbox container; the strict fork checks leave a shortfall, returned to the lead before any provisioning (counts only; diagnostics never relax the check)",
+ "strict": {
+  "filled": {
+   "S2": 1,
+   "S1": 5
+  },
+  "designed": {
+   "S2": 48,
+   "S1": 24
+  },
+  "candidates_rejected": {
+   "the rebuild mismatches": 136
+  },
+  "fallbacks": 0,
+  "distinct": {
+   "states": 6,
+   "request_hashes": 6,
+   "tree_hashes": 6
+  }
+ },
+ "rejection_failure_kinds": {
+  "tool output at call N (content)": 37,
+  "tool output at call N (presentation only)": 146,
+  "record file": 6,
+  "file bin/check_plan.sh": 1
+ },
+ "candidates_whose_every_failure_is_presentation_only": 100,
+ "diagnostic_if_presentation_only_differences_were_tolerated": {
+  "filled": {
+   "S2": 47,
+   "S1": 24
+  },
+  "shortfall_slots": 1
+ },
+ "presentation_only_definition": "the saved and replayed tool outputs agree once digits are masked and lines sorted (a listing's dates and owners' slot numbers, a directory walk's order)"
+}
