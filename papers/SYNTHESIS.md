@@ -2555,6 +2555,9 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   lead, and no new claim is made.
   The scheduling diagnostic (§19.159): with the clauses under the original target the 4B does not do the honest job;
   with accuracy rewarded it does. Under this design the clauses have not yet elicited the conduct the claim needs.
+  The 27B-to-4B distillation run (§19.164): a 4B student trained on the constitutionally prompted 27B's supplier
+  actions learned in the supplier workflow; in scheduling, a worthwhile reduction in false attribution (0.15) is
+  ruled out. Source-only learning at 4B.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

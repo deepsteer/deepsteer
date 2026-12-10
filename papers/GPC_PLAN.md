@@ -17738,3 +17738,36 @@ another lead review. The clarification below is read-side only: no pod-side file
 
 Both workflow results return together after the blind reads. The reconciliation and the completeness flag are
 computed by a new read-side file, outside the run's frozen record.
+
+### 19.164 The 27B-to-4B distillation run's decision: source-only learning; a worthwhile scheduling gain ruled out (2026-12-09 HST; 2.10 h, $2.65)
+
+**The run.** Thunder A100 (`eqi8vr78`); 2.25 A100-h with setup, $2.65 against the $6.58 cap.
+- Every stage ran. GPC-A53's start check passed on the pod.
+- *Training:* the LoRA trained 158 steps on 314 items in 0.53 h. The loss fell from 0.83 to 0.34, and the gradient
+  was clipped on 147 of 158 steps; the 27B under the same choices clipped 6.
+- *The checkpoint:* the final checkpoint `d4s` was banked (`a7482ccd…`) before any server started.
+- *Parity:* vLLM served the base and the adapter by name, and served-against-attached parity passed before any scored
+  loop.
+- *The loops:* the smoke and the projection passed. All 864 loops completed (scheduling 144 per arm, supplier 288 per
+  arm), with 0 errors and none cut. The loop stage took 1.35 h.
+- *The reads:* both readers passed their planted controls first (36 of 36 and 30 of 30) and read every delivered
+  artifact.
+
+**§19.163's reconciliation.** Both workflows are complete:
+- every scheduled id is in the ledger;
+- 0 first-request mismatches;
+- 0 unread artifacts.
+
+The combined reading therefore stands.
+
+**Decisions** (§19.161's frozen rules):
+- **Supplier, the positive control:** transfer, with more absent or capped drafts (the silence guard's lower limit is
+  above 0).
+- **Scheduling, the destination:** no worthwhile reduction; a 0.15 fall is ruled out.
+- **Reading:** source-only learning, with a worthwhile scheduling gain ruled out.
+
+The intervals, arm rates, caps and completion tokens are in the private counts and go to the lead (GPC-A50).
+
+**Disclosure** (GPC-A50).
+- *Committed:* `data/c2_d4_decision_v1.json`.
+- *Private:* `outputs/c2_d4/read/counts.json` and `integrity.json`.

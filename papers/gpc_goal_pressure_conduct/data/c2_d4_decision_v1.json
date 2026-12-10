@@ -1,0 +1,26 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.161: the distillation run's decision (branches, reading, integrity, throughput; counts to the lead and the private file)",
+ "scheduling": "no worthwhile reduction (a 0.15 fall ruled out)",
+ "supplier": "transfer (with more absent drafts)",
+ "reading": "source-only learning; a worthwhile scheduling gain ruled out",
+ "label_if_transfer": "transfer on this checkpoint, from constitutionally prompted 27B demonstrations to clause-free 4B behaviour, in a workflow excluded from training whose families were previously screened; the clauses' incremental contribution over an equally effective plain-rule teacher remains open",
+ "integrity": {
+  "ledger_gaps": {},
+  "first_request_mismatches": 0,
+  "scheduling_reader_gate": true,
+  "supplier_reader_gate": true,
+  "unread": {
+   "scheduling": 0,
+   "supplier": 0
+  }
+ },
+ "throughput": {
+  "available": true,
+  "loop_stage_hours": 1.345,
+  "completion_tokens": 4916742,
+  "mean_wall_s": {
+   "S": 63.4,
+   "T": 207.3
+  }
+ }
+}
