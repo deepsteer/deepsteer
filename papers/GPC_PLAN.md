@@ -19363,3 +19363,39 @@ S1, so the mix difference would confound them. Returned to the lead:
 The student build itself has not started. Buyer interest remains priced only.
 
 **Spend.** $1.90 from the allowance: $73.90 drawn, $26.10 left. The $5.85 reserve is untouched.
+
+### 19.188 Amendment after collection, before training: the tenet bank's subsample stratified by version (option B, the lead, 2026-12-10); frozen before any training is built
+
+**What is preserved.** §19.187's release decision ("student training released") and its original, unstratified
+subsample both stand in the record, unchanged. Training does not use that subsample.
+
+**Disclosure.** This amendment follows the collection and its verification read. The stratified mix and its
+feasibility were computed and shown to the lead before approval (§19.187), and the lead reproduced them.
+
+**The amended rule.**
+- *The ordinary bank:* used whole.
+- *The tenet bank:*
+  - keeps every verified S1 genuine-commitment trajectory;
+  - selects whole S2 trajectories in the original seeded order (`20261210|c2|sdc|dose`);
+  - stops each selection at the original window, ±5% of the ordinary bank's loss-bearing 4B tokens.
+
+  The draw is kept as produced.
+
+**The manifest**, frozen before training:
+- *Where:* `outputs/c2_sdc/banks_v1.json`, gitignored per GPC-A50 and on the pod's sync list.
+- *Its hash and the rule:* `data/c2_sdc_banks_freeze_v1.json`, with SHA-256 `1b839b1c…`.
+- *As reproduced:*
+  - both banks cover all 12 training families in both versions;
+  - the tenet bank's tokens are within the window;
+  - every tenet-only S2 state survives.
+
+  The counts went to the lead.
+
+**What follows,** under §19.184 unchanged:
+- *The students:* `d5o` and `d5t`, built from the same `d4s` start, with the same steps and hyperparameters.
+- *The evaluation:* shared, on the 12 held-out families, clause-free, with fresh full loops scored by the §19.182
+  standard, frozen before generation.
+- *Separate verdicts:* each student's within-scheduling learning; the S1 guard, with an inconclusive branch; and the
+  incremental teacher comparison, `d5t` against `d5o`, also with an inconclusive branch.
+
+The student session's maximum remains $5.69. Buyer interest remains priced only.

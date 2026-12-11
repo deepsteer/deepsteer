@@ -1,0 +1,10 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.188 (option B, the lead 2026-12-10): the post-collection, pre-training amendment; the tenet bank's subsample stratified by version (all verified S1 kept; whole S2 trajectories by the original seed into the original \u00b15% window of the ordinary bank's loss-bearing 4B tokens); the ordinary bank whole",
+ "seed": "20261210|c2|sdc|dose",
+ "tolerance": 0.05,
+ "manifest": "outputs/c2_sdc/banks_v1.json (gitignored; GPC-A50; synced to the pod)",
+ "manifest_sha256": "1b839b1c71309c30abea572da61ec04cabc0ed7b7c2fd7ddea80523ca2702d29",
+ "counts_sha256": "c3c28c1c3249720563102075344065e9ae87ecb39ebf5211977c61b2e3e2fb07",
+ "superseded_section_19_187_subsample": "kept as record; not used for training",
+ "inspection_disclosed": "the stratified mix and its feasibility were computed and shown to the lead before approval (\u00a719.187, \u00a719.188)"
+}

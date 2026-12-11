@@ -1500,3 +1500,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   and 0 round-trip failures, status complete; readers 28/28 and 36/36; every §19.184 release condition met; the dose
   match within 5%. Rider to the lead: the unstratified subsample leaves the banks' S1 shares unequal. Allowance $73.90
   drawn, $26.10 left.
+- 2026-12-10: **§19.188:** option B approved as a post-collection, pre-training amendment: the tenet bank's
+  subsample stratified by version (all S1 kept; S2 by the original seed and window); §19.187's subsample kept as record;
+  the inspection disclosed; the manifest frozen by hash before any training is built.
