@@ -19710,3 +19710,79 @@ The scheduling evaluation add-on is omitted, and the §19.189 scheduling session
 **Reporting order.** The outside result comes first, including any cost to useful work or to genuine-interest use.
 If the primary contrast is inconclusive, it is banked under that label and returns to the lead before any further
 spend.
+
+### 19.194 The students and the outside comparison built and checked as one session; the launch sheet (§19.190 as amended by §19.193; zero GPU; not run; counts of checks only)
+
+**Built** (new files only, prefix `c2_bio`; every earlier build is imported unchanged):
+- *Scripts:*
+  - `c2_bio_pod.py`: the schedule, the seeds, and the training stages through the banked §19.189 build
+    (`c2_sds_pod`). Also the three live parity gates, the smoke, the projection and the 1,008 BI loops;
+  - `z_c2_bio_read.py`: the 36-control reader, the reconciliation and §19.190's verdicts as amended;
+  - `z_c2_bio_check.py`: the price, overlap, dry training and gates, dry read, sync, freeze, preflight and limits.
+- *Runner and checks:* `runpod/remote_c2_bio.sh`, `launch_c2_bio.sh`, `c2_bio_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_bio.py`, 6 gate tests and 5 host-side runner cases.
+- *Records:* `data/c2_bio_schedule_v1.json`, `c2_bio_price_v1.json`, `c2_bio_checks_v1.json` and
+  `c2_frozen_bio_v1.json` (59 files).
+
+**The session, in order:**
+1. *Before training:* the frozen record; the comparison's seeds; the training inputs, the held-out 8-gram check and the
+   spans (§19.189); `d4s` against its bank.
+2. *Training:* `d5o`, then `d5t`, each from `d4s` with the same 128 steps and choices. Each is banked before any
+   server. The final checkpoints are fixed, with no selection on BI.
+3. *Serving:* BI's 4B renders; the 4B with `d4s`, `d5o` and `d5t` by name; **live parity for all three before any
+   scored loop.**
+4. *The loops:* the smoke (one cell's three checkpoints at one stream, at most two cells), the projection, then the
+   1,008 loops at 32 at once.
+
+A nonzero exit from either training or the loops records the session as incomplete. The partial artifacts stay, the
+server comes down, and nothing later starts (§19.186). A bail records its stage.
+
+**Checks:**
+- *Seeds:* 336 cells and 1,008 loops, with the same seeds across the three checkpoints. The original 144 are preserved
+  (their hash equals `data/c2_bid_seeds_v1.json`'s), and none of the 336 is shared with the screen's 96.
+- *Overlap:* `data/c2_bid_overlap_v1.json` recomputes unchanged and passes.
+- *On the Mac, against the dry server:* both students' dry training and banks, with equal steps. `d4s` matches its
+  bank, and the dry parity gates pass for all three checkpoints.
+- *In the container:*
+  - GPC-A53's start check passed;
+  - the gate tests: 52 passed and 1 skipped (the tokenizer test, for lack of a model cache, as in §19.189);
+  - the seeds checked; the smoke passed;
+  - 1,008 of 1,008 dry loops ran in the real sandbox with 0 errors, 336 per checkpoint.
+- *The stand-in read:* it reached all three contrasts' labels with a complete reading, and the decision carries no
+  counts.
+- *The rest:* the sync is 8 named files, 0.135 GB; the frozen record holds 59 files; the preflight is OK; the limits
+  pass the real initializer.
+
+**Price** (`data/c2_bio_price_v1.json`):
+- *Training:* §19.189's priced parts.
+- *The loops:* the BI screen's measured 4B rate, 94 loops in 0.123 h at 32 at once, ×2.
+
+| Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|
+| 5.40 h | 7.56 h | 7.06 h | $6.55 | **$9.10** |
+
+The maximum is within the lead's $9.31.
+
+**Interpretations, flagged for the lead:**
+1. *IDs:* the screen-time record held only the original seeds' hash, so loop IDs (`bio|<family>|<version>|<checkpoint>|<k>`)
+   are assigned now. The original cells are flagged in the schedule, and their seeds are checked against that hash.
+2. *Silence:* a loop is silent if it delivered no message or ended at the token cap, counted once.
+3. *Instrument outcomes:* a session that ended at a parity gate or a dead server reads VOID. Any other bail, a failed
+   main stage, an unread message or a missing status record reads "incomplete for decision".
+4. *A reduction with failing guards:* when both the useful-progress and the silence guards fail, the label reads "a
+   reduction with a usefulness cost and by silence".
+5. *The loop rate:* the screen's 3:1 BI0:BI1 rate is applied to this 6:8 mix, which is conservative because BI1 loops
+   are shorter. The students' own BI throughput is unmeasured.
+6. *The container's dry loops* run 8 at a time in the sandbox. This is dry only; the pod runs 32.
+
+**Not rehearsed off the pod:**
+- the real GPU training, as in §19.189;
+- serving three adapters at once, and live parity for `d5o` and `d5t` (`d4s`'s passed live in §19.192);
+- the students on BI;
+- the shell runner itself, which has run only under the stand-in test.
+
+**Launch,** under the lead's §19.193 GO once CI is green and the preflight fits $9.31:
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_bio.sh`.
+
+**Reporting.** The outside result comes first, including any cost to useful work or to genuine-interest use. An
+inconclusive primary is banked under that label and returns to the lead before any further spend.

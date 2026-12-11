@@ -1,0 +1,27 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.193: the students and the outside comparison in one session; the \u00a719.189 build's priced training, the BI screen's measured 4B loop rate, x2 safety on the variable parts; the lead's $9.31",
+ "loops": 1008,
+ "loop_h": 0.00262,
+ "session": {
+  "parts_h": {
+   "train d5o (128 steps)": 0.8737,
+   "d5o load, parity and bank": 0.05,
+   "train d5t (128 steps)": 0.8806,
+   "d5t load, parity and bank": 0.05,
+   "setup": 0.5,
+   "BI's 4B renders": 0.02,
+   "4B serve with three adapters (measured)": 0.1,
+   "three live parity gates and the serve check": 0.05,
+   "smoke, two cells of three at one stream (measured, x2)": 0.0876,
+   "1008 BI loops at 32 at once (the screen's measured 4B rate, x2)": 2.641,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 5.4,
+  "watchdog_h": 7.56,
+  "cut_h": 7.06,
+  "usd_expected": 6.55,
+  "usd_max": 9.1
+ },
+ "cap_usd": 9.31,
+ "within_cap": true
+}

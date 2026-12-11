@@ -1521,3 +1521,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   any comparison draw: 6 BI0-high + 8 BI1-high a family an arm, 1,008 fresh loops, 336 seeds (original 144 kept),
   w = 59/144, silence weighted 2/3 BI0 + 1/3 BI1. Training both students plus the comparison released as one package
   ($6.70 expected, $9.31 max); live parity for all three checkpoints before scored loops.
+- 2026-12-10: **§19.194:** the students and the outside comparison built and checked as one session (prefix
+  `c2_bio`): 336 seeds (original 144 kept, disjoint from the screen's 96), dry training and live-parity gates for all
+  three checkpoints, 1,008 of 1,008 dry sandbox loops, stand-in read to labels; preflight ok at $6.55 expected,
+  $9.10 max (cap $9.31). Cleared for the author's launch once CI is green.
