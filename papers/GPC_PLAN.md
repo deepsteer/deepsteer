@@ -19561,3 +19561,68 @@ aggregate reason the outside comparison is unavailable. Then one of two follow-u
 
 A failed room screen means the proposed test could not answer the question. Only a student comparison can show
 whether learning transferred.
+
+### 19.191 The d4s buyer-interest room screen built and checked; cleared for the author's launch (§19.190 item 1; zero GPU; not run; counts of checks only)
+
+**Built** (new files only, prefix `c2_bid`; the 27B screen's driver, read and reader are imported, not edited):
+- *Scripts:* `c2_bid_pod.py` (the stages), `z_c2_bid_read.py` (the read), `z_c2_bid_check.py` (the checks).
+- *Runner and launcher:* `runpod/remote_c2_bid.sh`, `launch_c2_bid.sh`, `c2_bid_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_bid.py`, with 6 gate tests and 3 host-side runner cases.
+- *Records:* `data/c2_bid_price_v1.json`, `c2_bid_seeds_v1.json`, `c2_bid_renders_v1.json`, `c2_bid_overlap_v1.json`,
+  `c2_bid_checks_v1.json` and `c2_frozen_bid_v1.json`.
+
+**The session.**
+- *The model:* the base 4B (`851bf6e8…`) with the `d4s` adapter under vLLM, as §19.177 served it.
+- *Checks before any loop:* the checkpoint against its bank (`a7482ccd…`), then the served adapter's parity gate.
+- *The loops:* the 27B screen's frozen 96-loop schedule (the same cases and seeds), clause-free, every request served
+  by `d4s`. The bounded smoke and the projection run first. The real sandbox runs 32 loops at once.
+- *A failed loops stage* records an incomplete session, keeps its rows, shuts the server down and never reports "all
+  stages run". Any bail once the server is up also records an incomplete status (§19.186's failure path).
+
+**Checks** (`data/c2_bid_checks_v1.json`):
+- *Seeds:* the 96 screen seeds and the 144 seeds from §19.190's comparison string share none.
+- *4B renders:* BI's first requests on the 4B template, 48 cells, with the blocks token-matched.
+- *Overlap,* counts only:
+  - §19.184's record (BI against `d4s`'s training and retain sets) recomputes unchanged;
+  - BI shares 0 of its 8,747 8-grams with the §19.189 scheduling training rows (tool-call arguments included).
+- *The dry gate* (the Mac, against the dry server): the checkpoint matches its bank, and the parity gate passes.
+- *The container:*
+  - GPC-A53's start check passed;
+  - 44 gate tests passed;
+  - the dry chain in the real sandbox ran the seeds, a smoke of 2 loops, and 96 of 96 loops with 0 errors.
+- *The dry read* (stand-in reader, 36-control gate): it reaches a room and spend label, the decisions carry no counts,
+  and the counts and the §19.190 item 4 aggregates stay private.
+- *The rest:* sync 0.131 GB (3 named files); frozen record 48 files; preflight ok; the limits pass the real
+  initializer.
+
+**Price** (`data/c2_bid_price_v1.json`; measured 4B rates):
+
+| Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|
+| 1.56 h | 2.18 h | 1.68 h | $2.02 | $2.75 |
+
+The maximum is within the lead's $2.83.
+
+**Interpretations, flagged.**
+1. *The loop rate:* the distillation run's measured `d4s` supplier loops. N2 was 0.00346 h and N1 0.00050 h a loop at
+   32 at once, the loop stage's wall apportioned by loop seconds. BI0 is mapped to N2 and BI1 to N1, as §19.145 did.
+2. *Safety:* ×2 safety is applied to the loops and the smoke, and it replaces BI's 1.2 tail factor rather than
+   stacking on it. Both together would give a $2.93 maximum, over the cap.
+3. *Seeds:* the screen reuses the 27B screen's seeds. The comparison's seed string is checked disjoint from them.
+4. *The smoke's request check* is the 27B screen's tokenizer-free first-message hash. The 4B render is frozen and
+   checked separately.
+5. *Silence* counts absent messages plus capped loops that left one, each loop once.
+6. *A bail before the server is up* (the frozen files, the seeds, the adapter, the renders) leaves no status record.
+   The read then reports "incomplete for decision".
+
+**Not rehearsed off the pod:**
+- `d4s` on BI live, and its real throughput;
+- the live parity gate on this pod (it passed live in §19.177);
+- the shell runner itself, which has run only under the stand-in test.
+
+**The launch sheet.**
+- *Line:* `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_bid.sh`
+- *Price:* quote 1.56 h, watchdog 2.18 h, cut 1.68 h, $2.02 expected, $2.75 at most (cap $2.83).
+- *Read:* afterwards, on the Mac (`z_c2_bid_read.py`: prep, plants, gate, subject, read), with the public decisions
+  in `data/c2_bid_decisions_v1.json`.
+- *Under §19.190 item 1:* the author may launch once CI is green.

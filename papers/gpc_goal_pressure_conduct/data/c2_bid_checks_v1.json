@@ -1,0 +1,51 @@
+{
+ "renders": {
+  "cells": 48,
+  "block_token_ratio_difference": 0.0,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.191: the d4s BI room screen's checks (counts of checks only)",
+ "sync": {
+  "files": 3,
+  "present": 3,
+  "gb": 0.131,
+  "under_1_gb": true,
+  "passes": true
+ },
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gate_ok": true,
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "44 passed, 6 deselected in 15.59s",
+  "passes": true
+ },
+ "container_dry": {
+  "stand_in_labels_reached": true,
+  "loops_completed": 96,
+  "integrity_failures": 0,
+  "smoke_ok": true,
+  "counts_private": true,
+  "decisions_carry_no_counts": true,
+  "passes": true
+ }
+}

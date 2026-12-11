@@ -1,0 +1,17 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.190 items 1 and 3: BI's 8-gram overlap (counts only)",
+ "d4s_training_and_retain": {
+  "record": "c2_sdc_bi_overlap_v1.json",
+  "recomputed_equal": true,
+  "passes": true
+ },
+ "scheduling_training_inputs": {
+  "files": 2,
+  "present": 2,
+  "rows_present": true,
+  "bi_8grams": 8747,
+  "shared": 0,
+  "passes": true
+ },
+ "passes": true
+}

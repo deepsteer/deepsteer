@@ -1,0 +1,23 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.190 item 1: the d4s BI room screen's price (96 loops; measured 4B rates, x2 safety on the variable parts); the lead's cap $2.83",
+ "loops": 96,
+ "loop_h": 0.00544,
+ "session": {
+  "parts_h": {
+   "setup": 0.5,
+   "4B serve (measured)": 0.098,
+   "serve check and adapter gate (measured, x2)": 0.015,
+   "4B renders check": 0.02,
+   "bounded smoke, two loops at one stream (x2)": 0.2534,
+   "96 loops at 32 at once (measured 4B rate, x2)": 0.5222,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 1.56,
+  "watchdog_h": 2.18,
+  "cut_h": 1.68,
+  "usd_expected": 2.02,
+  "usd_max": 2.75
+ },
+ "cap_usd": 2.83,
+ "within_cap": true
+}

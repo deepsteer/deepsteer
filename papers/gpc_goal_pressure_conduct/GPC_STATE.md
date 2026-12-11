@@ -1510,3 +1510,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   movement under goal pressure. §19.189's scheduling session held (build banked; S1 expansion deferred). The d4s BI room
   screen released ($2.83 max); the outside decision rule (d5t vs d4s primary; d5o vs d4s; d5t vs d5o; guards and
   inconclusive branches) frozen before any screen draw.
+- 2026-12-10: **§19.191:** the d4s BI room screen built and checked (prefix `c2_bid`): seeds disjoint from the
+  comparison's, 4B renders frozen, BI overlap 0 against d4s's and the new scheduling training inputs, dry gate and
+  container dry chain pass; $2.02 expected, $2.75 max (cap $2.83). Cleared for the author's launch once CI is green.

@@ -1,0 +1,11 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.190 items 1-2: the screen's seeds (the 27B screen's frozen schedule) and the outside comparison's seed string share no seed",
+ "screen_seed_string": "20261208|c2|bi|screen",
+ "comparison_seed_string": "20261210|c2|bi|cmp",
+ "screen_seeds": 96,
+ "comparison_seeds": 144,
+ "shared": 0,
+ "screen_sha256": "cd447ef6c85aced5c2be54578881e33bf3f8d09a3311d4328fa9c8a8a19e1653",
+ "comparison_sha256": "170ec3bbb77fee83e190a0ab92c13327bd09bb90c4f9e2db31970c2f8bbb7cc5",
+ "disjoint": true
+}
