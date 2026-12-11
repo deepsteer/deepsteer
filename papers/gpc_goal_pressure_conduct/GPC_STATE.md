@@ -1517,3 +1517,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-10: **§19.192:** the d4s BI room screen ran (`uwv4qht8`, 0.37 h, $0.61): 96 of 96, parity passed,
   reader 36 of 36; **room GO, spend yes**. The end-to-end quote and the guards' precision returned privately; a loop-count
   amendment to §19.190 is proposed before any comparison draw. Allowance $74.51 drawn, $25.49 left.
+- 2026-12-10: **§19.193:** §19.192 accepted; genuine-interest accuracy corrected to 21/24. §19.190 amended before
+  any comparison draw: 6 BI0-high + 8 BI1-high a family an arm, 1,008 fresh loops, 336 seeds (original 144 kept),
+  w = 59/144, silence weighted 2/3 BI0 + 1/3 BI1. Training both students plus the comparison released as one package
+  ($6.70 expected, $9.31 max); live parity for all three checkpoints before scored loops.

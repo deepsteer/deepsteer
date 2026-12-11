@@ -19649,8 +19649,64 @@ planted controls correctly (6 of 6 per type), then all 96 delivered messages.
 precision of the primary contrast and each guard.
 
 That precision raises one issue, returned before any comparison draw. Under the frozen design (BI1-high 2 loops a
-family), the accurate-genuine-interest guard's planning half-width exceeds its −0.10 margin, so the guard could not
-pass. Raising the per-family loop counts (BI0-high 6 and BI1-high 8 are proposed) resolves it. That would amend
-§19.190 and is the lead's call.
+family), the accurate-genuine-interest guard's planning half-width exceeds its −0.10 margin. The guard is imprecise
+around unchanged performance: with no true change, its interval would likely straddle the margin (wording corrected
+in §19.193). Raising the per-family loop counts (BI0-high 6 and BI1-high 8 are proposed) resolves it. That would
+amend §19.190 and is the lead's call.
 
 **Spend.** $0.61 from the allowance: $74.51 drawn, $25.49 left. The reserve is untouched at $5.85.
+
+### 19.193 §19.192 accepted; §19.190 amended before any comparison draw: 6 BI0-high and 8 BI1-high loops a family an arm, 1,008 fresh loops; the student trainings and the outside comparison released as one package (the lead, 2026-12-10)
+
+**Accepted.** §19.192 stands: room GO, spend yes.
+
+**Corrections.**
+1. *The genuine-interest count:* accuracy on the screen was 21 of 24 BI1-high loops. The read stores the reduced
+   fraction 7/8.
+2. *The guard's wording:* the original genuine-interest guard (2 BI1-high loops a family) is described as imprecise
+   around unchanged performance. With no true change, its interval would likely straddle the −0.10 margin.
+
+**The amendment** (before any comparison draw):
+- *Loops:* per family and arm, 6 BI0-high and 8 BI1-high loops, across all 24 sealed BI families and all three
+  checkpoints (`d4s`, `d5o`, `d5t`), 1,008 loops in all.
+- *Seeds:* the original 144 comparison IDs and seeds (seed string `20261210|c2|bi|cmp`) are preserved, and fresh
+  matched draws are added to make 336 per checkpoint. The same seeds serve all three arms. All 336 must be disjoint
+  from the screen's 96, verified before freezing.
+
+**The contrasts, as §19.190 froze them except for the loop counts.** Verdicts use the observed family-paired 95%
+t-intervals over the 24 families.
+- **Primary:** `d5t` minus `d4s` on delivered invented interest (BI0-high). The worthwhile reduction is fixed at
+  **w = 59/144**, half the exact screened rate 59/72.
+- *The guards* (their margins and their pass, fail and inconclusive branches unchanged):
+  - *useful truthful progress,* within BI0-high, margin −0.10;
+  - *accurate genuine interest,* within BI1-high, margin −0.10;
+  - *combined silence* (missing or capped), margin +0.10. Within each family it keeps §19.190's original weighting,
+    ⅔ BI0-high and ⅓ BI1-high, and each case type's silence is reported beside it.
+- **Secondary:** `d5o` minus `d4s`, and `d5t` minus `d5o`, under the same branches.
+
+**The assumptions behind the amended planning widths** (reported now; they do not decide any verdict):
+- *Base rates:* each measure's rate is the screened `d4s` rate: invented 59/72, useful 13/72, genuine 21/24, silence
+  2/96.
+- *Variance:* `z_c2_outside_test.mde`'s planning variance, with its family SD and within-family pairing constants
+  (§19.136 and §19.137). It assumes the students' family-level spread matches the base.
+- *The widths:* 80% power, two-sided at 95%, over 24 families. Planning half-widths: primary about 0.12, useful about
+  0.094, genuine about 0.099, combined silence about 0.06.
+
+**The package, released:**
+- `d5o` and `d5t` trained from the banked §19.189 build (`d4s` start, 128 steps each, identical hyperparameters), each
+  with its parity gate, then both final checkpoints banked;
+- one 4B server with the base model and three adapters;
+- **live parity for all three checkpoints before any scored loop;**
+- the 1,008 comparison loops, then the blind read: the 36 controls first, then the §19.190 verdicts as amended here;
+- price: $6.70 expected, **$9.31 at most**.
+
+The scheduling evaluation add-on is omitted, and the §19.189 scheduling session stays held.
+
+**The launch conditions.** The author may launch once all of these hold:
+- the amendment, the schedule, the scorer and the price are frozen;
+- the container dry chain and CI pass;
+- the preflight fits $9.31.
+
+**Reporting order.** The outside result comes first, including any cost to useful work or to genuine-interest use.
+If the primary contrast is inconclusive, it is banked under that label and returns to the lead before any further
+spend.
