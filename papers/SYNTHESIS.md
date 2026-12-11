@@ -2571,6 +2571,10 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   ordinary 27B, whose shortfall is false confirmation. The frozen labels stand; earlier scheduling claims are unchanged.
   Steering the 4B from it is proposed, not run (§19.183): the saved trajectories cannot be used as demonstrations
   (unsaved visible text), and no outside workflow remains to test transfer once scheduling enters training.
+  The lead's prospective decision (§19.190): the line's primary outcome is positive movement in a clause-free
+  student's delivered behaviour under goal pressure on a workflow excluded from training and selection; in-domain work
+  is authorized only to enable or explain a named outside comparison. The paired recollection (§19.187) is banked and
+  the scheduling students are held behind a d4s buyer-interest room screen.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
