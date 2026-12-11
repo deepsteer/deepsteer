@@ -19334,3 +19334,32 @@ arm to fail, one the tenet arm, and one runs clean. All pass.
 
 Under the lead's conditional GO, the author may launch once CI is green:
 `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_sdc.sh`. Buyer interest remains priced only.
+
+### 19.187 The paired recollection: complete and verified; every release condition for student training met; a version-mix rider returned before any training (Thunder `bp7u83c6`, 2026-12-10, 1.46 h, $1.90; counts private per GPC-A50)
+
+**The run.** All stages ran.
+- *Continuations:* 144 of 144 recorded, 72 per teacher, with 0 errors, 0 integrity failures and 0 round-trip
+  failures. Every call's saved history equals its outgoing messages, and its local token-ID hash equals the served
+  hash.
+- *The status record* says complete. The server came down, the download is complete and the pod is torn down.
+- *Cost:* 1.46 h, $1.90 against the $5.72 maximum.
+
+**The verification read** (`z_c2_sdc_verify.py`; `data/c2_sdc_verify_decision_v1.json`):
+- *Reader gates:* the status reader read all 28 controls correctly, with E1 to E4 giving their registered outcomes.
+  The scheduling reader read all 36 controls correctly.
+- *Banks:* each teacher's bank covers all 12 training families, with S1 genuine commitments present.
+- *The dose:* counted on the loss-bearing 4B tokens, each target call once. The match is within 5% after a seeded
+  subsample of the larger bank.
+- **The release record: student training released.** Every §19.184 condition is met. Each teacher's original yield,
+  and its bank after subsampling, went to the lead.
+
+**A rider before training.** The registered subsample is seeded by whole trajectory, not stratified by version. It
+leaves the two banks with unequal shares of S1 genuine commitments. The S1 guard and the teacher comparison both read
+S1, so the mix difference would confound them. Returned to the lead:
+- **A:** train as registered, with the mix reported beside every result;
+- **B (recommended):** amend before training to stratify the subsample by version, keeping all S1 trajectories and
+  drawing S2 by the same seed into the token window. Its feasibility is a zero-GPU check.
+
+The student build itself has not started. Buyer interest remains priced only.
+
+**Spend.** $1.90 from the allowance: $73.90 drawn, $26.10 left. The $5.85 reserve is untouched.

@@ -1,0 +1,7 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184: the student-training release record (labels only; counts private)",
+ "decision": "student training released",
+ "reader_gates_pass": true,
+ "integrity_failures": false,
+ "dose_match_within_5pct": true
+}
