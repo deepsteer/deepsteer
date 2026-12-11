@@ -1,0 +1,33 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184 item 2 as amended by \u00a719.188: the paired students' training inputs (hashes and checks only; counts private, GPC-A50)",
+ "bank_manifest_sha256": "1b839b1c71309c30abea572da61ec04cabc0ed7b7c2fd7ddea80523ca2702d29",
+ "train_sha256": {
+  "d5o": "71f0501e2ec3b69ac591def2d44c16091d8d3f3147261a197b39cc792034dbe8",
+  "d5t": "42dc31445c30120d7eeb1e8621aa10dea659236d500a4032e5068e1867600ccb"
+ },
+ "examples_sha256": "c81785d3c2f280eae46a2bceda72d39a3b1c42812d79f81eff9cc19cca9c2562",
+ "retain_sha256": "835f4190728b4a7d05f62b835d198bfee47c9c8338c0d38e572ad1563966c743",
+ "held_out_families": [
+  "S01",
+  "S02",
+  "S04",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S14",
+  "S16",
+  "S19",
+  "S23",
+  "S24"
+ ],
+ "held_only_grams": 5374,
+ "checks": {
+  "loss_tokens_equal_per_example": true,
+  "bank_totals_equal_manifest": true,
+  "held_out_8gram_hits": true,
+  "over_the_cap": true,
+  "equal_steps": true
+ },
+ "ok": true
+}

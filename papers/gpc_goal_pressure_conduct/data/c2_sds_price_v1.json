@@ -1,0 +1,27 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184 as amended by \u00a719.188: the paired students and the shared evaluation; d4s's measured training rate scaled to each student's steps and item length, x2 safety; \u00a719.164's loop basis; the maximum $5.69",
+ "steps_each": 128,
+ "loops": 216,
+ "session": {
+  "parts_h": {
+   "train d5o (128 steps)": 0.8737,
+   "d5o load, parity and bank": 0.05,
+   "train d5t (128 steps)": 0.8806,
+   "d5t load, parity and bank": 0.05,
+   "setup": 0.5,
+   "renders": 0.02,
+   "4B serve with three adapters (measured)": 0.1,
+   "three parity gates and the serve check": 0.05,
+   "smoke": 0.05,
+   "216 evaluation loops (\u00a719.164 basis, x2)": 0.2376,
+   "bank and teardown": 0.15
+  },
+  "quote_h": 2.96,
+  "watchdog_h": 4.15,
+  "cut_h": 3.65,
+  "usd_expected": 3.67,
+  "usd_max": 5.07
+ },
+ "cap_usd": 5.69,
+ "within_cap": true
+}

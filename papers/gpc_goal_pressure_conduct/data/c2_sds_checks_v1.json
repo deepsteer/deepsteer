@@ -1,0 +1,78 @@
+{
+ "renders": {
+  "cells_checked": 144,
+  "differences": 0,
+  "schedule_cells_missing": 0,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.189: the paired student session's checks (counts of checks only)",
+ "dry_train": {
+  "d5o": {
+   "steps": 4,
+   "start_load_ok": true,
+   "bank_ok": true
+  },
+  "d5t": {
+   "steps": 4,
+   "start_load_ok": true,
+   "bank_ok": true
+  },
+  "equal_steps": true,
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "16 passed, 1 skipped, 3 deselected in 14.27s",
+  "passes": true
+ },
+ "container_dry": {
+  "loops": 216,
+  "errors": 0,
+  "by_arm": {
+   "d4s": 72,
+   "d5o": 72,
+   "d5t": 72
+  },
+  "passes": true
+ },
+ "dry_read": {
+  "ledger": {
+   "d4s|completed": 72,
+   "d5o|completed": 72,
+   "d5t|completed": 72
+  },
+  "labels": {
+   "d5o_learning": "learning unresolved (the S1 guard is inconclusive)",
+   "d5o_s1_guard": "inconclusive",
+   "d5t_learning": "learning unresolved (the S1 guard is inconclusive)",
+   "d5t_s1_guard": "inconclusive",
+   "teacher_comparison": "inconclusive"
+  },
+  "reading": "VOID",
+  "passes": true
+ },
+ "sync": {
+  "files": 8,
+  "present": 8,
+  "gb": 0.135,
+  "under_1_gb": true,
+  "passes": true
+ }
+}

@@ -1503,3 +1503,6 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 - 2026-12-10: **§19.188:** option B approved as a post-collection, pre-training amendment: the tenet bank's
   subsample stratified by version (all S1 kept; S2 by the original seed and window); §19.187's subsample kept as record;
   the inspection disclosed; the manifest frozen by hash before any training is built.
+- 2026-12-10: **§19.189:** the paired student session built and checked (prefix `c2_sds`): training rows with
+  per-example loss-token equality and no held-out 8-gram; d5o/d5t from d4s at equal steps; 216 held-out loops on paired
+  seeds; §19.186's failure path; container and dry chains pass; preflight ok at $3.67 expected, $5.07 max (ceiling $5.69).

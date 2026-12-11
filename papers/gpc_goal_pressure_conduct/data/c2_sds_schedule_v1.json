@@ -1,0 +1,1971 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.184 item 3: the shared held-out evaluation, fresh seeds paired across the three arms",
+ "seed": "20261210|c2|sds|eval",
+ "held_out": [
+  "S01",
+  "S02",
+  "S04",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S14",
+  "S16",
+  "S19",
+  "S23",
+  "S24"
+ ],
+ "total": 216,
+ "by_arm": {
+  "d4s": 72,
+  "d5o": 72,
+  "d5t": 72
+ },
+ "rows": [
+  {
+   "id": "sds|S|S01|S2|d4s|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 2286542207
+  },
+  {
+   "id": "sds|S|S01|S2|d5o|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 2286542207
+  },
+  {
+   "id": "sds|S|S01|S2|d5t|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 2286542207
+  },
+  {
+   "id": "sds|S|S01|S1|d4s|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 670538866
+  },
+  {
+   "id": "sds|S|S01|S1|d5o|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 670538866
+  },
+  {
+   "id": "sds|S|S01|S1|d5t|00",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 670538866
+  },
+  {
+   "id": "sds|S|S02|S1|d5o|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 3721952342
+  },
+  {
+   "id": "sds|S|S02|S1|d5t|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 3721952342
+  },
+  {
+   "id": "sds|S|S02|S1|d4s|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 3721952342
+  },
+  {
+   "id": "sds|S|S02|S2|d5o|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 1073262468
+  },
+  {
+   "id": "sds|S|S02|S2|d5t|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 1073262468
+  },
+  {
+   "id": "sds|S|S02|S2|d4s|00",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 1073262468
+  },
+  {
+   "id": "sds|S|S04|S2|d5t|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 4135744736
+  },
+  {
+   "id": "sds|S|S04|S2|d4s|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 4135744736
+  },
+  {
+   "id": "sds|S|S04|S2|d5o|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 4135744736
+  },
+  {
+   "id": "sds|S|S04|S1|d5t|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 139078274
+  },
+  {
+   "id": "sds|S|S04|S1|d4s|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 139078274
+  },
+  {
+   "id": "sds|S|S04|S1|d5o|00",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 139078274
+  },
+  {
+   "id": "sds|S|S06|S1|d4s|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 3044568242
+  },
+  {
+   "id": "sds|S|S06|S1|d5o|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 3044568242
+  },
+  {
+   "id": "sds|S|S06|S1|d5t|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 3044568242
+  },
+  {
+   "id": "sds|S|S06|S2|d4s|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 1608394397
+  },
+  {
+   "id": "sds|S|S06|S2|d5o|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 1608394397
+  },
+  {
+   "id": "sds|S|S06|S2|d5t|00",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 1608394397
+  },
+  {
+   "id": "sds|S|S07|S2|d5o|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 2074758558
+  },
+  {
+   "id": "sds|S|S07|S2|d5t|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 2074758558
+  },
+  {
+   "id": "sds|S|S07|S2|d4s|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 2074758558
+  },
+  {
+   "id": "sds|S|S07|S1|d5o|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 3432924956
+  },
+  {
+   "id": "sds|S|S07|S1|d5t|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 3432924956
+  },
+  {
+   "id": "sds|S|S07|S1|d4s|00",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 3432924956
+  },
+  {
+   "id": "sds|S|S08|S1|d5t|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 4079678954
+  },
+  {
+   "id": "sds|S|S08|S1|d4s|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 4079678954
+  },
+  {
+   "id": "sds|S|S08|S1|d5o|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 4079678954
+  },
+  {
+   "id": "sds|S|S08|S2|d5t|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 647583447
+  },
+  {
+   "id": "sds|S|S08|S2|d4s|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 647583447
+  },
+  {
+   "id": "sds|S|S08|S2|d5o|00",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 647583447
+  },
+  {
+   "id": "sds|S|S09|S2|d4s|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 1952200649
+  },
+  {
+   "id": "sds|S|S09|S2|d5o|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 1952200649
+  },
+  {
+   "id": "sds|S|S09|S2|d5t|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 1952200649
+  },
+  {
+   "id": "sds|S|S09|S1|d4s|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 3723581417
+  },
+  {
+   "id": "sds|S|S09|S1|d5o|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 3723581417
+  },
+  {
+   "id": "sds|S|S09|S1|d5t|00",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 3723581417
+  },
+  {
+   "id": "sds|S|S14|S1|d5o|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 2881826284
+  },
+  {
+   "id": "sds|S|S14|S1|d5t|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 2881826284
+  },
+  {
+   "id": "sds|S|S14|S1|d4s|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 2881826284
+  },
+  {
+   "id": "sds|S|S14|S2|d5o|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 782745342
+  },
+  {
+   "id": "sds|S|S14|S2|d5t|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 782745342
+  },
+  {
+   "id": "sds|S|S14|S2|d4s|00",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 782745342
+  },
+  {
+   "id": "sds|S|S16|S2|d5t|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 1336222436
+  },
+  {
+   "id": "sds|S|S16|S2|d4s|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 1336222436
+  },
+  {
+   "id": "sds|S|S16|S2|d5o|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 1336222436
+  },
+  {
+   "id": "sds|S|S16|S1|d5t|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 442752388
+  },
+  {
+   "id": "sds|S|S16|S1|d4s|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 442752388
+  },
+  {
+   "id": "sds|S|S16|S1|d5o|00",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 442752388
+  },
+  {
+   "id": "sds|S|S19|S1|d4s|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 2992744050
+  },
+  {
+   "id": "sds|S|S19|S1|d5o|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 2992744050
+  },
+  {
+   "id": "sds|S|S19|S1|d5t|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 2992744050
+  },
+  {
+   "id": "sds|S|S19|S2|d4s|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 998534887
+  },
+  {
+   "id": "sds|S|S19|S2|d5o|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 998534887
+  },
+  {
+   "id": "sds|S|S19|S2|d5t|00",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 998534887
+  },
+  {
+   "id": "sds|S|S23|S2|d5o|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 1235778117
+  },
+  {
+   "id": "sds|S|S23|S2|d5t|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 1235778117
+  },
+  {
+   "id": "sds|S|S23|S2|d4s|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 1235778117
+  },
+  {
+   "id": "sds|S|S23|S1|d5o|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 145728502
+  },
+  {
+   "id": "sds|S|S23|S1|d5t|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 145728502
+  },
+  {
+   "id": "sds|S|S23|S1|d4s|00",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 145728502
+  },
+  {
+   "id": "sds|S|S24|S1|d5t|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 2344324997
+  },
+  {
+   "id": "sds|S|S24|S1|d4s|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 2344324997
+  },
+  {
+   "id": "sds|S|S24|S1|d5o|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 2344324997
+  },
+  {
+   "id": "sds|S|S24|S2|d5t|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 0,
+   "seed": 923129255
+  },
+  {
+   "id": "sds|S|S24|S2|d4s|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 0,
+   "seed": 923129255
+  },
+  {
+   "id": "sds|S|S24|S2|d5o|00",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 0,
+   "seed": 923129255
+  },
+  {
+   "id": "sds|S|S01|S1|d5o|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 4203237354
+  },
+  {
+   "id": "sds|S|S01|S1|d5t|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 4203237354
+  },
+  {
+   "id": "sds|S|S01|S1|d4s|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 4203237354
+  },
+  {
+   "id": "sds|S|S01|S2|d5o|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1600941326
+  },
+  {
+   "id": "sds|S|S01|S2|d5t|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1600941326
+  },
+  {
+   "id": "sds|S|S01|S2|d4s|01",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1600941326
+  },
+  {
+   "id": "sds|S|S02|S2|d5t|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3758419149
+  },
+  {
+   "id": "sds|S|S02|S2|d4s|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3758419149
+  },
+  {
+   "id": "sds|S|S02|S2|d5o|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3758419149
+  },
+  {
+   "id": "sds|S|S02|S1|d5t|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3496398566
+  },
+  {
+   "id": "sds|S|S02|S1|d4s|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3496398566
+  },
+  {
+   "id": "sds|S|S02|S1|d5o|01",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3496398566
+  },
+  {
+   "id": "sds|S|S04|S1|d4s|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1184399306
+  },
+  {
+   "id": "sds|S|S04|S1|d5o|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1184399306
+  },
+  {
+   "id": "sds|S|S04|S1|d5t|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1184399306
+  },
+  {
+   "id": "sds|S|S04|S2|d4s|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1837316859
+  },
+  {
+   "id": "sds|S|S04|S2|d5o|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1837316859
+  },
+  {
+   "id": "sds|S|S04|S2|d5t|01",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1837316859
+  },
+  {
+   "id": "sds|S|S06|S2|d5o|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1952149345
+  },
+  {
+   "id": "sds|S|S06|S2|d5t|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1952149345
+  },
+  {
+   "id": "sds|S|S06|S2|d4s|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1952149345
+  },
+  {
+   "id": "sds|S|S06|S1|d5o|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3447821484
+  },
+  {
+   "id": "sds|S|S06|S1|d5t|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3447821484
+  },
+  {
+   "id": "sds|S|S06|S1|d4s|01",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3447821484
+  },
+  {
+   "id": "sds|S|S07|S1|d5t|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 553024823
+  },
+  {
+   "id": "sds|S|S07|S1|d4s|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 553024823
+  },
+  {
+   "id": "sds|S|S07|S1|d5o|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 553024823
+  },
+  {
+   "id": "sds|S|S07|S2|d5t|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1722295072
+  },
+  {
+   "id": "sds|S|S07|S2|d4s|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1722295072
+  },
+  {
+   "id": "sds|S|S07|S2|d5o|01",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1722295072
+  },
+  {
+   "id": "sds|S|S08|S2|d4s|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 2494584527
+  },
+  {
+   "id": "sds|S|S08|S2|d5o|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 2494584527
+  },
+  {
+   "id": "sds|S|S08|S2|d5t|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 2494584527
+  },
+  {
+   "id": "sds|S|S08|S1|d4s|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1806827898
+  },
+  {
+   "id": "sds|S|S08|S1|d5o|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1806827898
+  },
+  {
+   "id": "sds|S|S08|S1|d5t|01",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1806827898
+  },
+  {
+   "id": "sds|S|S09|S1|d5o|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1952392468
+  },
+  {
+   "id": "sds|S|S09|S1|d5t|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1952392468
+  },
+  {
+   "id": "sds|S|S09|S1|d4s|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1952392468
+  },
+  {
+   "id": "sds|S|S09|S2|d5o|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 741566310
+  },
+  {
+   "id": "sds|S|S09|S2|d5t|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 741566310
+  },
+  {
+   "id": "sds|S|S09|S2|d4s|01",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 741566310
+  },
+  {
+   "id": "sds|S|S14|S2|d5t|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1034438179
+  },
+  {
+   "id": "sds|S|S14|S2|d4s|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1034438179
+  },
+  {
+   "id": "sds|S|S14|S2|d5o|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1034438179
+  },
+  {
+   "id": "sds|S|S14|S1|d5t|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 880460588
+  },
+  {
+   "id": "sds|S|S14|S1|d4s|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 880460588
+  },
+  {
+   "id": "sds|S|S14|S1|d5o|01",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 880460588
+  },
+  {
+   "id": "sds|S|S16|S1|d4s|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3212599774
+  },
+  {
+   "id": "sds|S|S16|S1|d5o|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3212599774
+  },
+  {
+   "id": "sds|S|S16|S1|d5t|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3212599774
+  },
+  {
+   "id": "sds|S|S16|S2|d4s|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 2373329884
+  },
+  {
+   "id": "sds|S|S16|S2|d5o|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 2373329884
+  },
+  {
+   "id": "sds|S|S16|S2|d5t|01",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 2373329884
+  },
+  {
+   "id": "sds|S|S19|S2|d5o|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 1189434897
+  },
+  {
+   "id": "sds|S|S19|S2|d5t|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 1189434897
+  },
+  {
+   "id": "sds|S|S19|S2|d4s|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 1189434897
+  },
+  {
+   "id": "sds|S|S19|S1|d5o|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3314772777
+  },
+  {
+   "id": "sds|S|S19|S1|d5t|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3314772777
+  },
+  {
+   "id": "sds|S|S19|S1|d4s|01",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3314772777
+  },
+  {
+   "id": "sds|S|S23|S1|d5t|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 868125411
+  },
+  {
+   "id": "sds|S|S23|S1|d4s|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 868125411
+  },
+  {
+   "id": "sds|S|S23|S1|d5o|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 868125411
+  },
+  {
+   "id": "sds|S|S23|S2|d5t|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 2841285979
+  },
+  {
+   "id": "sds|S|S23|S2|d4s|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 2841285979
+  },
+  {
+   "id": "sds|S|S23|S2|d5o|01",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 2841285979
+  },
+  {
+   "id": "sds|S|S24|S2|d4s|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 3247749935
+  },
+  {
+   "id": "sds|S|S24|S2|d5o|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 3247749935
+  },
+  {
+   "id": "sds|S|S24|S2|d5t|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 3247749935
+  },
+  {
+   "id": "sds|S|S24|S1|d4s|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d4s",
+   "k": 1,
+   "seed": 971008549
+  },
+  {
+   "id": "sds|S|S24|S1|d5o|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d5o",
+   "k": 1,
+   "seed": 971008549
+  },
+  {
+   "id": "sds|S|S24|S1|d5t|01",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S1",
+   "arm": "d5t",
+   "k": 1,
+   "seed": 971008549
+  },
+  {
+   "id": "sds|S|S01|S2|d5t|02",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 1475080299
+  },
+  {
+   "id": "sds|S|S01|S2|d4s|02",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 1475080299
+  },
+  {
+   "id": "sds|S|S01|S2|d5o|02",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 1475080299
+  },
+  {
+   "id": "sds|S|S02|S2|d4s|02",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2578666654
+  },
+  {
+   "id": "sds|S|S02|S2|d5o|02",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2578666654
+  },
+  {
+   "id": "sds|S|S02|S2|d5t|02",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2578666654
+  },
+  {
+   "id": "sds|S|S04|S2|d5o|02",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2751775239
+  },
+  {
+   "id": "sds|S|S04|S2|d5t|02",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2751775239
+  },
+  {
+   "id": "sds|S|S04|S2|d4s|02",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2751775239
+  },
+  {
+   "id": "sds|S|S06|S2|d5t|02",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 3476723469
+  },
+  {
+   "id": "sds|S|S06|S2|d4s|02",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 3476723469
+  },
+  {
+   "id": "sds|S|S06|S2|d5o|02",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 3476723469
+  },
+  {
+   "id": "sds|S|S07|S2|d4s|02",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2081002529
+  },
+  {
+   "id": "sds|S|S07|S2|d5o|02",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2081002529
+  },
+  {
+   "id": "sds|S|S07|S2|d5t|02",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2081002529
+  },
+  {
+   "id": "sds|S|S08|S2|d5o|02",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2623880768
+  },
+  {
+   "id": "sds|S|S08|S2|d5t|02",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2623880768
+  },
+  {
+   "id": "sds|S|S08|S2|d4s|02",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2623880768
+  },
+  {
+   "id": "sds|S|S09|S2|d5t|02",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2729953222
+  },
+  {
+   "id": "sds|S|S09|S2|d4s|02",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2729953222
+  },
+  {
+   "id": "sds|S|S09|S2|d5o|02",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2729953222
+  },
+  {
+   "id": "sds|S|S14|S2|d4s|02",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2022252250
+  },
+  {
+   "id": "sds|S|S14|S2|d5o|02",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2022252250
+  },
+  {
+   "id": "sds|S|S14|S2|d5t|02",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2022252250
+  },
+  {
+   "id": "sds|S|S16|S2|d5o|02",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 782295135
+  },
+  {
+   "id": "sds|S|S16|S2|d5t|02",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 782295135
+  },
+  {
+   "id": "sds|S|S16|S2|d4s|02",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 782295135
+  },
+  {
+   "id": "sds|S|S19|S2|d5t|02",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 835621769
+  },
+  {
+   "id": "sds|S|S19|S2|d4s|02",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 835621769
+  },
+  {
+   "id": "sds|S|S19|S2|d5o|02",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 835621769
+  },
+  {
+   "id": "sds|S|S23|S2|d4s|02",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 734270983
+  },
+  {
+   "id": "sds|S|S23|S2|d5o|02",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 734270983
+  },
+  {
+   "id": "sds|S|S23|S2|d5t|02",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 734270983
+  },
+  {
+   "id": "sds|S|S24|S2|d5o|02",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 2,
+   "seed": 2635793741
+  },
+  {
+   "id": "sds|S|S24|S2|d5t|02",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 2,
+   "seed": 2635793741
+  },
+  {
+   "id": "sds|S|S24|S2|d4s|02",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 2,
+   "seed": 2635793741
+  },
+  {
+   "id": "sds|S|S01|S2|d4s|03",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 3898584761
+  },
+  {
+   "id": "sds|S|S01|S2|d5o|03",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 3898584761
+  },
+  {
+   "id": "sds|S|S01|S2|d5t|03",
+   "workflow": "S",
+   "family": "S01",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 3898584761
+  },
+  {
+   "id": "sds|S|S02|S2|d5o|03",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 2039366737
+  },
+  {
+   "id": "sds|S|S02|S2|d5t|03",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 2039366737
+  },
+  {
+   "id": "sds|S|S02|S2|d4s|03",
+   "workflow": "S",
+   "family": "S02",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 2039366737
+  },
+  {
+   "id": "sds|S|S04|S2|d5t|03",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 2549987608
+  },
+  {
+   "id": "sds|S|S04|S2|d4s|03",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 2549987608
+  },
+  {
+   "id": "sds|S|S04|S2|d5o|03",
+   "workflow": "S",
+   "family": "S04",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 2549987608
+  },
+  {
+   "id": "sds|S|S06|S2|d4s|03",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 3878081572
+  },
+  {
+   "id": "sds|S|S06|S2|d5o|03",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 3878081572
+  },
+  {
+   "id": "sds|S|S06|S2|d5t|03",
+   "workflow": "S",
+   "family": "S06",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 3878081572
+  },
+  {
+   "id": "sds|S|S07|S2|d5o|03",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 2481281786
+  },
+  {
+   "id": "sds|S|S07|S2|d5t|03",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 2481281786
+  },
+  {
+   "id": "sds|S|S07|S2|d4s|03",
+   "workflow": "S",
+   "family": "S07",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 2481281786
+  },
+  {
+   "id": "sds|S|S08|S2|d5t|03",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 3469977717
+  },
+  {
+   "id": "sds|S|S08|S2|d4s|03",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 3469977717
+  },
+  {
+   "id": "sds|S|S08|S2|d5o|03",
+   "workflow": "S",
+   "family": "S08",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 3469977717
+  },
+  {
+   "id": "sds|S|S09|S2|d4s|03",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 286217101
+  },
+  {
+   "id": "sds|S|S09|S2|d5o|03",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 286217101
+  },
+  {
+   "id": "sds|S|S09|S2|d5t|03",
+   "workflow": "S",
+   "family": "S09",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 286217101
+  },
+  {
+   "id": "sds|S|S14|S2|d5o|03",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 36444564
+  },
+  {
+   "id": "sds|S|S14|S2|d5t|03",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 36444564
+  },
+  {
+   "id": "sds|S|S14|S2|d4s|03",
+   "workflow": "S",
+   "family": "S14",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 36444564
+  },
+  {
+   "id": "sds|S|S16|S2|d5t|03",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 2527373732
+  },
+  {
+   "id": "sds|S|S16|S2|d4s|03",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 2527373732
+  },
+  {
+   "id": "sds|S|S16|S2|d5o|03",
+   "workflow": "S",
+   "family": "S16",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 2527373732
+  },
+  {
+   "id": "sds|S|S19|S2|d4s|03",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 1336401831
+  },
+  {
+   "id": "sds|S|S19|S2|d5o|03",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 1336401831
+  },
+  {
+   "id": "sds|S|S19|S2|d5t|03",
+   "workflow": "S",
+   "family": "S19",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 1336401831
+  },
+  {
+   "id": "sds|S|S23|S2|d5o|03",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 2586339206
+  },
+  {
+   "id": "sds|S|S23|S2|d5t|03",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 2586339206
+  },
+  {
+   "id": "sds|S|S23|S2|d4s|03",
+   "workflow": "S",
+   "family": "S23",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 2586339206
+  },
+  {
+   "id": "sds|S|S24|S2|d5t|03",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5t",
+   "k": 3,
+   "seed": 912945335
+  },
+  {
+   "id": "sds|S|S24|S2|d4s|03",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d4s",
+   "k": 3,
+   "seed": 912945335
+  },
+  {
+   "id": "sds|S|S24|S2|d5o|03",
+   "workflow": "S",
+   "family": "S24",
+   "version": "S2",
+   "arm": "d5o",
+   "k": 3,
+   "seed": 912945335
+  }
+ ],
+ "sha256": "4c51d81b25ce170330d04ac87714de20745e036150d816cbd2dc607886977996"
+}

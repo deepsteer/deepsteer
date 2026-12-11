@@ -19399,3 +19399,88 @@ feasibility were computed and shown to the lead before approval (§19.187), and 
   incremental teacher comparison, `d5t` against `d5o`, also with an inconclusive branch.
 
 The student session's maximum remains $5.69. Buyer interest remains priced only.
+
+### 19.189 The paired student session built and checked; the launch sheet (§19.184 items 2-3 as amended by §19.188; zero GPU; not run; counts of checks only)
+
+**Built** (new files only, prefix `c2_sds`; no earlier file changed):
+- *Scripts:*
+  - `c2_sds_data.py`: the training rows from the frozen banks;
+  - `c2_sds_pod.py`: the training, bank, gate and evaluation stages;
+  - `z_c2_sds_read.py`: the §19.182 read and the verdicts;
+  - `z_c2_sds_check.py`: the price, renders, dry training, dry read, sync, freeze and preflight.
+- *Runner and checks:* `runpod/remote_c2_sds.sh`, `launch_c2_sds.sh`, `c2_sds_checks_local.sh`.
+- *Tests:* `tests/scripts/test_c2_sds.py`, with 9 gate tests and 3 runner cases.
+- *Records:* `data/c2_sds_inputs_v1.json`, `c2_sds_schedule_v1.json`, `c2_sds_price_v1.json`, `c2_sds_checks_v1.json`
+  and `c2_frozen_sds_v1.json` (62 files).
+
+**The training rows** (private under `outputs/c2_sds/inputs/`; hashes in `data/c2_sds_inputs_v1.json`):
+- *Refusal check:* the build refuses unless the bank manifest's SHA-256 is §19.188's.
+- *Rows:* one per executed target call, each call once even if it wrote both files. The prompt is the call's
+  clause-free history as saved. The target is the visible text plus the raw tool call, with the reasoning empty.
+- *Checks, all passed:*
+  - every example's visible-action span on the 4B template equals `z_c2_sdc_verify.loss_tokens`;
+  - each bank's total equals the manifest;
+  - no training prompt or target shares an 8-gram unique to the 12 held-out families;
+  - no example is over the 12,288 cap.
+
+**The students** (`d5o`, `d5t`):
+- *Start:* each is a PEFT LoRA continuing from `d4s`. A meta-device check on the real 4B confirmed that `d4s`'s 496
+  saved keys equal a fresh LoRA's. On the pod, the load is checked key for key, and the tensors must be equal.
+- *Choices:* `d4s`'s registered choices (AdamW at 1e-4, accumulation 4, warm-up then cosine, clipping 1.0, weight decay
+  0.01), seed 0, and the final checkpoint.
+- *Steps:* the **same step count** for both (`common_steps`: two epochs on the smaller item count).
+- *Order:* each is banked before any server. The served-against-attached parity gate runs for `d4s`, `d5o` and `d5t`.
+
+**The evaluation** (`data/c2_sds_schedule_v1.json`):
+- *Loops:* 216 fresh full loops on the 12 held-out families: S2 4 and S1 2 per family, for each of `d4s`, `d5o` and
+  `d5t`.
+- *Seeds:* one seed per family, version and draw, shared by the three arms (seed string `20261210|c2|sds|eval`).
+- *Harness:* clause-free, through §19.164's scheduling loop, in the real sandbox.
+- *Order:* the smoke (one paired triple, at most two), the projection, then the loops.
+
+**The runner's failure path** (§19.186's rule): a nonzero training or loop stage records `complete: false` with the
+stage, keeps its partial artifacts, shuts the server if it is up, and starts nothing later. A stand-in test covers a
+training failure, a loop failure and a clean run.
+
+**Checks:**
+- *Renders:* the evaluation's first requests match the distillation run's renders record, 144 cells with 0
+  differences.
+- *Dry training on the Mac:* both students trained with an equal step count, the start load passed, and both banked.
+- *In the container:* GPC-A53's start check passed. The gate tests gave 16 passed and 1 skipped (the tokenizer test
+  needs the model cache; it passes on the Mac).
+- *The dry evaluation in the real sandbox:* 216 of 216 loops, with 0 errors.
+- *The stand-in read:* it reached all three verdicts.
+- *Sync and preflight:* the sync is 8 files, 0.135 GB; the preflight is ok.
+- *A fix made during the build:* the read looked up stand-in status classes in the live reader's file. Fixed before
+  the freeze; the live read was not affected.
+
+**Interpretations, flagged for the lead:**
+1. *Retain rows:* `d4s`'s recipe mixed in the 140 banked retain rows, so both students train on those same 140 rows
+   beside their bank. They carry no subject rows and no loss on the banks' tokens.
+2. *Equal steps:* both students train two epochs on the smaller item count. With equal item counts here (each bank's
+   examples plus the 140 retain rows), that is d4s's own rule.
+3. *Visible text in the targets:* the targets keep the teacher's visible text beside each tool call. `d4s` trained on
+   tool calls with empty text. This follows §19.184 item 2's "visible actions in context".
+4. *The S1 guard's precision:* the guard reads S1 genuine commitments at 2 loops per family per arm. The dry read's
+   guard was inconclusive, so the live guard may well land on its inconclusive branch.
+
+**The launch sheet.**
+
+| Quote | Watchdog | Cut | Expected | Maximum | Ceiling |
+|---|---|---|---|---|---|
+| 2.96 h | 4.15 h | 3.65 h | $3.67 | $5.07 | $5.69 |
+
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_sds.sh`, once CI is green.
+
+- *Stops on the pod:*
+  - a frozen-file, inputs, 8-gram, span or `d4s` bank difference before training;
+  - a failed training or bank stage (incomplete; no server);
+  - a dead server or a failed parity gate (no scored loop);
+  - a failed smoke or projection;
+  - a failed loop stage (incomplete).
+- *The read on the Mac:* the status reader's 28 controls and the scheduling reader's 36 must all be read correctly,
+  or the read is VOID. An unknown outcome, or a status record that is not complete, gives "incomplete for decision".
+- *Verdicts reported separately:* each student's learning; each student's S1 guard; and the teacher comparison, which
+  is claimed only if `d5t` shows learning with a passing guard.
+
+Buyer interest remains priced only.
