@@ -1,0 +1,11 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.190 item 1: the d4s BI room screen's public decisions (no counts)",
+ "room": "GO",
+ "spend": "yes",
+ "banked_if_room_go_and_no_spend": false,
+ "integrity_failures": [],
+ "loops_completed": 96,
+ "loops_scheduled": 96,
+ "reader_gate_passes": true,
+ "session_complete": true
+}

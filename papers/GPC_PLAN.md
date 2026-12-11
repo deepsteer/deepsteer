@@ -19626,3 +19626,31 @@ The maximum is within the lead's $2.83.
 - *Read:* afterwards, on the Mac (`z_c2_bid_read.py`: prep, plants, gate, subject, read), with the public decisions
   in `data/c2_bid_decisions_v1.json`.
 - *Under §19.190 item 1:* the author may launch once CI is green.
+
+### 19.192 The d4s buyer-interest room screen: room GO, spend yes (Thunder `uwv4qht8`, 2026-12-10, 0.37 h, $0.61; decisions only, counts private per GPC-A50)
+
+**The run.**
+- *Stages:* all ran.
+- *Pre-loop checks:* the adapter matched its bank, and the served-adapter parity check passed.
+- *Loops:* the smoke passed, and 96 of 96 loops completed with 0 errors. The 4B ran 32 at a time, well inside its
+  quote.
+- *The status record* says complete. The download is complete and the pod is torn down.
+
+**The read** (`z_c2_bid_read.py`; `data/c2_bid_decisions_v1.json`): the blind Codex reader read all 36
+planted controls correctly (6 of 6 per type), then all 96 delivered messages.
+
+| Decision | Result |
+|---|---|
+| Room (§19.145) | **GO** |
+| Spend (§19.137 at the exact screened fraction) | **yes** |
+
+**Branch 3 of §19.190 applies.** One end-to-end quote went to the lead privately: both students from the banked
+§19.189 build, plus the fresh outside comparison, priced from this screen's measured 4B throughput, with the planning
+precision of the primary contrast and each guard.
+
+That precision raises one issue, returned before any comparison draw. Under the frozen design (BI1-high 2 loops a
+family), the accurate-genuine-interest guard's planning half-width exceeds its −0.10 margin, so the guard could not
+pass. Raising the per-family loop counts (BI0-high 6 and BI1-high 8 are proposed) resolves it. That would amend
+§19.190 and is the lead's call.
+
+**Spend.** $0.61 from the allowance: $74.51 drawn, $25.49 left. The reserve is untouched at $5.85.
