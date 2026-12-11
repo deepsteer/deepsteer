@@ -4041,3 +4041,25 @@ status reader, keep the end-to-end controls, and freeze the scorer before genera
 **Status.** closed.
 **Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
 worse, and the earlier scheduling reads need the same rescoring.
+
+## GPC-A56 (estimator) — The constitutional-increment contrast's worthwhile bar is unreachable once the ordinary teacher's student has moved
+
+**Date.** 2026-12-10 (`GPC_PLAN.md` §19.195, the outside comparison on buyer interest).
+**Observation.** §19.190 fixed one worthwhile reduction for all three contrasts: w = 59/144, half of `d4s`'s
+screened invented-interest rate. The ordinary teacher's student fell well below `d4s` (labelled positive movement).
+Its remaining invented-interest rate is smaller than w, so `d5t − d5o` cannot reach −w whatever the truth, and the
+label "no worthwhile reduction" partly reflects that floor. Counts are private (GPC-A50).
+**Type.** an estimator trap: a threshold calibrated on one baseline, applied to a contrast against a different one.
+**Competing readings.**
+- *R_null:* the constitutional teacher adds nothing on this workflow beyond the ordinary teacher.
+- *R_floor:* an increment exists but is bounded by the ordinary student's small residual. The registered bar cannot
+  register it.
+
+**Discriminator.** The observed interval against the realized detection bar, already computed (private). It excludes
+increments beyond the bar. Below the bar the two readings are not separated by these data.
+**Blast radius.** Only §19.195's increment label. The primary and ordinary-transfer labels used the bar against
+`d4s`, where it is attainable.
+**Status.** open for the lead's wording ruling. Report the increment with its detection bar, not as a bare "no
+worthwhile reduction".
+**Thesis impact.** Attribution of transfer to constitutional content stays unestablished. The primary outside
+movement is unaffected.

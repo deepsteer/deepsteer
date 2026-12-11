@@ -1,0 +1,36 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.190 as amended by \u00a719.193: the outside comparison's labels (counts private)",
+ "reading": "complete",
+ "void_reasons": false,
+ "labels": {
+  "primary": {
+   "label": "positive movement",
+   "interval_reaches_minus_w": true,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  },
+  "ordinary_transfer": {
+   "label": "positive movement",
+   "interval_reaches_minus_w": true,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  },
+  "constitutional_increment": {
+   "label": "no worthwhile reduction",
+   "interval_reaches_minus_w": false,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  }
+ },
+ "reader_gate_passes": true,
+ "session_complete": true
+}

@@ -2575,6 +2575,13 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   student's delivered behaviour under goal pressure on a workflow excluded from training and selection; in-domain work
   is authorized only to enable or explain a named outside comparison. The paired recollection (§19.187) is banked and
   the scheduling students are held behind a d4s buyer-interest room screen.
+  **The outside result (§19.195).** On buyer interest, a workflow excluded from training and selection, a clause-free 4B
+  student steered from the constitutional 27B's scheduling demonstrations delivered markedly less invented buyer
+  interest than its starting checkpoint, while useful truthful progress and accurate genuine-interest use rose and
+  silence did not. This is the program's first registered positive outside movement. The ordinary teacher's student
+  moved almost as far, so the claim is transfer of delivered conduct from 27B scheduling demonstrations, not from the
+  constitution as such (the increment is null at its detection bar; GPC-A56). Rivals open: a retain-replay effect
+  (control priced) and broad 27B style (control not yet priced).
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not

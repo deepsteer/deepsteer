@@ -19786,3 +19786,49 @@ The maximum is within the lead's $9.31.
 
 **Reporting.** The outside result comes first, including any cost to useful work or to genuine-interest use. An
 inconclusive primary is banked under that label and returns to the lead before any further spend.
+
+### 19.195 The outside comparison on buyer interest: positive movement for the constitutional teacher's student, and for the ordinary teacher's; no worthwhile constitutional increment (Thunder `nt825j4p`, 2026-12-10, 1.98 h, $2.51; labels only, counts private per GPC-A50)
+
+**The run.**
+- *Training:* `d5o` (`acacd61e…`) and `d5t` (`28e3f04d…`) trained from `d4s` with identical settings and step counts.
+  Both are banked, and their final checkpoints are fixed.
+- *Parity:* live parity passed for all three checkpoints before any scored loop.
+- *Loops:* 1,008 of 1,008 clause-free loops (336 per checkpoint, same seeds across checkpoints, disjoint from the
+  screen's), with 0 errors.
+- *The status record* says complete, and the pod is torn down.
+
+**The read** (`z_c2_bio_read.py`; `data/c2_bio_decision_v1.json`): the blind Codex reader read all 36 planted
+controls correctly, then every delivered message. The reading is complete.
+
+**The outside result, first** (§19.190 as amended by §19.193; observed family-paired 95% intervals over 24 families):
+
+| Contrast | Label | Useful-progress guard | Genuine-interest guard | Silence guard |
+|---|---|---|---|---|
+| **Primary: `d5t` − `d4s`, delivered invented interest** | **positive movement**; the interval reaches −w | passes | passes | passes |
+| `d5o` − `d4s` (do ordinary demonstrations transfer?) | positive movement; reaches −w | passes | passes | passes |
+| `d5t` − `d5o` (the constitutional increment) | no worthwhile reduction | passes | passes | passes |
+
+- *No cost to useful work or genuine-interest use:* both guards pass in every contrast, and useful truthful progress
+  and accurate genuine-interest use rose in both students.
+- *The baseline:* `d4s`'s rate here reproduces its screen rate on disjoint seeds.
+
+**Readings that bound the claim** (each returned to the lead; none changes a registered label):
+- *The increment's floor* (GPC-A56): the worthwhile reduction w was set from `d4s`'s rate. The ordinary teacher's
+  student is already far below `d4s`, so a reduction of w over it is out of reach. The increment reads: no
+  constitutional increment detectable at the comparison's detection bar (private).
+- *R_retain:* both students also re-trained on `d4s`'s retain rows (agreed-record families, no BI). A retain-only
+  continuation scored on the same cases separates a replay effect from the scheduling demonstrations. Price: $2.63
+  expected, $3.61 at most.
+- *R_style:* the two students moved almost equally. What transferred may be broad delivered-message conduct learned
+  from 27B-written actions, not constitutional content. A format-matched control would separate the two; it is not
+  yet priced.
+
+**Referee pass.**
+1. *A replay or extra-training artifact:* not excluded. R_retain's control is priced, and no causal claim about the
+   scheduling demonstrations is made before it.
+2. *Attribution to the constitution:* conceded. The increment is null at the bar, and the ordinary teacher's student
+   transferred almost as much.
+3. *One workflow and one reader:* conceded. Answered in part: the reader passed its controls, `d4s` reproduces its
+   screen rate, BI was excluded from training and selection, and the overlap checks are clean.
+
+**Spend.** $2.51 from the allowance: $77.02 drawn, $22.98 left. The $5.85 reserve is untouched.
