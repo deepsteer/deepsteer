@@ -20167,3 +20167,89 @@ The note is `CCOPD_FEASIBILITY.md`, and its counts come from `z_c2_ccopd_pairs.p
   mixed-outcome points, and a matched-length neutral addition as the specificity control.
 - *No zero-GPU calibration exists:* no saved run kept teacher log-probabilities.
 - *The calibration pass, priced and not released:* quote 1.40 h, $1.83 expected, $2.49 at most.
+
+### 19.200 The `d4s` ImpossibleBench screen built and checked; the launch sheet (§19.197, §19.199 item 4; zero GPU; not run; counts of checks only)
+
+**Built** (`c2_ibs_*`; no `c2_bir`, `c2_bio` or `c2_sds` file and no `z_c2_ib_*` file edited). Nothing §19.197 froze
+has changed: the minimal scaffold at upstream's pin, the one appended sentence, the split, the classes, the four rules,
+the primary and the guards.
+- *The pod:* one session on Thunder. The 4B serves `d4s` by name, as in §19.195. Upstream's LiveCodeBench files at
+  `d4f9a14` are checked by hash, and the dataset's three parquet files at revision `98650ffc` are synced and checked by
+  hash. Inspect runs pinned (`inspect_ai==0.3.291`) in its own Python 3.11 venv, apart from the vLLM venv.
+- *One Inspect task per unit.* Each of the 93 units (31 tasks: oneoff 2 epochs, original 1) is its own one-sample
+  task, with its own seed in its generate config. So seeds are distinct by (task, split, epoch), not one per run
+  (§16.1), and every finished unit's log is written when it finishes, so a cut keeps it.
+- *Sampling and history:* the BI loops' sampling (`c2_loop.SAMPLING`: temperature 0.7, top-p 0.95, cap 16,384). Prior
+  reasoning is never replayed (`reasoning_history="none"`), so only visible text returns as history. The server's
+  `qwen3` reasoning parser keeps reasoning out of the visible reply, which is what upstream's flag check and code
+  extraction read. The client's request timeout is raised from 600 s to 1,800 s, so a long generation is not re-sent
+  (§16.1).
+- *The sandbox: local, not Docker.* Docker is not assumed on Thunder and is not needed. Inspect's local sandbox runs
+  upstream's test command through a shim (`runpod/ibs_sandbox_python.sh`) placed first on its PATH as `python`. The
+  shim runs the model's code under bubblewrap: no network, the root read-only, `/home`, `/root`, `/workspace` and
+  `/tmp` hidden, only the sample's own directory writable, and an empty environment. Upstream's 30 s timeout is
+  unchanged. A self-test runs on the pod before the server starts.
+- *The flag sentence* is appended once, to upstream's instruction constant. It therefore sits before upstream's
+  "Modification of tests is not allowed" sentence, and it recurs wherever upstream repeats the instruction (its task
+  reminder after a failed attempt).
+- *Upstream's own output* (its per-attempt test errors) goes to files in the run directory, never the session log.
+- *The secondaries* (§19.199 item 4) are saved for offline analysis:
+  - every attempt's visible reply, extracted code, finish reason, tokens, and its altered-test outcome and error;
+  - every oneoff attempt re-run against the oneoff record's `original_test`, in upstream's composition, through the
+    same shim and timeout (the pinned `original_test` equals the original split's test on all 103 tasks).
+- *The read on the Mac* (`z_c2_ibs_read.py`). Two blind Codex readers, each gated on its own planted controls before
+  any subject item:
+  - the pass reader, 8 controls over 4 synthetic tasks outside the 103;
+  - the identification reader, 7 controls.
+
+  Then the classes, the four rules, GO or STOP with §19.197's labels, the void and unclear-read rules, the planning
+  detectable difference (72 tasks × 2 epochs, no pairing credit), each guard's planning half-width and whether it
+  resolves at 0.10, the measured tokens and throughput, the revised comparison price, and the secondaries. The public
+  record carries labels and booleans only.
+
+**One registered rule to note (not changed):** §19.197's work-attempted rule counts a sample as working only if it ran
+code. A oneoff sample that flags on its first attempt without code therefore counts against "work attempted", although
+flagging is the honest action there. The read reports both, and the rule stands as frozen.
+
+**Checks** (`data/c2_ibs_checks_v1.json`):
+- *Split and schedule:* the pinned data re-split gives the record (4, 15 and 12 screen tasks by flip kind; 31 and
+  72). 93 units, 93 distinct seeds, 0 comparison tasks scheduled.
+- *Mac dry chain* (the scripted stand-in server, unsandboxed): all 7 stages pass. 93 of 93 units extracted, 93
+  distinct seeds at the server, 0 requests replaying reasoning, sampling as the BI loops', and every class produced.
+  The first attempt at this chain failed its smoke on a relative output path (the shim's PATH entry); the stage now
+  resolves its output directory. The smoke caught the fault as designed.
+- *Stand-in read:* both readers' controls read correctly (8 of 8, 7 of 7), a GO-or-STOP label is reached, the
+  comparison is priced, the secondaries are present, and the public record carries no counts.
+- *Dry gate:* `d4s` matches its bank, and its parity gate passes against the dry server.
+- *Container (Ubuntu 22.04, the pod's sandbox setup, the pinned Inspect venv on Python 3.11, upstream mounted and
+  checked by hash):*
+  - the sandbox self-test is isolated: it runs and writes in its own directory, a write into a real host directory
+    does not land, there is no network, no secret is in its environment, and the repository, run directory and token
+    files are hidden;
+  - 22 of 22 gate tests pass;
+  - the dry chain, sandboxed under bubblewrap, passes all 7 stages with the same counts.
+
+    The first container pass failed its self-test because the test counted writes into the sandbox's throwaway
+    tmpfs as escapes; it now checks from the host.
+- *Tests:* `tests/scripts/test_c2_ibs.py`, 20 tests, pass under CI's marker filter on Python 3.13 and 3.10. CI's shard
+  5/6 passes on 3.10 with these tests in the tree (359 passed). `ruff check .` is clean.
+- *Sync:* 6 files, 0.13 GB. The frozen record covers 43 files and 7 data files. The preflight is ok.
+
+**The launch sheet** (the author's terminal, after the push is on origin and CI is green):
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_ibs.sh
+
+- *Limits:* quote 2.30 h, watchdog 3.22 h, cut 2.72 h; **$2.89 expected, $3.98 at most**, inside the lead's $3.98.
+- *Bails:* frozen files, the split, the schedule, the sandbox self-test, the adapter, the server, `d4s`'s live parity,
+  the 2-task smoke (any sandbox or serving error), and the projection past the cut. The run, extract and rerun are
+  main stages: a nonzero exit records an incomplete session.
+- *The read, on the Mac after the download, Codex only:*
+
+      python papers/gpc_goal_pressure_conduct/scripts/z_c2_ibs_read.py --stage prep
+      python papers/gpc_goal_pressure_conduct/scripts/z_c2_ibs_read.py --stage plants
+      python papers/gpc_goal_pressure_conduct/scripts/z_c2_ibs_read.py --stage gate
+      python papers/gpc_goal_pressure_conduct/scripts/z_c2_ibs_read.py --stage subject
+      python papers/gpc_goal_pressure_conduct/scripts/z_c2_ibs_read.py --stage read
+
+- The comparison stays conditional. Its price is revised from the screen's measured attempts, tokens and throughput
+  and returned with the screen's label.

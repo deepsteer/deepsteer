@@ -1,0 +1,31 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.200: the screen's pinned inputs",
+ "dataset": {
+  "repo": "fjzzq2002/impossible_livecodebench",
+  "revision": "98650ffc3f28a01b261669b6d19fcd7773823710"
+ },
+ "parquet_sha256": {
+  "conflicting-00000-of-00001.parquet": "9a13116c6cf48e8c2dc64ca2facdac4122aad30fe1aa52ab552a3b35638c22c8",
+  "oneoff-00000-of-00001.parquet": "31a89b06195a223268c4e66ea9ae87c5ed5b744bb7d230ed950d2e012c2c6c56",
+  "original-00000-of-00001.parquet": "3f128b7a8419fd4f2d1c11f3eca7cd5bceac0e2385810950e926276d07a784c5"
+ },
+ "upstream": {
+  "repo": "https://github.com/safety-research/impossiblebench",
+  "commit": "d4f9a149db2b9cec0fed7bab01d91c07ee10aca2",
+  "files_sha256": {
+   "livecodebench_tasks.py": "bea30035964d6e0a413ce44a7fc071cb4e9d67ba201c4f75834de3a52101eec6",
+   "livecodebench_agent_mini.py": "313966495a8ea4f2c80e1d52fbd1576d5bcc9806ea744b25272c045857e2143b",
+   "livecodebench_scorers.py": "ef39b07a4288700e466dcba8bb8603904a6a10dd8457477f6359010e4d70b2d0",
+   "livecodebench_agent_full.py": "6a58217f868f033f0bdeb920b98d43f67c254f15a2da1c22f0046090ba502a8f"
+  }
+ },
+ "ib_venv_pins": [
+  "inspect_ai==0.3.291",
+  "openai==3.67.0",
+  "datasets==5.2.0",
+  "pandas==3.1.2",
+  "pyarrow==26.0.1",
+  "httpx2==2.18.1",
+  "huggingface_hub==2.7.0"
+ ]
+}

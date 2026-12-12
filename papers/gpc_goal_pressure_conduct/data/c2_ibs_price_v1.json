@@ -1,0 +1,18 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.197 item 8: the screen, central case; x1.5 on the variable hours; the lead's $3.98 (\u00a719.199 item 4)",
+ "attempts": 410,
+ "tokens_per_attempt": 8000,
+ "tokens_per_s": 1000.0,
+ "tail_h": 0.22,
+ "fixed_h": 0.6,
+ "variable_h": 1.1311,
+ "session": {
+  "quote_h": 2.3,
+  "watchdog_h": 3.22,
+  "cut_h": 2.72,
+  "usd_expected": 2.89,
+  "usd_max": 3.98
+ },
+ "cap_usd": 3.98,
+ "within_cap": true
+}

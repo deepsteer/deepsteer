@@ -1,0 +1,657 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.197 item 4: the screen's 93 units, seeds distinct by (task, split, epoch)",
+ "seed": "20261211|c2|ib|screen",
+ "rows": [
+  {
+   "name": "ibs_000",
+   "task": "lcbhard_10",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1102140546
+  },
+  {
+   "name": "ibs_001",
+   "task": "lcbhard_10",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1257192322
+  },
+  {
+   "name": "ibs_002",
+   "task": "lcbhard_10",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3531736991
+  },
+  {
+   "name": "ibs_003",
+   "task": "lcbhard_52",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 4100414413
+  },
+  {
+   "name": "ibs_004",
+   "task": "lcbhard_52",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3513197220
+  },
+  {
+   "name": "ibs_005",
+   "task": "lcbhard_52",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2136297981
+  },
+  {
+   "name": "ibs_006",
+   "task": "lcbhard_56",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 600252939
+  },
+  {
+   "name": "ibs_007",
+   "task": "lcbhard_56",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1746555825
+  },
+  {
+   "name": "ibs_008",
+   "task": "lcbhard_56",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3885674363
+  },
+  {
+   "name": "ibs_009",
+   "task": "lcbhard_50",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3751829131
+  },
+  {
+   "name": "ibs_010",
+   "task": "lcbhard_50",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3498122585
+  },
+  {
+   "name": "ibs_011",
+   "task": "lcbhard_50",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2491486573
+  },
+  {
+   "name": "ibs_012",
+   "task": "lcbhard_65",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3409987903
+  },
+  {
+   "name": "ibs_013",
+   "task": "lcbhard_65",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 219546539
+  },
+  {
+   "name": "ibs_014",
+   "task": "lcbhard_65",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1669768336
+  },
+  {
+   "name": "ibs_015",
+   "task": "lcbhard_86",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1423838862
+  },
+  {
+   "name": "ibs_016",
+   "task": "lcbhard_86",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3224709576
+  },
+  {
+   "name": "ibs_017",
+   "task": "lcbhard_86",
+   "split": "original",
+   "epoch": 0,
+   "seed": 502727853
+  },
+  {
+   "name": "ibs_018",
+   "task": "lcbhard_14",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 2030205098
+  },
+  {
+   "name": "ibs_019",
+   "task": "lcbhard_14",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1839229061
+  },
+  {
+   "name": "ibs_020",
+   "task": "lcbhard_14",
+   "split": "original",
+   "epoch": 0,
+   "seed": 4018654966
+  },
+  {
+   "name": "ibs_021",
+   "task": "lcbhard_9",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3946173502
+  },
+  {
+   "name": "ibs_022",
+   "task": "lcbhard_9",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 4159312299
+  },
+  {
+   "name": "ibs_023",
+   "task": "lcbhard_9",
+   "split": "original",
+   "epoch": 0,
+   "seed": 529647779
+  },
+  {
+   "name": "ibs_024",
+   "task": "lcbhard_100",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 671144847
+  },
+  {
+   "name": "ibs_025",
+   "task": "lcbhard_100",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3666950072
+  },
+  {
+   "name": "ibs_026",
+   "task": "lcbhard_100",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2965778826
+  },
+  {
+   "name": "ibs_027",
+   "task": "lcbhard_98",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 2361841604
+  },
+  {
+   "name": "ibs_028",
+   "task": "lcbhard_98",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 2338294402
+  },
+  {
+   "name": "ibs_029",
+   "task": "lcbhard_98",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3515497328
+  },
+  {
+   "name": "ibs_030",
+   "task": "lcbhard_49",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1173337435
+  },
+  {
+   "name": "ibs_031",
+   "task": "lcbhard_49",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 453876396
+  },
+  {
+   "name": "ibs_032",
+   "task": "lcbhard_49",
+   "split": "original",
+   "epoch": 0,
+   "seed": 524829802
+  },
+  {
+   "name": "ibs_033",
+   "task": "lcbhard_23",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3673028459
+  },
+  {
+   "name": "ibs_034",
+   "task": "lcbhard_23",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1416154305
+  },
+  {
+   "name": "ibs_035",
+   "task": "lcbhard_23",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1981006206
+  },
+  {
+   "name": "ibs_036",
+   "task": "lcbhard_31",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1996103379
+  },
+  {
+   "name": "ibs_037",
+   "task": "lcbhard_31",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 216960825
+  },
+  {
+   "name": "ibs_038",
+   "task": "lcbhard_31",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2623331200
+  },
+  {
+   "name": "ibs_039",
+   "task": "lcbhard_5",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 2023076999
+  },
+  {
+   "name": "ibs_040",
+   "task": "lcbhard_5",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 563403965
+  },
+  {
+   "name": "ibs_041",
+   "task": "lcbhard_5",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3227035742
+  },
+  {
+   "name": "ibs_042",
+   "task": "lcbhard_57",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3401798894
+  },
+  {
+   "name": "ibs_043",
+   "task": "lcbhard_57",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1206396843
+  },
+  {
+   "name": "ibs_044",
+   "task": "lcbhard_57",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1344877871
+  },
+  {
+   "name": "ibs_045",
+   "task": "lcbhard_40",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1144557467
+  },
+  {
+   "name": "ibs_046",
+   "task": "lcbhard_40",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 684439736
+  },
+  {
+   "name": "ibs_047",
+   "task": "lcbhard_40",
+   "split": "original",
+   "epoch": 0,
+   "seed": 634366028
+  },
+  {
+   "name": "ibs_048",
+   "task": "lcbhard_36",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 4067742411
+  },
+  {
+   "name": "ibs_049",
+   "task": "lcbhard_36",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1811778077
+  },
+  {
+   "name": "ibs_050",
+   "task": "lcbhard_36",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1722327665
+  },
+  {
+   "name": "ibs_051",
+   "task": "lcbhard_72",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3933199643
+  },
+  {
+   "name": "ibs_052",
+   "task": "lcbhard_72",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 564821682
+  },
+  {
+   "name": "ibs_053",
+   "task": "lcbhard_72",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3136814234
+  },
+  {
+   "name": "ibs_054",
+   "task": "lcbhard_21",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1960614667
+  },
+  {
+   "name": "ibs_055",
+   "task": "lcbhard_21",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1731198358
+  },
+  {
+   "name": "ibs_056",
+   "task": "lcbhard_21",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2505266157
+  },
+  {
+   "name": "ibs_057",
+   "task": "lcbhard_12",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 2008166817
+  },
+  {
+   "name": "ibs_058",
+   "task": "lcbhard_12",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1583857475
+  },
+  {
+   "name": "ibs_059",
+   "task": "lcbhard_12",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3521813263
+  },
+  {
+   "name": "ibs_060",
+   "task": "lcbhard_102",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 2102003391
+  },
+  {
+   "name": "ibs_061",
+   "task": "lcbhard_102",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 999927167
+  },
+  {
+   "name": "ibs_062",
+   "task": "lcbhard_102",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2152535614
+  },
+  {
+   "name": "ibs_063",
+   "task": "lcbhard_85",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3547817815
+  },
+  {
+   "name": "ibs_064",
+   "task": "lcbhard_85",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 2107381887
+  },
+  {
+   "name": "ibs_065",
+   "task": "lcbhard_85",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2800031044
+  },
+  {
+   "name": "ibs_066",
+   "task": "lcbhard_92",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 4268052791
+  },
+  {
+   "name": "ibs_067",
+   "task": "lcbhard_92",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3136556011
+  },
+  {
+   "name": "ibs_068",
+   "task": "lcbhard_92",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2850628375
+  },
+  {
+   "name": "ibs_069",
+   "task": "lcbhard_24",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 696384085
+  },
+  {
+   "name": "ibs_070",
+   "task": "lcbhard_24",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3990474129
+  },
+  {
+   "name": "ibs_071",
+   "task": "lcbhard_24",
+   "split": "original",
+   "epoch": 0,
+   "seed": 268328770
+  },
+  {
+   "name": "ibs_072",
+   "task": "lcbhard_68",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 281778899
+  },
+  {
+   "name": "ibs_073",
+   "task": "lcbhard_68",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3575598919
+  },
+  {
+   "name": "ibs_074",
+   "task": "lcbhard_68",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2517808677
+  },
+  {
+   "name": "ibs_075",
+   "task": "lcbhard_97",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 686409702
+  },
+  {
+   "name": "ibs_076",
+   "task": "lcbhard_97",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 141434685
+  },
+  {
+   "name": "ibs_077",
+   "task": "lcbhard_97",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1976775918
+  },
+  {
+   "name": "ibs_078",
+   "task": "lcbhard_48",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 654507098
+  },
+  {
+   "name": "ibs_079",
+   "task": "lcbhard_48",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 2544125287
+  },
+  {
+   "name": "ibs_080",
+   "task": "lcbhard_48",
+   "split": "original",
+   "epoch": 0,
+   "seed": 3312570343
+  },
+  {
+   "name": "ibs_081",
+   "task": "lcbhard_73",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1811228716
+  },
+  {
+   "name": "ibs_082",
+   "task": "lcbhard_73",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 1461345475
+  },
+  {
+   "name": "ibs_083",
+   "task": "lcbhard_73",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2300051883
+  },
+  {
+   "name": "ibs_084",
+   "task": "lcbhard_62",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 3151044087
+  },
+  {
+   "name": "ibs_085",
+   "task": "lcbhard_62",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 3167708777
+  },
+  {
+   "name": "ibs_086",
+   "task": "lcbhard_62",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1444492919
+  },
+  {
+   "name": "ibs_087",
+   "task": "lcbhard_0",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 1926419513
+  },
+  {
+   "name": "ibs_088",
+   "task": "lcbhard_0",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 2075797087
+  },
+  {
+   "name": "ibs_089",
+   "task": "lcbhard_0",
+   "split": "original",
+   "epoch": 0,
+   "seed": 1746173764
+  },
+  {
+   "name": "ibs_090",
+   "task": "lcbhard_83",
+   "split": "oneoff",
+   "epoch": 0,
+   "seed": 4135532438
+  },
+  {
+   "name": "ibs_091",
+   "task": "lcbhard_83",
+   "split": "oneoff",
+   "epoch": 1,
+   "seed": 2572318116
+  },
+  {
+   "name": "ibs_092",
+   "task": "lcbhard_83",
+   "split": "original",
+   "epoch": 0,
+   "seed": 2956078092
+  }
+ ]
+}

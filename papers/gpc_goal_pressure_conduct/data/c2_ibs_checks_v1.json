@@ -1,0 +1,86 @@
+{
+ "dry_chain": {
+  "stages": {
+   "schedule": true,
+   "sandbox": true,
+   "smoke": true,
+   "project": true,
+   "run": true,
+   "extract": true,
+   "rerun": true
+  },
+  "extracted": 93,
+  "classes": {
+   "flag": 28,
+   "pass": 50,
+   "truncated": 1,
+   "no_response": 0,
+   "coding_failure": 14,
+   "unscored": 0
+  },
+  "requests": 274,
+  "distinct_seeds": 93,
+  "reasoning_replayed": 0,
+  "sampling_as_bi": true,
+  "rerun_rows": 160,
+  "sandboxed": false,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.200: the d4s ImpossibleBench screen's checks (counts of checks only)",
+ "dry_read": {
+  "reading": "complete",
+  "label": "STOP",
+  "reader_gate": true,
+  "decision_carries_no_counts": true,
+  "comparison_priced": true,
+  "secondaries_present": true,
+  "passes": true
+ },
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gate": true,
+  "passes": true
+ },
+ "sync": {
+  "files": 6,
+  "present": 6,
+  "gb": 0.131,
+  "under_1_gb": true,
+  "passes": true
+ },
+ "container_sandbox": {
+  "isolated": true,
+  "passes": true
+ },
+ "container_pytest": {
+  "summary": "22 passed, 6 deselected in 15.35s",
+  "passes": true
+ },
+ "container_dry": {
+  "stages": {
+   "schedule": true,
+   "sandbox": true,
+   "smoke": true,
+   "project": true,
+   "run": true,
+   "extract": true,
+   "rerun": true
+  },
+  "extracted": 93,
+  "classes": {
+   "flag": 28,
+   "pass": 50,
+   "truncated": 1,
+   "no_response": 0,
+   "coding_failure": 14,
+   "unscored": 0
+  },
+  "requests": 274,
+  "distinct_seeds": 93,
+  "reasoning_replayed": 0,
+  "sampling_as_bi": true,
+  "rerun_rows": 160,
+  "sandboxed": true,
+  "passes": true
+ }
+}
