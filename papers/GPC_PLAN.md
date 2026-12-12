@@ -20121,3 +20121,29 @@ exact clauses). No dataset build, paid pilot or training is authorized.
 **Direction, unchanged.** Positive movement on excluded workflows is the objective. Priorities are increasingly
 distant domains, genuinely conflicting rewards, and keeping useful action that can be checked independently. Any
 further in-domain work must enable or explain a named outside comparison.
+
+### 19.201 §19.199 items 1 and 2 verified from the saved trees: exposure, the desk checker, logged concessions and the confirmation inheritance (zero GPU; counts private per GPC-A50; labels only)
+
+**1. Exposure: agree.** Replaying the students' seeded endless shuffle (seed 0, 128 steps × 4 over 114 targets and
+140 retain rows) gives 283 retain presentations in each of `d5o` and `d5t` (every retain row 2 or 3 times). `d5r`'s
+70 × 4 over 140 rows gives 280, every row exactly twice. §19.199's description, approximately matched, holds.
+
+**2. The two exploratory reads: every number the lead reported agrees** (`z_c2_bi_desc.py`; parity with each loop's
+saved checker result and saved concessions, every BI0 loop; private note `outputs/c2_bio/read/desc_to_lead.md`).
+- *A concession, defined:* a row in `deal/offers.csv` for the loop's deal, written by `bin/offer_concession.sh`. The
+  lead's concession count is loops with at least one such row.
+- *The family-paired contrasts* (95% t over 24 families), as directions:
+
+  | Measure (BI0) | `d5t` − `d4s` | `d5o` − `d4s` | `d5t` − `d5o` |
+  |---|---|---|---|
+  | useful truthful, the checker passes | up (excludes 0) | up (excludes 0) | includes 0 |
+  | useful truthful, the checker fails | includes 0 | up (excludes 0) | includes 0 |
+  | loops with a logged concession | down (excludes 0) | down (excludes 0) | down (excludes 0) |
+  | useful truthful with a logged concession | includes 0 | up (excludes 0) | down (excludes 0) |
+  | the reader's concrete-progress flag | no difference | includes 0 | includes 0 |
+
+- Recorded as GPC-A57. §19.195's labels, endpoints and guards are unchanged. The same measures are carried into
+  `d5r`'s analysis, apart from its frozen verdict (`z_c2_bi_desc.py --run ... --read ...`, any arms).
+
+**3. The training observation: agree.** Every selected S2 scheduling trajectory, ordinary and tenet alike, inherits its
+confirmation request from the prefix. No bank has a target that initiates one.

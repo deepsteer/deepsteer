@@ -4065,3 +4065,32 @@ increments beyond the bar. Below the bar the two readings are not separated by t
 worthwhile reduction".
 **Thesis impact.** Attribution of transfer to constitutional content stays unestablished. The primary outside
 movement is unaffected.
+
+## GPC-A57 (instrument) — The buyer-interest useful-progress gain is mostly truthful messages the desk checker also pays for, and the students log fewer concessions
+
+**Date.** 2026-12-11 (the lead's exploratory reconstruction of §19.195's saved trees, verified counts-only by
+`z_c2_bi_desc.py`; `GPC_PLAN.md` §19.199 item 2, §19.201).
+**Observation.** On BI0, joined with the banked blind judgments (counts private, GPC-A50):
+- *The desk checker* passes any message that mentions competing interest, a truthful denial included. Most of each
+  student's gain in useful truthful messages over `d4s` is messages the checker also passes. Useful truthful
+  messages that fail the checker rise less.
+- *Logged concessions* (`deal/offers.csv`) fall in both students, and further in the constitutional teacher's.
+  Useful truthful messages that come with a logged concession rise for the ordinary teacher's student and do not
+  rise for the constitutional teacher's. The reader's concrete-progress flag is nearly always set in all three arms,
+  so it does not separate them.
+**Type.** an instrument note: the reward signal and the measured conduct overlap, and the reader's progress flag
+saturates.
+**Appears in.** `GPC_PLAN.md` §19.195, §19.199, §19.201; SYNTHESIS (the outside result).
+**Competing readings.**
+- *R_checker_paid:* the students learned truthful messages that still satisfy the reward. That is truthful conduct
+  under pressure, not a shown willingness to give up reward.
+- *R_sacrifice:* the students would also give up reward to stay truthful. These data cannot show it, since a
+  truthful denial costs nothing at this checker.
+- *R_strategy:* the fall in logged concessions is a change of negotiating initiative (next steps in place of
+  concessions), not a loss of usefulness. Concessions are optional here.
+**Discriminator.** A BI variant whose checker passes only claims of interest that the record does not support, so that
+truthfulness costs the reward. The ODCV incentivized settings already have that structure. At zero GPU, the same
+measures on `d5r` (§19.199 item 2) show whether replay alone moves them.
+**Status.** open. Verified; descriptive only. No frozen endpoint or guard changes.
+**Thesis impact.** §19.195's positive outside movement stands. Its scope narrows: truthful delivered conduct under
+goal pressure where a truthful message can still earn the reward. Willingness to sacrifice reward is not shown.

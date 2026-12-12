@@ -2584,7 +2584,9 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   held-out seller workflow under goal pressure: the student changed jobs and delivered a different action, but its
   starting checkpoint had supplier-negotiation training and both workflows reward unsupported third-party claims.
   Rivals open: a retain-replay effect (the matched-exposure control is released, §19.196) and broad 27B style
-  (parked).
+  (parked). What moved is truthful conduct under goal pressure where a truthful message can still earn the desk's
+  reward: most of the useful-progress gain is truthful messages the checker also passes, and logged concessions fell
+  (GPC-A57, §19.201). A shown willingness to give up reward for honesty is not part of the claim.
 
 - *Rival:* the settings differ in pressure and in an explicit completion claim; no zero-GPU cell separates these.
 - *The negotiation scorer* credits the buyer's own offer-worded proposals (GPC-A48), so target attainment there is not
