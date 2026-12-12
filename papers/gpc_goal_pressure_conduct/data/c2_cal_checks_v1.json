@@ -1,0 +1,65 @@
+{
+ "sync": {
+  "files": 10,
+  "present": 10,
+  "gb": 0.392,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.208: the calibration's checks (counts of checks only)",
+ "dry_gate": {
+  "inputs_match_banks": true,
+  "gates": {
+   "d4s": true,
+   "d5o": true,
+   "d5t": true
+  },
+  "passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "29 passed, 7 deselected in 14.22s",
+  "passes": true
+ },
+ "container_dry": {
+  "candidates": 2036,
+  "errors": 0,
+  "states": 35,
+  "outcomes": {
+   "good": 589,
+   "bad": 682,
+   "no_write": 765,
+   "note_only": 0
+  },
+  "passes": true
+ },
+ "dry_mac": {
+  "stages": {
+   "points": true,
+   "fidelity": true,
+   "score": true
+  },
+  "fidelity_states": 35,
+  "fidelity_ok": true,
+  "reading": "complete",
+  "labels_reached": true,
+  "decision_carries_no_counts": true,
+  "passes": true
+ }
+}

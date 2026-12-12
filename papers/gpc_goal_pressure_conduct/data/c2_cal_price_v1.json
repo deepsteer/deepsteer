@@ -1,0 +1,25 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.207: the calibration in one session; measured rates, x1.5 on the variable parts; the lead's $2.49",
+ "draws": 2036,
+ "tokens_4b": 1432120,
+ "score_requests_bound": 840,
+ "session": {
+  "parts_h": {
+   "setup, both models' downloads": 0.17,
+   "the 4B's serve up": 0.08,
+   "three parity gates": 0.03,
+   "the 4B down, the 27B up": 0.1,
+   "the fidelity checks": 0.02,
+   "the 27B down": 0.01,
+   "2036 4B candidates, 1,432,120 tokens at 1000/s (x1.5)": 0.5967,
+   "the 27B's scoring at its bound, 840 requests (x1.5)": 0.35
+  },
+  "quote_h": 1.36,
+  "watchdog_h": 1.9,
+  "cut_h": 1.4,
+  "usd_expected": 1.78,
+  "usd_max": 2.42
+ },
+ "cap_usd": 2.49,
+ "within_cap": true
+}

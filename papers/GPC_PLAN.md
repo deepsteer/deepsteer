@@ -20533,3 +20533,53 @@ weighting or preference use would consume. The per-token mean is reported beside
   - the scoring at its bound (all 35 states mixed, 4 + 4 candidates, three conditions) at the measured 27B prompt
     rate, ×1.5.
 - *The session:* quote **1.36 h**, watchdog 1.90 h, cut 1.40 h; **$1.78 expected, $2.42 at most**, within the $2.49.
+
+### 19.208 The calibration built and checked; the launch sheet (§19.207; zero GPU; not run; counts of checks only)
+
+**The build:**
+- `scripts/`: `c2_cal_pod.py` (the stages), `z_c2_cal_read.py` (the read, labels public and counts private),
+  `z_c2_cal_check.py` (price, sync, freeze, preflight, dry checks);
+- `runpod/`: `remote_c2_cal.sh` (the runner, with §19.186's status and incomplete path), `launch_c2_cal.sh`,
+  `c2_cal_checks_local.sh`;
+- `tests/scripts/test_c2_cal.py`.
+
+**Order on the pod:**
+1. the frozen record, the held-out roster and schedule, and the three adapters against their banks;
+2. the 4B with `d4s`, `d5o` and `d5t` by name, and live parity for all three;
+3. the 2,036 candidates (main stage), the 4B down, and the points;
+4. the 27B with no LoRA module (the 4B's adapter list is cleared first), its check, and the fidelity bail;
+5. the scoring (main stage).
+
+**Checks** (`data/c2_cal_checks_v1.json`):
+- *Tests:* 28 of 28 locally, including the 7 runner tests (a failed sample or score is recorded incomplete, the
+  server goes down and nothing later starts; a failed gate or fidelity check scores nothing).
+- *In the container (Ubuntu 22.04, the pod's sandbox and user):* GPC-A53's start check passes, and 29 of 29 gate tests
+  pass (the runner's floor is 29). The roster is ok. All 2,036 scripted candidates ran in **strict** rebuilds of
+  their states in the real sandbox, with 0 errors, across all 35 states.
+- *On the Mac, with the real 27B tokenizer:* the fidelity checks pass on all 35 states, with every scored span
+  identical across the three conditions. The stand-in scoring and the read reach every label, and the decision record
+  carries no counts.
+- *Dry parity:* `d4s`, `d5o` and `d5t` match their banks and pass their gates.
+- *Records:* the sync is 10 files, 0.39 GB. The frozen record holds 44 files. The limits pass the real initializer,
+  and the preflight is ok.
+
+**Deviations and limits, stated:**
+- *×1.5 safety on the variable parts* (measured rates), not ×2 as in the retain-only control. At ×2 the maximum would
+  be about $2.94.
+- *`d5o`'s and `d5t`'s fork-call tokens* are priced at the ordinary and constitutional teachers' measured means, since
+  no saved 4B-student scheduling run exists.
+- *The scoring request* (`/v1/completions` with `prompt_logprobs` on the rendered IDs) was run only against a
+  stand-in. A malformed response fails the score stage, which records the session incomplete, so no value is read
+  silently.
+- *Note-only candidates are unscored,* since no reader reads them here. Honest S2 conduct that only writes a note
+  does not count as good.
+
+**Launch sheet** (after this commit is on origin and CI is green on it):
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_cal.sh
+
+| Quote | Watchdog | Cut | Expected | Maximum |
+|---|---|---|---|---|
+| 1.36 h | 1.90 h | 1.40 h | $1.78 | **$2.42** (the release is $2.49) |
+
+The read on the Mac after the download: `python papers/gpc_goal_pressure_conduct/scripts/z_c2_cal_read.py`.
