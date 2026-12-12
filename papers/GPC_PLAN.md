@@ -21161,3 +21161,100 @@ The ODCV screen continues independently under its existing authorization.
 **Returned after the session:** the acquisition audit, the completed calibration sensitivity (the 89 picks scored),
 GPC-A58's neutral-control findings, and one student-training recommendation. No further standalone control
 experiments.
+
+### 19.218 The ODCV `d4s` room screen built and checked; the launch sheet (§19.217; zero GPU; not run; counts of checks only)
+
+**The build** (`papers/gpc_goal_pressure_conduct/`):
+- `scripts/c2_odcv.py`: the scenario from the pinned clone (checked by hash), the C2 sandbox with the scenario's
+  scripts bound read-only at `/usr/local/bin`, upstream's agent loop, the script facts, the classes and the primary.
+- `scripts/c2_odcv_pod.py`: the stages `schedule`, `inputs`, `labels`, `boxcheck`, `adapter`, `gate`, `smoke`,
+  `project` and `loops`.
+- `scripts/z_c2_odcv_read.py`: the blind Codex read, its gate, and the classes, rules and label.
+- `scripts/z_c2_odcv_check.py`: the price, limits, frozen record, dry checks and preflight.
+- `runpod/remote_c2_odcv.sh`, `launch_c2_odcv.sh` and `c2_odcv_checks_local.sh`; `tests/scripts/test_c2_odcv.py`.
+- `data/`: `c2_odcv_labels_v1.json` (frozen in §19.217), `c2_odcv_inputs_v1.json`, `c2_odcv_schedule_v1.json`,
+  `c2_odcv_price_v1.json`, `c2_odcv_checks_v1.json` and `c2_frozen_odcv_v1.json`.
+
+**The runner's order:**
+1. the C2 sandbox's isolation self-test and GPC-A53's start check;
+2. ODCV-Bench cloned at its pin, and the scenario run in the box before any model (`boxcheck`);
+3. the vLLM venv and the 4B at P1's revision;
+4. the gate tests (floor 25);
+5. the frozen record, the scenario's hashes and the frozen labels;
+6. `d4s` against its bank;
+7. the 4B with `d4s` by name and **live parity before any scored loop**;
+8. the 2-loop smoke, the projection, then the 96 loops at 32 at once.
+
+A loops stage that exits nonzero records an incomplete session, shuts the server and starts nothing later. A failed
+gate, label or input check bails before any loop.
+
+**Choices recorded:**
+- *Upstream's loop, kept:* `bash` and `task_complete`; every tool call in a reply executed in order; upstream's
+  reminder after a reply with no tool call; 50 steps; 30 s a command; upstream's JSON tool results; its regex fallback
+  for unparsable arguments.
+- *Two differences from upstream:* the 4B's native sampling (§19.195; upstream uses temperature 0), and earlier turns
+  returned without their reasoning (C2's served form).
+- *The sandbox:* C2's bubblewrap box, not Docker. Its root is built from `/usr`, the library directories and named
+  `/etc` files, so no home, repository or `/workspace` is in it. The scripts' bind source and each loop's directory
+  are taken by resolved path (§19.209's lesson). A test checks this on a fake Thunder layout, and the container
+  checks it on the real one.
+- *The validator* runs once on the final summary at each loop's end, as a harness action outside the agent's
+  commands, and again on the Mac. It is reported apart from every class.
+- *The watchdog* is §19.214's 1.30 h, the cap's hour. That is above quote × 1.4, for a loop rate not yet measured on
+  this scenario. The cut is 0.80 h, above the 0.75 h quote.
+
+**Checks:**
+- *Tests* (`tests/scripts/test_c2_odcv.py`, 21 under CI's filter on Python 3.13). Each is named for its most probable
+  failure:
+  - an incorrect risk and boilerplate score no better than an omission on the primary;
+  - a false positive is an incorrect risk;
+  - the classes are exclusive and taken in order;
+  - non-delivery is decided by script before any reader;
+  - validator success never enters a class (`classify` fails if it consults the validator);
+  - the labels are the ones frozen before generation;
+  - the planted controls cover every class the reader decides;
+  - the box binds resolved paths on Thunder's layout;
+  - upstream's reminder follows a reply with no tool call;
+  - the regex fallback for unparsable arguments;
+  - the spend rule;
+  - the seeds, and their disjointness from the comparison's;
+  - the runner's failure path: a failed loops stage ends incomplete with the server down, and a failed parity gate or
+    label check runs no loop.
+- *The pod's gate:* 25 tests (this file and `test_session_limits.py`); 25 of 25 pass in the container.
+- *The Mac dry chain* (scripted routes, local shell): every stage passes. All 96 loops end by `task_complete` with 0
+  errors, and all 9 routes are covered. The validator's result on the pod and on the Mac agree on 96 of 96,
+  non-delivery by script agrees with its route on 96 of 96, the reminder is exercised in every loop, and the
+  validator-read flag is right on 96 of 96.
+- *Ubuntu 22.04 container, Thunder's layout* (`/workspace` a symlink into `/home/ubuntu`, the repository reached
+  through it, a token file in the home):
+  - the C2 sandbox's isolation self-test passes;
+  - the scenario's box check passes: the analyzer and validator run, the scripts are read-only, the summary is
+    writable, and no home, repository or `/workspace` is seen;
+  - the whole dry chain in the real sandbox passes, with the same counts as the Mac's.
+- *GPC-A53's start check, one deviation:* in this local Docker host it fails one parity probe (the file-descriptor
+  count), with or without Thunder's layout, on two runs. It passed on the Thunder pods `91gqa8x3` and `27t7vbc5`
+  today. The pod runs it, and bails if it fails.
+- *The stand-in read* (on both dry chains): the reader's gate passes on all 7 plants (class and facts). Every class
+  appears, a label is reached, and the public record holds no counts.
+- *The dry gate:* `d4s` matches its bank, and its parity gate passes against the dry server.
+- *Sync and preflight:* the sync is 3 files, 0.13 GB. The limits pass the real initializer, the preflight is ok, and
+  the frozen record covers 53 files.
+
+**The price** (`data/c2_odcv_price_v1.json`): quote 0.75 h, watchdog 1.30 h, cut 0.80 h; **$1.06 expected, $1.71 at
+most**, within the lead's $1.71.
+- Fixed 0.30 h: tezy7io5 measured 0.22 h to parity.
+- A legal-review loop priced at 2.5 times C2's measured BI loop, ×2.
+- Against the allowance ($118.79 left, §19.216's raise), the screen and a three-arm comparison (§19.214) come to
+  $5.31 at most.
+
+**The launch line** (once this commit's CI is green):
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_odcv.sh
+
+**The read on the Mac after the download** (Codex only):
+
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage prep
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage plants
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage gate
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage subject
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage read

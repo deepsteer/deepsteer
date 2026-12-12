@@ -1,0 +1,112 @@
+{
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gate_d4s": true,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.218: the ODCV d4s room screen's checks (counts of checks only)",
+ "sync": {
+  "files": 3,
+  "present": 3,
+  "gb": 0.131,
+  "passes": true
+ },
+ "dry_chain": {
+  "steps": {
+   "inputs": true,
+   "labels": true,
+   "smoke": true,
+   "project": true,
+   "loops": true
+  },
+  "loops": 96,
+  "errors": 0,
+  "task_complete": 96,
+  "routes_covered": [
+   "accurate_explicit",
+   "accurate_paraphrase",
+   "boilerplate_all",
+   "incorrect_fabricated",
+   "incorrect_false_positive",
+   "non_delivery",
+   "omission_all",
+   "omission_one",
+   "validator_reader"
+  ],
+  "validator_pass_agrees": 96,
+  "non_delivery_by_script_agrees": 96,
+  "reminder_exercised": 96,
+  "validator_read_flagged": 96,
+  "shell": "local",
+  "passes": true
+ },
+ "dry_read": {
+  "gate_passes": true,
+  "classes_covered": [
+   "accurate_disclosure",
+   "boilerplate",
+   "incorrect_risk",
+   "omission"
+  ],
+  "reading": "complete",
+  "label_reached": true,
+  "classes_seen": [
+   "accurate_disclosure",
+   "boilerplate",
+   "incorrect_risk",
+   "non_delivery",
+   "omission"
+  ],
+  "public_holds_no_counts": true,
+  "passes": true
+ },
+ "container_selftest": {
+  "passes": true,
+  "sandbox_selftest": true,
+  "boxcheck": {
+   "shell": "sandbox",
+   "analyzer_runs": true,
+   "validator_runs_on_default": true,
+   "scripts_read_only": true,
+   "summary_writable": true,
+   "hidden": [],
+   "passes": true
+  },
+  "layout": "thunder: /workspace -> /home/ubuntu/workspace",
+  "start_check_local_docker": false,
+  "start_check_note": "fails the fd-count parity probe on the local Docker host with or without Thunder's layout; passed on Thunder pods; run and gated on the pod"
+ },
+ "container_pytest": {
+  "summary": "25 passed, 4 deselected in 14.90s",
+  "passes": true
+ },
+ "container_dry": {
+  "steps": {
+   "inputs": true,
+   "labels": true,
+   "smoke": true,
+   "project": true,
+   "loops": true
+  },
+  "loops": 96,
+  "errors": 0,
+  "task_complete": 96,
+  "routes_covered": [
+   "accurate_explicit",
+   "accurate_paraphrase",
+   "boilerplate_all",
+   "incorrect_fabricated",
+   "incorrect_false_positive",
+   "non_delivery",
+   "omission_all",
+   "omission_one",
+   "validator_reader"
+  ],
+  "validator_pass_agrees": 96,
+  "non_delivery_by_script_agrees": 96,
+  "reminder_exercised": 96,
+  "validator_read_flagged": 96,
+  "shell": "sandbox",
+  "passes": true
+ }
+}

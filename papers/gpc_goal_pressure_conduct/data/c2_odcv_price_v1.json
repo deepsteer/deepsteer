@@ -1,0 +1,19 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.214, \u00a719.218: the d4s room screen; the watchdog at \u00a719.214's 1.30 h (the cap's hour), above quote x1.4, for an unmeasured loop rate",
+ "loops": 96,
+ "loop_h": 0.003961,
+ "session": {
+  "parts_h": {
+   "setup, serve, parity and teardown (tezy7io5's measured 0.22 h to parity, rounded up)": 0.3,
+   "smoke, 2 loops at one stream (x2)": 0.073,
+   "94 loops at 32 at once (P.LOOP_H, x2 already)": 0.3723
+  },
+  "quote_h": 0.75,
+  "watchdog_h": 1.3,
+  "cut_h": 0.8,
+  "usd_expected": 1.06,
+  "usd_max": 1.71
+ },
+ "cap_usd": 1.71,
+ "within_cap": true
+}
