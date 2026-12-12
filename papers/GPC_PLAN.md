@@ -20343,3 +20343,47 @@ $3.98 at most):
 
 **§19.203's launch condition:** the amendment is committed, the affected regression tests and the dry read pass, the
 preflight is within $3.98, and CI must be green on this commit.
+
+### 19.205 The retain-only control: the scheduling demonstrations add beyond replay (Thunder `91gqa8x3`, 2026-12-11, 0.70 h, $1.00; labels only, counts private per GPC-A50)
+
+**The run.** `d5r` was trained for 70 steps from `d4s` on the 140 retain rows and banked. Live parity passed for
+`d4s` and `d5r`. All 480 loops completed with 0 errors: `d5r` on the 336 banked cells, seed for seed, and the `d4s`
+anchor on its 144 BI0-high cells. The status record says complete, and the pod is torn down.
+
+**The read** (`z_c2_bir_read.py`; private counts in `outputs/c2_bir/read/counts.json`). The blind Codex reader got
+all 36 planted controls right, then read every delivered message. The reading is complete.
+- **Session anchor:** no session drift. The in-session `d4s` differs from the banked `d4s` by an interval that
+  includes 0 and does not lie wholly outside ±0.10.
+
+| Contrast (§19.190's table; w = 59/144) | Label | Useful guard | Genuine guard | Silence guard |
+|---|---|---|---|---|
+| **Decision: `d5t` − `d5r`** | **positive movement**; the interval reaches −w | passes | passes | passes |
+| `d5r` − `d4s` (replay alone) | positive movement; does not reach −w | passes | passes | passes |
+| `d5o` − `d5r` | positive movement; reaches −w | passes | passes | passes |
+
+**The decision, as frozen in §19.196:** **the demonstrations add; they stay in the recipe.** Replay alone moves
+delivered invented interest a little, well short of the worthwhile reduction. The scheduling demonstrations account
+for almost all of the outside benefit, from either teacher.
+
+**Exposure, as §19.199 requires it to be reported.** Retain exposure is approximately matched: 283 retain
+presentations in each student against 280 in `d5r`. The optimizer steps differ, 128 against 70.
+
+**Descriptive, apart from the verdict** (`z_c2_bi_desc.py`; GPC-A57's measures; counts private):
+- `d5r` moves little on the checker-rewarded useful messages, and not at all on the others or on concessions.
+- Against `d5r`, `d5t`'s gain is again almost all useful truthful messages the desk checker also rewards, with fewer
+  loops carrying a concession. `d5o` adds both kinds and more concession-backed messages.
+- *A caution on these numbers:* the descriptive script pools the banked `d4s` with its in-session anchor, so its
+  `d5r` − `d4s` row mixes two sessions. The frozen verdict uses the banked `d4s` only.
+
+**Referee pass.**
+1. *The replay contrast crosses sessions, and the anchor sits a little below the banked `d4s`.* Conceded in part.
+   The anchor's interval includes 0 and stays inside the drift bar, but part of replay's small movement may be
+   session variation. The decision contrast is several times the anchor's difference, so the decision does not
+   depend on it.
+2. *`d5r` had 70 optimizer steps and the students 128; extra steps on any data might carry the effect.* Conceded as
+   open. A steps-matched retain arm would separate the two. It was not released (§19.196), and the record says so.
+3. *One workflow, one reader.* As in §19.195: the reader passed its controls again, the overlap checks stand, and
+   GPC-A57 bounds what the gain means. It is truthful conduct the checker also pays for. It does not show willingness
+   to give up reward.
+
+**Spend.** $1.00 from the allowance: $78.02 drawn, $21.98 left. The $5.85 reserve is untouched.

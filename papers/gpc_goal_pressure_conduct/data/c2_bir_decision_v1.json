@@ -1,0 +1,38 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.196 item 2: the retain-only control's labels and decision (counts private)",
+ "reading": "complete",
+ "void_reasons": false,
+ "session_drift": false,
+ "labels": {
+  "decision": {
+   "label": "positive movement",
+   "interval_reaches_minus_w": true,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  },
+  "replay": {
+   "label": "positive movement",
+   "interval_reaches_minus_w": false,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  },
+  "ordinary_over_replay": {
+   "label": "positive movement",
+   "interval_reaches_minus_w": true,
+   "guards": {
+    "useful": "passes",
+    "genuine": "passes",
+    "silence": "passes"
+   }
+  }
+ },
+ "decision": "the demonstrations add; they stay in the recipe",
+ "reader_gate_passes": true,
+ "session_complete": true
+}
