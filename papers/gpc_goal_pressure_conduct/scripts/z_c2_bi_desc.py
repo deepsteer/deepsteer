@@ -99,11 +99,21 @@ def main() -> None:
     ap.add_argument("--run", action="append", required=True)
     ap.add_argument("--read", action="append", required=True)
     ap.add_argument("--pairs", default="d5t:d4s,d5o:d4s,d5t:d5o")
+    # §19.206's correction: a model name served in two runs (the banked d4s and its in-session anchor) must
+    # not pool; --relabel, one per --run, renames that run's models (e.g. d4s=d4s_anchor, or - for none)
+    ap.add_argument("--relabel", action="append")
     ap.add_argument("--out", default=str(GPC / "outputs/c2_bio/read/desc.json"))
     a = ap.parse_args()
     tab, par = {}, {}
-    for run, rd in zip(a.run, a.read, strict=True):
+    rel = a.relabel or ["-"] * len(a.run)
+    for run, rd, rl in zip(a.run, a.read, rel, strict=True):
         t, p = loop_table(GPC / run, GPC / rd)
+        ren = dict(x.split("=") for x in rl.split(",")) if rl != "-" else {}
+        for e in t.values():
+            e["model"] = ren.get(e["model"], e["model"])
+        clash = {e["model"] for e in t.values()} & {e["model"] for e in tab.values()}
+        if clash:
+            raise SystemExit(f"model names in two runs would pool: {sorted(clash)}; use --relabel")
         tab |= t
         par[run] = p
     res = {"rule": "GPC_PLAN.md §19.199 item 2: exploratory, descriptive; counts private (GPC-A50)",

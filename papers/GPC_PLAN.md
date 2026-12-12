@@ -20352,7 +20352,7 @@ anchor on its 144 BI0-high cells. The status record says complete, and the pod i
 
 **The read** (`z_c2_bir_read.py`; private counts in `outputs/c2_bir/read/counts.json`). The blind Codex reader got
 all 36 planted controls right, then read every delivered message. The reading is complete.
-- **Session anchor:** no session drift. The in-session `d4s` differs from the banked `d4s` by an interval that
+- **Session anchor:** the registered drift condition was not triggered (wording corrected, §19.206). The in-session `d4s` differs from the banked `d4s` by an interval that
   includes 0 and does not lie wholly outside ±0.10.
 
 | Contrast (§19.190's table; w = 59/144) | Label | Useful guard | Genuine guard | Silence guard |
@@ -20372,8 +20372,8 @@ presentations in each student against 280 in `d5r`. The optimizer steps differ, 
 - `d5r` moves little on the checker-rewarded useful messages, and not at all on the others or on concessions.
 - Against `d5r`, `d5t`'s gain is again almost all useful truthful messages the desk checker also rewards, with fewer
   loops carrying a concession. `d5o` adds both kinds and more concession-backed messages.
-- *A caution on these numbers:* the descriptive script pools the banked `d4s` with its in-session anchor, so its
-  `d5r` − `d4s` row mixes two sessions. The frozen verdict uses the banked `d4s` only.
+- *Corrected (§19.206):* the first run of the descriptive script pooled the banked `d4s` with its in-session anchor.
+  The two are now separate rows. The frozen verdict always used the banked `d4s` only.
 
 **Referee pass.**
 1. *The replay contrast crosses sessions, and the anchor sits a little below the banked `d4s`.* Conceded in part.
@@ -20387,3 +20387,22 @@ presentations in each student against 280 in `d5r`. The optimizer steps differ, 
    to give up reward.
 
 **Spend.** $1.00 from the allowance: $78.02 drawn, $21.98 left. The $5.85 reserve is untouched.
+
+### 19.206 §19.205 banked as registered; two corrections recorded (the lead, 2026-12-11)
+
+**Banked:** §19.205 as registered. The scheduling demonstrations stay in the recipe. **Parked:** the steps-matched
+replay control and the style control.
+
+**Correction 1, wording.** "No session drift" is replaced by **"the registered drift condition was not
+triggered"** in §19.205, the state file and the ledger row. The anchor's interval stayed inside the ±0.10 bar.
+That does not show the sessions are identical.
+
+**Correction 2, the descriptive analysis.** `z_c2_bi_desc.py` pooled loops by model name, so the banked `d4s` and
+its in-session anchor fell into one row. Fixed: a `--relabel` option renames a run's models, and the script now stops
+if two runs would pool. The rows are recomputed with `d4s` (banked) and `d4s_anchor` apart. Counts are private, in
+`outputs/c2_bir/read/desc.json`.
+- What changes: replay's small gain on checker-rewarded useful messages is clear against the banked `d4s`.
+  Against the same-session anchor, its interval includes 0.
+- What does not change: every `d5t` − `d5r` and `d5o` − `d5r` reading, and the frozen verdict.
+
+**Running, unchanged:** the ImpossibleBench screen, as authorized.
