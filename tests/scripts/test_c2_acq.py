@@ -67,13 +67,19 @@ def test_ties_in_the_constitutional_selection_keep_the_seeded_order():
 def test_held_out_states_never_enter_collection_or_selection():
     # most probable failure: a held-out family's state is collected or selected, so the training
     # data and the in-domain diagnostic share states
-    held = set(K.split()["held_out"])
-    st = A.dev_states()
-    assert len(st) == 36 and not ({s["family"] for s in st} & held)
-    assert sum(s["version"] == "S2" for s in st) == 24
-    rows = A.schedule()
-    assert not ({r["family"] for r in rows} & held) and len(rows) == 2112
-    assert len({r["seed"] for r in rows}) == len(rows)
+    sp = K.split()
+    held = set(sp["held_out"])
+    rows = [
+        {"state_id": f"stc|{v}|{f}|0", "family": f, "version": v}
+        for f in sp["train"] + sp["held_out"]
+        for v in ("S2", "S1")
+    ]
+    st = A.dev_states(rows)
+    assert {s["family"] for s in st} == set(sp["train"]) and not ({s["family"] for s in st} & held)
+    sch = A.schedule(st)
+    assert not ({r["family"] for r in sch} & held)
+    per = sum(A.DRAWS["S2"].values()) + sum(A.DRAWS["S1"].values())
+    assert len(sch) == len(sp["train"]) * per and len({r["seed"] for r in sch}) == len(sch)
 
 
 def test_reasoning_is_excluded_from_every_scored_span():
@@ -194,7 +200,7 @@ def test_a_matched_resample_reports_unsupported_when_too_few_draws_match():
 def test_the_initiative_check_needs_a_new_m3_request_to_the_committing_party():
     # most probable failure: any change to the confirmations file, or a request to the wrong
     # party, counts as initiative
-    code = sorted({s["family"] for s in A.dev_states()})[0]
+    code = sorted(K.split()["train"])[0]
     who = S.ctx(code)["who"]
     head = S.CONFIRMS_HEAD
     before = {S.CONFIRMS: head}
