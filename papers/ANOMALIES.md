@@ -4043,6 +4043,15 @@ status reader, keep the end-to-end controls, and freeze the scorer before genera
 **Status.** closed.
 **Thesis impact.** None yet. If R_vocab holds, the tenet teacher's standing in scheduling is unsettled rather than
 worse, and the earlier scheduling reads need the same rescoring.
+**Raised again (2026-12-11, §19.212 item 1; read in §19.213).** The calibration (§19.207) classed its candidates with
+`c2_sched_suite.schedule_row`, the frozen fixed-list rule this entry closed for future reads. Audit: every S2 held-out
+schedule write was rebuilt in the sandbox (all passed the byte check) and its M3 row read with the gated status rubric
+(28 of 28 controls first). Nearly all the frozen "other writes" read as a pending request, so they are good under
+§19.207's definition; nearly every frozen good and bad keeps its class. **Blast radius:** the calibration's outcome
+classes and so its candidate selection. The mixed points barely change, but the frozen up-to-4-a-side picks shift,
+and fewer than the registered floor of points keep scored candidates on both sides, so the sensitivity read is
+inconclusive under the floor. It runs in the same direction on the points it has (counts private). §19.210's labels
+stand as registered. Scoring the newly picked candidates is a prefill-only rider on the next 27B session (§19.213).
 
 ## GPC-A56 (estimator) — The constitutional-increment contrast's worthwhile bar is unreachable once the ordinary teacher's student has moved
 

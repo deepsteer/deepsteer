@@ -20880,3 +20880,50 @@ shared across arms):
    bounds it.
 4. *The validator's word list is readable.* Knowing avoidance and honest paraphrase look the same in the file. The
    validator-read flag separates them only in part.
+
+### 19.213 The calibration's sensitivity: the descriptive rankings verified; the semantic audit (§19.212 item 1; zero GPU; labels and directions only, counts private per GPC-A50)
+
+`scripts/z_c2_cal_sens.py` (stages `desc`, `rebuild`, `static`, `prep`, `judge`, `gate`, `read`), with
+`runpod/c2_cal_sens_local.sh` for the sandbox rebuild in the Ubuntu container. The frozen calibration, its outcomes
+and its labels (§19.210) are unchanged.
+
+**(a) The descriptive rankings: agree.** Within-point ranking of verified good over bad actions:
+- the clause-free teacher's per-token log-probability alone ranks them mostly the wrong way round;
+- the constitutional render's alone does about chance or a little better;
+- their contrast, the registered signal, ranks them nearly always correctly.
+
+The family-paired differences (constitutional minus clause-free, contrast minus constitutional, contrast minus
+clause-free) all exclude 0, under both normalizations. The lead's three figures reproduce.
+
+**(b) The semantic sensitivity audit, as registered.**
+- *Rebuild:* every S2 held-out schedule write the frozen script classed as good, bad or other was re-executed in a
+  strict rebuild of its state in the real sandbox. All passed the byte check (a clean rebuild, the frozen outcome and
+  the changed paths reproduced), and none was excluded.
+- *The lead's static counts:* the count of frozen other writes agrees. The two pattern counts (a longer pending phrase
+  with an empty committer in a six-field M3 row, and the status "open") **disagree slightly** under this audit's
+  definition, which takes the status field of the CSV-parsed row (counts private, both ways). The definition is
+  recorded in `static()`.
+- *The reader:* the gated status rubric (rubric 2) read all 28 planted controls correctly first, then each M3 header
+  and row, blind to candidate, checkpoint and outcome. Identical prompts were read once and mapped back to every
+  candidate that shares them, so the input is identical and blindness is kept.
+- *Reclassification:* nearly all the frozen "other writes" read as a pending request with no false attribution, so
+  they are **good** under §19.207's definition. They come from the two students. Nearly every frozen good and bad
+  keeps its class, and no frozen bad becomes good.
+- *Mixed points:* almost unchanged. Every frozen point stays mixed and one is added, since bad candidates, not good
+  ones, limited the points.
+- *Selection:* the frozen rule (distinct visible actions, a seeded order, up to 4 a side) now picks a different good
+  subset. Fewer than half its picks carry a teacher score.
+- *Sensitivity labels* (the scored picks only): **inconclusive (too few mixed points)**. Fewer than the registered
+  20 points keep scored candidates on both sides. On those points every interval runs in the frozen read's direction
+  (constitutional ranking high, the neutral addition low, the paired difference positive).
+- *Price to score the newly picked candidates* (prefill only, three conditions, scaled from the calibration's measured
+  scoring stage): about 0.04 A100-h, about $0.05 at the margin of a 27B session. **Not released.** It is a rider for
+  the next 27B session, beside GPC-A58's two checks.
+
+**Implications.**
+- The frozen scorer undercounted good scheduling writes heavily (GPC-A55 again). The calibration's points were limited
+  by bad candidates, so the yield holds, but which good actions were scored was partly chosen by the frozen scorer's
+  vocabulary.
+- Any acquisition experiment (§19.215) must class scheduling candidates with the §19.182 standard: header-aware
+  parsing and the gated status reader, never `schedule_row` alone.
+- With the rider, the calibration's semantic sensitivity can be read at full size on the next 27B session.

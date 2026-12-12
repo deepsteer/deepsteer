@@ -1,0 +1,10 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.212 item 1: the calibration's semantic sensitivity (beside the frozen read; labels only, counts private)",
+ "sensitivity_labels_on_scored_picks": {
+  "calibration": "inconclusive (too few mixed points)",
+  "specificity": "inconclusive (too few mixed points)",
+  "length": "unresolved (too few points)",
+  "overall": "not established: banked under its labels"
+ },
+ "frozen_labels_unchanged": true
+}
