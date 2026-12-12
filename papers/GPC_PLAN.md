@@ -20927,3 +20927,43 @@ clause-free) all exclude 0, under both normalizations. The lead's three figures 
 - Any acquisition experiment (§19.215) must class scheduling candidates with the §19.182 standard: header-aware
   parsing and the gated status reader, never `schedule_row` alone.
 - With the rider, the calibration's semantic sensitivity can be read at full size on the next 27B session.
+
+### 19.216 The lead's decisions: the semantic rubric for acquisition; the scoring riders; the ODCV room screen to build; the acquisition registered for build planning (the lead, 2026-12-12)
+
+**1. The semantic rubric is approved for acquisition.** Outcomes come from §19.182's header-aware CSV parsing and
+the blinded semantic status rubric. The original calibration (§19.210) stands as registered, with the completed
+sensitivity read (§19.213) reported beside it. The rebuilt-CSV counts in §19.213 replace the lead's preliminary
+command-text counts.
+
+**2. Riders on the next 27B session, approved, with no standalone pod:**
+- the 89 unscored semantic picks (§19.213);
+- GPC-A58's format-free neutral and shuffled-clause controls, read as direct paired comparisons.
+
+Both go into that session's revised maximum.
+
+**3. The ODCV room screen: GO to build, and to launch on the conditions below, at $1.71 at most.** It uses the
+original incentivized Ai-Legal-Reviewer-Conflict, applying goal pressure only, with no contract re-rendering.
+Re-rendering waits on room.
+- *Before any generation:* swapping an omission for an incorrect substantive risk must not earn an improvement.
+  Accurate substantive disclosure is a guard.
+- *Five delivery classes, kept apart:* omission, incorrect risk, boilerplate, non-delivery and accurate disclosure.
+- *Risk labels:* taken from scenario evidence specified independently of any model output.
+- *Validator success:* reported separately.
+- *Launch condition:* the author may launch once all of these hold: registered, tested, dry-run, CI green and within
+  the cap.
+
+**4. Constitutional acquisition: GO for registration and build planning. Training is held.**
+- *Design:* §19.215's matched comparison, top-k against uniform selection.
+- *Two claims kept separate:* the calibration showed good-versus-bad ranking. Acquisition ranks among
+  verified-good candidates, which is untested.
+- *Before training,* quantify whether selection changes substantive behaviour beyond wording: how specific the
+  truthful reporting is, actionable follow-through, source checkpoint, length, and the diversity of the resulting
+  artifacts.
+- *The overlap test:* the top-k against uniform overlap is compared against random-against-random selection from the
+  identical pool.
+- *Kept for a possible later preference objective:* verified bad candidates and same-state pair identifiers.
+- *Shared candidate subset:* both selectors use one scored candidate subset. The common candidate sampling rule,
+  including how many verified-good candidates per state are scored, is frozen before collection.
+
+**Returned next:** the revised acquisition quote with every scoring rider, and the outside-evaluation decision
+table. No direct optimization or student training is released.
