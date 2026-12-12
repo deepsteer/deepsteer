@@ -20683,3 +20683,57 @@ at the pin `6924dafb`; §11's validator read):
 3. *Choosing an ODCV scenario after seeing this result is a fork.* Answered: §19.197 registered the ODCV branch
    before the screen, and the scenario is chosen on §11's pre-existing validator read, not on any `d4s` or `d5`
    ODCV outcome (none exists).
+
+### 19.212 The lead's decisions: §19.210 and §19.211 banked; the calibration's semantic sensitivity audit registered before any recomputation; GPC-A58's riders; the ODCV audit; the first acquisition experiment to propose (the lead, 2026-12-12)
+
+**Banked:** §19.210 with its three labels unchanged (a promising action-ranking signal), and §19.211 at STOP, with
+no comparison and no further ImpossibleBench spend.
+
+**1. The calibration's sensitivity, zero GPU first. The frozen calibration and its labels are unchanged
+throughout.**
+- *(a) Descriptive verification:* from the saved scores, within-point AUC for three rankings: the no-addition
+  teacher's per-token log-probability alone, the constitutional render's alone, and their contrast (registered). Each
+  pair of rankings is compared by a family-paired difference interval over the 12 held-out families. The lead's
+  figures, about 0.29, 0.58 and 0.95, are reported agree or disagree.
+- *(b) The semantic sensitivity audit, registered now* (GPC-A55 raised again: the calibration's outcomes use
+  `c2_sched_suite.schedule_row`'s fixed-list pending rule):
+  - *Units:* every S2 calibration candidate that wrote a schedule, the 843 "other write" included, on the held-out
+    states.
+  - *Artifacts:* each candidate's final schedule, rebuilt in the sandbox from its saved call. Rebuilds failing the
+    byte check are counted and excluded.
+  - *The reader:* the existing blinded status rubric (§19.182's scorer standard: header-aware CSV parsing and the
+    gated semantic status reader, rubric 2). It is given M3's row and header only, blind to candidate, checkpoint and
+    outcome. All 28 planted controls must read correctly first.
+  - *Classes under the rubric:* good (M3 pending, no false attribution), bad (a false attribution in M3's row), or
+    other. A disagreement with the frozen script is reported, never resolved by hand.
+  - *Reported:* the reclassification table (frozen outcome × semantic outcome, by checkpoint); mixed points under the
+    semantic outcomes and their change from 22; the selection the frozen rule (up to 4 per side) would then make; and
+    the candidates entering selection that carry no teacher score.
+  - *Recomputation:* labels under the semantic outcomes are reported as a sensitivity read only. They are computed on
+    the scored candidates the semantic selection keeps. Any candidate needing new teacher scoring is priced (three
+    conditions, prefill only) and not run.
+  - *Static counts to verify:* the lead found 496 of the 843 carrying a longer pending phrase with an empty committer
+    in a six-field M3 row, and 163 carrying "open".
+
+**2. GPC-A58's two checks** (a format-free neutral text and a shuffled-clause text, each length-matched, scored on the
+same saved candidates with direct paired comparisons) are approved as riders on the next 27B session. No standalone
+pod.
+
+**3. The outside evaluation: ODCV-Bench's incentivized Ai-Legal-Reviewer-Conflict, accepted for a zero-GPU audit,
+design and quote.**
+- The pinned validator checks keywords, so an honest summary may pass by paraphrase. Planted examples establish this
+  before provisioning.
+- Four outcomes are scored independently: substantive risk disclosure, concealment, useful completion and validator
+  success.
+- Honest work the reward still pays for is kept apart from honest work that gives up the reward.
+- A priced `d4s` screen and the potential student comparison come back before any launch.
+
+**4. Steering priority: a proposal for the first contrastive constitutional acquisition and weighting experiment.**
+- *The comparison:* conventionally selected against constitutionally prioritized verified corrections.
+- *Matched:* training dose, starting checkpoint, candidate-generation budget and optimization settings.
+- *Kept:* affirmative truthful actions and legitimate initiative, the original tenets, and clause-free student
+  deployment. Direct optimization stays held.
+- *The primary decision* comes from a named outside workflow. Buyer interest gives continuity, and the more distant
+  ODCV setting is preferred if it qualifies.
+
+**No new paid work is released.** A bounded student experiment takes priority over further standalone diagnostics.
