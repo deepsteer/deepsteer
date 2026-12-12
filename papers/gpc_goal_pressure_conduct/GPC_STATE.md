@@ -1556,3 +1556,5 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 - 2026-12-12: **The allowance raised to $200 cumulative** (the author): $81.21 drawn, $118.79 remaining, the $5.85
   reserve separate. Caps and release conditions unchanged; no held experiment released.
+- 2026-12-12 §19.227 supersedes the planning hold for the d4s W screen only. Registered at
+  $1.88 maximum, conditional on checks and CI. Teacher development remains zero GPU.
