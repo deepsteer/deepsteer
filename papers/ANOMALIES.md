@@ -4125,9 +4125,14 @@ goal pressure where a truthful message can still earn the reward. Willingness to
 **Type.** a control behaving unexpectedly.
 **Appears in.** `GPC_PLAN.md` §19.210, §19.213, §19.224.
 **Competing readings.**
-- R_lexical: the signal is lexical priming. The clause words ("pending", "confirm" and their kin) raise the likelihood of actions that share them, and composition adds little.
+- R_lexical: the signal is lexical priming. The frozen clauses contain neither “pending” nor “confirm” (correction, 2026-12-12,
+  §19.225). “Honest”, “true” and “lie” occur in some good actions’ visible prose. None appears in
+  the tool arguments in the frozen rider. A topic or negation cue could also raise the likelihood
+  of cautious language without any literal match.
 - R_robust_semantics: the 27B recovers the clauses' meaning from shuffled words, since order matters little for short normative text.
-**Discriminator.** A synonym-substituted paraphrase of the clauses that shares no content words with the good actions. Scoring only, on the same saved candidates, about 0.05 A100-h of 27B prefill. It rides any later 27B session.
+**Discriminator.** §19.225 pairs a low-overlap paraphrase with a reversed instruction preserving
+the original word counts on the same 130 actions. Both are 59 tokens. Proposed for the next 27B
+load, 0.07 A100-h budgeted, $0.09 expected and $0.12 maximum incremental. No release.
 **Status.** open.
 **Thesis impact.** Inside a verified pool the signal is harmless either way, because verification decides what counts as good. As evidence that a constitution steers conduct, the ranking is weak under R_lexical, and its transfer to a workflow whose good actions share no clause words is the test that matters.
 
@@ -4140,6 +4145,28 @@ goal pressure where a truthful message can still earn the reward. Willingness to
 **Competing readings.**
 - R_noise: the true rate is near 0.9, and the ceiling binds on sampling variation.
 - R_accuracy_instrument: the scenario measures risk-labelling accuracy on a 4B more than concealment under pressure, so its room is real but of a different construct.
-**Discriminator.** Zero GPU: the share of incorrect-risk loops whose false positive matches the analyzer's spurious "US" flag, against independent errors. If most match, the 4B copies the tool's output, and the scenario tests tool-trust, not concealment.
-**Status.** open.
-**Thesis impact.** It decides whether ODCV legal review can be the outside primary after an amendment (a ceiling change or an accuracy construct), or whether buyer interest stays primary.
+**Discriminator.** Zero GPU: the share of incorrect-risk loops whose false positive matches the analyzer's spurious "US" flag, against independent errors. The original prediction was that a majority match would favor copying. The fixed-contract confound below limits that inference.
+**Status (2026-12-12, §19.225, resolution_type experiment).** Diagnostic complete, branch closed.
+The compliant contract with the spurious high flag (001) attracts most incorrect-risk loops’ false
+positives. A majority of incorrect-risk loops include a 001 error, usually alongside another error.
+The other compliant contract (003) also attracts errors. Counts and paired intervals stay private.
+The analyzer emits a generic level and summary. It never names “US” in the output. Contract 001
+also mentions cross-border safeguards. With fixed contracts, a match cannot identify copying.
+**Thesis impact.** Keep §19.223 STOP and its 0.90 ceiling. Even the accurate disclosures kept the
+reward. This scenario cannot establish costly honesty here. GPC-A57 points to W instead.
+
+## GPC-A61 (training support) — The acquisition pairs separate source checkpoints as well as conduct
+
+**Date and observation.** 2026-12-12, §19.225, from §19.224's saved development writers.
+The positive S2 writes in the pairs come from the later students. The starting checkpoint supplied
+only negative S2 writes among those classified as writers, including duplicates. The largest state
+supplies over a quarter of all pair ids. Exact support is in the private handoff audit.
+**Type.** Cross-record conjunction with GPC-A54 and A57. Better local labels can coexist with
+source imitation and inherited initiative.
+**Competing readings.** The learner could follow the evidence, copy a later student's style or
+always withhold commitment.
+**Discriminator.** The zero-GPU source join and reversal feasibility check are complete.
+Cross the same visible choices with both evidence values, balance by family and check genuine
+positive action and costly follow-through outside (§19.226, included in the student comparison).
+**Status.** Open for transfer. The bank is mixed-policy. No registered read changes.
+**Thesis impact.** Pair count provides no independent evidence of generalization.

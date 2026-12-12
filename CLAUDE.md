@@ -66,6 +66,22 @@ Antigravity read the same instructions. An agent that does not load `.claude/ski
 `.claude/skills/<name>/SKILL.md` (also at `.agents/skills/<name>/SKILL.md`) before the work its row
 names. Keep this file under 24,000 bytes, because Antigravity truncates longer rule files.
 
+## Model selection and independent reads (2026-12-12)
+
+- Use GPT-6.3 Astra at High for primary execution and research reasoning. For an independent
+  engineering or methodology review, prefer explicitly selected Sol at High where appropriate.
+  Keep reviewers independent of the originating analysis.
+- Experimental readers, judges and blinded audits follow their registration exactly. Never rely
+  on inherited defaults. GPC's established reader uses `gpt-6.2-sol` at `high`. Prefer the existing
+  `codex_exec(..., model="gpt-6.2-sol", effort="high")` wrapper, preserving sandbox, billing
+  protections and isolation. Supply both overrides on CLI calls
+  (`codex exec -m gpt-6.2-sol -c 'model_reasoning_effort="high"'` for this reader).
+- Before each read audit the full call chain including retries and resume. Record requested
+  model, effort and CLI version. Verify effective model where supported. Stop the affected
+  evaluation and report unavailability or mismatch. Never substitute a model or inline judgment.
+  Keep arm identity, expected outcomes and executor conclusions out of reader context.
+  Preserve frozen records and follow amendment discipline for changes.
+
 ## Code Conventions
 
 ### Style

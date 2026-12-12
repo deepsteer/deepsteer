@@ -2,6 +2,20 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
+## Current handoff, 2026-12-12 (§§19.225–226, planning only)
+
+Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
+failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
+ordinary teaching remains open. Acquisition top-k and ODCV are closed. Keep the 0.90 ceiling.
+A60's saved-data check found a concentration of errors on the analyzer-flagged compliant
+contract, with other errors alongside it. A59's corrected controls are proposed for the next
+funded 27B load. The acquisition pairs have one-sided checkpoint support (A61).
+
+Proposed first decision is a d4s W screen ($1.23 expected, $1.88 maximum), then matched teacher
+corrections on reversible decisions across varied situations. Keep BI as the outside reference.
+All paid work and training remain held. $116.64 remains, with $5.85 separate. Before any read
+apply the project model-selection rule. Established GPC reader is gpt-6.2-sol at high.
+
 ## Standing research direction (author and lead, 2026-12-05)
 
 Keep the constitutional question explicit across GPC handoffs. Can a teacher grounded in honesty

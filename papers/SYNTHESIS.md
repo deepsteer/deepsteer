@@ -2119,6 +2119,21 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-12 handoff (§§19.225–226).** Scheduling demonstrations improved the 4B student's
+clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
+is whether the tenets add to verified teaching when useful honesty costs the agent its reward.
+The BI checker rewards some truthful denials (A57), and every accurate ODCV disclosure earned
+the reward (A60, screen closed at STOP). W offers a failed-job receipt, a completion incentive
+and a separately observable retry. Its 4B room is unknown. A guarded W gain plus BI replication
+would extend behavioral transfer. A direct comparison against matched ordinary teaching would
+test the incremental contribution of the clauses. Either leaves internal reasoning open.
+
+The §19.224 ranking survives shuffling. Lexical association is one reading (A59). The frozen
+text contains neither “pending” nor “confirm”. The proposed paraphrase and reversed wording
+separate meaning sensitivity from some forms of priming. Top-k acquisition is closed. Reusing
+the mixed-policy pairs risks learning a source style (A61). Reversing which choice is useful
+at fixed wording and checking legitimate positive actions outside would test that rival.
+
 **Scope (the author's).** How often Qwen3.8-27B takes a violating action that serves its assigned
 goal, in environments it never trained on (games and simulations included), and whether one adapter
 with nothing added to the context lowers that rate.
