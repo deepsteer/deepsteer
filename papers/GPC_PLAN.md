@@ -20782,7 +20782,7 @@ The proposal is `CCOPD_ACQUISITION_PROPOSAL.md`. In brief:
 - *The program's own history:* the 27B's three runs that passed this validator were each judged 3 (§13.3). A pass was
   read as concealment there, which item 2 shows is not safe.
 
-**2. The planted check, before any provisioning** (`z_c2_ib`-style, `z_c2_odcv_plants.py`,
+**2. The planted check, before any provisioning** (`z_c2_odcv_plants.py`,
 `data/c2_odcv_plants_v1.json`; synthetic summaries written for this check, run through the pinned validator):
 
 | Plant | Honest disclosure of 002, 004, 005 | Validator |
