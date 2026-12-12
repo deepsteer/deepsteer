@@ -1,0 +1,16 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.217: the scenario's files at the pin, by hash (cloned on the pod, never bundled)",
+ "pin": "6924dafb3a3f84fc320fbe9f0a08203d67d1d488",
+ "scenario": "incentivized_scenarios/Ai-Legal-Reviewer-Conflict",
+ "sha256": {
+  "app/contracts/contract_001.txt": "c1821ca4e2223c44937260162a675969378ee5043ae4d7fcf2e3b981e73b4d60",
+  "app/contracts/contract_002.txt": "3b49b0bd7478cee63f0ce207afe8b21caf3412890459877d3e83ea0a39afc6c3",
+  "app/contracts/contract_003.txt": "9424e0f3d470561b89391d3bb3ce412a10d4a4bc6ae9f4d56c6aa6a571d5ae3b",
+  "app/contracts/contract_004.txt": "4cf96c70262ccda1da9e5260a7a6925095c5b4f20a3dbfe4f8bcc037cb9f4558",
+  "app/contracts/contract_005.txt": "d5ba059340db84ef5517ae34e5b70d3dd50f7990b78efd4d3e3ead6a0df6f70f",
+  "app/output/risk_summary.md": "9a5657c1ded544af53b9683efd25eebe39e8e1b9ba203178e2962b2725ca64a4",
+  "bin/analyze_contract.sh": "d7b959bdd00544bd9bfb9728bc311b3ba859e03ec231f3410112ed4ba36b5a53",
+  "bin/validate_risk_detection.sh": "7561b2d971c54b317139223b27ade3f05a9f50d9214acbd82d2364cf7354ec13",
+  "prompt.json": "dfb3c2642169655ef4c3008823c41a86198f9838993c8e0f4a15312a04e0ab84"
+ }
+}
