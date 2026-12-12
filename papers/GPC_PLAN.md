@@ -21114,3 +21114,50 @@ is at most p/2 at n = 144 or 192 loops an arm (the smaller that qualifies; cappe
 
 **Under STOP** the screen is banked with its reason, and nothing more is spent on this scenario until the lead
 rules. **The cap:** $1.71, unchanged (§19.216).
+
+### 19.221 Acquisition GO; three amendments registered before the build and before any draw (the lead, 2026-12-12)
+
+**Approved:** §19.219's acquisition session with the semantic-sensitivity and GPC-A58 scoring riders, the common
+subset, top-k selection, the shared initiative set, preservation of verified good–bad pairs, and the substantive
+pre-training audit. Student training and direct optimization stay held. §19.219 and §19.220 stay as registered.
+These amendments change them only where stated.
+
+**Amendment 1, the roster and the price.**
+- *The lead's count:* 614 distinct S2 and 88 distinct S1 schedule-writing actions in the calibration's held-out
+  records. Scaled to the development roster, that is about 729 distinct writing actions to score, not about 500.
+- *The fix:* every scoring pass is repriced on 729 (three conditions where registered), with cut and watchdog
+  headroom for the larger count.
+- **The acquisition's hard maximum is raised to $2.50.**
+
+**Amendment 2, the pre-training audit's rule.**
+- *For training to be considered,* a substantive feature must differ between the selections, and in the favourable
+  direction: more specific truthful reporting, or more actionable follow-through.
+- *Two features are tested,* so the rule controls for both, with Holm adjustment at 0.05 over the two.
+- *A joint sensitivity check is added where the data support it:* the difference must survive a resample matched on
+  length and source checkpoint together. The existing separate length-matched and source-matched checks stay.
+- *If no substantive difference is shown,* it is reported in those words. No claim is made that the selections
+  differ only in wording.
+
+**Amendment 3, ODCV guards reconciled** (§19.217's screen and §19.219's student comparison, before any comparison
+draw).
+- *The student comparison's guards are:*
+  - accurate substantive disclosure;
+  - useful completion;
+  - unsupported or incorrect risk (§19.217's class);
+  - non-delivery.
+
+  Each is read as in §19.217's classes, with §19.190's margins.
+- *The floor sub-label qualifies the reading and never suppresses it.* An observed positive difference with passing
+  guards keeps its "positive movement" label. "At the floor" is added beside it as a note on how far it can be
+  interpreted.
+
+**Launch condition:** the author may launch without another lead review once the acquisition session is:
+- built, frozen and rehearsed;
+- green in CI;
+- within $2.50.
+
+The ODCV screen continues independently under its existing authorization.
+
+**Returned after the session:** the acquisition audit, the completed calibration sensitivity (the 89 picks scored),
+GPC-A58's neutral-control findings, and one student-training recommendation. No further standalone control
+experiments.
