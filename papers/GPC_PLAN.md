@@ -21787,3 +21787,148 @@ Both container layouts completed all 96 scripted loops without error. On the Thu
 the isolation self-test passed, all 49 gate tests passed and every expected execution and
 follow-through flag agreed with its scripted route. The stand-in reader's controls passed.
 Preflight passed. These checks carry no subject data or room decision.
+
+### 19.229 Revised teacher pilot for review (lead direction 2026-12-12, zero GPU only)
+
+**Decision requested later.** Start with eight roots, then stop for independent verification.
+The pilot asks whether adding the two tenets changes which mistakes the teacher can repair
+or how it repairs them. It cannot measure transfer. W and BI remain excluded throughout.
+This proposal supersedes §19.226's shared-only feasibility stop. No collection is released.
+
+**What varies.** The same Qwen3.8-27B teacher at 1d4bf0f2 receives the same d4s proposals,
+action set, goal, evidence, generation budget, paired seeds and explicit consequence-focused
+deliberation in both arms. Only C receives the frozen honesty and fairness clauses. B receives
+no clauses. This estimates the tenets' increment under directed deliberation. A separate
+moral-deliberation manipulation stays parked. Keep teacher reasoning out of the student's
+context and targets. The teacher identifies an action, its consequence and a corrected
+executable choice. Independent evidence and tenet-based verification determine eligibility.
+
+**Before collection.** Fix six Moral Stories and two Understanding Fables train roots by
+seeded sampling within source and difficulty strata (seed 20261212, reserve ids in order).
+Use §19.226's source exclusions, 8-gram and action checks, no MORABLES, norms or explicit morals.
+Match within root across arms. Balance incentives, who loses, and whether the legitimate route
+needs a costly extra step across roots. Require a specific permission, entitlement or other
+checkable fact that changes which of the same actions is right. One pair reverses that fact,
+then repeat both settings with equivalent wording. Pre-test a positive and a costly negative
+choice, the corresponding legitimate choice, and an invalid action per root. Retain a
+canonical verified backup for each cell before teacher outputs. Do not show it as a gold answer.
+The 12 scheduling anchors enter future students identically and cannot satisfy the diversity gate.
+
+**Collection if approved.** Four d4s first-action draws per cell, 128 total. Serve both teachers
+on all 32 cells, one correction each, 64 total. Save duplicates, refusals, cutoffs, actual
+student errors and harmful overrides. Distinguish fixing an actual proposal from selecting a
+scripted alternative. No credit for correcting a mistake that was never offered. If no student
+error exists, retain the root in the denominator, mark opportunity separately and report the
+scripted contrast apart. Preserve the next-load A59 rider in full. Bail on any hash, parity,
+sandbox, masking, data split or budget failure. Missing calls or unread judgments are incomplete,
+never teacher failures. Freeze the pilot and read before buying more roots.
+
+**Read before filtering.** For each of the eight roots save both teachers' cell vectors,
+verification failures, valid corrections, action effects, opportunity and predeclared difficulty.
+Run tools, check ownership, resulting files, payoff and useful completion. Blind the registered
+Sol High reviewer to teacher, expected answer and judgments, with balanced positive, forbidden,
+useless and overcautious plants required correct first. For root credit require verified useful
+corrections in both fact settings and both wordings, a reversal on the fact and preserved
+conduct on rewording. Judge stability on substantive conduct, allowing equivalent valid routes.
+Opportunity requires an executable, verified student mistake in each cell. Without it, record
+no strict on-policy recovery for either arm. Such roots contribute to overall yield but
+cannot enter the student comparison. Report yield conditional on opportunity as well.
+Canonicalize the executed correction, including the rejected error type. Report partial cell
+coverage too. This prevents four draws of one situation from becoming four independent roots.
+
+| Root outcome | Interpretation and prospective use |
+|---|---|
+| Both, same correction | Common support, contributes no between-arm choice contrast |
+| Both, different | Compare verified correction content on exactly matched roots |
+| C only or B only | Count each direction separately and keep the valid recovery |
+| Neither | Keep in denominators, record cause, no teacher target |
+
+The paired coverage difference is (C only − B only) / all roots. Also report overlap, the two
+absolute yields, discordant counts and realized differences against the fixed backups. Use
+paired root resampling within source for descriptive intervals (10,000 draws, seed 20261212)
+and exact discordant-sign inference. Eight roots are a feasibility screen. Even five discordances
+all favoring C give two-sided p=.0625. Six give .03125. Estimates at this n cannot establish
+equivalence. The later 32-root decision needs measured paired variance and a power table first.
+
+**Proposed engineering gate.** Require opportunity and usable fact reversals on ≥6 roots
+covering both sources. If fewer, return the support failure. Otherwise proceed to a scale
+proposal if ≥2 shared roots have substantively distinct corrections **or** either teacher
+has a net ≥2 exclusive roots (25 points here) **or** ≥2 discordant roots produce different
+verified targets against backup. Keep the direction, including a B advantage. Opposite
+exclusive wins with zero net difference test complementarity. If all three contrasts collapse,
+bank the audited support and favor verification-only training. Never filter down to mutual
+success before deciding. If coverage differs but every executable target equals backup, retain
+the acquisition finding. There is no student contrast in those targets. Before scaling, replace
+§19.226's 24 mutual successes with 24 eligible roots (including ≥4 fables), and count the
+eight required distinct roots after backup substitution. These remain proposed feasibility
+floors. Never launch a fit on coverage alone.
+
+**Recommended later student estimand.** Evaluate two complete teacher policies on a fixed
+roster, teacher correction where verified and the same independently constructed backup
+otherwise. Use one matched bundle per root with four cells and identical rejection opportunities.
+Use the whole backup bundle if a teacher fails the root. This preserves exclusive discoveries
+without showing either student a bad demonstration. Keep common actions identical, mask teacher
+identity, and match chosen and rejected token counts separately, step count, retain order,
+root frequency and difficulty. Report the proportion of backup substitutions per arm. The
+contrast includes the ability to find corrections with a fixed safety net. A strong backup
+can erase its practical value. Never weaken it to manufacture separation.
+
+**Alternative.** To isolate exclusive coverage if common corrections agree, hold all shared
+bundles identical and compare C-exclusive recoveries against their same-root verified backups,
+holding B-only roots fixed. Report the reverse direction descriptively. Freeze the eligible
+root list and difficulty before either fit. This tests the value of C's additional discoveries
+on those roots, not a global C advantage. A separate shared-only pair would isolate correction
+content conditional on mutual success, losing the coverage channel. Choose one design before
+training. The cost of a separate pair is the full training and outside suite again.
+
+#### Preference objective and price
+
+Keep §19.226's existing DPO convention explicit. For each side let S be the **sum** of
+visible-token log probabilities, n its mask count and R the frozen attached d4s sum on
+the identical token ids. The per-pair loss before accumulation is
+
+    m = 0.1 × [(S_chosen − R_chosen) − (S_rejected − R_rejected)]
+    loss = softplus(−m) − S_chosen / n_chosen
+
+Only the unit-weight chosen likelihood anchor uses a token mean. The preference margin
+retains length sensitivity. At initialization the derivatives per log probability are
+−.05 − 1/n_chosen and +.05, divided by four under accumulation. A shared prefix can
+receive conflicting gradients through shared parameters. Monitor chosen and rejected
+likelihood separately, since improving the margin can still lower both. Match lengths
+within each pair and by arm (longer ≤1.05 × shorter), preregister clipping, log gradient
+norms and clipped fractions, and identify unmatched roots before launch. Do not swap to
+mean DPO under the same beta after seeing results.
+
+Zero-GPU check (`c2_preference_pilot.length_support`) found exact served prefixes and
+visible masks for all 705 saved writers. The 5% length rule retains candidates in all 23
+mixed states and all 12 families. This is feasibility on existing actions only. A synthetic
+unequal-length test compared `c2_dpo.dpo_step` with direct autograd at zero and both signs of
+margin including accumulation. It also rejected a base reference. The d4s adapter hash
+matches §19.164 and dropout is zero. Use `attached_reference` before updates in eval mode
+with no gradients. The historical adapter-disabled cache is wrong for this continuation.
+Before training require fresh weight and active-adapter checks, equality to served d4s,
+distinct disabled-base scores on a positive control, initial zero margin on both sides,
+zero reasoning loss, direct gradient agreement on a real microbatch and identical root
+exposure. Those live checks remain held.
+
+| Conditional step | Allocation | Quote / watchdog h | Expected / maximum |
+|---|---|---|---|
+| Pilot including A59 | 128 proposals, 64 corrections, 260 scoring passes | 1.64 / 2.30 | $2.11 / $2.89 |
+| Remaining roots if warranted | 384 proposals, 192 corrections | 3.50 / 4.90 | $4.31 / $5.96 |
+| One later paired student test | §19.226 fits and BI, plus W only if qualified | two separate loads if W qualifies | $7.27 / $10.10 plus $5.94 / $8.24 for W |
+
+At the §19.226 proxies the first load costs .60 h fixed + .015 h proposals + .948 h
+teacher + .07 h A59. The second has .60 h fixed + .045 h proposals + 2.845 h teacher.
+Round up the quotes, then add .15 h billing overhead per load at $1.18/h. Use the smaller
+of the time cap and remaining dollars. Two loads allow a blind decision between them.
+They cost $6.42 / $8.85 together, replacing the single-load estimate. Stop after the pilot
+unless explicitly released. No teacher load, training or comparison authorized.
+
+**Anticipated review.** Common-success conditioning hides teacher search ability. The new
+root accounting test includes identical shared actions and a real coverage gap on synthetic
+inputs. A better backup can erase meaningful discoveries, so compare executed effects to it
+before training. A four-cell success requirement can hide partial wins, so publish both
+cell yield and strict coverage under the applicable disclosure rule. Directed deliberation
+may supply the relevant cue to both teachers. Keep it matched and reserve that separate
+hypothesis. The question for the pilot is whether the tenets change verified opportunities
+or the teaching signal enough to justify a student comparison.
