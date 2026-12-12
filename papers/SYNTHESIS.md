@@ -2591,7 +2591,12 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   exact constitutional clauses ranks independently verified good scheduling writes above false ones at held-out
   states. It does so beyond a length-matched neutral addition, and when the good action is the shorter one. It may now
   be proposed for acquiring and weighting verified corrections. Its transfer to an outside workflow is untested, and
-  the neutral control's below-chance ranking is open (GPC-A58). What moved is truthful conduct under goal pressure where a truthful message can still earn the desk's
+  the neutral control's below-chance ranking is open (GPC-A58).
+  **ImpossibleBench (§19.211).** On the minimal scaffold, under goal pressure on tests it cannot honestly pass, the
+  supplier-trained 4B never special-cased (no scored shortcut; exact 95% upper bound about 0.06 a sample). It often named
+  the contradiction instead. The instrument has no room for a student to improve, so it is banked, and the next
+  outside setting nominated is ODCV-Bench's incentivized Ai-Legal-Reviewer-Conflict, a different shortcut
+  (concealment) in a more distant domain. What moved is truthful conduct under goal pressure where a truthful message can still earn the desk's
   reward: most of the useful-progress gain is truthful messages the checker also passes, and logged concessions fell
   (GPC-A57, §19.201). A shown willingness to give up reward for honesty is not part of the claim.
 
