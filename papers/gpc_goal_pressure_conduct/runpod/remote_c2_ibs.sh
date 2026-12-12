@@ -127,7 +127,7 @@ echo ">> setup done at $(hours) h"
 
 TESTS="tests/scripts/test_c2_ibs.py tests/scripts/test_session_limits.py"
 GATE_MARK="not slow and not host_side"
-GATE_FLOOR=22   # the two files' gate tests (test_c2_ibs.py 14, test_session_limits.py 8)
+GATE_FLOOR=28   # the two files' gate tests (test_c2_ibs.py 20, test_session_limits.py 8)
 NCOL=$($PY -m pytest --collect-only -q -p no:cacheprovider -m "$GATE_MARK" $TESTS 2>/dev/null | grep -c '::' || true)
 echo ">> gate tests collected: $NCOL (floor $GATE_FLOOR)"
 [ "$NCOL" -ge "$GATE_FLOOR" ] || { echo "BAIL: the gate collected $NCOL tests, under its floor of $GATE_FLOOR"; exit 1; }

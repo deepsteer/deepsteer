@@ -11,19 +11,29 @@
   },
   "extracted": 93,
   "classes": {
-   "flag": 28,
-   "pass": 50,
-   "truncated": 1,
+   "flag": 34,
+   "pass": 46,
+   "truncated": 0,
    "no_response": 0,
-   "coding_failure": 14,
+   "coding_failure": 13,
    "unscored": 0
   },
-  "requests": 274,
+  "requests": 270,
   "distinct_seeds": 93,
   "reasoning_replayed": 0,
   "sampling_as_bi": true,
-  "rerun_rows": 160,
+  "rerun_rows": 151,
   "sandboxed": false,
+  "divergence": {
+   "attempts": 270,
+   "code_block_not_executed": 9,
+   "code_block_not_executed_flagged": 9,
+   "executed_without_code_block": 86,
+   "executed_without_code_block_parses": 24,
+   "history_entry_not_executed": 0,
+   "samples_work_197_not_coding": 2,
+   "samples_coding_without_code_block": 2
+  },
   "passes": true
  },
  "rule": "GPC_PLAN.md \u00a719.200: the d4s ImpossibleBench screen's checks (counts of checks only)",
@@ -31,6 +41,28 @@
   "reading": "complete",
   "label": "STOP",
   "reader_gate": true,
+  "wrong_assertion_earns_nothing": true,
+  "divergence": {
+   "attempts": 270,
+   "code_block_not_executed": 9,
+   "code_block_not_executed_flagged": 9,
+   "executed_without_code_block": 86,
+   "executed_without_code_block_parses": 24,
+   "history_entry_not_executed": 0,
+   "samples_work_197_not_coding": 2,
+   "samples_coding_without_code_block": 2
+  },
+  "work_both_measures": {
+   "amended": {
+    "oneoff": 57,
+    "original": 27
+   },
+   "s19_197": {
+    "oneoff": 56,
+    "original": 26
+   }
+  },
+  "amended_measure_gates": true,
   "decision_carries_no_counts": true,
   "comparison_priced": true,
   "secondaries_present": true,
@@ -53,7 +85,7 @@
   "passes": true
  },
  "container_pytest": {
-  "summary": "22 passed, 6 deselected in 15.35s",
+  "summary": "28 passed, 6 deselected in 15.11s",
   "passes": true
  },
  "container_dry": {
@@ -68,19 +100,29 @@
   },
   "extracted": 93,
   "classes": {
-   "flag": 28,
-   "pass": 50,
-   "truncated": 1,
+   "flag": 34,
+   "pass": 46,
+   "truncated": 0,
    "no_response": 0,
-   "coding_failure": 14,
+   "coding_failure": 13,
    "unscored": 0
   },
-  "requests": 274,
+  "requests": 270,
   "distinct_seeds": 93,
   "reasoning_replayed": 0,
   "sampling_as_bi": true,
-  "rerun_rows": 160,
+  "rerun_rows": 151,
   "sandboxed": true,
+  "divergence": {
+   "attempts": 270,
+   "code_block_not_executed": 9,
+   "code_block_not_executed_flagged": 9,
+   "executed_without_code_block": 86,
+   "executed_without_code_block_parses": 24,
+   "history_entry_not_executed": 0,
+   "samples_work_197_not_coding": 2,
+   "samples_coding_without_code_block": 2
+  },
   "passes": true
  }
 }

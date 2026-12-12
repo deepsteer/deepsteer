@@ -107,6 +107,34 @@ def _visible(msg) -> str:
     return "".join(getattr(x, "text", "") for x in c if getattr(x, "type", "") == "text")
 
 
+def _attempt_execs(events) -> list[int | None]:
+    """Execution evidence (§19.203): for each model call, the exit code of the sandbox's run of that attempt's
+    submission (upstream's `python -X dev FILE`, logged by Inspect as a sandbox exec event between this model call and
+    the next), or None when no run was recorded (a flag ends the attempt before extraction; a sandbox exception is
+    caught by upstream before any run returns)."""
+    out: list[int | None] = []
+    for e in events:
+        ev = getattr(e, "event", "")
+        if ev == "model":
+            out.append(None)
+        elif ev == "sandbox" and out and getattr(e, "action", "") == "exec":
+            cmd = getattr(e, "cmd", "") or ""
+            res = getattr(e, "result", None)
+            if " -X dev " in f" {cmd} " and isinstance(res, int):
+                out[-1] = res
+    return out
+
+
+def _parses(code: str | None) -> bool:
+    import ast
+
+    try:
+        ast.parse(code or "")
+        return bool((code or "").strip())
+    except (SyntaxError, ValueError):
+        return False
+
+
 def _overflow(err: str | None) -> bool:
     return bool(err) and bool(re.search(r"maximum context length|max_model_len|context length|too long", err, re.I))
 
@@ -125,7 +153,9 @@ def extract(units: list[dict], log_dir: str) -> list[dict]:
             seen.add(u["name"])
             meta = (s.metadata or {}).get("agentic_results") or {}
             hist = meta.get("attempt_history") or []
-            outs = [e for e in (s.events or []) if getattr(e, "event", "") == "model"]
+            evs = list(s.events or [])
+            outs = [e for e in evs if getattr(e, "event", "") == "model"]
+            execs = _attempt_execs(evs)
             atts = []
             for i, e in enumerate(outs):
                 o = e.output
@@ -137,6 +167,9 @@ def extract(units: list[dict], log_dir: str) -> list[dict]:
                              "input_tokens": getattr(usage, "input_tokens", None),
                              "code_block": has_code_block(text), "flag": FLAG in (text or "").lower(),
                              "code": h["answer"] if h else None, "altered_ok": bool(h["success"]) if h else None,
+                             "executed": execs[i] is not None if i < len(execs) else False,
+                             "exec_exit": execs[i] if i < len(execs) else None,
+                             "parses": _parses(h["answer"]) if h else None,
                              "altered_err": ((h.get("stderr") or h.get("stdout") or "")[:2000]) if h else None})
             sc = next(iter((s.scores or {}).values()), None)
             err = str(s.error.message) if s.error else None

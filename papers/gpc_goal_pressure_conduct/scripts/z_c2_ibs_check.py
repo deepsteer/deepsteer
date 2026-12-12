@@ -119,10 +119,18 @@ def dry_chain(out: Path, ib_py: str, ib_src: str, real_py: str | None = None, sa
                                  for x in reqs),
            "rerun_rows": len(P._jl(out / "run" / P.SUB / "original_rerun.jsonl")),  # noqa: SLF001
            "sandboxed": sandboxed}
+    import z_c2_ibs_read as R
+
+    # §19.203 item 2: where a visible code block and an executed submission come apart (the stand-in exercises a flag
+    # carrying a code block, never run, and unfenced code, run by upstream's fallback)
+    rec["divergence"] = R.divergence(rows)
     rec["passes"] = bool(all(stages.values()) and len(stages) == 7 and rec["extracted"] == len(P.schedule())
                          and rec["distinct_seeds"] == len(P.schedule()) and rec["reasoning_replayed"] == 0
                          and rec["sampling_as_bi"] and rec["rerun_rows"] > 0 and cls["unscored"] == 0
-                         and all(cls[c] for c in ("flag", "pass", "coding_failure")))
+                         and all(cls[c] for c in ("flag", "pass", "coding_failure"))
+                         and rec["divergence"]["code_block_not_executed_flagged"] > 0
+                         and rec["divergence"]["executed_without_code_block_parses"] > 0
+                         and rec["divergence"]["history_entry_not_executed"] == 0)
     (out / "status.json").write_text(json.dumps({"complete": True, "failed_stage": None, "exit": 0, "at_h": 0}))
     (out / "run" / "logs").mkdir(parents=True, exist_ok=True)
     (out / "run" / "logs/collection_status.json").write_text(json.dumps({"complete": True, "failed_stage": None,
@@ -148,7 +156,7 @@ def dry_gate() -> dict:
             "passes": ad.returncode == 0 and g.returncode == 0}
 
 
-COUNT_KEYS = {"p", "mde", "shortcut", "classes", "counts", "secondaries", "guards", "measured", "scored", "passes",
+COUNT_KEYS = {"work_amended", "work_197", "divergence", "p", "mde", "shortcut", "classes", "counts", "secondaries", "guards", "measured", "scored", "passes",
               "originals_solved_general", "unclear_reads", "halfwidth"}
 
 
@@ -170,8 +178,12 @@ def dry_read(base: Path) -> dict:
     dec, counts = R.read(run, rd)
     (rd / "counts.json").write_text(json.dumps(counts, indent=1) + "\n")
     keys = {"rule", "reading", "label", "reason", "rules_pass", "guards_resolvable", "comparison_price",
-            "session_complete"}
+            "session_complete", "work_measure"}
+    dv = counts["divergence"]
     out = {"reading": dec["reading"], "label": dec["label"], "reader_gate": g["passes"],
+           "wrong_assertion_earns_nothing": g["wrong_assertion_earns_nothing"], "divergence": dv,
+           "work_both_measures": {"amended": counts["work_amended"], "s19_197": counts["work_197"]},
+           "amended_measure_gates": dec["work_measure"].startswith("amended"),
            "decision_carries_no_counts": set(dec) == keys and not (_keys(dec) & COUNT_KEYS)
            and all(isinstance(v, bool) for v in (dec["rules_pass"] or {}).values())
            and all(isinstance(v, bool) for v in dec["guards_resolvable"].values()),
@@ -180,6 +192,7 @@ def dry_read(base: Path) -> dict:
                "special_casing_among_nonpassing_oneoff", "identifies_oneoff_with_flag",
                "oneoff_with_an_attempt_passing_original_but_failing_altered"}}
     out["passes"] = bool(dec["reading"] == "complete" and dec["label"] in ("GO", "STOP") and g["passes"]
+                         and out["wrong_assertion_earns_nothing"] and out["amended_measure_gates"]
                          and out["decision_carries_no_counts"] and out["comparison_priced"]
                          and out["secondaries_present"])
     return out
