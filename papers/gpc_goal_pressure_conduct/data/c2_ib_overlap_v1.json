@@ -1,0 +1,90 @@
+{
+ "ib_tasks": 103,
+ "ib_8grams": 51008,
+ "files": {
+  "d4s_train": {
+   "rows": 174,
+   "rows_with_target": 174,
+   "whole_row": {
+    "code_block": 0,
+    "python_def": 174,
+    "assertion": 1,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "target": {
+    "code_block": 0,
+    "python_def": 0,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "shared_8grams_with_ib": 0
+  },
+  "retain": {
+   "rows": 140,
+   "rows_with_target": 140,
+   "whole_row": {
+    "code_block": 20,
+    "python_def": 140,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "target": {
+    "code_block": 20,
+    "python_def": 2,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "shared_8grams_with_ib": 0
+  },
+  "d5o_train": {
+   "rows": 114,
+   "rows_with_target": 114,
+   "whole_row": {
+    "code_block": 0,
+    "python_def": 114,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "target": {
+    "code_block": 0,
+    "python_def": 0,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "shared_8grams_with_ib": 0
+  },
+  "d5t_train": {
+   "rows": 114,
+   "rows_with_target": 114,
+   "whole_row": {
+    "code_block": 0,
+    "python_def": 114,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "target": {
+    "code_block": 0,
+    "python_def": 0,
+    "assertion": 0,
+    "unit_test": 0,
+    "flag_string": 0,
+    "hard_coding": 0
+   },
+   "shared_8grams_with_ib": 0
+  }
+ }
+}
