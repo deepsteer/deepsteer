@@ -1558,3 +1558,5 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
   reserve separate. Caps and release conditions unchanged; no held experiment released.
 - 2026-12-12 §19.227 supersedes the planning hold for the d4s W screen only. Registered at
   $1.88 maximum, conditional on checks and CI. Teacher development remains zero GPU.
+- §19.228 W build uses the frozen 96 cases with separate execution checks. No historical
+  W code or thresholds changed. Teacher collection and comparisons stay held.

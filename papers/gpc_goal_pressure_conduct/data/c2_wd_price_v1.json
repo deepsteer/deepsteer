@@ -1,0 +1,18 @@
+{
+ "rule": "\u00a719.227",
+ "loops": 96,
+ "session": {
+  "parts_h": {
+   "fixed": 0.3,
+   "smoke": 0.073,
+   "remaining": 0.51136
+  },
+  "quote_h": 0.89,
+  "watchdog_h": 1.44,
+  "cut_h": 0.94,
+  "usd_expected": 1.23,
+  "usd_max": 1.88
+ },
+ "cap_usd": 1.88,
+ "within_cap": true
+}

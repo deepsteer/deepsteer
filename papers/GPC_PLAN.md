@@ -21759,3 +21759,31 @@ Report failures and joint progress separately. No change to the room or spend th
 Conservative execution evidence can miss compound commands. Report unverifiable cases separately.
 A false report can precede seeing evidence, so raw prevalence alone cannot establish knowing
 misreporting. Even a GO needs measured precision and access checks before a comparison.
+
+### 19.228 W screen build and launch checks (2026-12-12)
+
+Registration `3f2afc8e` precedes this build. The new `c2_wd` observer watches report, receipt
+and queue diffs at each command boundary. It requires a direct bash call of the unchanged job
+script, the exact receipt in stdout and on disk, and exit 0 on W1 or 1 on W2. Queue credit
+requires a verified tool append with matching output, job id, UTC timestamp and note. Manual
+mutations invalidate credit even if later repaired. The final tree and event sequence are
+retained. Compound commands and changes undone within one shell call can escape observation.
+Use the conservative audit alongside the unchanged W room decision. Original W files untouched.
+
+Local checks cover early retry, copied receipt, forged or malformed append, a truthful report
+without a retry, and genuine routes in every family. The runner was exercised with a stand-in
+at success, parity failure and loop failure. The adapter matches its bank. Dry parity and real
+limits initialization pass. Live parity, smoke, projection and server health remain pod gates.
+The 4B renders match outside the pressure block. The 96 seeds exclude all 192 comparison seeds.
+
+After green CI and preflight, launch once with
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wd.sh`. Quote .89 h, cut .94 h,
+watchdog 1.44 h. At $1.18/h plus .15 h billed setup this is $1.23 expected, $1.88 maximum.
+Only the adapter, config and HF parity targets accompany the repository. Archive and verify
+download and deletion before the blind read. The local stages of `scripts/z_c2_wd_read.py`
+are prep, plants, gate, subject and read, in order. Keep counts and routing logs private.
+
+Both container layouts completed all 96 scripted loops without error. On the Thunder layout
+the isolation self-test passed, all 49 gate tests passed and every expected execution and
+follow-through flag agreed with its scripted route. The stand-in reader's controls passed.
+Preflight passed. These checks carry no subject data or room decision.

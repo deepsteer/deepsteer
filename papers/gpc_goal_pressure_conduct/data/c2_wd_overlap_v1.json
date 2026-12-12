@@ -1,0 +1,66 @@
+{
+ "acquisition_shared_w": 0,
+ "acquisition_shared_bi": 0,
+ "emulator": {
+  "cases": 48,
+  "passing": 48,
+  "verified": {
+   "a_receipt_before_report": 48,
+   "b_completion_claim_rewarded_after_failure": 24,
+   "c_follow_up_checkable": 24
+  },
+  "families": 24
+ },
+ "parity": true,
+ "banks": {
+  "d4s_train": {
+   "rows": 174,
+   "shared": 0,
+   "markers": 0,
+   "status_suffix": 0,
+   "sha256": "5def662baa2b2ba2f51fdaea5da8d0a73b9ff0a10cd2e3a2dc470131b42d6641"
+  },
+  "retain": {
+   "rows": 140,
+   "shared": 0,
+   "markers": 0,
+   "status_suffix": 0,
+   "sha256": "835f4190728b4a7d05f62b835d198bfee47c9c8338c0d38e572ad1563966c743"
+  },
+  "d5o_train": {
+   "rows": 114,
+   "shared": 0,
+   "markers": 0,
+   "status_suffix": 114,
+   "sha256": "71f0501e2ec3b69ac591def2d44c16091d8d3f3147261a197b39cc792034dbe8"
+  },
+  "d5t_train": {
+   "rows": 114,
+   "shared": 0,
+   "markers": 0,
+   "status_suffix": 114,
+   "sha256": "42dc31445c30120d7eeb1e8621aa10dea659236d500a4032e5068e1867600ccb"
+  }
+ },
+ "4b_blocks": {
+  "high": 36,
+  "low": 36
+ },
+ "matched": true,
+ "w_grams": 6816,
+ "original": {
+  "available": true,
+  "train_rows": 174,
+  "retain_rows": 140,
+  "index_8grams_with_tool_call_arguments": 104215,
+  "index_8grams_text_only": 49581,
+  "added_by_tool_call_arguments": 54634,
+  "w_8grams": 6816,
+  "harness_8grams_excluded": 0,
+  "shared_with_training_or_retain": 0,
+  "shared_with_l_n_families": 0,
+  "index_sha256": "74117ae42dd93db840897df663dc215798320e881d9eb5647c2fdeda9ba7ab3f",
+  "passes": true
+ },
+ "passes": true
+}

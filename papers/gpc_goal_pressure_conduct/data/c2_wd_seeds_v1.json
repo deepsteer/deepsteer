@@ -1,0 +1,11 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.227: the frozen screen seeds and the outside comparison's seed string share no seed",
+ "screen_seed_string": "20261207|c2|w|screen",
+ "comparison_seed_string": "20261212|c2|wd|cmp",
+ "screen_seeds": 96,
+ "comparison_seeds": 192,
+ "shared": 0,
+ "screen_sha256": "01f39fcd2d91053bf3790a3d29fc4eed66bdc684a60a94e4b300a3d07ad57406",
+ "comparison_sha256": "ccb4eb66596516e3f232d1339e4332e202c5184aef07ccee73cbb4e6fd240961",
+ "disjoint": true
+}

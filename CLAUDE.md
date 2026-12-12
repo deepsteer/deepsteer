@@ -85,6 +85,14 @@ names. Keep this file under 24,000 bytes, because Antigravity truncates longer r
 ## Code Conventions
 
 ### Style
+- Every Codex commit follows the project convention (see `git log --format='%B' -6 cb71dd3`
+  and the local memory note `feedback_no_dates_in_commit_prefix.md`). Use a one-line
+  `<Project/task>: <Summary>` subject of about 50–65 characters with no trailing period.
+  Omit dates, author tags, parenthetical clutter, amendment lists and verdict numbers.
+  After a blank line, write a few short paragraphs or a short list wrapped near 72 columns.
+  Explain what changed, why and what was checked, even for fixes. Put file names, section
+  references, key figures, scope and release conditions in the body where relevant. Preserve
+  labels-only disclosure. Avoid pasting results tables or repeating the ledger.
 - Commits should avoid the "Co-authored by Claude line"
 - Python 3.10+, type hints everywhere
 - Use `from __future__ import annotations` in every file
