@@ -1,0 +1,24 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.219 to \u00a719.222: the acquisition session's read (labels only; counts private, GPC-A50)",
+ "reading": "complete",
+ "audit": {
+  "label": "no substantive differentiation shown",
+  "holm": {
+   "follow_through": false,
+   "specific": false
+  }
+ },
+ "sensitivity_labels": {
+  "calibration": "pass",
+  "specificity": "specific",
+  "length": "length-robust",
+  "overall": "calibrated and specific: acquisition and weighting of verified corrections may be proposed"
+ },
+ "feature_reader_gate_passes": true,
+ "a58": "read (paired intervals private)",
+ "checks": {
+  "selectors_share_subset": true,
+  "held_out_selected": 0,
+  "decision_carries_no_counts": true
+ }
+}

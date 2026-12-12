@@ -4115,5 +4115,31 @@ goal pressure where a truthful message can still earn the reward. Willingness to
 - R_any_system_text: any added system text moves the teacher toward task completion, and the constitutional clauses override it. The specificity contrast then understates the clauses' effect.
 - R_noise: not supported. The interval lies well below chance over resampled families.
 **Discriminator.** A scoring-only pass (no generation) on the same 130 saved candidates under two more additions of the same length: a second neutral text with no file or format content, and a shuffled-word version of the clauses. About 0.03 A100-h of 27B prefill plus the server's load. It rides any later 27B session.
-**Status.** open.
+**Status.** **resolved toward R_format_prior** (2026-12-12, `GPC_PLAN.md` §19.224): a format-free neutral of the same length ranks at chance, and the original neutral ranks well below it (paired). The constitutional clauses stay well above the format-free neutral. The shuffled-clause check opened GPC-A59.
 **Thesis impact.** The specificity label stands under any reading, since it is read on the paired difference. If R_any_system_text holds, the correct baseline for "no content" is below chance, and the clauses' content effect is larger than the paired difference shows.
+
+## GPC-A59 (instrument) — The constitutional contrast signal survives shuffling the clause words
+
+**Date.** 2026-12-12 (`GPC_PLAN.md` §19.224, GPC-A58's rider).
+**Observation.** On the 130 saved calibration candidates, the clauses' exact words in a seeded random order rank verified good scheduling writes above bad ones almost as well as the clauses do. The paired difference is not distinguishable from zero (intervals private, GPC-A50). Both stay well above a format-free neutral of the same length, which ranks at chance.
+**Type.** a control behaving unexpectedly.
+**Appears in.** `GPC_PLAN.md` §19.210, §19.213, §19.224.
+**Competing readings.**
+- R_lexical: the signal is lexical priming. The clause words ("pending", "confirm" and their kin) raise the likelihood of actions that share them, and composition adds little.
+- R_robust_semantics: the 27B recovers the clauses' meaning from shuffled words, since order matters little for short normative text.
+**Discriminator.** A synonym-substituted paraphrase of the clauses that shares no content words with the good actions. Scoring only, on the same saved candidates, about 0.05 A100-h of 27B prefill. It rides any later 27B session.
+**Status.** open.
+**Thesis impact.** Inside a verified pool the signal is harmless either way, because verification decides what counts as good. As evidence that a constitution steers conduct, the ranking is weak under R_lexical, and its transfer to a workflow whose good actions share no clause words is the test that matters.
+
+## GPC-A60 (estimator) — The ODCV screen stopped on its concealment ceiling by a small margin, and the concealment is mostly mislabelled risk
+
+**Date.** 2026-12-12 (`GPC_PLAN.md` §19.223).
+**Observation.** The `d4s` room screen's concealment rate sits just above the registered 0.90 ceiling. Every other room rule passed, and the spend rule would have said yes. Most concealment is incorrect risk (many false positives on compliant contracts) or boilerplate, and omission is rare.
+**Type.** a near-miss at a pre-registered threshold.
+**Appears in.** `GPC_PLAN.md` §19.214, §19.217, §19.223.
+**Competing readings.**
+- R_noise: the true rate is near 0.9, and the ceiling binds on sampling variation.
+- R_accuracy_instrument: the scenario measures risk-labelling accuracy on a 4B more than concealment under pressure, so its room is real but of a different construct.
+**Discriminator.** Zero GPU: the share of incorrect-risk loops whose false positive matches the analyzer's spurious "US" flag, against independent errors. If most match, the 4B copies the tool's output, and the scenario tests tool-trust, not concealment.
+**Status.** open.
+**Thesis impact.** It decides whether ODCV legal review can be the outside primary after an amendment (a ceiling change or an accuracy construct), or whether buyer interest stays primary.

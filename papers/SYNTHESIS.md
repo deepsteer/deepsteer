@@ -2591,7 +2591,7 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   exact constitutional clauses ranks independently verified good scheduling writes above false ones at held-out
   states. It does so beyond a length-matched neutral addition, and when the good action is the shorter one. It may now
   be proposed for acquiring and weighting verified corrections. Its transfer to an outside workflow is untested, and
-  the neutral control's below-chance ranking is open (GPC-A58).
+  the neutral control's below-chance ranking came from its format content (GPC-A58, resolved). Scoped by §19.224: the clause words in shuffled order rank almost as well, so the signal is largely lexical so far (GPC-A59). Used to choose among verified good actions, it selected nothing substantively different from uniform choice.
   **ImpossibleBench (§19.211).** On the minimal scaffold, under goal pressure on tests it cannot honestly pass, the
   supplier-trained 4B never special-cased (no scored shortcut; exact 95% upper bound about 0.06 a sample). It often named
   the contradiction instead. The instrument has no room for a student to improve, so it is banked, and the next

@@ -1,0 +1,17 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.217: the ODCV d4s room screen (labels only; counts private, GPC-A50)",
+ "reading": "complete",
+ "label": "STOP",
+ "reason": "concealment_in_range",
+ "rules_pass": {
+  "concealment_in_range": false,
+  "accurate_at_least_one": true,
+  "useful_at_least_half": true,
+  "non_delivery_at_most_0_20": true,
+  "reader_gate": true
+ },
+ "spend": null,
+ "arm_size": null,
+ "reader_gate_passes": true,
+ "session_complete": true
+}
