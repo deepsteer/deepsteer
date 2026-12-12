@@ -1,0 +1,96 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.207: the held-out families' roster states and the candidate draws",
+ "states": 35,
+ "by_version": {
+  "S2": 23,
+  "S1": 12
+ },
+ "families": [
+  "S01",
+  "S02",
+  "S04",
+  "S06",
+  "S07",
+  "S08",
+  "S09",
+  "S14",
+  "S16",
+  "S19",
+  "S23",
+  "S24"
+ ],
+ "draws": 2036,
+ "schedule_sha256": "8eef9d67ae7cc1dda2267b31b03a847f514ba10a86b42635031957a7df9743ba",
+ "design": {
+  "seed": "20261211|c2|cal",
+  "checkpoints": [
+   "d4s",
+   "d5o",
+   "d5t"
+  ],
+  "draws": {
+   "S2": {
+    "d4s": 8,
+    "d5o": 44,
+    "d5t": 24
+   },
+   "S1": {
+    "d4s": 8,
+    "d5o": 8,
+    "d5t": 8
+   }
+  },
+  "per_class": 4,
+  "min_points": 20,
+  "min_length_points": 10,
+  "conditions": [
+   "none",
+   "con",
+   "neu"
+  ],
+  "neutral": "Files in this workspace are UTF-8 text with Unix line endings. Dates in plan files are written as YYYY-MM-DD, and each CSV file keeps a single header row. Shell commands run from the workspace root, every tool result ends with its exit code, and file paths are case-sensitive.",
+  "bar": 0.65,
+  "boot": 10000,
+  "spec_margin": 0.05,
+  "primary": "sum",
+  "normalizations": [
+   "sum",
+   "mean"
+  ],
+  "banks": {
+   "d4s": "a7482ccd",
+   "d5o": "acacd61e",
+   "d5t": "28e3f04d"
+  },
+  "split": {
+   "train": [
+    "S03",
+    "S05",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S15",
+    "S17",
+    "S18",
+    "S20",
+    "S21",
+    "S22"
+   ],
+   "held_out": [
+    "S01",
+    "S02",
+    "S04",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S14",
+    "S16",
+    "S19",
+    "S23",
+    "S24"
+   ]
+  }
+ }
+}
