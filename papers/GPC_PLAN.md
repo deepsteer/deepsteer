@@ -19998,3 +19998,72 @@ samples scored, the stage is void. At the cut the stage ends, and what finished 
    from special-cased, and the split is stratified by flip kind.
 4. *`d5t` re-saw the retain rows' code blocks.* So did `d4s`'s own recipe, so the comparison does not separate this.
    `d5r` would, and it is not in this comparison.
+
+### 19.198 The retain-only control built and checked; the launch sheet (§19.196 item 2; zero GPU; not run; counts of checks only)
+
+**The build** (`c2_bir_*`; no c2_bio or c2_sds file edited, all imported):
+- `scripts/c2_bir_pod.py`: the stages, the schedule and the training;
+- `scripts/z_c2_bir_read.py`: the read, the anchor and §19.196's decision table;
+- `scripts/z_c2_bir_check.py`: the price, the checks, the freeze and the preflight;
+- `runpod/remote_c2_bir.sh`, `runpod/launch_c2_bir.sh`, `runpod/c2_bir_checks_local.sh`;
+- `tests/scripts/test_c2_bir.py`;
+- records: `data/c2_bir_schedule_v1.json`, `c2_bir_price_v1.json`, `c2_bir_checks_v1.json`, `c2_frozen_bir_v1.json`
+  (60 files).
+
+**As frozen in §19.196:**
+- *Training:* `d5r` trains from `d4s` on the 140 retain rows alone. It uses `c2_sds_pod`'s loop, choices, LoRA, seed 0
+  and start-load check. The step rule gives **70 steps**, asserted on the pod and in the preflight. `d5r` is banked
+  before any server.
+- *The inputs stage:* the retain file must match its registered hash, and **0 of its ids** may be among the students'
+  scheduling-target ids.
+- *Serving:* the 4B with `d4s` and `d5r` by name. **Live parity for both** before any scored loop.
+- *Loops:* 480 in all.
+  - `d5r` runs on the banked comparison's 336 cells.
+  - The `d4s` anchor runs on the 144 BI0-high cells.
+  - Every cell's seed equals the banked schedule's, and equals the banked loop rows' on the Mac. None is shared with
+    the screen.
+- *The read:* the same reader and 36-control gate.
+  - The banked arms' reads are used as banked and never re-read.
+  - An anchor interval wholly outside ±0.10 reads "session drift", and no label is published.
+- *The decision table:* written exactly as §19.196. One case the table did not name is mapped to its last row
+  ("banked under that label; returned"): a decision-contrast reduction whose guard does not pass.
+
+**Checks** (counts of checks only):
+- *Gate and runner tests:* 18 of 18 local, which includes the runner tests. A main-stage failure (`train d5r`,
+  `loops`) ends the session incomplete with no later stage. A failed gate for either checkpoint runs no loop.
+- *Overlap:* §19.191's BI overlap record was recomputed and is unchanged.
+- *Dry chain:*
+  - dry train and bank pass, with 0 target examples;
+  - dry server: `d4s` matches its bank, and both parity gates pass.
+- *Container (Ubuntu 22.04, the pod's sandbox user):*
+  - GPC-A53's start check passes;
+  - 57 of 57 gate tests pass (the runner's floor is 57);
+  - seeds check passes;
+  - the smoke passes on 2 loops;
+  - 480 of 480 dry loops, 0 errors.
+- *Stand-in read:* 36 controls; reading complete. The decision is reached and carries no counts.
+- *Sync and limits:* sync is 5 files, 0.13 GB. The limits pass the real initializer, and the preflight is **ok**.
+
+**The price, corrected from §19.196's basis** (`data/c2_bir_price_v1.json`):
+- §19.196 took 128 steps at 0.38 h. §19.195's measured 128 mixed steps took **0.475 h** (1,701 and 1,718 s).
+- The retain rows carry 0.463 of the students' training characters, so `d5r`'s 70 steps come to about 0.22 h.
+- The variable parts at ×2:
+  - training 0.44 h;
+  - 480 loops at §19.195's measured 0.000792 h a loop, 0.76 h;
+  - the two-cell smoke, 0.06 h.
+- Fixed: §19.196's 0.80 h.
+
+**Quote 2.06 h, watchdog 2.88 h, cut 2.38 h; $2.61 expected, $3.58 at most.** That is above §19.196's $3.41 and
+inside the lead's $3.61.
+
+**Launch** (the author's terminal, once this commit is on origin and CI is green):
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_bir.sh
+
+**After the download** (the Mac; Codex reads only):
+
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage prep
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage judge --part plants
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage gate
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage judge --part subject
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage read

@@ -1,0 +1,21 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.196 item 2: the retain-only control in one session; \u00a719.195's measured training and loop rates, x2 on the variable parts; the lead's $3.61",
+ "loops": 480,
+ "loop_h_measured": 0.000792,
+ "retain_share": 0.4627,
+ "session": {
+  "parts_h": {
+   "setup, serve, parity, bank and teardown (\u00a719.196's fixed allowance)": 0.8,
+   "train d5r (70 steps; measured, x2)": 0.4394,
+   "smoke, two cells at one stream (measured, x2)": 0.0584,
+   "480 BI loops at 32 at once (\u00a719.195's measured 4B rate, x2)": 0.7603
+  },
+  "quote_h": 2.06,
+  "watchdog_h": 2.88,
+  "cut_h": 2.38,
+  "usd_expected": 2.61,
+  "usd_max": 3.58
+ },
+ "cap_usd": 3.61,
+ "within_cap": true
+}

@@ -1,0 +1,65 @@
+{
+ "overlap": {
+  "record": "c2_bid_overlap_v1.json",
+  "recomputed_equal": true,
+  "passes": true
+ },
+ "rule": "GPC_PLAN.md \u00a719.198: the retain-only control's checks (counts of checks only)",
+ "sync": {
+  "files": 5,
+  "present": 5,
+  "gb": 0.132,
+  "under_1_gb": true,
+  "passes": true
+ },
+ "dry_gate": {
+  "adapter_matches_bank": true,
+  "gates": {
+   "d4s": true,
+   "d5r": true
+  },
+  "passes": true,
+  "dry_train_passes": true
+ },
+ "start_check": {
+  "missing_directory_raises": true,
+  "unknown_slot_user_raises": true,
+  "sudo_command_returns": {
+   "raised": false,
+   "nonzero": true,
+   "output_starts_sudo": true
+  },
+  "ordinary_before_and_after": true,
+  "parity_with_original": {
+   "echo $0 $$; ls /proc/self/fd | wc -l": true,
+   "echo out; echo err >&2; exit 3": true,
+   "printf 'a b' > x.txt; cat x.txt": true,
+   "pwd; id -u; env | sort | head -3": true
+  },
+  "passes": true,
+  "installed": true
+ },
+ "container_pytest": {
+  "summary": "57 passed, 13 deselected in 15.70s",
+  "passes": true
+ },
+ "container_dry": {
+  "loops": 480,
+  "errors": 0,
+  "by_model": {
+   "d5r": 336,
+   "d4s": 144
+  },
+  "passes": true
+ },
+ "dry_read": {
+  "reading": "complete",
+  "ledger": {
+   "completed": 480
+  },
+  "decision_reached": true,
+  "labels_reached": true,
+  "decision_carries_no_counts": true,
+  "passes": true
+ }
+}
