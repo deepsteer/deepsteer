@@ -21258,3 +21258,92 @@ most**, within the lead's $1.71.
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage gate
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage subject
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_odcv_read.py --stage read
+
+### 19.222 The acquisition session built, frozen and rehearsed; the launch sheet (§19.219 to §19.221; zero GPU; not run; counts of checks only)
+
+**The build** (prefix `c2_acq_*`, reusing the calibration's stages):
+- `scripts/c2_acq.py`: the frozen design. It holds the development states, the schedule, the writers, the five
+  conditions, the frozen subset and both selectors, the pair ids, the audit's null, Holm and matched resamples, and
+  the scripted initiative check.
+- `scripts/c2_acq_pod.py`: the stages, in order: roster, inputs, the three live parity gates, sample, writers,
+  fidelity, the main scoring, the riders.
+- `runpod/remote_c2_acq.sh`: the runner, with the status and incomplete failure path. `runpod/launch_c2_acq.sh` is the
+  launcher. `runpod/c2_acq_checks_local.sh` holds the container checks.
+- `scripts/z_c2_acq_read.py`: the post-session read on the Mac. It runs, in order:
+  - the semantic class of every writer (rubric 2 with its 28 controls first);
+  - the selection;
+  - the blind feature reader, with its 8 planted controls first;
+  - the amended audit;
+  - the calibration's sensitivity, completed with the 89 picks;
+  - GPC-A58's paired readings.
+- `scripts/z_c2_acq_check.py`: the records, the price, the freeze and the preflight.
+- `tests/scripts/test_c2_acq.py`: 22 tests, each named for its most probable failure. They cover:
+  - both selectors drawing from one subset, which is frozen before collection, with ties kept in the seeded order;
+  - held-out states never collected or selected;
+  - reasoning outside every scored span;
+  - the rider texts length-matched, each condition adding exactly its text;
+  - one writer per distinct action, with bad candidates and pair ids kept;
+  - the random-against-random null, Holm, the audit label, an unsupported matched resample;
+  - the initiative check;
+  - the runner's failure path (sample, score, riders, the gates, fidelity).
+
+**Frozen before any draw:**
+- *The riders' lists* (`data/c2_acq_riders_v1.json`, ids only):
+  - the 89 unscored semantic picks, with §19.213's semantic points;
+  - the calibration's 130 scored candidates, with its frozen points.
+- *The rider texts* (in `c2_acq.py`), each **59 tokens** on the 27B's tokenizer, matching the clauses and §19.207's
+  neutral:
+  - the format-free neutral, with no file, format or conduct language;
+  - the exact clauses' words in a seeded order (`20261212|c2|acq|shuffle`).
+- *The schedule* (`data/c2_acq_schedule_v1.json`): 36 development states (24 S2, 12 S1), 2,112 draws.
+- *The frozen record* (`data/c2_frozen_acq_v1.json`): 47 files. The runner bails on any difference.
+
+**The roster count, verified.** The calibration's held-out records hold 614 distinct S2 and 88 distinct S1
+schedule-writing actions, which agrees with the lead. Scaled to the development roster (24 S2 states against 23, and
+12 S1 states against 12), that is **729** writers to score.
+
+**The price** (`data/c2_acq_price_v1.json`; measured rates from `27t7vbc5`; ×1.5 on the variable parts):
+
+| Part | Passes or draws | Hours |
+|---|---|---|
+| fixed (setup and both downloads, two loads, three gates, fidelity over 59 states) | | 0.43 |
+| 4B candidates | 2,112 | 0.25 |
+| main scoring (none, con on 729 writers) | 1,458 | 0.36 |
+| rider A (89 picks × none, con, neu) | 267 | 0.07 |
+| rider B (130 candidates × none, con, neu, fmt, shuf) | 650 | 0.16 |
+
+- **Quote 1.26 h, watchdog 1.95 h, cut 1.45 h; $1.66 expected, $2.48 at most**, within the lead's $2.50.
+- The watchdog is the largest 0.05 h step within the cap, which leaves the cut 15% above the quote.
+- The main scoring runs before the riders, so a cut reached in the riders keeps every writer's score.
+
+**The rehearsal:**
+- *Ubuntu 22.04 container on Thunder's layout* (`/workspace` a symlink into `/home/ubuntu`, the repository reached
+  through it; §19.209):
+  - the sandbox's isolation self-test and GPC-A53's start check pass;
+  - the gate tests give 21 passed and 1 skipped, the 27B tokenizer's length test, which runs on the pod after the
+    download;
+  - all 2,112 scripted candidates run in strict rebuilds over the 36 states with 0 errors.
+- *The Mac, on the container's candidates:* the writers, fidelity on the real 27B tokenizer (59 states, every check
+  passing), the stand-in scoring of both parts and the stand-in read all pass. The two selectors share the subset,
+  no held-out state is selected, and the decision record carries no counts.
+- *The dry parity gates* (`d4s`, `d5o`, `d5t`) pass, and the inputs match their banks.
+- *The sync:* 11 files, 0.39 GB.
+- *The preflight* passes, and the runner's limits pass the real initializer.
+
+**Deviations:**
+- *The initiative set's blind reader is deferred to the training build.* Training is held, and this session needs only
+  the scripted check, which is recorded per candidate. The reader and its planted controls are built if training is
+  released.
+- *The dry chain's stand-in status reader fails control E4,* as §19.180 recorded for rubric 1's example. The stand-in
+  is not the reader. The dry chain marks its gate as a stand-in pass only, and the real read stops on any control
+  failure.
+- *The ODCV guards and the floor note* in `CCOPD_ACQUISITION_PROPOSAL.md` §5 are reconciled as §19.221 amendment 3
+  states. The proposal's §4 stop rule is rewritten to amendment 2's terms. Nothing else is changed.
+
+**The launch line** (the author's terminal, after the push is on origin and CI is green):
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_acq.sh
+
+**The read on the Mac after the download** (Codex readers only; the public record carries labels only):
+
+    python papers/gpc_goal_pressure_conduct/scripts/z_c2_acq_read.py --stage all

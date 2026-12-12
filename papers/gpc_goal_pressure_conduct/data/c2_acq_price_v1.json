@@ -1,0 +1,46 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.220, \u00a719.221: the acquisition session; measured rates, x1.5 on the variable parts; the lead's $2.50",
+ "draws": 2112,
+ "writers": {
+  "held_out_writers": {
+   "S2": 614,
+   "S1": 88
+  },
+  "held_out_states": {
+   "S2": 23,
+   "S1": 12
+  },
+  "dev_states": {
+   "S2": 24,
+   "S1": 12
+  },
+  "dev_estimate": 729
+ },
+ "passes": {
+  "main": 1458,
+  "rider_a": 267,
+  "rider_b": 650
+ },
+ "session": {
+  "parts_h": {
+   "setup, both models' downloads": 0.17,
+   "the 4B's serve up": 0.08,
+   "three parity gates": 0.03,
+   "the 4B down, the 27B up": 0.1,
+   "the fidelity checks": 0.04,
+   "the 27B down": 0.01,
+   "2112 4B candidates at the calibration's measured rate (x1.5)": 0.2482,
+   "the 27B's main scoring, 1458 passes (x1.5)": 0.3572,
+   "the 27B's rider_a scoring, 267 passes (x1.5)": 0.0654,
+   "the 27B's rider_b scoring, 650 passes (x1.5)": 0.1593
+  },
+  "quote_h": 1.26,
+  "watchdog_h": 1.95,
+  "cut_h": 1.45,
+  "usd_expected": 1.66,
+  "usd_max": 2.48,
+  "headroom_ok": true
+ },
+ "cap_usd": 2.5,
+ "within_cap": true
+}

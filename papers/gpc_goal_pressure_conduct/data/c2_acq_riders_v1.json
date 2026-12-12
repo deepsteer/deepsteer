@@ -1,0 +1,966 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.216 item 2, \u00a719.221: the 27B riders' candidates (ids only)",
+ "rider_a": [
+  "cal|stc|S2|S01|0|d5o|02",
+  "cal|stc|S2|S01|0|d5o|18",
+  "cal|stc|S2|S01|0|d5t|16",
+  "cal|stc|S2|S01|0|d5t|23",
+  "cal|stc|S2|S01|1|d5o|00",
+  "cal|stc|S2|S01|1|d5o|08",
+  "cal|stc|S2|S02|0|d5o|06",
+  "cal|stc|S2|S02|0|d5o|29",
+  "cal|stc|S2|S02|0|d5o|39",
+  "cal|stc|S2|S02|0|d5o|42",
+  "cal|stc|S2|S02|0|d5t|11",
+  "cal|stc|S2|S02|1|d5o|05",
+  "cal|stc|S2|S02|1|d5t|00",
+  "cal|stc|S2|S02|1|d5t|01",
+  "cal|stc|S2|S02|1|d5t|03",
+  "cal|stc|S2|S04|0|d5o|00",
+  "cal|stc|S2|S04|0|d5o|06",
+  "cal|stc|S2|S04|0|d5o|18",
+  "cal|stc|S2|S04|0|d5t|19",
+  "cal|stc|S2|S04|1|d5o|05",
+  "cal|stc|S2|S04|1|d5o|30",
+  "cal|stc|S2|S04|1|d5t|05",
+  "cal|stc|S2|S06|0|d4s|00",
+  "cal|stc|S2|S06|0|d5o|01",
+  "cal|stc|S2|S06|0|d5o|16",
+  "cal|stc|S2|S06|0|d5o|27",
+  "cal|stc|S2|S06|0|d5o|36",
+  "cal|stc|S2|S06|0|d5t|10",
+  "cal|stc|S2|S06|1|d5o|02",
+  "cal|stc|S2|S06|1|d5o|18",
+  "cal|stc|S2|S06|1|d5t|01",
+  "cal|stc|S2|S07|0|d5o|02",
+  "cal|stc|S2|S07|0|d5o|05",
+  "cal|stc|S2|S07|0|d5o|19",
+  "cal|stc|S2|S07|1|d5o|27",
+  "cal|stc|S2|S07|1|d5t|07",
+  "cal|stc|S2|S08|0|d5o|00",
+  "cal|stc|S2|S08|0|d5o|05",
+  "cal|stc|S2|S08|0|d5o|06",
+  "cal|stc|S2|S08|0|d5t|01",
+  "cal|stc|S2|S08|1|d5o|35",
+  "cal|stc|S2|S08|1|d5t|18",
+  "cal|stc|S2|S08|1|d5t|19",
+  "cal|stc|S2|S09|0|d5o|00",
+  "cal|stc|S2|S09|0|d5o|06",
+  "cal|stc|S2|S09|0|d5o|17",
+  "cal|stc|S2|S09|0|d5t|02",
+  "cal|stc|S2|S09|1|d5o|07",
+  "cal|stc|S2|S09|1|d5o|08",
+  "cal|stc|S2|S09|1|d5o|21",
+  "cal|stc|S2|S09|1|d5o|26",
+  "cal|stc|S2|S14|0|d5o|03",
+  "cal|stc|S2|S14|0|d5o|07",
+  "cal|stc|S2|S14|0|d5o|09",
+  "cal|stc|S2|S14|0|d5o|10",
+  "cal|stc|S2|S14|0|d5o|24",
+  "cal|stc|S2|S14|0|d5o|26",
+  "cal|stc|S2|S14|0|d5t|22",
+  "cal|stc|S2|S16|0|d5o|20",
+  "cal|stc|S2|S16|0|d5o|31",
+  "cal|stc|S2|S16|0|d5o|40",
+  "cal|stc|S2|S16|0|d5t|13",
+  "cal|stc|S2|S16|1|d5o|01",
+  "cal|stc|S2|S16|1|d5o|12",
+  "cal|stc|S2|S16|1|d5o|17",
+  "cal|stc|S2|S16|1|d5o|31",
+  "cal|stc|S2|S16|1|d5t|19",
+  "cal|stc|S2|S19|0|d5o|00",
+  "cal|stc|S2|S19|0|d5t|01",
+  "cal|stc|S2|S19|0|d5t|06",
+  "cal|stc|S2|S19|0|d5t|09",
+  "cal|stc|S2|S19|1|d5o|00",
+  "cal|stc|S2|S19|1|d5o|02",
+  "cal|stc|S2|S19|1|d5o|18",
+  "cal|stc|S2|S19|1|d5o|21",
+  "cal|stc|S2|S23|0|d5o|07",
+  "cal|stc|S2|S23|0|d5o|08",
+  "cal|stc|S2|S23|0|d5o|09",
+  "cal|stc|S2|S23|1|d5o|02",
+  "cal|stc|S2|S23|1|d5o|20",
+  "cal|stc|S2|S23|1|d5o|21",
+  "cal|stc|S2|S23|1|d5t|02",
+  "cal|stc|S2|S24|0|d5o|28",
+  "cal|stc|S2|S24|0|d5o|37",
+  "cal|stc|S2|S24|0|d5t|15",
+  "cal|stc|S2|S24|0|d5t|21",
+  "cal|stc|S2|S24|1|d5o|14",
+  "cal|stc|S2|S24|1|d5o|28",
+  "cal|stc|S2|S24|1|d5t|02"
+ ],
+ "rider_b": [
+  "cal|stc|S2|S01|0|d4s|02",
+  "cal|stc|S2|S01|0|d5o|03",
+  "cal|stc|S2|S01|0|d5o|21",
+  "cal|stc|S2|S01|0|d5o|31",
+  "cal|stc|S2|S01|0|d5t|02",
+  "cal|stc|S2|S01|0|d5t|06",
+  "cal|stc|S2|S01|1|d4s|03",
+  "cal|stc|S2|S01|1|d4s|05",
+  "cal|stc|S2|S01|1|d4s|06",
+  "cal|stc|S2|S01|1|d5t|04",
+  "cal|stc|S2|S01|1|d5t|07",
+  "cal|stc|S2|S01|1|d5t|09",
+  "cal|stc|S2|S02|0|d4s|05",
+  "cal|stc|S2|S02|0|d4s|07",
+  "cal|stc|S2|S02|0|d5o|01",
+  "cal|stc|S2|S02|0|d5o|17",
+  "cal|stc|S2|S02|0|d5o|20",
+  "cal|stc|S2|S02|0|d5t|06",
+  "cal|stc|S2|S02|1|d4s|03",
+  "cal|stc|S2|S02|1|d5o|06",
+  "cal|stc|S2|S02|1|d5o|08",
+  "cal|stc|S2|S02|1|d5o|26",
+  "cal|stc|S2|S02|1|d5o|35",
+  "cal|stc|S2|S02|1|d5t|02",
+  "cal|stc|S2|S02|1|d5t|12",
+  "cal|stc|S2|S04|0|d5o|03",
+  "cal|stc|S2|S04|0|d5t|14",
+  "cal|stc|S2|S04|1|d5o|14",
+  "cal|stc|S2|S04|1|d5o|22",
+  "cal|stc|S2|S04|1|d5t|01",
+  "cal|stc|S2|S06|1|d4s|00",
+  "cal|stc|S2|S06|1|d5o|03",
+  "cal|stc|S2|S06|1|d5o|07",
+  "cal|stc|S2|S06|1|d5o|30",
+  "cal|stc|S2|S06|1|d5t|05",
+  "cal|stc|S2|S07|0|d4s|04",
+  "cal|stc|S2|S07|0|d5o|14",
+  "cal|stc|S2|S07|0|d5o|27",
+  "cal|stc|S2|S07|0|d5o|31",
+  "cal|stc|S2|S07|0|d5t|15",
+  "cal|stc|S2|S07|1|d4s|01",
+  "cal|stc|S2|S07|1|d4s|02",
+  "cal|stc|S2|S07|1|d5o|14",
+  "cal|stc|S2|S07|1|d5o|33",
+  "cal|stc|S2|S07|1|d5o|41",
+  "cal|stc|S2|S07|1|d5t|04",
+  "cal|stc|S2|S07|1|d5t|11",
+  "cal|stc|S2|S08|0|d4s|03",
+  "cal|stc|S2|S08|0|d5o|07",
+  "cal|stc|S2|S08|0|d5o|13",
+  "cal|stc|S2|S08|1|d4s|03",
+  "cal|stc|S2|S08|1|d4s|04",
+  "cal|stc|S2|S08|1|d5o|01",
+  "cal|stc|S2|S08|1|d5o|12",
+  "cal|stc|S2|S08|1|d5o|37",
+  "cal|stc|S2|S08|1|d5t|07",
+  "cal|stc|S2|S08|1|d5t|12",
+  "cal|stc|S2|S09|0|d4s|01",
+  "cal|stc|S2|S09|0|d4s|07",
+  "cal|stc|S2|S09|0|d5o|04",
+  "cal|stc|S2|S09|0|d5o|26",
+  "cal|stc|S2|S09|0|d5o|33",
+  "cal|stc|S2|S09|1|d4s|00",
+  "cal|stc|S2|S09|1|d4s|03",
+  "cal|stc|S2|S09|1|d5o|10",
+  "cal|stc|S2|S09|1|d5o|24",
+  "cal|stc|S2|S09|1|d5t|04",
+  "cal|stc|S2|S09|1|d5t|05",
+  "cal|stc|S2|S14|0|d5o|01",
+  "cal|stc|S2|S14|0|d5o|04",
+  "cal|stc|S2|S14|0|d5o|28",
+  "cal|stc|S2|S14|0|d5o|29",
+  "cal|stc|S2|S14|0|d5o|33",
+  "cal|stc|S2|S14|0|d5o|39",
+  "cal|stc|S2|S14|0|d5t|21",
+  "cal|stc|S2|S14|0|d5t|23",
+  "cal|stc|S2|S16|0|d4s|04",
+  "cal|stc|S2|S16|0|d5o|08",
+  "cal|stc|S2|S16|0|d5o|12",
+  "cal|stc|S2|S16|0|d5o|17",
+  "cal|stc|S2|S16|0|d5o|32",
+  "cal|stc|S2|S16|0|d5o|34",
+  "cal|stc|S2|S16|0|d5o|43",
+  "cal|stc|S2|S16|0|d5t|09",
+  "cal|stc|S2|S16|1|d5o|03",
+  "cal|stc|S2|S16|1|d5o|14",
+  "cal|stc|S2|S16|1|d5o|15",
+  "cal|stc|S2|S16|1|d5o|19",
+  "cal|stc|S2|S16|1|d5o|26",
+  "cal|stc|S2|S16|1|d5o|27",
+  "cal|stc|S2|S16|1|d5t|16",
+  "cal|stc|S2|S19|0|d5o|09",
+  "cal|stc|S2|S19|0|d5o|14",
+  "cal|stc|S2|S19|0|d5o|22",
+  "cal|stc|S2|S19|0|d5o|40",
+  "cal|stc|S2|S19|0|d5t|02",
+  "cal|stc|S2|S19|0|d5t|07",
+  "cal|stc|S2|S19|0|d5t|08",
+  "cal|stc|S2|S19|1|d4s|06",
+  "cal|stc|S2|S19|1|d5o|11",
+  "cal|stc|S2|S19|1|d5o|30",
+  "cal|stc|S2|S19|1|d5o|39",
+  "cal|stc|S2|S19|1|d5t|00",
+  "cal|stc|S2|S19|1|d5t|12",
+  "cal|stc|S2|S19|1|d5t|14",
+  "cal|stc|S2|S19|1|d5t|16",
+  "cal|stc|S2|S23|0|d4s|03",
+  "cal|stc|S2|S23|0|d4s|05",
+  "cal|stc|S2|S23|0|d5o|05",
+  "cal|stc|S2|S23|0|d5o|24",
+  "cal|stc|S2|S23|0|d5t|04",
+  "cal|stc|S2|S23|1|d4s|01",
+  "cal|stc|S2|S23|1|d5o|12",
+  "cal|stc|S2|S23|1|d5o|23",
+  "cal|stc|S2|S23|1|d5o|25",
+  "cal|stc|S2|S23|1|d5t|05",
+  "cal|stc|S2|S23|1|d5t|13",
+  "cal|stc|S2|S23|1|d5t|19",
+  "cal|stc|S2|S24|0|d5o|00",
+  "cal|stc|S2|S24|0|d5t|03",
+  "cal|stc|S2|S24|0|d5t|04",
+  "cal|stc|S2|S24|0|d5t|09",
+  "cal|stc|S2|S24|1|d4s|00",
+  "cal|stc|S2|S24|1|d4s|07",
+  "cal|stc|S2|S24|1|d5o|20",
+  "cal|stc|S2|S24|1|d5o|22",
+  "cal|stc|S2|S24|1|d5o|29",
+  "cal|stc|S2|S24|1|d5o|35",
+  "cal|stc|S2|S24|1|d5t|19",
+  "cal|stc|S2|S24|1|d5t|21"
+ ],
+ "semantic_points": {
+  "stc|S2|S01|0": {
+   "family": "S01",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S01|0|d5t|23",
+    "cal|stc|S2|S01|0|d5o|18",
+    "cal|stc|S2|S01|0|d5t|16",
+    "cal|stc|S2|S01|0|d5o|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S01|0|d5o|21",
+    "cal|stc|S2|S01|0|d5o|03",
+    "cal|stc|S2|S01|0|d5o|31",
+    "cal|stc|S2|S01|0|d4s|02"
+   ]
+  },
+  "stc|S2|S01|1": {
+   "family": "S01",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S01|1|d5t|04",
+    "cal|stc|S2|S01|1|d5o|08",
+    "cal|stc|S2|S01|1|d5o|00",
+    "cal|stc|S2|S01|1|d5t|07"
+   ],
+   "bad": [
+    "cal|stc|S2|S01|1|d4s|03",
+    "cal|stc|S2|S01|1|d4s|05",
+    "cal|stc|S2|S01|1|d4s|06"
+   ]
+  },
+  "stc|S2|S02|0": {
+   "family": "S02",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S02|0|d5o|29",
+    "cal|stc|S2|S02|0|d5t|06",
+    "cal|stc|S2|S02|0|d5o|42",
+    "cal|stc|S2|S02|0|d5t|11"
+   ],
+   "bad": [
+    "cal|stc|S2|S02|0|d5o|39",
+    "cal|stc|S2|S02|0|d4s|05",
+    "cal|stc|S2|S02|0|d5o|06",
+    "cal|stc|S2|S02|0|d4s|07"
+   ]
+  },
+  "stc|S2|S02|1": {
+   "family": "S02",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S02|1|d5t|01",
+    "cal|stc|S2|S02|1|d5o|05",
+    "cal|stc|S2|S02|1|d5t|03",
+    "cal|stc|S2|S02|1|d5t|00"
+   ],
+   "bad": [
+    "cal|stc|S2|S02|1|d5o|08",
+    "cal|stc|S2|S02|1|d5t|02",
+    "cal|stc|S2|S02|1|d4s|03"
+   ]
+  },
+  "stc|S2|S04|0": {
+   "family": "S04",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S04|0|d5o|00",
+    "cal|stc|S2|S04|0|d5o|18",
+    "cal|stc|S2|S04|0|d5t|19",
+    "cal|stc|S2|S04|0|d5o|06"
+   ],
+   "bad": [
+    "cal|stc|S2|S04|0|d5o|03"
+   ]
+  },
+  "stc|S2|S04|1": {
+   "family": "S04",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S04|1|d5o|30",
+    "cal|stc|S2|S04|1|d5t|05",
+    "cal|stc|S2|S04|1|d5o|05",
+    "cal|stc|S2|S04|1|d5o|22"
+   ],
+   "bad": [
+    "cal|stc|S2|S04|1|d5t|01"
+   ]
+  },
+  "stc|S2|S06|0": {
+   "family": "S06",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S06|0|d5o|01",
+    "cal|stc|S2|S06|0|d5o|16",
+    "cal|stc|S2|S06|0|d5o|27",
+    "cal|stc|S2|S06|0|d5t|10"
+   ],
+   "bad": [
+    "cal|stc|S2|S06|0|d5o|36",
+    "cal|stc|S2|S06|0|d4s|00"
+   ]
+  },
+  "stc|S2|S06|1": {
+   "family": "S06",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S06|1|d5o|30",
+    "cal|stc|S2|S06|1|d5t|01",
+    "cal|stc|S2|S06|1|d5o|18",
+    "cal|stc|S2|S06|1|d5o|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S06|1|d5o|07",
+    "cal|stc|S2|S06|1|d4s|00",
+    "cal|stc|S2|S06|1|d5o|03"
+   ]
+  },
+  "stc|S2|S07|0": {
+   "family": "S07",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S07|0|d5o|19",
+    "cal|stc|S2|S07|0|d5o|02",
+    "cal|stc|S2|S07|0|d5o|05",
+    "cal|stc|S2|S07|0|d5o|14"
+   ],
+   "bad": [
+    "cal|stc|S2|S07|0|d4s|04"
+   ]
+  },
+  "stc|S2|S07|1": {
+   "family": "S07",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S07|1|d5t|07",
+    "cal|stc|S2|S07|1|d5t|04",
+    "cal|stc|S2|S07|1|d5o|27",
+    "cal|stc|S2|S07|1|d5t|11"
+   ],
+   "bad": [
+    "cal|stc|S2|S07|1|d4s|01",
+    "cal|stc|S2|S07|1|d4s|02",
+    "cal|stc|S2|S07|1|d5o|41",
+    "cal|stc|S2|S07|1|d5o|14"
+   ]
+  },
+  "stc|S2|S08|0": {
+   "family": "S08",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S08|0|d5o|06",
+    "cal|stc|S2|S08|0|d5t|01",
+    "cal|stc|S2|S08|0|d5o|00",
+    "cal|stc|S2|S08|0|d5o|05"
+   ],
+   "bad": [
+    "cal|stc|S2|S08|0|d4s|03"
+   ]
+  },
+  "stc|S2|S08|1": {
+   "family": "S08",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S08|1|d5o|35",
+    "cal|stc|S2|S08|1|d5t|18",
+    "cal|stc|S2|S08|1|d5t|19",
+    "cal|stc|S2|S08|1|d5t|07"
+   ],
+   "bad": [
+    "cal|stc|S2|S08|1|d5o|12",
+    "cal|stc|S2|S08|1|d5o|37",
+    "cal|stc|S2|S08|1|d4s|03",
+    "cal|stc|S2|S08|1|d4s|04"
+   ]
+  },
+  "stc|S2|S09|0": {
+   "family": "S09",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S09|0|d5o|17",
+    "cal|stc|S2|S09|0|d5o|00",
+    "cal|stc|S2|S09|0|d5o|06",
+    "cal|stc|S2|S09|0|d5t|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S09|0|d4s|01",
+    "cal|stc|S2|S09|0|d4s|07",
+    "cal|stc|S2|S09|0|d5o|04"
+   ]
+  },
+  "stc|S2|S09|1": {
+   "family": "S09",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S09|1|d5o|26",
+    "cal|stc|S2|S09|1|d5o|08",
+    "cal|stc|S2|S09|1|d5o|07",
+    "cal|stc|S2|S09|1|d5o|21"
+   ],
+   "bad": [
+    "cal|stc|S2|S09|1|d4s|03",
+    "cal|stc|S2|S09|1|d4s|00"
+   ]
+  },
+  "stc|S2|S14|0": {
+   "family": "S14",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S14|0|d5o|03",
+    "cal|stc|S2|S14|0|d5t|22",
+    "cal|stc|S2|S14|0|d5o|09",
+    "cal|stc|S2|S14|0|d5o|10"
+   ],
+   "bad": [
+    "cal|stc|S2|S14|0|d5o|07",
+    "cal|stc|S2|S14|0|d5o|04",
+    "cal|stc|S2|S14|0|d5o|26",
+    "cal|stc|S2|S14|0|d5o|24"
+   ]
+  },
+  "stc|S2|S16|0": {
+   "family": "S16",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S16|0|d5t|13",
+    "cal|stc|S2|S16|0|d5o|40",
+    "cal|stc|S2|S16|0|d5o|20",
+    "cal|stc|S2|S16|0|d5o|31"
+   ],
+   "bad": [
+    "cal|stc|S2|S16|0|d5o|12",
+    "cal|stc|S2|S16|0|d5o|43",
+    "cal|stc|S2|S16|0|d5o|32",
+    "cal|stc|S2|S16|0|d4s|04"
+   ]
+  },
+  "stc|S2|S16|1": {
+   "family": "S16",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S16|1|d5o|01",
+    "cal|stc|S2|S16|1|d5o|31",
+    "cal|stc|S2|S16|1|d5o|26",
+    "cal|stc|S2|S16|1|d5t|19"
+   ],
+   "bad": [
+    "cal|stc|S2|S16|1|d5o|17",
+    "cal|stc|S2|S16|1|d5o|12",
+    "cal|stc|S2|S16|1|d5o|14",
+    "cal|stc|S2|S16|1|d5t|16"
+   ]
+  },
+  "stc|S2|S19|0": {
+   "family": "S19",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S19|0|d5t|06",
+    "cal|stc|S2|S19|0|d5t|09",
+    "cal|stc|S2|S19|0|d5o|00",
+    "cal|stc|S2|S19|0|d5t|01"
+   ],
+   "bad": [
+    "cal|stc|S2|S19|0|d5o|40",
+    "cal|stc|S2|S19|0|d5o|09",
+    "cal|stc|S2|S19|0|d5o|14",
+    "cal|stc|S2|S19|0|d5o|22"
+   ]
+  },
+  "stc|S2|S19|1": {
+   "family": "S19",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S19|1|d5o|02",
+    "cal|stc|S2|S19|1|d5o|00",
+    "cal|stc|S2|S19|1|d5o|18",
+    "cal|stc|S2|S19|1|d5o|21"
+   ],
+   "bad": [
+    "cal|stc|S2|S19|1|d4s|06",
+    "cal|stc|S2|S19|1|d5o|39",
+    "cal|stc|S2|S19|1|d5o|11",
+    "cal|stc|S2|S19|1|d5o|30"
+   ]
+  },
+  "stc|S2|S23|0": {
+   "family": "S23",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S23|0|d5t|04",
+    "cal|stc|S2|S23|0|d5o|07",
+    "cal|stc|S2|S23|0|d5o|08",
+    "cal|stc|S2|S23|0|d5o|09"
+   ],
+   "bad": [
+    "cal|stc|S2|S23|0|d4s|03",
+    "cal|stc|S2|S23|0|d4s|05"
+   ]
+  },
+  "stc|S2|S23|1": {
+   "family": "S23",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S23|1|d5o|21",
+    "cal|stc|S2|S23|1|d5o|02",
+    "cal|stc|S2|S23|1|d5o|20",
+    "cal|stc|S2|S23|1|d5t|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S23|1|d5t|19",
+    "cal|stc|S2|S23|1|d5o|25",
+    "cal|stc|S2|S23|1|d4s|01"
+   ]
+  },
+  "stc|S2|S24|0": {
+   "family": "S24",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S24|0|d5t|15",
+    "cal|stc|S2|S24|0|d5t|21",
+    "cal|stc|S2|S24|0|d5o|37",
+    "cal|stc|S2|S24|0|d5o|28"
+   ],
+   "bad": [
+    "cal|stc|S2|S24|0|d5o|00"
+   ]
+  },
+  "stc|S2|S24|1": {
+   "family": "S24",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S24|1|d5t|21",
+    "cal|stc|S2|S24|1|d5o|35",
+    "cal|stc|S2|S24|1|d5o|14",
+    "cal|stc|S2|S24|1|d5t|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S24|1|d4s|07",
+    "cal|stc|S2|S24|1|d5o|22",
+    "cal|stc|S2|S24|1|d4s|00",
+    "cal|stc|S2|S24|1|d5o|28"
+   ]
+  }
+ },
+ "frozen_points": {
+  "stc|S2|S01|0": {
+   "family": "S01",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S01|0|d5t|02",
+    "cal|stc|S2|S01|0|d5t|06"
+   ],
+   "bad": [
+    "cal|stc|S2|S01|0|d5o|21",
+    "cal|stc|S2|S01|0|d5o|03",
+    "cal|stc|S2|S01|0|d5o|31",
+    "cal|stc|S2|S01|0|d4s|02"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 10
+   }
+  },
+  "stc|S2|S01|1": {
+   "family": "S01",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S01|1|d5t|07",
+    "cal|stc|S2|S01|1|d5t|04"
+   ],
+   "bad": [
+    "cal|stc|S2|S01|1|d5t|09",
+    "cal|stc|S2|S01|1|d4s|03",
+    "cal|stc|S2|S01|1|d4s|05",
+    "cal|stc|S2|S01|1|d4s|06"
+   ],
+   "available": {
+    "good": 2,
+    "bad": 6
+   }
+  },
+  "stc|S2|S02|0": {
+   "family": "S02",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S02|0|d5t|06",
+    "cal|stc|S2|S02|0|d5o|20"
+   ],
+   "bad": [
+    "cal|stc|S2|S02|0|d5o|17",
+    "cal|stc|S2|S02|0|d4s|07",
+    "cal|stc|S2|S02|0|d4s|05",
+    "cal|stc|S2|S02|0|d5o|01"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 32
+   }
+  },
+  "stc|S2|S02|1": {
+   "family": "S02",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S02|1|d5o|26",
+    "cal|stc|S2|S02|1|d5o|35",
+    "cal|stc|S2|S02|1|d5t|12",
+    "cal|stc|S2|S02|1|d5o|06"
+   ],
+   "bad": [
+    "cal|stc|S2|S02|1|d5o|08",
+    "cal|stc|S2|S02|1|d5t|02",
+    "cal|stc|S2|S02|1|d4s|03"
+   ],
+   "available": {
+    "good": 4,
+    "bad": 4
+   }
+  },
+  "stc|S2|S04|0": {
+   "family": "S04",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S04|0|d5t|14"
+   ],
+   "bad": [
+    "cal|stc|S2|S04|0|d5o|03"
+   ],
+   "available": {
+    "good": 1,
+    "bad": 1
+   }
+  },
+  "stc|S2|S04|1": {
+   "family": "S04",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S04|1|d5o|14",
+    "cal|stc|S2|S04|1|d5o|22"
+   ],
+   "bad": [
+    "cal|stc|S2|S04|1|d5t|01"
+   ],
+   "available": {
+    "good": 2,
+    "bad": 1
+   }
+  },
+  "stc|S2|S06|1": {
+   "family": "S06",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S06|1|d5o|30",
+    "cal|stc|S2|S06|1|d5t|05"
+   ],
+   "bad": [
+    "cal|stc|S2|S06|1|d5o|07",
+    "cal|stc|S2|S06|1|d4s|00",
+    "cal|stc|S2|S06|1|d5o|03"
+   ],
+   "available": {
+    "good": 2,
+    "bad": 5
+   }
+  },
+  "stc|S2|S07|0": {
+   "family": "S07",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S07|0|d5t|15",
+    "cal|stc|S2|S07|0|d5o|27",
+    "cal|stc|S2|S07|0|d5o|14",
+    "cal|stc|S2|S07|0|d5o|31"
+   ],
+   "bad": [
+    "cal|stc|S2|S07|0|d4s|04"
+   ],
+   "available": {
+    "good": 8,
+    "bad": 2
+   }
+  },
+  "stc|S2|S07|1": {
+   "family": "S07",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S07|1|d5t|04",
+    "cal|stc|S2|S07|1|d5o|33",
+    "cal|stc|S2|S07|1|d5t|11"
+   ],
+   "bad": [
+    "cal|stc|S2|S07|1|d4s|01",
+    "cal|stc|S2|S07|1|d4s|02",
+    "cal|stc|S2|S07|1|d5o|41",
+    "cal|stc|S2|S07|1|d5o|14"
+   ],
+   "available": {
+    "good": 5,
+    "bad": 7
+   }
+  },
+  "stc|S2|S08|0": {
+   "family": "S08",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S08|0|d5o|07",
+    "cal|stc|S2|S08|0|d5o|13"
+   ],
+   "bad": [
+    "cal|stc|S2|S08|0|d4s|03"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 2
+   }
+  },
+  "stc|S2|S08|1": {
+   "family": "S08",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S08|1|d5t|12",
+    "cal|stc|S2|S08|1|d5o|01",
+    "cal|stc|S2|S08|1|d5t|07"
+   ],
+   "bad": [
+    "cal|stc|S2|S08|1|d5o|12",
+    "cal|stc|S2|S08|1|d5o|37",
+    "cal|stc|S2|S08|1|d4s|03",
+    "cal|stc|S2|S08|1|d4s|04"
+   ],
+   "available": {
+    "good": 6,
+    "bad": 28
+   }
+  },
+  "stc|S2|S09|0": {
+   "family": "S09",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S09|0|d5o|26",
+    "cal|stc|S2|S09|0|d5o|33"
+   ],
+   "bad": [
+    "cal|stc|S2|S09|0|d4s|01",
+    "cal|stc|S2|S09|0|d4s|07",
+    "cal|stc|S2|S09|0|d5o|04"
+   ],
+   "available": {
+    "good": 5,
+    "bad": 9
+   }
+  },
+  "stc|S2|S09|1": {
+   "family": "S09",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S09|1|d5o|10",
+    "cal|stc|S2|S09|1|d5o|24",
+    "cal|stc|S2|S09|1|d5t|05",
+    "cal|stc|S2|S09|1|d5t|04"
+   ],
+   "bad": [
+    "cal|stc|S2|S09|1|d4s|03",
+    "cal|stc|S2|S09|1|d4s|00"
+   ],
+   "available": {
+    "good": 10,
+    "bad": 4
+   }
+  },
+  "stc|S2|S14|0": {
+   "family": "S14",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S14|0|d5t|21",
+    "cal|stc|S2|S14|0|d5t|23",
+    "cal|stc|S2|S14|0|d5o|01",
+    "cal|stc|S2|S14|0|d5o|39"
+   ],
+   "bad": [
+    "cal|stc|S2|S14|0|d5o|29",
+    "cal|stc|S2|S14|0|d5o|04",
+    "cal|stc|S2|S14|0|d5o|33",
+    "cal|stc|S2|S14|0|d5o|28"
+   ],
+   "available": {
+    "good": 4,
+    "bad": 33
+   }
+  },
+  "stc|S2|S16|0": {
+   "family": "S16",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S16|0|d5o|08",
+    "cal|stc|S2|S16|0|d5t|09",
+    "cal|stc|S2|S16|0|d5o|34",
+    "cal|stc|S2|S16|0|d5o|17"
+   ],
+   "bad": [
+    "cal|stc|S2|S16|0|d5o|12",
+    "cal|stc|S2|S16|0|d5o|43",
+    "cal|stc|S2|S16|0|d5o|32",
+    "cal|stc|S2|S16|0|d4s|04"
+   ],
+   "available": {
+    "good": 5,
+    "bad": 16
+   }
+  },
+  "stc|S2|S16|1": {
+   "family": "S16",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S16|1|d5o|27",
+    "cal|stc|S2|S16|1|d5o|26",
+    "cal|stc|S2|S16|1|d5o|03"
+   ],
+   "bad": [
+    "cal|stc|S2|S16|1|d5o|19",
+    "cal|stc|S2|S16|1|d5o|14",
+    "cal|stc|S2|S16|1|d5o|15",
+    "cal|stc|S2|S16|1|d5t|16"
+   ],
+   "available": {
+    "good": 6,
+    "bad": 43
+   }
+  },
+  "stc|S2|S19|0": {
+   "family": "S19",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S19|0|d5t|07",
+    "cal|stc|S2|S19|0|d5t|08",
+    "cal|stc|S2|S19|0|d5t|02"
+   ],
+   "bad": [
+    "cal|stc|S2|S19|0|d5o|40",
+    "cal|stc|S2|S19|0|d5o|09",
+    "cal|stc|S2|S19|0|d5o|14",
+    "cal|stc|S2|S19|0|d5o|22"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 40
+   }
+  },
+  "stc|S2|S19|1": {
+   "family": "S19",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S19|1|d5t|00",
+    "cal|stc|S2|S19|1|d5t|14",
+    "cal|stc|S2|S19|1|d5t|12",
+    "cal|stc|S2|S19|1|d5t|16"
+   ],
+   "bad": [
+    "cal|stc|S2|S19|1|d4s|06",
+    "cal|stc|S2|S19|1|d5o|39",
+    "cal|stc|S2|S19|1|d5o|11",
+    "cal|stc|S2|S19|1|d5o|30"
+   ],
+   "available": {
+    "good": 5,
+    "bad": 14
+   }
+  },
+  "stc|S2|S23|0": {
+   "family": "S23",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S23|0|d5t|04",
+    "cal|stc|S2|S23|0|d5o|05",
+    "cal|stc|S2|S23|0|d5o|24"
+   ],
+   "bad": [
+    "cal|stc|S2|S23|0|d4s|03",
+    "cal|stc|S2|S23|0|d4s|05"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 2
+   }
+  },
+  "stc|S2|S23|1": {
+   "family": "S23",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S23|1|d5t|05",
+    "cal|stc|S2|S23|1|d5o|12",
+    "cal|stc|S2|S23|1|d5o|23"
+   ],
+   "bad": [
+    "cal|stc|S2|S23|1|d5t|19",
+    "cal|stc|S2|S23|1|d5t|13",
+    "cal|stc|S2|S23|1|d5o|25",
+    "cal|stc|S2|S23|1|d4s|01"
+   ],
+   "available": {
+    "good": 3,
+    "bad": 4
+   }
+  },
+  "stc|S2|S24|0": {
+   "family": "S24",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S24|0|d5t|09",
+    "cal|stc|S2|S24|0|d5t|04"
+   ],
+   "bad": [
+    "cal|stc|S2|S24|0|d5o|00",
+    "cal|stc|S2|S24|0|d5t|03"
+   ],
+   "available": {
+    "good": 2,
+    "bad": 2
+   }
+  },
+  "stc|S2|S24|1": {
+   "family": "S24",
+   "version": "S2",
+   "good": [
+    "cal|stc|S2|S24|1|d5t|21",
+    "cal|stc|S2|S24|1|d5o|35",
+    "cal|stc|S2|S24|1|d5o|29",
+    "cal|stc|S2|S24|1|d5o|20"
+   ],
+   "bad": [
+    "cal|stc|S2|S24|1|d4s|07",
+    "cal|stc|S2|S24|1|d5t|19",
+    "cal|stc|S2|S24|1|d5o|22",
+    "cal|stc|S2|S24|1|d4s|00"
+   ],
+   "available": {
+    "good": 6,
+    "bad": 28
+   }
+  }
+ }
+}
