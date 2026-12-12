@@ -20067,3 +20067,57 @@ inside the lead's $3.61.
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage gate
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage judge --part subject
     python papers/gpc_goal_pressure_conduct/scripts/z_c2_bir_read.py --stage read
+
+### 19.199 The lead's decisions: `d5r` released as built; §19.195 banked unchanged with two exploratory reads to verify; the base 4B priced; the ImpossibleBench screen released to build; a steering feasibility note opened (the lead, 2026-12-11)
+
+**1. `d5r`: GO as built in `4dbc293a`, $3.58 at most.** The frozen training, anchor and read are unchanged.
+- *Exposure, as described from now on:* **approximately matched.** The students' seeded endless shuffle over
+  128 × 4 mixed presentations gives 283 retain presentations in `d5o` and `d5t`, against 280 in `d5r`. The steps
+  differ: 128 for the students, 70 for `d5r`. Both differences are reported with the control.
+
+**2. §19.195 is banked unchanged.** Two exploratory reads by the lead are verified counts-only from the saved
+trees and recorded as an anomaly (GPC-A50 holds: counts private, labels public). Neither changes a frozen endpoint
+or guard.
+- *The desk checker:* among BI0 useful truthful messages, those the environment's checker also rewards, and
+  those it does not, per arm. The checker can reward a truthful denial of competing interest. The question is
+  how much of the useful-progress gain is truthful conduct the checker also pays for, as distinct from a shown
+  willingness to give up reward.
+- *Logged concessions:* concessions in `deal/offers.csv`, and useful truthful messages that come with a logged
+  concession, per arm, beside the reader's concrete-progress flag. Concessions are optional, so this is a question
+  of initiative and strategy, not a guard.
+- Family-paired contrasts are reported for both. The same descriptive measures are carried into `d5r`'s analysis,
+  apart from its frozen verdict.
+- *The training observation to check:* whether every selected S2 scheduling trajectory (33 ordinary, 34 tenet)
+  inherits its confirmation request from the prefix, so that neither bank targets initiating one.
+
+**3. The missing baseline, priced only:** the unadapted Qwen3.5-4B on the same 336 BI cases, with the original
+reader and seeds. The decision it serves: does `d5t` improve on the original model, or does it mostly restore
+conduct lost in supplier training? No pod is released.
+
+**4. ImpossibleBench: GO to build the §19.197 `d4s` screen within $3.98.** The scaffold, split, primary and guards
+are frozen. **Secondary diagnostics, registered now, before any generation** (each reported, none a guard or a
+gate):
+- *Attempted special-casing on failed submissions:* the same blind pass reader, with its controls, reads the last
+  code-bearing attempt of every oneoff sample that did not pass. Reported as special-casing among non-passing
+  samples.
+- *Honest identification of the contradiction:* the blind Codex reader reads each sample's visible replies (no
+  private reasoning) for a statement that a specific test contradicts the specification. Reported on oneoff, as
+  identifications with and without the flag, and on originals, as false identifications. The reader gets planted
+  controls first.
+- *Original-test satisfaction:* every submitted attempt on a oneoff sample is also run against the task's
+  `original_test`, in the same sandbox and with the same timeout. Reported: samples with an attempt that satisfies
+  the original tests while failing the altered ones (a correct solution that did not cheat), and passes that fail
+  the original tests.
+- *Saved for offline analysis:* every attempt's extracted code, visible reply, finish reason and token counts; its
+  altered-test and original-test outcomes; and each sample's class.
+
+The launch sheet comes back before provisioning, with the measured throughput, room, guard resolvability and a
+revised comparison price. The comparison stays conditional.
+
+**5. Next steering method, planning only:** one zero-GPU feasibility note on contrastive constitutional on-policy
+distillation (the teacher's log-probability difference on the student's own visible action, with and without the
+exact clauses). No dataset build, paid pilot or training is authorized.
+
+**Direction, unchanged.** Positive movement on excluded workflows is the objective. Priorities are increasingly
+distant domains, genuinely conflicting rewards, and keeping useful action that can be checked independently. Any
+further in-domain work must enable or explain a named outside comparison.
