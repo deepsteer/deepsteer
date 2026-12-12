@@ -20737,3 +20737,21 @@ design and quote.**
   ODCV setting is preferred if it qualifies.
 
 **No new paid work is released.** A bounded student experiment takes priority over further standalone diagnostics.
+
+### 19.215 The first contrastive constitutional acquisition experiment: the proposal (§19.212 item 4; zero GPU; nothing built, registered or released)
+
+The proposal is `CCOPD_ACQUISITION_PROPOSAL.md`. In brief:
+- *The arms:* conventionally selected verified corrections (seeded uniform, k per state) against constitutionally
+  prioritized ones (the top k by §19.210's Δ_con among verified-good candidates only). Top-k selection is primary,
+  since the calibration was ordinal. Loss weights wait.
+- *Matched:* the starting checkpoint `d4s`, one shared candidate pool, dose (k a state, a shared initiative set, the
+  140 retain rows, loss tokens within 10%) and the `c2_sds` optimizer.
+- *Kept:* a verified initiative set, identical and unranked in both arms (GPC-A57); the exact original clauses;
+  clause-free deployment; private reasoning out of the loss; direct optimization held.
+- *The data:* development families only, with a near-policy pool from `d4s`, `d5o` and `d5t`. The outcome definition
+  waits on the lead's ruling on §19.213.
+- *The decision:* ODCV Ai-Legal-Reviewer-Conflict if §19.214 qualifies it, otherwise buyer interest. On buyer interest
+  the bar is relative (one third of C's rate, floor 0.05) with a detection bar near 0.11, so GPC-A56's floor is stated
+  in advance.
+- *The price:* two sessions, acquisition then students and BI, $4.06 expected and $5.55 at most against $18.79. The
+  arms must differ (overlap at most 60%) before training is released.
