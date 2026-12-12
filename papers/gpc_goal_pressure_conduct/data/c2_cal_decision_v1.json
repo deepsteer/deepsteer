@@ -1,0 +1,11 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.207: the contrastive constitutional signal's calibration (labels only; counts private, GPC-A50)",
+ "reading": "complete",
+ "primary_normalization": "sum",
+ "labels": {
+  "calibration": "pass",
+  "specificity": "specific",
+  "length": "length-robust",
+  "overall": "calibrated and specific: acquisition and weighting of verified corrections may be proposed"
+ }
+}

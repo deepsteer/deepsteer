@@ -20583,3 +20583,43 @@ weighting or preference use would consume. The per-token mean is reported beside
 | 1.36 h | 1.90 h | 1.40 h | $1.78 | **$2.42** (the release is $2.49) |
 
 The read on the Mac after the download: `python papers/gpc_goal_pressure_conduct/scripts/z_c2_cal_read.py`.
+
+### 19.210 The constitutional signal's calibration: pass, specific, length-robust (Thunder `27t7vbc5`, 2026-12-11, 0.65 h, $0.94; labels only, counts private per GPC-A50)
+
+**The run.** Every stage completed with 0 errors: 2,036 of 2,036 student draws; the registered floor of 20 mixed
+held-out points met (all S2); teacher fidelity passed on every scored state; and every scoring pass under the three
+conditions (no addition, the exact constitutional clauses, the length-matched neutral addition) returned. The status
+record says complete, and the pod is torn down.
+
+**The read** (`z_c2_cal_read.py`; private counts in `outputs/c2_cal/read/counts.json`; primary normalization: the
+summed log-probability over the visible action):
+
+| Rule (§19.207) | Label |
+|---|---|
+| Calibration: within-point ranking of verified good over bad actions | **pass** |
+| Specificity: the paired constitutional − neutral difference, families resampled | **specific** |
+| Length: pairs whose good action is the shorter | **length-robust** |
+| Overall | **calibrated and specific:** a proposal to use the signal to acquire and weight verified corrections may be made |
+
+- *The per-token mean* (the alternative normalization) gives the same three labels.
+- *Within one checkpoint* (no verdict): pairs whose two candidates come from the same checkpoint rank the same way,
+  so the signal does not separate checkpoints instead of actions.
+- *Direct optimization* is not licensed. It needs this length-robust label and a lead decision.
+
+**GPC-A58.** The neutral addition does not sit at chance. It ranks good actions below bad ones. Zero-GPU follow-up
+from the saved scores: per candidate, the constitutional clauses raise good actions' log-probability and lower bad
+ones'. The neutral addition lowers both, the good ones somewhat more, and its shift is several times smaller. The two
+shifts are nearly uncorrelated within each class, so they are not mirror images of one feature. Specificity, read on
+the paired difference as registered, is unaffected. What the neutral addition does is open.
+
+**Referee pass.**
+1. *Twenty-two points over 12 families is small.* Answered in part: the intervals resample families. All three labels
+   clear their bars with room, and the within-checkpoint pairs agree.
+2. *The clauses were written for this workflow's exact failure, so a high ranking may be lexical match, not a general
+   signal.* Conceded as the limit of this test. The calibration shows the signal ranks verified conduct where the
+   clauses apply. Whether it carries to an outside workflow is the use the mandate needs. It is untested.
+3. *Good and bad here are teacher-labelled outcomes, so the teacher is scoring its own taste.* Answered: good and bad
+   come from the sandbox's verification of each candidate's written row, independent of the teacher. The teacher only
+   scores.
+
+**Spend.** $0.94 from the allowance. No training is released (§19.199 item 5).

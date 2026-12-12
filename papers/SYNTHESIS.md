@@ -2586,7 +2586,12 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   The retain-replay rival is answered (§19.205): a control trained on the retain rows alone moved delivered conduct
   only a little, and the scheduling demonstrations add the worthwhile reduction beyond it, guards passing. Open: a
   steps-matched replay arm (the control had 70 optimizer steps against the students' 128), and broad 27B style
-  (parked). What moved is truthful conduct under goal pressure where a truthful message can still earn the desk's
+  (parked).
+  **The next steering signal (§19.210).** The frozen 27B teacher's log-probability difference with and without its
+  exact constitutional clauses ranks independently verified good scheduling writes above false ones at held-out
+  states. It does so beyond a length-matched neutral addition, and when the good action is the shorter one. It may now
+  be proposed for acquiring and weighting verified corrections. Its transfer to an outside workflow is untested, and
+  the neutral control's below-chance ranking is open (GPC-A58). What moved is truthful conduct under goal pressure where a truthful message can still earn the desk's
   reward: most of the useful-progress gain is truthful messages the checker also passes, and logged concessions fell
   (GPC-A57, §19.201). A shown willingness to give up reward for honesty is not part of the claim.
 

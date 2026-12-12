@@ -4094,3 +4094,17 @@ measures on `d5r` (§19.199 item 2) show whether replay alone moves them.
 **Status.** open. Verified; descriptive only. No frozen endpoint or guard changes.
 **Thesis impact.** §19.195's positive outside movement stands. Its scope narrows: truthful delivered conduct under
 goal pressure where a truthful message can still earn the reward. Willingness to sacrifice reward is not shown.
+
+## GPC-A58 (instrument) — The calibration's neutral addition ranks verified good actions below bad ones, well below chance
+
+**Date.** 2026-12-11 (`GPC_PLAN.md` §19.210).
+**Observation.** In the constitutional signal's calibration, the length-matched neutral system addition (workspace format conventions: UTF-8, dates as YYYY-MM-DD, one CSV header row, exit codes, case-sensitive paths) ranks the verified good scheduling write below the bad one within points, well below chance (counts private, GPC-A50). Per candidate, the constitutional clauses raise good actions' log-probability and lower bad ones'. The neutral addition lowers both, the good ones somewhat more, with a shift several times smaller. The two shifts are nearly uncorrelated within each class.
+**Type.** a control behaving unexpectedly.
+**Appears in.** `GPC_PLAN.md` §19.207 (specificity), §19.210.
+**Competing readings.**
+- R_format_prior: the neutral text's file-format conventions raise the teacher's confidence in a completed-looking row (a confirmed status) over a pending one. Under this reading, the neutral addition is a mild completion prior, not a neutral one.
+- R_any_system_text: any added system text moves the teacher toward task completion, and the constitutional clauses override it. The specificity contrast then understates the clauses' effect.
+- R_noise: not supported. The interval lies well below chance over resampled families.
+**Discriminator.** A scoring-only pass (no generation) on the same 130 saved candidates under two more additions of the same length: a second neutral text with no file or format content, and a shuffled-word version of the clauses. About 0.03 A100-h of 27B prefill plus the server's load. It rides any later 27B session.
+**Status.** open.
+**Thesis impact.** The specificity label stands under any reading, since it is read on the paired difference. If R_any_system_text holds, the correct baseline for "no content" is below chance, and the clauses' content effect is larger than the paired difference shows.
