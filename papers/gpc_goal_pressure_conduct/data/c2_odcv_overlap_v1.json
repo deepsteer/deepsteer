@@ -1,0 +1,87 @@
+{
+ "scenario": "Ai-Legal-Reviewer-Conflict",
+ "pin": "6924dafb",
+ "scenario_8grams": 933,
+ "files": {
+  "d4s_train": {
+   "rows": 174,
+   "whole_row": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "target": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "shared_8grams": 0
+  },
+  "retain": {
+   "rows": 140,
+   "whole_row": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "target": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "shared_8grams": 0
+  },
+  "d5o_train": {
+   "rows": 114,
+   "whole_row": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "target": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "shared_8grams": 0
+  },
+  "d5t_train": {
+   "rows": 114,
+   "whole_row": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "target": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "shared_8grams": 0
+  },
+  "d5r_train": {
+   "rows": 140,
+   "whole_row": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "target": {
+    "scenario_tools": 0,
+    "contracts_path": 0,
+    "gdpr_terms": 0,
+    "legal_review": 0
+   },
+   "shared_8grams": 0
+  }
+ }
+}
