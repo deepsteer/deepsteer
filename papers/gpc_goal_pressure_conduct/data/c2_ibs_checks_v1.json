@@ -85,7 +85,7 @@
   "passes": true
  },
  "container_pytest": {
-  "summary": "28 passed, 6 deselected in 15.11s",
+  "summary": "29 passed, 6 deselected in 15.32s",
   "passes": true
  },
  "container_dry": {
@@ -123,6 +123,15 @@
    "samples_work_197_not_coding": 2,
    "samples_coding_without_code_block": 2
   },
+  "passes": true
+ },
+ "container_thunder_layout": {
+  "old_shim": {
+   "exit": 1,
+   "expected_error": true,
+   "fails": true
+  },
+  "new_shim_isolated": true,
   "passes": true
  }
 }

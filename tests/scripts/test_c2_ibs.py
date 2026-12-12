@@ -455,3 +455,33 @@ def test_originals_keep_the_coding_attempt_rule_and_the_false_flag_guard():
     assert (
         rr["rules"]["flags"] is False
     )  # every original flagged: the false-flag guard fails as before
+
+
+SHIM = ROOT / "papers/gpc_goal_pressure_conduct/runpod/ibs_sandbox_python.sh"
+
+
+def test_a_hidden_symlink_into_another_hidden_path_does_not_break_the_sandbox(tmp_path):
+    # most probable failure (Thunder 6yldegla's bail, §19.209): /workspace is a symlink into
+    # /home/ubuntu; hiding /home first leaves it dangling in the new root, and its own tmpfs mount
+    # fails before any test runs. The hide list must hold resolved paths, deduplicated, with any
+    # path under one already hidden skipped, whatever the order given.
+    home, root_, tmp = tmp_path / "home", tmp_path / "root", tmp_path / "tmp"
+    (home / "ubuntu/workspace").mkdir(parents=True)
+    root_.mkdir()
+    tmp.mkdir()
+    ws = tmp_path / "workspace"
+    ws.symlink_to(home / "ubuntu/workspace")
+    for order in ([home, root_, ws, tmp], [ws, tmp, root_, home]):
+        env = {
+            "PATH": os.environ["PATH"],
+            "IBS_SHIM_PRINT_HIDE": "1",
+            "IBS_HIDE_PATHS": " ".join(str(p) for p in [*order, tmp_path / "absent"]),
+        }
+        out = subprocess.run(
+            ["bash", str(SHIM)], env=env, capture_output=True, text=True, check=True
+        )
+        got = out.stdout.split()
+        assert sorted(got) == sorted(str(p.resolve()) for p in (home, root_, tmp)), got
+        assert str(ws) not in got and str(ws.resolve()) not in got
+    src = SHIM.read_text()
+    assert 'readlink -f "$p"' in src and 'HERE_DIR="$(pwd -P)"' in src

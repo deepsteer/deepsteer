@@ -20406,3 +20406,46 @@ if two runs would pool. The rows are recomputed with `d4s` (banked) and `d4s_anc
 - What does not change: every `d5t` − `d5r` and `d5o` − `d5r` reading, and the frozen verdict.
 
 **Running, unchanged:** the ImpossibleBench screen, as authorized.
+
+### 19.209 The screen's sandbox bail and its fix (Thunder `6yldegla`, before any generation; zero GPU since; counts of checks only)
+
+**The bail.** The screen launched and stopped at 0.12 h, at the test command's isolation self-test, before the server
+or any generation; the pod is torn down. The self-test's record: the shim did not run, with bubblewrap's error "Can't
+mount tmpfs on /newroot/workspace: No such file or directory".
+- *The cause:* on Thunder `/workspace` is a symlink into `/home/ubuntu` (as `gpc4_pod_gates_local.sh` notes). The shim
+  hid `/home` first, which left `/workspace` a dangling link in the new root, so the separate tmpfs mount on
+  `/workspace` failed.
+- *Why the container gate missed it:* `/workspace` was a real directory there.
+- *What it bounds:* no unit ran and no sample exists. The registered screen is unchanged.
+
+**The fix** (`runpod/ibs_sandbox_python.sh`):
+- the hide list is built from each existing path's resolved location (`readlink -f` of `/home`, `/root`,
+  `/workspace`, `/tmp`), deduplicated, and taken shortest first;
+- a path whose resolved location lies under one already hidden is skipped;
+- the sample's directory is bound and entered by its resolved path;
+- the empty environment and every other flag are unchanged.
+
+The self-test also now checks the repository by its `/workspace` path and by `REPO_DIR`.
+
+**The container gate now reproduces Thunder's layout:** `/workspace` is a symlink into `/home/ubuntu`, the repository
+is reached through it, and a token file sits in the home directory.
+- *The bailed shim* (from `c25c2c90`), run there first, fails with the bail's exact error.
+- *The fixed shim* passes the full self-test: it runs, writes its own directory, no write lands on the host, there is
+  no network and no secret in its environment, and the repository, run directory and token file are hidden.
+
+**Checks:**
+- *A new test, named for the failure:* a hidden path that is a symlink into another hidden path must not break the
+  sandbox. Its hide list is checked on a fake Thunder layout, in two orders. `tests/scripts/test_c2_ibs.py` (27
+  tests) passes under CI's filter on Python 3.13 and 3.10, and `ruff check .` is clean.
+- *Container* (Thunder's layout): 29 of 29 gate tests pass (the pod's floor is now 29). The dry chain, sandboxed under
+  bubblewrap, passes all 7 stages with §19.204's divergence counts unchanged.
+- *Mac:* the dry chain and the stand-in read pass.
+- *Preflight:* ok. The frozen record covers 43 files.
+- *Price:* unchanged, at most $3.98 (quote 2.30 h, watchdog 3.22 h, cut 2.72 h).
+
+**The launch line is unchanged:**
+
+    bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_ibs.sh
+
+The launcher refuses a run directory that already holds screen logs. The bailed session's `outputs/c2_ibs/run` holds
+only its logs (no `ibs/logs` and no attempts), so it does not block a relaunch; it is kept as the bail's record.

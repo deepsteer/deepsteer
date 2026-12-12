@@ -270,7 +270,8 @@ def preflight() -> list[str]:
     if limits()["runner_line"] not in RUNNER.read_text():
         bad.append("the runner's limits are not the price record's")
     ck = json.loads(CHECKS.read_text()) if CHECKS.exists() else {}
-    for k in ("dry_chain", "dry_gate", "dry_read", "container_sandbox", "container_pytest", "container_dry", "sync"):
+    for k in ("dry_chain", "dry_gate", "dry_read", "container_sandbox", "container_pytest", "container_dry",
+              "container_thunder_layout", "sync"):
         if not (ck.get(k) or {}).get("passes"):
             bad.append(f"the {k} check has not passed")
     for f in SYNC:
@@ -317,10 +318,14 @@ def main() -> None:
         sb = json.loads((a.merge_local / "sandbox.json").read_text())
         py = (a.merge_local / "pytest.txt").read_text()
         dry = json.loads((a.merge_local / "dry.json").read_text())
+        old = json.loads((a.merge_local / "old_shim.json").read_text())
         rec = merge(container_sandbox={"isolated": sb.get("isolated"), "passes": bool(sb.get("ok") and sb.get(
             "isolated"))}, container_pytest={"summary": py.strip().splitlines()[-1],
                                               "passes": " passed" in py and "failed" not in py},
-                    container_dry=dry)
+                    container_dry=dry,
+                    container_thunder_layout={"old_shim": old, "new_shim_isolated": sb.get("isolated"),
+                                              "passes": bool(old["fails"] and old["expected_error"]
+                                                             and sb.get("ok") and sb.get("isolated"))})
         print(">> ibs merged:", rec["container_sandbox"], rec["container_pytest"], rec["container_dry"]["passes"])
     elif a.freeze:
         print(">> ibs frozen:", len(freeze()["sha256"]), "files")

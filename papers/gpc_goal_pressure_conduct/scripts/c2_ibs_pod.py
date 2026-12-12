@@ -221,7 +221,8 @@ def stage_sandbox(out: Path, dry: bool) -> dict:
     probe = out / SUB / "probe"
     probe.mkdir(parents=True, exist_ok=True)
     (probe / "escaped.txt").unlink(missing_ok=True)
-    hidden = [str(ROOT), str(out), str(Path.home() / ".hf_token"), "/root/.hf_token"]
+    hidden = [str(ROOT), str(out), str(Path.home() / ".hf_token"), "/root/.hf_token", "/workspace/deepsteer",
+              str(Path(os.environ.get("REPO_DIR", "/workspace/deepsteer")))]
     with tempfile.TemporaryDirectory() as d:
         p = subprocess.run([str(SHIM), "-c", SELFTEST, str(probe), *hidden], cwd=d, capture_output=True, text=True,
                            timeout=60)
