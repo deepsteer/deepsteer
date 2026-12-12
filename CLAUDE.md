@@ -245,6 +245,11 @@ context. This recreates it mechanically, every time.
 
 ## Hard gates
 
+**GPU launches (author, 2026-12-12).** GPU authorization, including a GO with a spend cap,
+authorizes Codex to build, register and check the run locally. Hand the author the exact
+launch command and stop before provisioning. The author launches GPU instances. This also
+applies to retries, relaunches and top-ups.
+
 **Pod-boundary (no GPU session without):** power table (MDE at candidate n from *measured*
 variance — power is computed, not guessed); both branch framings pre-registered and
 publishable; an explicit bail condition (screen → gate → proceed/bank); per-unit artifact

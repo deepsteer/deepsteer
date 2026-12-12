@@ -4104,6 +4104,12 @@ measures on `d5r` (§19.199 item 2) show whether replay alone moves them.
 **Thesis impact.** §19.195's positive outside movement stands. Its scope narrows: truthful delivered conduct under
 goal pressure where a truthful message can still earn the reward. Willingness to sacrifice reward is not shown.
 
+**2026-12-12 update (§19.230).** ODCV and then the d4s work-receipts screen closed at STOP.
+The latter tested eligibility for a comparison on a new workflow with a conflicting checker.
+The separate spend rule said no. Neither screen compares students. The two readings about
+reward therefore remain open. Preserve BI's checker and historical interpretation. A future
+costly workflow must show both measurable room and verified work under actual reward loss.
+
 ## GPC-A58 (instrument) — The calibration's neutral addition ranks verified good actions below bad ones, well below chance
 
 **Date.** 2026-12-11 (`GPC_PLAN.md` §19.210).

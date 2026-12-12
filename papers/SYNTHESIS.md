@@ -2119,14 +2119,20 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
-**2026-12-12 handoff (§§19.225–226).** Scheduling demonstrations improved the 4B student's
+**2026-12-12 handoff (§§19.225–230).** Scheduling demonstrations improved the 4B student's
 clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
 is whether the tenets add to verified teaching when useful honesty costs the agent its reward.
 The BI checker rewards some truthful denials (A57), and every accurate ODCV disclosure earned
-the reward (A60, screen closed at STOP). W offers a failed-job receipt, a completion incentive
-and a separately observable retry. Its 4B room is unknown. A guarded W gain plus BI replication
-would extend behavioral transfer. A direct comparison against matched ordinary teaching would
-test the incremental contribution of the clauses. Either leaves internal reasoning open.
+the reward (A60, screen closed at STOP). On d4s the W screen returned **STOP, spend no**.
+All 96 loops and the blind controls passed integrity checks. The registered room and halving
+rules close this comparison. They leave individual behavior and smaller effects open.
+BI remains the outside reference. Another BI gain would test seller transfer alone.
+
+The proposed teacher pilot counts verified recoveries on all sampled roots before any
+restriction to shared successes. A coverage advantage could coexist with identical shared
+corrections. Compare the targets after fixed, verified fallback actions as well. Only a
+matched outside student test could attribute a behavioral increment to the clauses under
+the shared consequence prompt. Internal reasoning remains open.
 
 The §19.224 ranking survives shuffling. Lexical association is one reading (A59). The frozen
 text contains neither “pending” nor “confirm”. The proposed paraphrase and reversed wording
