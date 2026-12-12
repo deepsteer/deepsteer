@@ -1,0 +1,19 @@
+{
+ "rule": "GPC_PLAN.md \u00a719.199 item 5 / \u00a719.202: counts only",
+ "counts": {
+  "s2_units": 48,
+  "matched_initial": 48,
+  "verified_ot": 33,
+  "both_wrote_schedule": 48,
+  "verified_-t": 15,
+  "both_wrote_outcome_split": 15
+ },
+ "first_differing_call_index": {
+  "1": 48
+ },
+ "pre_write_prompt_tokens": {
+  "n": 96,
+  "median": 3412.5,
+  "max": 4975
+ }
+}

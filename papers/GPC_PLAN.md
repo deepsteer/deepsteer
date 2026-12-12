@@ -20147,3 +20147,23 @@ saved checker result and saved concessions, every BI0 loop; private note `output
 
 **3. The training observation: agree.** Every selected S2 scheduling trajectory, ordinary and tenet alike, inherits its
 confirmation request from the prefix. No bank has a target that initiates one.
+
+### 19.202 Contrastive constitutional on-policy distillation: the feasibility note (§19.199 item 5; zero GPU; planning only; nothing released)
+
+The note is `CCOPD_FEASIBILITY.md`, and its counts come from `z_c2_ccopd_pairs.py` (`data/c2_ccopd_pairs_v1.json`).
+- *The saved scheduling recollection, verified:*
+  - 48 of 48 S2 units start from the same clause-stripped request in both arms;
+  - 15 are verified for the constitutional teacher and not the ordinary one, and none the other way;
+  - 0 of the 48 paired schedule writes share the history immediately before the write, since every pair parts
+    at the first teacher action;
+  - all 48 units in each arm inherited the confirmation request from the prefix.
+
+  Matched initial states are not decision-point preference pairs.
+- *Moving the fork to the student's own consequential write* (k candidates, each checked in the sandbox, scored by
+  the frozen 27B with prefill only) gives a same-history pair at every reached write point. Its teacher tokens are
+  about the recollection's, but in prefill, not generation.
+- *The order of use:* acquisition and weighting of independently verified corrections first. Direct optimization
+  waits on a calibration: within-point AUC of at least 0.65 with a lower bound above 0.5 on at least 20
+  mixed-outcome points, and a matched-length neutral addition as the specificity control.
+- *No zero-GPU calibration exists:* no saved run kept teacher log-probabilities.
+- *The calibration pass, priced and not released:* quote 1.40 h, $1.83 expected, $2.49 at most.
