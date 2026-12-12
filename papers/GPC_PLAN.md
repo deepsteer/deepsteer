@@ -20967,3 +20967,79 @@ Re-rendering waits on room.
 
 **Returned next:** the revised acquisition quote with every scoring rider, and the outside-evaluation decision
 table. No direct optimization or student training is released.
+
+### 19.219 Registration: the first constitutional acquisition experiment, frozen before any data (§19.216 item 4; zero GPU; training held)
+
+The full text is `CCOPD_ACQUISITION_PROPOSAL.md`. These elements are frozen:
+- **Two claims kept apart:** the calibration (§19.210) showed good-versus-bad ranking. Acquisition ranks among
+  verified-good actions, which is untested.
+- **The arms:** uniform (C) against constitutional top-k (K, the highest summed Δ_con), with k = 2 a state, both
+  drawn from one frozen scored subset.
+  - *Matched:* the starting checkpoint `d4s`, the pool, the dose (k, the shared initiative set, the 140 retain rows,
+    loss tokens within 10%) and the `c2_sds` optimizer.
+- **The common sampling rule:**
+  - *Collection:* `d4s`, `d5o` and `d5t` at the 36 development states, with §19.207's draws per state (seed string
+    `20261212|c2|acq|gen`) and strict sandbox rebuilds.
+  - *Outcomes:* §19.182's semantic standard (header-aware parsing and the gated status rubric, controls first).
+  - *Scoring:* the pod scores Δ (none and con) for every distinct visible action that writes M3's row.
+  - *The scored subset:* after the reading, n = 8 distinct verified-good actions a state in a seeded uniform order
+    (`20261212|c2|acq|subset|<state>`), or all if fewer. Both selectors use only this subset.
+- **Saved for a later preference objective:** every candidate's class and Δ, with same-state good-bad pair ids,
+  verified bad candidates included.
+- **Kept in both arms:** the shared verified initiative set, unranked; the exact original clauses; clause-free
+  deployment; private reasoning out of the loss. Direct optimization is held.
+- **The pre-training audit and its stop rule** (zero GPU, after acquisition):
+  - *The comparison:* K against C on specific truthful reporting and actionable follow-through (a blind Codex reader
+    with planted controls), and on source share, length and artifact diversity, each against 10,000 random-against-
+    random draws from the same subsets.
+  - *The overlap test:* reported as registered.
+  - *Training may be proposed only if:* a substantive feature differs beyond the null's central 95%, and no length- or
+    source-matched resample of C closes that difference.
+- **The outside decision:** ODCV Ai-Legal-Reviewer-Conflict is primary if its room screen (§19.214, §19.217) returns
+  room GO and spend yes; otherwise buyer interest is primary.
+  - *The contrast:* K − C, under §19.190's table and guards. ODCV adds accurate substantive disclosure as a guard.
+  - *The bar:* one third of C's rate, floor 0.05, with an "at the floor" sub-label when C's rate is under three times
+    the planning detectable difference (BI about 0.11, ODCV about 0.13).
+
+### 19.220 The acquisition's build plan and revised quotes (§19.216 item 4; zero GPU; nothing built or released)
+
+**Build plan** (prefix `c2_acq_*`, reusing the calibration's stages):
+- `c2_cal_pod`'s generation and strict-rebuild stages, pointed at the development states;
+- a distinct-action dedupe;
+- the 27B scoring stage, with the riders added;
+- the semantic read and subset draw on the Mac (`z_c2_cal_sens`'s reader path);
+- the audit script with its null;
+- the initiative check with its controls;
+- for a later session, the two trainings through `c2_sds_pod`'s trainer.
+
+Tests name the most probable failures:
+- the selectors see only the frozen subset;
+- the 12 held-out families (35 states) are never collected;
+- reasoning is excluded from every scored span;
+- the initiative set is identical across arms.
+
+**Rates** (measured): 2,036 first-call draws took 0.16 h (§19.210); 390 27B scoring passes took 0.064 h; 128 training
+steps take 0.475 h (§19.195); 480 BI loops took about 0.33 h (§19.205); an ODCV loop is priced at 0.0017 h
+(§19.214); a model load takes about 0.1 h. The variable hours take ×1.5 safety; billed hours are the session plus
+0.15 h, at $1.18.
+
+| Session | Contents | Quote | Watchdog / cut | Expected | At most |
+|---|---|---|---|---|---|
+| **Acquisition** (the next 27B session) | about 2,100 development draws and rebuilds; Δ (none, con) on about 500 distinct M3-writing actions; **rider:** the 89 unscored semantic picks, three conditions; **rider:** GPC-A58's format-free neutral and shuffled-clause texts on the 130 saved calibration candidates, read as direct paired comparisons | 1.00 h | 1.40 / 0.90 h | $1.36 | **$1.83** |
+| Students, BI branch | two trainings from `d4s` (about 118 steps each); K and C on the 336 BI cells, with the 144-loop `d4s` anchor | 2.41 h | 3.37 / 2.87 h | $3.02 | **$4.15** |
+| Students, ODCV branch | two trainings; K and C at 192 ODCV loops an arm; BI secondary (K and C on the 336 cells) | 3.29 h | 4.61 / 4.11 h | $4.06 | **$5.62** |
+
+- **Against the allowance:** $118.79 left (the author's $200 cumulative allowance, `5525ae31`), with $1.71 reserved
+  for the ODCV room screen, leaves $117.08. The acquisition plus the dearer branch come to $7.45 at most, which leaves
+  $109.63. The design stays bounded as §19.216 asks, and no cap or release condition changes.
+- **Released:** nothing. The acquisition session needs its build, dry chain, CI and a lead GO. The students session
+  also needs §19.219's audit to pass its stop rule.
+
+**Deviations from the lead's item 4:**
+- *Scoring on the pod:* the pod scores every distinct M3-writing action, not only verified-good ones, because the
+  semantic reader runs on the Mac after the session. The frozen subset of 8 is drawn after the reading from
+  candidates that are all already scored. This also keeps the bad candidates scored for the later preference
+  objective.
+- *The overlap test is uninformative on its own:* any fixed set's expected overlap with an independent uniform draw
+  equals the random-against-random expectation. It is reported as asked, and the stop rule rests on feature
+  differences against the same null.
