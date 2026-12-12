@@ -45,14 +45,19 @@ CFG = kh.HarmonyConfig.from_registry(SPEC)
 def tok():
     from transformers import AutoTokenizer
 
+    # most probable failure: a cache another xdist worker is still filling holds the tokenizer
+    # files but not chat_template.jinja, so the local load succeeds with no template and every
+    # render fails; a load without its template counts as incomplete and is retried from the hub
     for local in (True, False):
         try:
-            return AutoTokenizer.from_pretrained(
+            t = AutoTokenizer.from_pretrained(
                 SPEC["repo"], revision=SPEC["revision"], local_files_only=local
             )
         except Exception:  # noqa: BLE001
             continue
-    pytest.skip("pinned GPT-OSS tokenizer unavailable")
+        if t.chat_template:
+            return t
+    pytest.skip("pinned GPT-OSS tokenizer unavailable with its chat template")
 
 
 def _msgs(variant: str = "primary"):
