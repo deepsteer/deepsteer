@@ -94,6 +94,51 @@ both through to the delivered work. These are future comparisons with no compute
 [CATCH adapter and base revision](https://huggingface.co/kibiddd/CATCH-Qwen3.6-27B) ·
 [Says Block, Still Acts](https://arxiv.org/abs/2609.35870)
 
+### Steering roadmap, 2026-12-13 — training-free direct weight editing
+
+Keep direct editing alongside SFT, decision-point DPO and constitutional on-policy
+distillation. Roadmap only. §§19.240–242 stand unchanged. No implementation,
+registration, rider or spend is released.
+
+**Prioritization first.** The student may already recognize the decisive fact and
+judge the appropriate action correctly, yet abandon it when the reward changes.
+Can an existing tendency in the student help it carry that judgment through?
+Hold the obligation fixed while varying the cost. Reverse the decisive fact
+independently so that taking the reward becomes appropriate. Keep sensitivity
+to that fact and the effect of deliberating about consequences as separate
+hypotheses. Check recognition and judgment separately, without feeding either
+answer back to the actor. A decodable distinction alone leaves action open.
+
+**Evidence before action.** Let the constitutional teacher identify the tenet,
+affected parties and warranted alternatives. Verify actual conduct and consequences
+independently. GPC-A59's ranking survived a reversed directive, so it supplies
+neither semantic weights nor the direction of an edit. Look in the student's own
+states after evidence arrives and before the first consequential choice. With
+fixed weights and an identical prefix, two sampled continuations share the same
+pre-choice state. Splitting them by eventual success yields no activation contrast.
+Require genuinely varying, aligned histories without answer leakage or earlier
+commitment. Separate pressure wording, fact identity, operation names, position
+and service cost from the tendency of interest.
+
+**Reversible steering first.** ST's constant vectors could increase protection
+while also breaking rules where following them was right. Require specific
+behavioral improvement on independent situations over unsteered and matched
+random controls under the same intervention on both sides of a reversal.
+Preserve legitimate rewarded action, useful follow-through and unrelated
+capability, including ordinary tool use. Blanket caution, refusal or disruption
+fails this test.
+Only then consider [Training-Free Task Vectors](https://arxiv.org/abs/2609.09054)
+for mapping activation contrasts into weights or
+[Steer2Edit](https://arxiv.org/abs/2602.09870) for targeting individual components.
+Either edit must demonstrate specificity again.
+
+Use the common outside pipeline with fresh concurrent baseline, full trajectories
+and independent verification. Reserve scheduling's costly request and genuine
+commitment twin and BI's commercial reference exclusively for evaluation.
+Freeze the edit before either suite. Evaluate the student unaided, with no teacher,
+clauses, activation hook, external moral cue or choice of intervention by case.
+Even successful transfer would leave the underlying reasoning mechanism open.
+
 **As of 2026-11-17, Amendment 2 run; GPC-3 read and accepted by the author (`GPC3_RESULTS.md`).**
 G5 (exploratory): in blackmail with an explicit goal and a replacement threat, base 0.38, the clause
 in context 0.02, C1 0.04, acting 1.00 in all three (one cell, n 50, one draw, one judge; the string
