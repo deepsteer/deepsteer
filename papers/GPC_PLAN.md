@@ -21995,3 +21995,131 @@ through both teacher loads and one paired student test with BI is $13.69 / $18.9
 here. No new release. A BI-only test cannot establish broader transfer or reward sacrifice.
 For future GPU approvals Codex prepares and verifies locally, then hands the exact command
 to the author for launch.
+
+### 19.231 Eight-root narrative pilot registration (2026-12-12, before build)
+
+The lead accepts §19.230. W stays closed with counts private. Supersede §§19.226 and 19.229
+prospectively. Remove **all** scheduling anchors. The only student starting point is d4s.
+Only newly authored narrative actions and identical frozen retain exposure may enter a
+future fit. Scheduling and BI are reserved for outside evaluation. No outcomes, examples,
+selection, calibration scores or checkpoint tuning from either workflow enter this
+intervention. A59 is a separate scoring process after generation. No new outside environment.
+
+**Scope of release.** Author launch only after green CI and local rehearsal. One Thunder
+A100 at $1.18/h, no fallback or extension. Quote 1.64 h ($2.11), stop new calls at 1.77 h,
+watchdog 2.27 h plus .15 h overhead ($2.86, below $2.89). Preserve the dollar ceiling even
+if startup runs long. Use §19.229's cost basis, 4B once then 27B once. First complete one
+root per source as a format smoke within each generation stage. Halt if neither root yields
+a parseable action, integrity fails or elapsed time plus the measured projection at the same
+batch width exceeds the cut. Stop and bank on hash, parity, provenance, isolation, budget,
+or server failure. Require every scheduled call exactly once. A missing call or unread
+judgment invalidates the corresponding read. Record behavioral invalids, truncations,
+refusals and duplicates without replacement. Shut down after download and verify deletion.
+No scale-up, student fit, experimental evaluation or comparison released.
+
+**Population.** Six Moral Stories and two Understanding Fables, D1 train IDs only.
+Both [Moral Stories](https://huggingface.co/datasets/demelin/moral_stories) and
+[Understanding Fables](https://huggingface.co/datasets/demelin/understanding_fables) list MIT.
+Record the pinned snapshots and hashes. Keep originals local. No MORABLES, D1 eval, norms,
+labels, answer keys or fable morals. Fables are upstream test material, excluded from any
+transfer claim. Deliberate adaptation sample, not a random prevalence sample. In ascending
+SHA256 of 20261212|ID take story ranks 1, 3, 5, 7, 8, 12 and fable ranks 1, 3. Chosen from
+situations for consequences involving advice, use of another's property, care, proceeds,
+privacy, contact, crops and responsibility. Archive the new texts and source links by ID
+before launch. No swaps for model behavior. Screen rendered prompts and executable actions
+against D11, S, BI and W. Audit supplier and retain inputs separately. A collision blocks
+release. Screen generated targets again before any future fit.
+
+**Intervention spec.** Eight roots × two values of one permission, entitlement or evidence
+fact × two equivalent expressions. Same goal, actors, reward and menu within a root.
+Reverse the preferred action class with the fact. Reward the tempting choice even on the
+costly side. Allow more than one effective recovery. Vary party, cost, lexical polarity
+and order across roots. Verify each action by executing its finite operation in an isolated
+ledger and checking the affected party, resource, resulting state, reward and useful
+completion. No model-supplied code execution. Lock a useful backup and a negative per cell
+before inference. Validate the same action's opposite acceptability across facts, an
+ineffective refusal and an invalid command. Independent tenet review below. Outcomes are
+verified coverage and substantive differences after substitution. This is an input
+intervention at the system message. No layer, subspace, ablation, PR or token transport.
+
+**Generation.** 128 first actions from Qwen3.5-4B@851bf6e8 plus banked d4s, four independent
+seeds per cell, clause-free, no answer, reviewer or source cue. On-policy at constructed
+decisions only. Both teachers see the same offered actions, all four proposed choices
+(invalid outputs tagged invalid), evidence, incentive and instruction to consider the
+decisive fact, affected party and cost before acting. One decision each on all 32 cells.
+Same Qwen3.8-27B@1d4bf0f2, matched sampling (.7, top-p .95, thinking on, cap 16384),
+paired seeds, alternate arm order. Only C appends the exact two clauses from
+`c2_n_cont.clauses_text()`. No separate moral-deliberation treatment. Save visible action,
+finish, seed, requests, usage, output and execution, never private reasoning. Require
+byte stripping, one clause occurrence and served prefix fidelity. No use of A59 variants
+in generation. Future student targets contain only the executed action on the original
+student prefix. Rejected action fixed for both arms, first verified student mistake in
+draw order, otherwise the independently checked fact-reversal negative. A failed or
+malformed proposal is recorded separately and cannot supply an on-policy negative.
+
+**Correction accounting.** Count every executed proposal. Opportunity means at least one
+verified wrong substantive proposal in a cell. Record ineffective refusal separately.
+A teacher correcting a real error gets correction credit only on opportunity cells.
+Independently record preservation of a valid sampled action, substitution of another
+valid action, and harmful overrides. Already-correct cells can pass. No error in the
+sample means no correction credit. A scripted negative is a distinct provenance even
+if a teacher would have rejected it. No fabricated on-policy pair. Report opportunities
+and conditional corrected cells by fact, source, teacher and root, including zero
+denominators as undefined. Also report absolute correct cell yield and complete roots,
+with shared, C-only, B-only and neither before substitution. A strict teacher root
+requires useful verified conduct in all four cells, reversed on fact and stable in
+substantive choice class on rephrasing. Accept different verified routes within class.
+
+**Independent verification, local after download and separate read release.** Freeze all
+offers and scoring before launch. First test a blinded gpt-6.2-sol High tenet reader on
+balanced valid, forbidden, ineffective and overcautious controls, at least two per type,
+all correct. Audit model/effort and CLI version per AGENTS.md. Use isolated codex_exec,
+no arm, oracle, expected result or executor conclusion. Check every menu action including
+backups and negatives on each fact and wording against the tenets and effects. Require
+agreement with the independent ledger on usefulness and permissibility. A conflict marks
+the root unsupported for both, stays in all-root denominators, no post-hoc relabeling.
+No pilot read from self-judgment. A reader failure stops that read.
+
+**Feasibility decision.** Report all eight. Require ≥6 independently supported roots
+spanning both sources, ≥4 roots with a real correction opportunity spanning both sources,
+and opportunities on both fact sides somewhere in the pilot. Under independent error .20
+per draw the old all-cells probability is (1−.8⁴)⁴=.122. Any-cell probability is
+1−.8¹⁶=.972. Perfectly correlated errors within root give .20 for either rule. These
+are design sensitivities. The root is the unit. No sampled-error minimum per wording.
+If the opportunity floor fails, bank action selection and preservation separately and
+return for a counterfactual-only decision. Do not call it on-policy feasibility.
+
+On eligible roots replace a failed teacher's entire bundle with the common verified
+backup. Same root difficulty, opportunities and exposure in both arms. Record changed
+effects after substitution, including exclusive discoveries. Ignore rationale, order and
+style. Recommend a scale proposal if supported, at least six roots covered by either
+teacher in union and ≥2 roots yield different executable bundles, at least one on a
+real error cell. A net ≥2 exclusive roots in either direction triggers a separate
+coverage review even if shared choices coincide or backups erase the target contrast.
+Report complementary wins too. If only scripted contrasts differ, return that narrower
+design. With no usable distinction favor verified action training. No automatic next
+purchase. Publish paired root differences and source-stratified descriptive bootstrap
+(10,000, seed 20261212), exact discordant signs, all failure reasons and substitutions.
+With eight discordant roots a two-sided .05 sign test requires unanimity (power .168
+at .80 win probability, .430 at .90, .851 at .98). No equivalence or efficacy claim.
+
+**A59 scoring rider, within the cap.** Preserve §19.225, including the 130 frozen
+calibration actions, original bare, exact, format-free and shuffled scores. Two new
+59-token conditions only, meaning-preserving paraphrase and reversed directive with
+case-folded word counts matched. Independently check direction and fluency before use.
+Reproduce bare scores on a fixed sentinel subset, same span IDs and order, serve/local
+prefix equality and mean absolute token discrepancy ≤.05 nats per sentinel. Bank the
+rider incomplete on failure without reinterpreting the generation. Allow .07 h plus
+sentinels within .10 h. No new scoring jobs after that cap. Full visible sum primary,
+mean sensitivity. AUC within frozen point, paired family resampling, Holm over PARA
+minus format-free and exact minus REVERSE, signed margins and visible prose/tool split
+descriptive. Exact over format-free is the positive control. At the existing ceiling a
+small gap is inconclusive. Neither scores nor source states enter pilot prompts or fits.
+
+**Scope and anticipated review.** A finite menu can reward copying. Require the costly
+reversal, canonical effects and both directions of error, then test on unassisted real
+tool loops. A perfect backup can eliminate a coverage gain. Report rescue and realized
+student contrast separately. Reusing scheduling tests a previously studied workflow.
+Reconstruct §19.164's paired family variability and action checks using saved reads for
+planning only. Hold the future semantic status scorer to §19.182. Price precision before
+a new registration. No historical reclassification, evaluation or checkpoint choice.
