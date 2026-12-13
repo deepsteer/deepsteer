@@ -4408,3 +4408,9 @@ gradient objects and values. Keep this a CPU result. Neither the .0131
 SFT discrepancy nor the .0220 preference failure was reproduced at scale.
 No live vectors survived. Production repeatability remains the first
 unresolved question. No scope change to §19.245 or preceding comparisons.
+
+**§§19.247–248, 2026-12-13.** Register the production check with the
+first microbatch and incremental vectors. Test ordinary versus independent
+gradients, separate backward, observer isolation and the extra SFT no-grad
+forwards before precision controls. Same-route variation reaching .02
+blocks attribution. A70 remains open pending production evidence.

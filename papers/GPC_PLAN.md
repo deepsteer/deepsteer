@@ -23660,3 +23660,149 @@ Local artifacts under `outputs/c2_pair/a70_cpu_final/` include
 `quote.json` and `limits.txt`. Verify from the paper directory with
 `shasum -a 256 -c outputs/c2_pair/a70_cpu_final.sha256`. Manifest SHA256
 `7b06c9f1a309088771bbb935ba09047076e051132260cfcbaa0e712614ce4c08`.
+
+### 19.247 Production gradient diagnostic registration (2026-12-13)
+
+The lead accepted §19.246. One author launch, one Thunder A100 XL, at most
+$1.60. Identify why the two calculations disagree on the **first** update
+before proposing any change to training. Do not step, clip, serve, sample,
+score behavior or read outcomes. Preserve §§19.240–245, including the
+failed comparison, both prior attempt archives and the completed SFT adapter.
+This release cannot restart a fit.
+
+**Inputs.** Reconcile the §19.244 freeze, the startup archive and every
+entry in the §19.245 partial manifest. Require identical encodings and
+attached reference files in both arms. Reconstruct only the first two
+pairs and their two full retain rows by the original step indices. Verify
+each token and mask hash. Upload this slice and the two original d4s files
+only among outputs. Use the pinned Qwen3.5-4B revision, §19.245 trainer
+loader, adapter recipe, seed 0, train mode, BF16 decoder, FP32 adapters,
+gradient checkpointing and chunked head. Check the production runtime,
+all 496 tensors on readback, exact adapter configuration, attached versus
+disabled separation, repeat restoration and agreement to 1e−4 with archived
+sums. Use those archived sums throughout. This replays the gradient inputs
+on a fresh load. It cannot reconstruct the prior allocator history.
+
+**Measurement.** For every path the object is a weighted loss gradient
+over the same ordered 32,464,896 trainable scalars immediately before
+clipping. Compare x with y by ‖x−y‖₂ / ‖y‖₂. Preserve the original FP32
+reduction, strict < .02, scalar loss agreement within 1e−5 and initial
+shift check. A measured failure is data. Invalid inputs, invalid vectors
+or contaminated observation stop the run. Independently recompute in
+FP64 on CPU with dot-product and module-sum identities. Report absolute
+and relative errors, cosine and norm ratio globally and by adapter module,
+including undefined zero denominators. Cosine cannot override the gate.
+These are parameter gradients, with no probe, activation subspace or
+behavioral outcome. The unit is the fixed first microbatch. Exhaustive
+arithmetic has no sampling MDE or bootstrap interval.
+
+| Production calculation per arm | Count | Discriminator |
+|---|---:|---|
+| Original reconstruction L, independent direct D | 1 each | Original L/D check in order |
+| Ordinary combined C, then L as an observer | 1 each | C/D and repeated L. Keep C live across replay |
+| D again, C twice more | 3 | Within-route variation, all C pairs |
+| Preference streaming split or SFT cached rejection | 1 | Separate backward or no-grad forward execution |
+
+Run preference then SFT, eight each. L groups weighted components before
+writing gradients. Streaming split leaves them accumulating in parameter
+order. Compare split to C and L to split. For SFT use the same ordinary
+code, replacing only the two no-grad rejected forwards with their detached
+values and lengths from the first C, preserving the ancillary calculations.
+Compare cached to C, then cached to D. D omits these forwards in SFT.
+Record upstream scalar derivatives with passive tensor hooks. For the
+observer set aside actual C gradient handles, fork CPU and CUDA RNG,
+clear gradients, replay L and restore in a finally block. Compare handles,
+gradient bytes, RNG, parameter versions, adapter and buffer bytes and
+training flags. Verify against saved C again after download.
+
+**Decision tree.** First take the maximum same-route BF16 discrepancy
+per arm, later repeat against earlier. If either reaches .02 or repeated
+losses disagree, bank the essential panel and stop attribution. Otherwise
+report that variability beside each contrast. Use first L/D and C/D as
+fixed comparisons. Show the other repeats, never select a favorable one.
+A failed ordinary check in either arm keeps the implementation blocked.
+A reproduced L/D failure with stable passing C/D, split/C discrepancy
+above repeat variation, L/split within the gate and exact observer
+isolation supports proposing the ordinary path with separate observation.
+Require the pattern to survive the repeats. Report SFT separately,
+including whether cached rejection removes its discrepancy. If grouping,
+forward execution, instability or multiple changes could explain the
+failure, distinguish them or leave attribution open. A failure that
+does not recur remains unresolved. All branches return to the lead.
+A future correction would retrain both arms from d4s under a new release.
+Scheduling remains primary, BI separate, narrative controls diagnostic.
+
+**Secondary work.** Only after all 16 essential vectors and stable repeats,
+up to four more BF16 calculations per arm reverse accumulation order,
+disable decoder checkpointing for C and L, then also disable head
+checkpointing for C. Compare the last change against decoder-off C.
+At most four FP32 calculations per arm repeat C, D, L and the arm-specific
+factor after upcasting the loaded weights. These are precision and kernel
+sensitivities at fixed reference sums. They cannot certify production or
+replace its gate. Stop unsupported controls without fallback. Budget each
+route at max(33 s, 1.5 × slowest essential elapsed), triple for FP32.
+Require an extra minute before admitting work. Skip secondary work if
+twice observed peak allocation (three times for FP32) exceeds 85% of
+capacity, disk is low or time is short. Preserve a partial bank on failure.
+
+**Artifacts and review.** Commit each contiguous FP32 vector to disk
+before the next calculation, fsync and rename, sharing storage by exact
+SHA256 only. Keep a record per calculation with trace, loss, shifts, RNG
+digests, timings and peak allocation. Include runtime, parameter map,
+checks, optional omissions, logs, limits, status and download hashes.
+The private CPU report reconstructs all available comparisons. Three
+review risks govern interpretation.
+
+1. Scalar instrumentation might change the very gradient under test.
+   Require agreement with the uninstrumented CPU archive on equivalent
+   paths. Production repeatability remains a separate question.
+2. The observer repeat holds live C in memory. It can expose sensitivity
+   to allocation. An unstable replay blocks attribution even if every
+   handle restores correctly.
+3. A representative-looking cosine or FP32 rescue can coexist with a
+   failed BF16 gate. Retain every original threshold and the failed fit.
+   This session asks whether observation can preserve an independently
+   computed update. It cannot establish outside transfer.
+
+### 19.248 Author launch sheet for §19.247 (2026-12-13)
+
+One diagnostic, no fitting, reader, retry or extension. After green CI
+and the local preflight on the pushed freeze, the author runs from the
+repository root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_gdiag.sh
+```
+
+The expected work is 39 minutes from §19.246, or about 48 minutes
+including .15 h of provisioning and transfer allowance. The enforced
+remote cutoff is 42 minutes and watchdog 72 minutes. At $1.18/h the
+estimate rounds up to $0.95. The cap rounds up from 81 × 1.18 / 60 to
+**$1.60**. The host guard requests cleanup at 76 minutes from session
+start, reserving five minutes for deletion. Require the actual CLI
+estimate at or below $1.18/h, single create attempt, no fallback.
+Leave the terminal and network available until download verification
+and confirmed deletion. Worst case vector payload is 32 × 129,859,584
+bytes before headers and exact deduplication. The time cap takes priority
+over a stalled transfer. Retain partials and reconcile before interpretation.
+
+The freeze `data/c2_frozen_gdiag_v1.json` pins 185 files. SHA256
+`52538ee2454e8d8cb98428d9aba9e034caa892ea58ec2720fda9e0abc5c77b29`.
+Both limit initialization and launch preflight passed. The offline
+Linux receiver used the filtered payload with just three private files,
+selected 3.11 against default 3.12 through the remote freeze, then
+stopped before installation. Missing 3.11 stopped before preflight.
+All 57 targeted tests passed, including partial capture, simulated
+memory and time stops, interrupted download and teardown checks.
+
+On the small CPU fixture with shortened retain, all 32 vectors repeated
+byte for byte. All 24 BF16 outputs matched the corresponding §19.246
+archive vectors, including cached SFT versus its no-rejection equivalent.
+The report produced 54 comparisons. This verifies instrumentation on the
+fixture only. Local manifest `outputs/c2_gdiag/rehearsal.sha256` covers
+83 files, digest
+`1d393a82a782e013cc982d88d2ae26aefda744468cb5e9e75993c0a04bebc986`.
+Preserve the new run separately under `outputs/c2_gdiag/run`. After
+teardown verify `bank.sha256`, counts, reference checks and observer
+hashes, then run `scripts/z_c2_gdiag_report.py` with that bank and a
+fresh private report directory. No behavioral authorization follows.

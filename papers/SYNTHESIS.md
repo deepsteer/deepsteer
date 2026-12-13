@@ -2201,6 +2201,12 @@ An independent replay preserved the ordinary gradient on the tested
 batches. This establishes an implementation risk. It does not explain
 the production discrepancies or change the failed comparison.
 
+**§§19.247–248, registered.** A single production diagnostic tests whether
+the first d4s gradient repeats, whether splitting backward accounts for
+the discrepancy and whether a separate observer preserves the ordinary
+gradient. SFT also isolates the rejected forwards run without gradients.
+The 2% requirement stands. No student update or transfer test is released.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

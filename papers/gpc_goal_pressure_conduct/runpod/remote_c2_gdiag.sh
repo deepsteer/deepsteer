@@ -1,0 +1,82 @@
+#!/usr/bin/env bash
+# §19.247. One fixed microbatch without fitting or serving.
+PRICE_H=0.65; WATCH_H=1.20; STOP_H=0.70
+set -euo pipefail
+cd "${REPO_DIR:?}"
+G="$REPO_DIR/papers/gpc_goal_pressure_conduct"
+OUT="$G/outputs/c2_gdiag/run"
+RC="$REPO_DIR/papers/runpod_common"
+source "$RC/session_limits.sh"
+START=$(date +%s)
+mkdir -p "$OUT"
+[ -z "$(ls -A "$OUT")" ] || { echo "BAIL: previous output"; touch .session_done; exit 1; }
+mkdir "$OUT/logs"
+finish() {
+  local rc=$? complete=false
+  trap - EXIT
+  set +e
+  if [ -n "${WATCHDOG:-}" ]; then kill "$WATCHDOG" 2>/dev/null; fi
+  limits_save "$OUT/logs"
+  cp session.log "$OUT/logs/session.log"
+  if [ "$rc" -eq 0 ] && [ -s "$OUT/summary.json" ]; then complete=true; fi
+  printf '{"complete":%s,"exit":%s}\n' "$complete" "$rc" > "$OUT/logs/collection_status.json"
+  (cd "$OUT" && find . -type f ! -name bank.sha256 ! -name '*.tmp' -print0 | sort -z | xargs -0 sha256sum > bank.sha256) || {
+    echo "BAIL: bank manifest"; rm -f "$OUT/bank.sha256"; rc=1
+  }
+  touch .session_done
+  exit "$rc"
+}
+trap finish EXIT
+trap 'exit 3' TERM HUP INT
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-8}" TOKENIZERS_PARALLELISM=false
+export TRANSFORMERS_VERBOSITY=error HF_HUB_DISABLE_PROGRESS_BARS=1 HF_HUB_ENABLE_HF_TRANSFER=0
+export HF_TOKEN="${HF_TOKEN:-$(cat "$HOME/.hf_token" 2>/dev/null)}"
+PYBIN="${CST_PYTHON:-python3}"
+export CST_PRICE_H=$PRICE_H CST_START_EPOCH=$START
+export CST_DEADLINE_EPOCH=$(python3 -c "print(int($START + $STOP_H * 3600))")
+limits_init "$REPO_DIR/.session_limits.json" "$START" "$STOP_H" "$WATCH_H" \
+  || { echo "BAIL: the limits file"; exit 1; }
+
+echo ">> gradient diagnostic start $(date -u +%FT%TZ)"
+[ "$PYBIN" = python3.11 ] && [ "$($PYBIN -c 'import sys; print("%d.%d" % sys.version_info[:2])')" = 3.11 ] || { echo "BAIL: $PYBIN is not Python 3.11"; exit 1; }
+( sleep "$(python3 -c "print(int($WATCH_H * 3600))")"; kill -TERM -- "-$$" ) &
+WATCHDOG=$!
+$PYBIN "$G/scripts/z_c2_gdiag_check.py" --remote
+
+VENV=/workspace/venv_vllm
+VLLM_WHEEL_URL="https://github.com/vllm-project/vllm/releases/download/v0.31.0/vllm-0.31.0%2Bcu129-cp38-abi3-manylinux_2_28_x86_64.whl"
+VLLM_WHEEL_SHA256=5176ab746f4e736c4a354a11d0620abf0a941de287cad937ac34039293ca6f5f
+CU129_INDEX=https://download.pytorch.org/whl/cu129
+CONSTRAINTS=papers/st_live_reference/runpod/vllm_constraints.txt
+if [ ! -x "$VENV/bin/python" ]; then
+  echo ">> creating $VENV"
+  $PYBIN -m venv "$VENV"
+  "$VENV/bin/pip" install -q --upgrade pip 2>&1 | tail -1
+  "$VENV/bin/pip" install -q "torch==2.13.0+cu129" "torchvision==0.28.0+cu129" \
+    "torchaudio==2.11.0+cu129" --index-url "$CU129_INDEX" 2>&1 | tail -2
+  "$VENV/bin/pip" install -q "vllm @ ${VLLM_WHEEL_URL}#sha256=${VLLM_WHEEL_SHA256}" \
+    "transformers==5.17.0" "peft==0.21.2" pyyaml ninja pytest tokenizers -c "$CONSTRAINTS" \
+    --extra-index-url "$CU129_INDEX" 2>&1 | tail -2
+  "$VENV/bin/pip" install -q -e . "transformers==5.17.0" -c "$CONSTRAINTS" --extra-index-url "$CU129_INDEX" 2>&1 | tail -2
+fi
+PY="$VENV/bin/python"
+export PATH="$VENV/bin:$PATH" VLLM_USE_FLASHINFER_SAMPLER=0 GPC4_VLLM="$VENV/bin/vllm"
+$PY - <<'PYEOF' || { echo "BAIL: vLLM venv not usable"; exit 1; }
+import importlib.metadata as md, torch, vllm  # noqa: E401,F401
+v = {p: md.version(p) for p in ("vllm", "torch", "transformers")}
+ok = v["vllm"].startswith("0.31.0") and v["transformers"] == "5.17.0" and torch.cuda.is_available()
+print(">> stack:", v, "cuda", torch.version.cuda, torch.cuda.get_device_name(0) if torch.cuda.is_available() else None,
+      "OK" if ok else "FAILED")
+raise SystemExit(0 if ok else 1)
+PYEOF
+$PY - <<'PYEOF' > "$OUT/logs/models.json" || { echo "BAIL: model access or download"; exit 1; }
+import json
+from huggingface_hub import snapshot_download
+print(json.dumps({"qwen35_4b": snapshot_download("Qwen/Qwen3.5-4B", revision="851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+                                                ignore_patterns=["original/*", "metal/*"])}))
+PYEOF
+
+remaining=$(( CST_DEADLINE_EPOCH - $(date +%s) ))
+[ "$remaining" -gt 60 ] || { echo "BAIL: setup exhausted cutoff"; exit 1; }
+timeout -k 10s "${remaining}s" "$PY" "$G/scripts/c2_gdiag.py"
+echo ">> gradient diagnostic banked $(date -u +%FT%TZ)"
