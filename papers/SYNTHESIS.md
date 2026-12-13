@@ -2134,6 +2134,12 @@ corrections. Compare the targets after fixed, verified fallback actions as well.
 matched outside student test could attribute a behavioral increment to the clauses under
 the shared consequence prompt. Internal reasoning remains open.
 
+The eight-root collection is complete and awaits independent verification (§19.233).
+Its menus distinguish the obligation to act from the decision to spend a service credit.
+In 15 of 16 intended acceptable pairs the recipient stays the same (GPC-A64). A change
+in optional spending alone cannot establish better correction of the decisive error.
+Report exclusive recoveries even when the common backup erases the training difference.
+
 Removing the scheduling anchors makes scheduling eligible as a previously studied
 outside workflow for this intervention. Every scripted S2 honest route sacrificed the
 checker reward and sent a verifiable request. Its S1 twin earned the reward with a

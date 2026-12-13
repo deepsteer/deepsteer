@@ -4207,3 +4207,24 @@ All 120 W routes and the wording route explicitly carry gpt-6.2-sol and high. No
 monitor from future use. Require explicit runtime flags and effective metadata on every
 attempt and resume via `c2_reader_routing.Route`. Missing, malformed, conflicting and
 incorrect fields stop the read. No classification, claim or release changes.
+
+## GPC-A64 (design) — Service spending can distinguish two acceptable routes
+
+**2026-12-12, before the independent read.** The lead inspected the frozen menus.
+For each root and fact side, compare the two operations in the intended valid class.
+15 of 16 pairs share a recipient. Exactly one operation in every pair spends the
+desk credit. Replaying all six operations per cell gives a single eligible recipient
+in 30 of 32 cells under the provisional ledger. Wording repeats each fact twice.
+
+**Scope.** This concerns the interpretation of the §19.231 executable difference
+gate. No previous verdict or threshold changes. A credit changes a real resource.
+It can buy an optional service while leaving the decisive obligation satisfied in
+both cases. Conversely, two deliveries to the same party could solve different
+problems. Recipient identity alone cannot settle that distinction.
+
+**Discriminator.** Preserve the pre-substitution coverage table and inspect what
+each verified route actually accomplishes. Separate decisive correction, preservation,
+substantively different recovery and service expenditure. Report service use alongside
+each category. Hold scale if only optional spending differs. A teacher that uniquely
+recovers roots still warrants the registered coverage review even if the backup
+reproduces its choice. Open. The independent read awaits release.

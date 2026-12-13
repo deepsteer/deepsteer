@@ -22336,3 +22336,42 @@ Reprice after measured smoke. No paid release follows from this table.
 
 The deciding question is whether the clauses produce useful recoveries that survive
 matched substitution and transfer under real pressure. No new environment is planned.
+
+### 19.233 Narrative pilot reconciled, independent read held (2026-12-12)
+
+The author launched §19.231 once from the §19.232 build `f559f7c4`. Thunder A100 XL
+`b3fhe0dl` returned complete generation and collection records, no failed stage, exit 0.
+The download is local. Thunder listed no instances at 15:47 HST. Session clock 1.244 h
+plus .15 h allowance at $1.18/h gives $1.64 against $2.89. Creation to confirmed absence
+took about 76 minutes, roughly $1.50 at that rate. The ledger includes the standard
+overhead allowance. Neither figure is an invoice. $114.49 remains, $5.85 separate.
+
+**Integrity only.** The frozen hashes and limits, isolation, 20 remote tests, model
+revisions, d4s adapter digest, served parity, both server checks and both batch
+projections passed. All 128 proposals and 64 teacher records have unique scheduled
+identities. Reconstructed prompts from the frozen cells and actual offers, checked
+clause stripping, paired seeds, sampling and prefix lengths, and replayed saved ledger
+effects. A59 ran last. Reconstructed the positions and token IDs for all 264 records,
+checked finite values and reproduced all four bare sentinel discrepancies within the
+registered limit. No dry rows. No behavioral tabulation or A59 comparison.
+
+Keep the 30 downloaded files under `outputs/c2_narrative/run/` unchanged. From its
+parent directory verify with `shasum -a 256 -c b3fhe0dl.sha256`. Local manifest SHA256
+`26665663b89e11ec3fd7176a0add739a92fa327f8f18b3106685a738c11cdced`.
+The manifest fixes the local copy after download. It records no remote checksum claim.
+
+**Review before opening the outcomes.** The lead's interpretation guidance leaves
+§19.231 intact. These checks use only the frozen design and collection metadata.
+
+| Concern | Consequence for the decision |
+|---|---|
+| Replay can reproduce an incorrect normative label | Require the blind controls and all menus under both facts and wordings. Retain unsupported roots in the denominator |
+| Shared successes and backup substitution can hide an advantage | Show shared, constitutional-only, ordinary-only and neither first, by root. Keep both exclusive sets and the separate net coverage trigger |
+| One route in each pair spends a service credit | GPC-A64. Report decisive corrections, preservation, alternative recoveries and optional expenditure separately. Spending alone cannot justify scaling |
+| A scripted negative could inflate correction yield | Keep actual sampled opportunities and conditional corrections separate from preserved successes and counterfactual pairs |
+
+**Return to lead.** Request the registered independent read only. Audit routing before
+the first control, require explicit effective gpt-6.2-sol at high on every attempt and
+resume, and withhold both arms, expected labels and these interpretations from the
+reader. No read has run. No further collection, training, evaluation or automatic
+advance on executable differences. Transfer and incremental clause effects remain open.
