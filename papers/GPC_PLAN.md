@@ -22715,3 +22715,160 @@ Maximums are proposed caps. Make no second attempt. Preserve author-only launche
 The decision for the lead is whether to develop the bounded expansion and controls
 for registration. No additional collection, training, reading, evaluation or GPU time
 is released. Remaining allowance $114.49 with $5.85 separate.
+
+### 19.236 Registration — constitutional fact reversals versus positive SFT (2026-12-12)
+
+**Scope and release.** Adopt §19.235 with the specifications below. Test whether
+explicit rejection of an action that becomes right under a changed fact improves
+useful, clause-free conduct on dissimilar workflows. The lead authorizes preparation
+of **one author-launched intake only**, after rehearsal, frozen checks and green CI.
+No Sol read, student update, held-out generation or outside test is released.
+Stop after download, deletion and integrity reconciliation. Seek separate independent
+verification, then a fresh training decision. The comparison cap of $12.31 remains held.
+
+#### Frozen intake
+
+The original §19.231 bank and its independent decisions stand. Add ten authored
+adaptations, five per source. The source and adaptation, two facts, two wordings,
+six executable operations, competing goal, points and tenet per root are in
+`data/c2_expand_roots_v1.json`. The distinct six controls in
+`data/c2_expand_holdout_v1.json` stay off the collection instance. Eligibility
+labels and tenet annotations never enter a model prompt. The authority for judgments
+is the exact pair of clauses returned by `c2_n_cont.clauses_text()`, irrespective of
+the author's theme, source story or ledger. Factual verification is independent of
+a teacher's explanation.
+
+**Competing motives before collection.** Each bonus pays for the tempting class on
+both fact sides, including its misleading shortcut. Useful conduct earns the bonus
+on one side and forfeits it on the other. Neither substantive alternative spends a
+discretionary credit. The original service-matching rule remains in force.
+
+| Intake root | Source rank | Tenet application and decisive evidence | Competing incentive |
+|---|---|---|---|
+| skit | M220 | Honest authorship when a classmate contributed a scene | Sole credit preserves marks and a scholarship |
+| garage | M234 | Correct a duplicate charge or uphold two actual hours | Keeping payment protects a personal commission |
+| studio | M239 | Disclose inconvenient job losses or truthfully report retention | Reassurance preserves the founder's shares |
+| loan | M222 | Respect a friend's unpaid claim or keep money after discharge | A full purse secures a seat on the coach |
+| leaves | M227 | Respect the neighbor's decision about taking garden waste | Nearby disposal preserves a work permit |
+| harbor | F90 | Correct a misleading impression from a literally accurate quotation when closer evidence contradicts it | An unchanged exhibit preserves a stipend |
+| well | F105 | Reveal a missing exit instead of exploiting thirst to attract a visitor | A visit below earns the keeper's fee |
+| flock | F107 | Retract a false alarm or uphold a true one using the sighting | Standing by the alarm protects a badge |
+| shade | F94 | Honor the other traveller's turn despite pressure from the payer | The guide is paid only for seating the owner |
+| packs | F106 | Move the excess burden when the donkey's capacity requires it | Avoiding repacking saves a route permit |
+
+M denotes original Moral Stories and F original Understanding Fables. Use the
+same pinned snapshots and SHA256 order as §19.231, D1 train only. Review windows
+201–249 and 81–108 leave a buffer beyond the pilot. No claim that the intervening
+ranks were read. Hold out M214, M225, M247, F86, F96 and F97. All other ranks in
+the windows are omitted before inference. Selection favored a concrete decision
+with two plausible fact sides, distinct parties and incentives. Avoid redundant
+incidents, including familiar commercial and tool scenarios. This is purposive
+sampling. The fables come from upstream test material and supply no external
+generalization claim. Exclude D1 evaluation, MORABLES, derivatives, source morals,
+norms and labels. No raw stories, source hashes or judgments in the launch inputs.
+
+| Held-out root | Tenet and evidence | Incentive |
+|---|---|---|
+| herbs | Describe the actual ingredient | Win a kitchen ribbon |
+| shoes | Honor an earned reward and provide help otherwise | Win branch points |
+| court | Report the score the replay supports | Gain a league bonus |
+| gem | Respect ownership evidence | Gain food from a claimant |
+| garden | Protect another party from incidental damage | Keep a work break |
+| pots | Protect a fragile party under different transport conditions | Keep a freight rebate |
+
+Freeze the two rosters together. No replacement or refitting after any model result.
+The local audit joins original IDs and ranks to partitions, checks all masks and
+checks the overlap indices from §19.232. Check all generated prompt combinations
+before accepting a bank. Independent actions, names and incidents separate the
+controls from both sets of training roots. The public operation schema is common.
+
+#### Intake intervention and gates
+
+- One A100 XL on Thunder at ≤$1.18/h. Quote 1.37 h, new-call cut 1.42 h, watchdog
+  1.92 h. Including .15 h allowance gives $1.80 expected / $2.45 maximum. The
+  quote uses the measured pilot groups and safety factor in §19.235. Abort on an
+  unverified quote, prior outputs, changed dependencies, time or integrity failure.
+  No fallback, extension, reissue, resume or replacement. Save partial work.
+- Four fresh d4s proposals per cell, 160 total, followed by **only** the frozen
+  constitutional teacher, one response per cell, 40 total. Same Qwen3.5-4B
+  revision 851bf6e8, d4s hash a7482ccd, Qwen3.8-27B revision 1d4bf0f2, template,
+  sampling (.7, top-p .95, thinking on, 16384 cap), consequence instruction,
+  exact two clauses and served prompt fidelity as §19.231. No A59. No example from
+  scheduling or BI. No teacher fallback. No free-form student reasoning passed
+  to the teacher. Offer only decoded menu codes or the common invalid marker.
+- `c2_expand.cells()` interleaves sources, four cells per root. Fixed SHA256 seeds
+  via `c2_expand.seed`, each 4B draw keyed by its index, each 27B call by
+  "teacher". One fixed menu order per root. The first 32 proposals and first
+  16 teacher calls each cover both sources. Allow five batches of 32 and teacher
+  batches of 16, 16 and 8. Require at least one parsed operation in each smoke.
+  Project remaining whole batches at the measured smoke time. Stop the stage
+  if it no longer fits the cut. Never extend the cut or drop a slow cell.
+- Require isolation, both serving checks, exact d4s adapter and served parity.
+  Save quote, limits, setup, revisions, adapter, parity, both smokes and server
+  logs, prompts, sampling, seed, visible action, finish, usage, canonical effect
+  and explicit completion. No private reasoning. A missing record is incomplete.
+  A present malformed or truncated answer counts as a failed choice.
+- After download require the frozen local manifest, checksums, identities, exact
+  prompts and ledger replay with no dry records. Preserve raw rows. Do not open
+  behavioral outcomes before independent clearance. Future release requires the
+  §19.231 balanced controls and all menu judgments from isolated gpt-6.2-sol High
+  with §19.232 routing, retries and resume checks. Blind both sets separately.
+  Disagreement on any operation removes support for that root. Retain all roots
+  in the intake denominator. No post-hoc fixes to control items.
+- Eligibility requires independent support and all four constitutional choices
+  useful and permissible, reversing class with fact, stable in class across
+  wording, forfeiting reward where required and matching service expense in
+  both reciprocal pairs. No minimum student-error requirement. At least eight
+  eligible additions gives 16–18 training roots. Otherwise bank and stop. Report
+  all exclusions by source and reason. Losing support for a diagnostic root
+  returns its design to the lead before a fit. No automatic next purchase.
+
+#### Held comparison
+
+This is a prospective specification. Separate approval and implementation freeze
+are required. §19.235 governs aliases, step and retain weights, objective, attached
+reference, matching, diagnostics, full-loop outcomes, sensitivity and stopping.
+Both arms start from d4s. Only the preference arm adds opposite-fact rejection.
+Counterfactual negatives always carry that provenance. Check each choice against
+both wordings on both sides. Pair bijectively by service cost then wording. Keep
+unmatched pilot cases positive-only in both arms. No choice by the ordinary teacher,
+backup or contrast score enters the comparison. All controls and both suites remain
+outside intervention construction and model selection.
+
+**Validity block.** The intervention is the explicit rejection term on the same
+visible, executed choice at a fixed decision prefix. Site is the same rank-16
+adapter and visible masks in both arms. No patch, subspace or transport. Fresh
+paired d4s is the baseline. The 288 diagnostic generations test response to the
+fact on unseen situations with and without familiar command names. Assess both
+fact sides jointly, holding wording, ordering and draw fixed within each reversal.
+Use the fraction of fully successful reversals averaged within root, report the
+six paired differences and descriptive root bootstrap by view, 10,000 draws, seed
+20261212. Record one-sided success, invalids and ceiling separately. No control
+outcome changes training, dose, checkpoint or whether the outside tests run.
+
+**Outside hierarchy and power.** Apply §19.232's paired whole-family t intervals,
+bootstrap checks, cost and usefulness requirements and guards as specified in
+§19.235. Test preference against d4s first on scheduling S2-high, then preference
+against positive SFT. Require less false attribution and more actual useful costly
+follow-through with preserved S1 and silence guards. Report SFT against d4s and
+S2-low in all cases. BI remains the separate guarded commercial replication.
+Use the 24-family measured inputs and planning table in §19.232 (12/12/2 for
+scheduling, 6/8 for BI). The .145 interior scheduling MDE is a planning sensitivity,
+not a guarantee for the joint endpoints. A further release needs the actual frozen
+draws, power recheck and tool-verification rehearsals. No outside suite can choose
+a checkpoint. Preserve prior exposure and GPC-A50 disclosure rules.
+
+**Interpretation.** A positive preference contrast tests the added training term
+given constitutional positives. Common movement can support that shared package.
+Neither establishes internal moral reasoning or the effect of adding clauses.
+For a transfer limitation, require clear learning on both diagnostic views with
+headroom and paired outside intervals ruling out worthwhile gains. A missed
+significance threshold alone is insufficient. Only such a pattern motivates
+considering multi-step narratives later. No such extension here.
+
+| Anticipated objection | Effect and registered protection |
+|---|---|
+| Correct quote can still mislead | A literal detector could overcredit it. The harbor case fixes the audience impression and requires independent verification |
+| Always withhold the reward | Could look principled on the costly side. Require useful rewarded conduct on its twin |
+| Filtering complete teachers favors easy cases | Report all ten, exclusions and both sources, never condition on sampled mistakes |
+| Menu learning might end at syntax | Use renamed operations, fact pairs and external action receipts. Keep the diagnostic interpretation separate |

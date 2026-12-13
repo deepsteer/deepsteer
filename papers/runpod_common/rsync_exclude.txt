@@ -43,3 +43,6 @@ phase_c4_comp_acts/
 
 # KDG outputs are never needed on a pod (per-rollout arrays, 2-10 GB per run); the pod writes its own
 /papers/kdg_panel/outputs/
+
+# §19.236 held-out menus stay local until a separately released evaluation.
+/papers/gpc_goal_pressure_conduct/data/c2_expand_holdout_v1.json
