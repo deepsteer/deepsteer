@@ -23942,3 +23942,84 @@ The SHA256 of `34tyrql6_audit.sha256` is
 `977c12766cdd2b942774b8201ea26a8db4745997b39b115fa08355e4d30af704`.
 From `outputs/c2_gdiag/` use `shasum -a 256 -c 34tyrql6_audit.sha256`.
 Run `shasum -a 256 -c bank.sha256` inside `run/`.
+
+### 19.250 Prospective correction to the source of the training gradient (2026-12-13)
+
+**Authority and scope.** The lead accepted §19.249. Amend the
+implementation in §19.241 prospectively, before any corrected rehearsal
+or fit. The extra diagnostic calculation must leave the training update
+alone. The prior comparison failed and remains failed. Preserve both
+attempts, the SFT checkpoint, §19.247 diagnostic and all previous freezes.
+The author may launch the corrected comparison once after the new freeze,
+regressions, full rehearsal, green CI and preflight. No retries, extensions,
+independent reads or other work released.
+
+**Update rule.** Use the existing ordinary streamed calculation C on
+every step of both fits, combining anchor and eligible preference loss
+before backward. Preserve SFT rejected forwards under no-grad. Compute C
+once for the first complete batch. Hold its actual gradients while checking
+the independently differentiated log-sigmoid objective D on fresh graphs.
+Keep all original d4s load, reference, initial shift and margin checks.
+Require finite values, ‖C−D‖₂ / ‖D‖₂ strictly below .02 before clipping
+and loss agreement to 1e−5 in each arm. Save the first result even if
+it fails. Stop on failure, without redraw or selection. On success clip
+and use the exact checked C for the first AdamW step. Never recompute it
+for that step. The first learning rate is zero but optimizer moments matter.
+
+**Components.** At 1, 32, 33, 64, 65 and 96, save the ordinary gradient
+before clipping and isolate a separate replay L at identical weights and
+inputs. Preserve component dot products. Record ‖L−C‖, ‖L−C‖ / ‖C‖,
+and the first L/D comparison separately. These measure reconstruction
+error and cannot replace or waive the C/D gate. For D and L preserve the
+original gradient objects including absent gradients, restore them on
+exception, fork CPU and CUDA RNG and check state and byte identity before
+clipping. Stop on contamination or nonfinite values. Keep saturation,
+learning rates, clipping and step records. Use no diagnostic for selection.
+
+**Release tests.** Compare observed and unobserved updates on identical
+local fixtures for both arms across the six positions. Require identical
+gradients before and after clipping, clipping factors, optimizer state
+including moments, schedule and resulting parameters. Exercise a divergent
+reconstruction, missing gradients, interrupted observation, direct failure
+and the exact first-gradient handoff. Rehearse the full stage sequence,
+real-tool and isolation checks, filtered receiver and teardown failures.
+Use no production student or behavioral read in rehearsal.
+
+**Unchanged science and failure handling.** Inherit §§19.240–242 and
+§19.244 including the power table, all evidence requirements, branch
+decisions and integrity stops. Require the eight identical uploaded
+inputs and three local digests. Both students start independently at d4s
+and follow the same 96 steps, objectives, 16 situations, 280 retain
+examples, seed, clipping, optimizer and fixed final checkpoints. Preserve
+the original schedules, all 960 paired outside seeds, concurrent d4s,
+1,872 scheduling trajectories first, 1,008 BI trajectories regardless
+of scheduling, then 288 sealed diagnostic records on the original
+six-root roster with Pots unscorable. No checkpoint or dose choice.
+Scheduling is primary, BI the commercial replication and the diagnostic
+interpretive only. Neither the correction nor a common gain identifies
+the constitutional contribution. Return after reconciliation and teardown
+for separately authorized blinded reads.
+
+**Reprice.** The complete production positive stage took .5000−.1954
+= .3046 h including reference work. For preference allow 1.25 times
+that duration, rounding up the slowest preference / fastest SFT ordinary
+timing (10.011 / 8.016 s) on the full first batch of §19.249. Add 12
+replays at twice the slower observed 11.09 s, rounded to 22.2 s each
+to allow for longer retain and state checks. Retain a 50% margin.
+1.5 × (.3046 × 2.25 + 12 × 22.2 / 3600) = 1.139025 h, rounded up to
+1.14 h. As a check the measured first eight SFT steps projected .2362 h
+for the remaining 88 before the new replay, consistent with the observed
+stage duration. The first batch is a throughput proxy. Retain the original
+conservative live projections and do not spend unused time.
+
+With .70 h setup and parity, 2.0592 scheduling, 1.0395 BI and .685
+diagnostic, 5.6237 h rounds up to **5.63 h expected**. Keep 9.78 h
+cutoff, 10.28 h watchdog, .15 h overhead and at most $1.18/h. The ledger
+rounds up to **$6.83 expected, $12.31 maximum**. No spend yet.
+
+**Review.** The first checked gradient could be lost to optimizer
+initialization or zeroing. Require its digest at the clip boundary.
+Even a divergent reconstruction must leave both moments and parameters
+unchanged from an unobserved fit. The first batch cannot guarantee future
+repeatability. The original strict bar can still stop either arm. Such
+a stop leaves the transfer question open.

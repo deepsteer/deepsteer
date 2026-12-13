@@ -2215,6 +2215,11 @@ both ordinary gradients byte for byte. This supports a prospective change
 to how the diagnostic is measured. The failed fit stands. The outside
 transfer question still requires two matched students and concurrent d4s.
 
+**§19.250, prospective correction.** Both fits will use ordinary backward
+throughout and retain the exact first gradient checked against independent
+differentiation. Component reconstruction is measured separately. The
+same transfer comparison and all behavioral gates stand.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

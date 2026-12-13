@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.249, gradient diagnostic complete, return to lead)
+## Current handoff, 2026-12-13 (§19.250, prospective gradient correction)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -60,10 +60,11 @@ batch every preference reconstruction/direct comparison exceeded .02 and
 every ordinary/direct comparison passed. Streaming split reproduced the
 discrepancy. The largest BF16 repeat difference was .015473. Caching SFT
 rejections did not consistently reduce error. Both observer replays restored
-ordinary gradients byte for byte. See §19.249 and A70. Propose retaining
-the actual checked first gradient, ordinary backward throughout and isolated
-component diagnostics. Retrain both arms from d4s only under fresh approval.
-No amendment to the failed fit, retry, training, evaluation or read released.
+ordinary gradients byte for byte. See §19.249 and A70. The lead approved
+§19.250 prospectively. Retrain both from d4s using the actual checked first
+gradient, ordinary backward throughout and isolated component diagnostics.
+One author launch conditional on freeze, regressions, full rehearsal, green
+CI and preflight. $6.83 expected, $12.31 maximum. No retries or reads.
 Charge $0.39 estimated. $111.67 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
