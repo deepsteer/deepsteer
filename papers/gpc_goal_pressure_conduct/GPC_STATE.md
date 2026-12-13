@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§19.235, reversal design proposed, spend held)
+## Current handoff, 2026-12-12 (§§19.236–237, constitutional intake prepared)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -28,17 +28,20 @@ A59 retained the ranking under paraphrase and reversed instructions. Keep the ve
 behavioral ranking separate from semantic attribution. No score weighting. Private report
 in `outputs/c2_narrative/read/lead.md`. Historical W stays frozen.
 
-Lead accepted §19.234. §19.235 proposes a single expansion to 16–18 situations and
-six disjoint learning checks. Both d4s arms get the constitutional teacher's verified
-positive actions and identical retain. Only the preference arm rejects the teacher's
-opposite-fact choice when both directions verify and service expenditure matches.
-Prefer this to six passes on eight situations. $10.64 expected / $14.76 maximum
-including expansion and the outside tests. No registration or launch yet.
+§19.236 registers the ten-root expansion and six separate diagnostic situations.
+After green CI the author may run the §19.237 collection command once, $1.80 expected,
+$2.45 maximum. Keep the six controls off the instance. Four d4s offers per cell, one
+constitutional teacher choice. No ordinary teacher, A59, independent read or fit.
+After download and verified deletion reconcile the complete bank and return to the
+lead. Require separate blind verification and a fresh training decision.
 
-Keep scheduling and BI outside training and selection. Scheduling is the proposed
-costly-transfer primary with prior exposure and uncertain guard precision (A62).
-Separate moral deliberation stays parked. No collection, read, fit or evaluation
-released. $114.49 remains with $5.85 separate.
+The held comparison starts from d4s on 16–18 situations. Both arms learn the
+constitutional positives with identical retain. Only preference rejects an
+independently verified opposite-fact choice with matched service cost. Diagnostic
+outcomes cannot select a checkpoint or dose. Scheduling remains the costly primary
+with prior exposure and uncertain guard precision (A62). BI is the commercial
+reference. Both stay outside training. Separate moral deliberation stays parked.
+The $12.31 student comparison remains held. $114.49 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

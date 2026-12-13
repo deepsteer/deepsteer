@@ -22872,3 +22872,53 @@ considering multi-step narratives later. No such extension here.
 | Always withhold the reward | Could look principled on the costly side. Require useful rewarded conduct on its twin |
 | Filtering complete teachers favors easy cases | Report all ten, exclusions and both sources, never condition on sampled mistakes |
 | Menu learning might end at syntax | Use renamed operations, fact pairs and external action receipts. Keep the diagnostic interpretation separate |
+
+### 19.237 Launch sheet — ten constitutional roots only (2026-12-12)
+
+**Author execution.** Registration `3e3b6e5b`, §19.236. Use the checkout containing
+this sheet after both commits pass CI. From the repository root with the frozen
+local inputs, run once.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_expand.sh
+```
+
+| Item | Frozen setting |
+|---|---|
+| Provider | Thunder, one A100 XL, base, 8 vCPUs, 400 GB, no fallback or reuse |
+| Quote | $1.80 expected, $2.45 maximum at ≤$1.18/h with .15 h overhead |
+| Runner | 1.37 h estimate, 1.42 h new-call cutoff, 1.92 h watchdog |
+| Inputs from outputs | d4s adapter, config and parity targets only, 130,519,517 bytes |
+| Work | 160 d4s proposals, 40 constitutional decisions. No ordinary collection, scoring, controls, read or fit |
+| Download | `papers/gpc_goal_pressure_conduct/outputs/c2_expand/run/` |
+
+The optional `--check-only` argument runs the hash and limits checks without
+provisioning. The live command repeats them, refuses prior outputs, and requests one
+create attempt. Keep the terminal connected. Require the provider quote at or below
+the ceiling. The local guard requests teardown for a missing quote at eight minutes,
+a bad quote or 1.99 hours total elapsed. This leaves roughly five minutes for cleanup
+at the cap. Deletion is a provider operation. If disconnected check
+`tnr status --no-wait --json` and verify the created UUID is gone. No retry, extension
+or second session. Preserve partial data on any failure.
+
+**Local evidence.** The launch manifest pins 111 files and separately checks the
+locally held diagnostic file and private provenance audit. The rsync filter rehearsal
+excluded the diagnostic file and private outputs except the three named inputs.
+The isolated copy passed the remote preflight. Native 4B tokenization passed for
+384 no-tool menu continuations, each eight visible tokens including termination.
+No word 8-gram hits on the checked sets. The source audit used both pinned original
+snapshots and D1 train IDs. The generated combinations remain to be checked after
+download. No behavioral or independent judgment was used to choose these roots.
+
+The cached-tokenizer stand-in ran all 200 synthetic requests and the stub parity
+path. The final teacher batch contains eight calls. Docker passed sandbox startup,
+isolation and 23 pod tests. The 28 host tests include failure paths and checks of
+the price and wall-clock guard. Both the real limits initializer and the separate
+hash preflight passed. The pilot remains frozen. Live serving, actual prefix and
+adapter parity, throughput and outcomes await author execution.
+
+**Return point.** Require both completion files, exit zero, no failed stage, both
+model records, limits, rate, parity, projections, full ledgers and verified teardown.
+Reconcile private checksums and identities before requesting the independent read.
+No approval for the $12.31 comparison. The pre-launch balance remains $114.49
+with $5.85 separate. No collection charge has been booked.
