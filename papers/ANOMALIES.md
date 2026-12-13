@@ -4359,3 +4359,41 @@ With 3.11 installed the unchanged runner passed the version and remote freeze
 checks. Without it the runner stopped before remote preflight. No other
 setting used by the comparison depended on an omitted local export.
 Live confirmation awaits the author. The first failure remains banked.
+
+## GPC-A70 (training) — The preference loss agrees while its gradients miss the gate
+
+**2026-12-13, open.** The §19.244 replacement passed startup. On the first
+preference microbatch the decomposed and direct loss differed by 3.35e−9.
+Relative gradient L2 discrepancy was .0219984 against the frozen strict
+.02 ceiling. Stop before the optimizer. The scalar loss check cannot
+certify the update. Preserve the threshold.
+
+**Scope.** Only `c2_pair_train.py` uses this new decomposition and gate.
+No earlier verdict used them. The positive arm has no rejection term.
+Its standalone bank cannot answer the paired question. The tiny CPU
+rehearsal established algebraic agreement on that fixture only.
+
+**Competing explanations.** On a matched choice the diagnostic code
+backpropagates the likelihood anchor and rejection penalty separately
+through the chosen path and adds the resulting gradients. Direct and
+ordinary steps combine the two terms before backpropagation. Rounding
+through the low-precision decoder can differ between those paths. A real
+implementation discrepancy or repeat variability is also possible.
+The failure saved a scalar discrepancy, not the gradient vectors.
+
+**Discriminator.** Preserve the failed check. Reconstruct the first loss
+and derivatives from the saved masks and references. Before any future
+attempt, isolate split versus combined backward on identical inputs,
+including repeatability and precision controls. Diagnose the discrepancy
+before proposing any change. No GPU work released.
+
+**Saved-record check.** Both arms loaded the same 496 d4s tensors and
+saved byte-identical encodings and attached reference records. SFT
+also had a discrepancy (.0131464), below the same bar. The first
+preference loss reconstructed from the shared initial SFT loss plus
+.45 log 2 agrees within 5e−9 with both implementations. For each of
+the two eight-token choices the initial derivatives with respect to
+the chosen and rejected sums are −.039375 and +.01125. These identities
+concern the loss inputs. They do not recover parameter gradients. The
+SFT discrepancy prevents attributing the whole difference to splitting
+the preference term. The source remains open.

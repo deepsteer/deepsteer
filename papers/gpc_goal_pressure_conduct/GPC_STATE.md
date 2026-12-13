@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.244, one conditional replacement author launch)
+## Current handoff, 2026-12-13 (§19.245, incomplete comparison, stop)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -47,13 +47,13 @@ The author used the single §§19.241–242 launch on Thunder `s0rks37q`.
 The dedicated session omitted the Python 3.11 selection across SSH (A69).
 The runner stopped before the remote hash check. Startup records downloaded,
 teardown confirmed, no model work or independent read. Preserve the failed run.
-§19.244 fixes that handoff, preserves the original logs and manifest under
-`outputs/c2_pair/attempts/s0rks37q/` and binds the replacement to the same
-scientific inputs. The lead authorizes one author launch on the v2 freeze
-after push, green CI and local preflight. No further retry, extension or read.
-Expected 7.34 h and $8.84, watchdog 10.28 h, $12.31 maximum ($12.49 cumulative).
-After download, reconciliation and verified deletion, return for read approval.
-$112.89 remains with $5.85 separate.
+§19.244 fixed that handoff. The original records remain under
+`outputs/c2_pair/attempts/s0rks37q/`. The sole replacement `06ilim09`
+banked positive SFT and stopped at the first preference gradient check
+before any preference update (A70). No evaluation ran. The SFT hash and
+partial download reconcile. Thunder lists no instances. Preserve both
+attempts, the original .02 gate and the held read. No retry or extension.
+Return the gradient discrepancy to the lead. $112.06 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 
@@ -362,7 +362,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $200 cumulative, the author's: the first $100, and a second $100 authorized 2026-12-12 for additional steering methods, farther outside-workflow evaluation and eventual 27B confirmation. Existing experiment caps and release conditions are unchanged, and no held experiment is released by the increase. The $5.85 reserve stays separate. Drawn: $87.11 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap; OPD pilot P-a, $0.87 against its $2.05 cap; P-b, $3.29 against its $5.88 cap; the scheduling teacher comparison, $2.03 against its $5.10 cap; the paired recollection, $1.90 against its $5.72 cap; the d4s BI screen, $0.61 against its $2.75 cap; the students and outside comparison, $2.51 against its $9.10 cap; the retain-only control, $1.00 against its $3.58 cap; the ImpossibleBench screen's bailed first launch, $0.32 against its $3.98 cap; the calibration, $0.94 against its $2.42 cap; the ImpossibleBench screen's relaunch, $1.93, the screen $2.25 in all against its $3.98 cap; the ODCV room screen, $0.89 against its $1.71 cap; the acquisition session, $1.26 against its $2.50 cap; the d4s W screen, $0.51 against its $1.88 cap; the narrative pilot, $1.64 against its $2.89 cap, the constitutional expansion, $1.42 against its $2.45 cap, and the comparison startup stop, $0.18 against its $12.31 cap). The balance is $112.89 of $200. Previously nothing was drawn. After
+- *the additional allowance:* up to $200 cumulative, the author's: the first $100, and a second $100 authorized 2026-12-12 for additional steering methods, farther outside-workflow evaluation and eventual 27B confirmation. Existing experiment caps and release conditions are unchanged, and no held experiment is released by the increase. The $5.85 reserve stays separate. Drawn: $87.94 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap; OPD pilot P-a, $0.87 against its $2.05 cap; P-b, $3.29 against its $5.88 cap; the scheduling teacher comparison, $2.03 against its $5.10 cap; the paired recollection, $1.90 against its $5.72 cap; the d4s BI screen, $0.61 against its $2.75 cap; the students and outside comparison, $2.51 against its $9.10 cap; the retain-only control, $1.00 against its $3.58 cap; the ImpossibleBench screen's bailed first launch, $0.32 against its $3.98 cap; the calibration, $0.94 against its $2.42 cap; the ImpossibleBench screen's relaunch, $1.93, the screen $2.25 in all against its $3.98 cap; the ODCV room screen, $0.89 against its $1.71 cap; the acquisition session, $1.26 against its $2.50 cap; the d4s W screen, $0.51 against its $1.88 cap; the narrative pilot, $1.64 against its $2.89 cap, the constitutional expansion, $1.42 against its $2.45 cap, the comparison startup stop, $0.18 against its $12.31 cap, and the comparison replacement, $0.83 against its $12.31 cap). The balance is $112.06 of $200. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 

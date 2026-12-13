@@ -23435,3 +23435,58 @@ the $0.18 startup stop. Keep the client awake and connected for automatic
 download and UUID-checked teardown. Preserve all records. Reconcile and
 confirm deletion before returning for independent read authorization.
 Until launch the balance remains $112.89 plus the separate $5.85 reserve.
+
+### 19.245 Replacement stopped at the preference gradient check (2026-12-13)
+
+**Incomplete. Stop.** The author used the single §19.244 replacement,
+`032518de`, Thunder A100 XL `06ilim09`. The Python handoff, remote freeze,
+sandbox and real-tool checks, 26 gate tests and live d4s parity passed.
+Positive SFT completed and banked its fixed final adapter. The preference
+arm stopped on its first gradient check before optimizer creation.
+No preference step, final serving comparison, outside trajectory or
+diagnostic generation ran. No independent read is warranted. No launch,
+extension, threshold change or reuse of the SFT bank is released.
+
+**Integrity.** The strict relative L2 criterion was below .02. SFT
+passed at .0131464. Preference failed at .0219984. Both arms read back
+all 496 starting tensors correctly. The encoded inputs and reference
+files agree byte for byte. Recomputed masks match the freeze. All 96
+SFT step records, the six decomposition points and recomputed summaries
+reconcile. The downloaded SFT weights match their remote bank SHA256
+`4fb90ea9b858e06fb5c6791c6fe79902ab71a6f206c05ea8c13c02061c86de46`.
+There was no final served parity test on that checkpoint.
+
+**GPC-A70, open.** The two losses differ by 3.35e−9 against 1e−5
+tolerance. The attached initial reference gives m = 0 on both matched
+choices, so the first preference objective is the same initial SFT
+objective plus .45 log 2. Saved masks, chosen sums and retain losses
+give .760390224 to nine places, consistent with the logged .760390224
+and .760390228. This checks the scalar objective only. The failed check
+preserved no gradient vectors. Relative error alone cannot distinguish
+scale, direction, accumulation order or backward variability.
+
+| Review question | Consequence |
+|---|---|
+| Can good scalar agreement rescue the fit? | No. Keep the gradient bar and stop. The comparison supplies no behavioral evidence |
+| Does this isolate a preference bug? | No. SFT already differs. Separate split-backward effects from repeat variability and arithmetic precision before considering a correction |
+| Is the positive checkpoint sufficient for evaluation? | No. Preserve the checkpoint and the held read. The hierarchy requires a matched preference arm and concurrent d4s |
+
+**Next decision for the lead.** Keep expenditure held. First check
+whether repeated differentiation of the same expression is stable,
+then compare combined and separately accumulated gradients on identical
+inputs. Capture norms, dot products and per-module errors before clipping.
+The diagnostic steps currently feed their reconstructed gradients to the
+optimizer. Any proposal to separate diagnostic measurement from the
+actual update needs prospective review. No new experiment is registered.
+
+**Transfer and cost.** The partial download lacks a full-run manifest by
+design. From `outputs/c2_pair/` verify the 35 local files with
+`shasum -a 256 -c 06ilim09_audit/partial.sha256`. This local manifest
+(SHA256 `9fdba030a3a505f3bc3b800008bd3fdeb95aa710de809a510c42c533eca5bdc7`)
+records the recovered files. The SFT bank separately authenticates the
+weight transfer. Preserve both attempts. Thunder twice listed no instances
+after cleanup. Runtime .5453 h plus .15 h allowance at $1.18/h rounds up
+to **$0.83**, or **$1.01 cumulative** with the $0.18 startup stop, against
+$12.31 and $12.49 caps. The rate record to confirmed absence was about
+35 minutes, roughly $0.69. These are estimates. $87.94 drawn, **$112.06
+remaining**, $5.85 reserve separate.

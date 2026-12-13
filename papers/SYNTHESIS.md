@@ -2189,6 +2189,12 @@ provider-selected interpreter. The same training inputs, held-out rosters,
 diagnostic bounds and outside decisions remain frozen. No new behavioral
 evidence.
 
+**§19.245, incomplete comparison.** The positive fit produced a verified
+checkpoint. The preference fit failed the gradient check before its first
+update despite matching initial losses across implementations (GPC-A70).
+Neither outside behavior nor narrative learning was measured. The added
+value of rejecting the opposite-fact action remains open.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or
