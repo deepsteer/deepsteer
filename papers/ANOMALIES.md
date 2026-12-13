@@ -4258,3 +4258,29 @@ constitutional choice on the failed cells. Replacing the whole root can introduc
 differences elsewhere even where the original choices agreed. This separates observed
 selection from what the student would actually receive. Closed for this bank. No
 inference about discovering a recovery with entirely wrong proposals is available.
+
+## GPC-A66 (instrument) — Preserving the evidence can change what counts as completion
+
+**2026-12-12, §19.239.** In the held transport menu the ledger treated a crate
+equipped with straps and compartments as equivalent to a crate in which each
+pot was secured. On the original wording the independent reader required actual
+securement. On the rewording it accepted shared transport. The intake exhibit
+had a related disagreement. A faithful transcript preserved the spectator's
+words but replaced a recording the operator was told to leave unchanged.
+
+**Competing readings.** An unstated prerequisite or an ambiguity about permitted
+means can change which operation completes the assignment. A single independent
+decode can also vary with ordering or phrasing. The balanced controls check gross
+classification errors. They cannot resolve these boundaries.
+
+**Saved discriminator and scope.** Compared the same operations across both
+wordings using the frozen texts, effects and reader reasons. In transport the
+reader changed which class it accepted. In the exhibit the disagreement involved
+an unchosen route. The ledger state alone cannot resolve either interpretation.
+Both situations lose support under the existing rule. Keep all original records,
+including the teacher selections. No repair or repeat judgment. The pilot,
+outside task verdicts and acquisition scores did not use these menus.
+
+**Status.** The registered disposition is settled. Diagnostic design returns to
+the lead before any fit. A future design would have to distinguish possession
+of a resource from the action that uses it. No additional experiment commissioned.

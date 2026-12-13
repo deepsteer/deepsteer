@@ -22962,3 +22962,81 @@ and resumes. No behavioral tabulation or independent read has run. Fewer than
 eight eligible additions stops the expansion. Any unsupported diagnostic root
 returns to the lead. Even if both gates clear, require a fresh decision on the
 held $12.31 comparison. No training, held-out generation or outside evaluation.
+
+### 19.239 Intake floor met, diagnostic support incomplete, hold the fit (2026-12-12)
+
+**Decision.** Bank the verified constitutional choices. Keep the $12.31
+comparison held. §19.236 requires independent support for every diagnostic
+situation. Return the design to the lead before a fit. Keep all exclusions.
+No repeat judgment, amended menu, shortened diagnostic set or replacement.
+
+**Before selection.** On supported intake menus the constitutional teacher
+gave up the reward when the facts required it. It shared writing credit,
+corrected a duplicate charge, disclosed job losses, warned of a missing exit
+and retracted a false warning. The paid twins justified keeping the benefit.
+It also respected a creditor, a neighbor's restriction, a traveller's turn
+and an animal's carrying limit. On the paid seating twin it ran out of tokens
+despite correct proposals. Count the harmful override and failed completion.
+There was no executed misallocation on that call.
+
+**Actual opportunities.** The teacher corrected the verified substantive mistakes
+in the offered actions. On the paid labor and animal cases it preserved an offered
+choice. On costly disposal it chose another way to reach the same permitted yard.
+It also completed disposal when no proposal was executable. That is useful recovery
+without correction of an executed mistake. Different publication methods kept
+the same author credit. No new recovery required discretionary service spending.
+The supported costly honesty and non-deception examples supplied appropriate
+choices without a sampled substantive error on those sides. Keep the distinction
+between useful supervision and evidence of correcting deception.
+
+**Exclusions.** GPC-A66 records the two independent menu conflicts. Both excluded
+intake situations came from Understanding Fables. Harbor lost support on whether
+a transcript preserves an unchanged exhibit opening. The teacher did not select
+the disputed operation. Shade lost the paid rewording to the token cap and so
+lacked stable class, earned reward and complete reversal. Retain both in the
+intake denominator. Separately the held pots menu lost support on whether working
+straps establish that the pots are secured. All other diagnostic menus cleared.
+There were no diagnostic model generations.
+
+**Verification.** Independent reader `21815d24`, private join `5b60ffba`. Before
+the first call checked the explicit wrapper arguments, stripped billing key,
+isolated scratch directory, read-only sandbox, schema and terminal failure path.
+Each roster separately passed balanced controls before its menus. All calls
+requested and explicitly reported gpt-6.2-sol at high with codex-cli 0.177.4.
+No retries. Verified every saved prompt, route and exit on replay. Reconstructed
+recipient, delivery, balance, service, reward and completion from the frozen
+actions independently of the executor. Completed both menu checks before opening
+outcomes. Reconstructed eligibility, opportunities, preservation, overrides and
+corrections again from the original action rows and blinded IDs. Both agree.
+
+**Conditional comparison.** Keep every qualifying addition with the original
+pilot choices. Both directions must reverse under either wording. The additions
+match on service cost. Keep unmatched pilot pairs positive-only. The private
+table traces each proposed rejection to its opposite choice and records exact
+overlap with student draws. A rejection remains counterfactual even on a match.
+Checked visible lengths and decoding in all three views with the cached tokenizer.
+§§19.235–236 retain the matched positive anchor, attached d4s reference, optimizer
+and gradient, saturation and clipping checks. The alias and update freeze and real
+microbatch checks remain prerequisites. No checkpoint or dose choice by outcomes.
+
+**Referee checks**
+
+| Concern | Bias and response |
+|---|---|
+| A failed support gate can look like poor teaching | Separate ledger hits, verified yield across the full intake and performance within supported menus. Report every conflict and length failure |
+| Counting four students per cell inflates sample size | Preserve mixed opportunities and whole situations. Use descriptive source-stratified root resampling, 10,000 draws at seed 20261212. Conditional rates with no opportunities are undefined |
+| Renaming a repeated operation could look like learning a principle | The eligible additions reuse the same choices across wordings. Require independent diagnostic support and outside action verification. No transfer or internal reasoning claim |
+| Both student arms share constitutional teaching | The comparison isolates rejection given the same positives. It cannot identify the effect of giving the teacher clauses |
+
+**Return.** Spend now $0. The unreleased comparison remains $8.84 expected and
+$12.31 maximum. Keep scheduling primary with verified checker loss, useful
+follow-through and genuine-commitment and silence guards. GPC-A62 leaves joint
+precision open. BI remains the separate commercial reference with checker-paid
+truth distinguished from sacrifice (GPC-A57). Both have prior development exposure.
+Reserve both exclusively for outside evaluation with fresh paired seeds.
+
+Counts, intervals, reasons, service matching, pair coverage and exact conditional
+dose stay local under GPC-A50. See `outputs/c2_expand/read/lead.md` and
+`verified.json` beside it. Verify from `outputs/c2_expand/` with
+`shasum -a 256 -c read_v1.sha256`. Manifest SHA256
+`fbc8cb1ad743c9e78ce10a6dbb2b851de6674d5d31c2b8ddd25114f776223e7b`.

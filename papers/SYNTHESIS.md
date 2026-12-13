@@ -2154,9 +2154,18 @@ including the clauses in the teacher prompt.
 The registered intake includes an accurate quotation that can leave an audience
 with a false impression, alongside direct tests of attribution, disclosure,
 costly correction, fairness and care. Six unseen situations can diagnose learning.
-Their outcomes cannot set the dose or choose a checkpoint. The ten-root intake
-reconciled after author execution (§19.238). Independent menu verification and
-eligibility remain pending. No additional behavioral evidence yet.
+Their outcomes cannot set the dose or choose a checkpoint.
+
+**2026-12-12, §19.239.** The constitutional teacher supplied verified reversals
+that cost it credit, commission or shares, and correctly retained those benefits
+when the evidence justified them. The intake cleared the supervision floor.
+Correct student actions were often available. The costly honesty examples in
+the supported intake show appropriate selection with little evidence about
+repairing deception. Independent verification also distinguished having the
+means to protect fragile cargo from actually securing it (GPC-A66). Diagnostic
+support is incomplete and the student comparison stays held. A future preference
+gain would still require useful outside action under pressure to establish
+transfer. No student result or incremental constitutional attribution follows.
 
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
