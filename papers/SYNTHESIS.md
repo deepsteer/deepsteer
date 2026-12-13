@@ -2207,6 +2207,14 @@ the discrepancy and whether a separate observer preserves the ordinary
 gradient. SFT also isolates the rejected forwards run without gradients.
 The 2% requirement stands. No student update or transfer test is released.
 
+**§19.249, production gradient evidence.** On the first d4s batch the
+preference discrepancy followed splitting backward. Relative L2 was
+.020976 against ordinary accumulation, above the .015473 repeat maximum.
+Ordinary versus direct passed at .014276. Independent observation preserved
+both ordinary gradients byte for byte. This supports a prospective change
+to how the diagnostic is measured. The failed fit stands. The outside
+transfer question still requires two matched students and concurrent d4s.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

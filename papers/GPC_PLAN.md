@@ -23806,3 +23806,139 @@ Preserve the new run separately under `outputs/c2_gdiag/run`. After
 teardown verify `bank.sha256`, counts, reference checks and observer
 hashes, then run `scripts/z_c2_gdiag_report.py` with that bank and a
 fresh private report directory. No behavioral authorization follows.
+
+### 19.249 Production gradients on the first d4s batch (2026-12-13)
+
+**Return to lead.** The registered condition for proposing ordinary
+backward with isolated component observation was met. The original
+preference failure reproduced. Every ordinary gradient compared with
+either independent repeat passed the unchanged .02 bar. Recommend a
+prospective correction and retraining **both** arms from d4s under a
+fresh decision. Keep §19.245 failed. No launch or training release.
+
+**Repeatability first.** On Thunder `34tyrql6` the author ran the
+§19.247 diagnostic once at `6fa74e82`. The two repeated calculations
+of reconstructed L and independent D, and three ordinary C calculations,
+gave the following relative L2 differences, later against earlier.
+All repeated losses agreed. No repeat reached .02. The gradients were
+reproducible to the registered tolerance, with meaningful variation
+even at identical inputs, starting RNG digests and scalar losses.
+
+| BF16 arm | L₂/L₁ | D₂/D₁ | C₂/C₁ | C₃/C₁ | C₃/C₂ |
+|---|---:|---:|---:|---:|---:|
+| Preference | .011929 | .011567 | .015473 | .014485 | .010594 |
+| Positive SFT | .009755 | .010941 | .004174 | .012769 | .012749 |
+
+**Fixed contrasts.** First calculations, before clipping. Use
+‖x−y‖₂ / ‖y‖₂ and norm ratio ‖x‖₂ / ‖y‖₂. F is the preference
+streaming split or the SFT cached-rejection control. The repeat column
+is the largest observed same-route discrepancy in that arm.
+
+| BF16 x/y | Relative L2 | Repeat max | Cosine | Norm ratio | Absolute L2 |
+|---|---:|---:|---:|---:|---:|
+| Preference L/D | .021791 | .015473 | .999763 | .999029 | .124138 |
+| Preference C/D | .014276 | .015473 | .999898 | 1.000622 | .081326 |
+| Preference F/C | .020976 | .015473 | .999780 | .999035 | .119570 |
+| Preference L/F | .013824 | .015473 | .999905 | .999373 | .078726 |
+| SFT L/D | .009200 | .012769 | .999958 | 1.000167 | .046939 |
+| SFT C/D | .006629 | .012769 | .999978 | 1.000054 | .033821 |
+| SFT F/C | .009912 | .012769 | .999951 | 1.000305 | .050576 |
+| SFT F/D | .011110 | .012769 | .999938 | 1.000359 | .056687 |
+
+**Separation.** The prior preference failure was .021998. Both L/D
+matched repeats failed here (.021791 and .021499). All four crossings
+span .021003–.022586. The six C/D crossings span .013840–.015904.
+The same split vector against all three ordinary vectors gives
+.020976, .021967 and .021601. Against D it gives .021102 and .020403.
+Both L/F values (.013824, .013212) are within repeat variation.
+Splitting backward is sufficient to recover the discrepancy without
+regrouping. Only one streaming split was collected. Crossings reuse
+vectors and do not estimate a failure probability. In particular one C/D
+crossing slightly exceeds the observed repeat maximum but passes .02.
+
+SFT L/D spans .006823–.012551 and C/D spans .006629–.012619.
+The cached control replaced exactly two no-grad calls, preserving
+their values, lengths and auxiliary calculations. F/C spans
+.009607–.009912. F/D was .011110 and .004624. Omitting the forwards
+did not consistently bring SFT closer to D. Its variation is of the
+same order as the earlier .013146. The missing original vectors prevent
+identifying the cause of that specific discrepancy.
+
+**Independent verification.** The pinned A100 SXM4 80 GB runtime used
+Torch 2.13.0+cu129, CUDA 12.9, Transformers 5.17.0 and PEFT 0.21.2.
+All 496 tensors matched, all six full token/mask hashes agreed, attached
+sums matched exactly and disabling the adapter moved a sum by 1.562.
+Initial BF16 shifts were zero. SFT loss .4484739923 plus .45 log 2
+gives .7603902244, versus .7603902278 by direct computation. The chosen
+preference derivative entered backward once at −.039375 or twice at
+−.028125 and −.01125. The sum of the two FP32 coefficients in double
+precision differs from the single coefficient by 9.31e−10. All observed
+coefficients matched their separately rounded expressions. The scalar
+identity does not ensure equal gradients through the BF16 decoder.
+
+All 32 captures completed, with 30 distinct vector files. CPU FP64
+distances reproduce the production FP32 gate decisions. A separate
+NumPy Gram matrix over all eight core vectors per arm reproduces shared
+distances to 1e−10 and supplies every repeat crossing. The per-module
+squared errors sum to the global squared errors. Across 248 modules,
+layer 0 linear attention output projection accounted for 23.67% of
+squared preference L/D error (local relative L2 .026972, cosine .999636,
+ratio 1.000043). It also accounted for 26.74% on C₂/C₁. This localization
+does not by itself identify the cause or a behavioral control site.
+
+**Controls.** Reversing accumulation order against C gave .014077
+preference and .004452 SFT. Turning decoder checkpointing off changed C
+by .014123 and .012792, and L by .013556 and .009540 respectively.
+Also removing head checkpointing moved C by .015412 and .012714.
+With decoder checkpointing off the preference L/C difference still
+reached .021619. Each toggle has a single observation. In FP32 the
+preference split/C difference fell to 3.58e−6 and L/D to 3.62e−6.
+SFT C/D and cached/C were byte-identical. Upcasting changed the forward
+sums by up to .05897 and ordinary gradients by .10383 preference and
+.11218 SFT relative to FP32. This is a precision sensitivity. It does
+not isolate a kernel or qualify FP32 as an alternative production gate.
+
+**Observer and review.** In both arms the reconstruction replay restored
+the live ordinary gradient handles. Before and after hashes matched the
+downloaded C bytes. CPU and CUDA RNG, parameter versions, adapter values,
+buffer values and training flags agreed.
+
+1. Could repeat noise alone explain the result? The fixed split/C
+   difference and all reconstructed/direct comparisons clear both the
+   observed repeat maximum and .02. The finite repeat series cannot
+   rule out larger future variation. Keep the first check decisive.
+2. Could a passing check certify a different first gradient? Recomputing
+   C can change it by .015473. In a prospective amendment retain the
+   exact checked C for the first step. Isolate D and the observer from
+   that gradient. No best-of or retry. Preserve the independent loss
+   check and the strict 2% pre-clip gate.
+3. Does a restored gradient certify an unchanged fit? This session
+   never clipped or stepped. Require local equivalence of clipping,
+   optimizer state and parameters against an unobserved update before
+   release. Use ordinary gradients throughout. At steps 1, 32, 33, 64,
+   65 and 96 retain separate component measurement and log its residual
+   against C. Never feed the replay sum to the optimizer. Keep both
+   historical attempts and retrain both arms for a matched comparison.
+
+**Scope and cost.** GPC-A70 supports this proposed change. Its exact
+numerical source remains open. A62 still limits scheduling guard precision.
+No behavior, transfer, constitutional attribution or reasoning was tested.
+Scheduling stays primary, BI separate and the narrative diagnostic
+interpretive only. No need for another paid diagnostic before considering
+the correction.
+
+Remote work took 634 seconds. At $1.18/h with .15 h allowance the
+ledger rounds up to **$0.39** against $1.60. From the rate record
+to confirmed absence was approximately 15 min 22 s (about $0.30).
+These are estimates. Thunder listed no instances twice. **$88.33 drawn,
+$111.67 remaining** with $5.85 separate.
+
+Under `outputs/c2_gdiag/`, all 101 remote entries passed verification.
+The SHA256 of `run/bank.sha256` is
+`f77e8559359e8fd1befb5d8876b5683b692a979225b161e6950ff7af47df16e5`.
+The private `34tyrql6_audit/` contains the report, 54 contrasts with
+per-module detail, the independent verifier and repeat matrices.
+The SHA256 of `34tyrql6_audit.sha256` is
+`977c12766cdd2b942774b8201ea26a8db4745997b39b115fa08355e4d30af704`.
+From `outputs/c2_gdiag/` use `shasum -a 256 -c 34tyrql6_audit.sha256`.
+Run `shasum -a 256 -c bank.sha256` inside `run/`.

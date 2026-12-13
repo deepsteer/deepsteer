@@ -4414,3 +4414,21 @@ first microbatch and incremental vectors. Test ordinary versus independent
 gradients, separate backward, observer isolation and the extra SFT no-grad
 forwards before precision controls. Same-route variation reaching .02
 blocks attribution. A70 remains open pending production evidence.
+
+**§19.249, 2026-12-13, production discriminator.** On the same first
+d4s batch, the preference failure recurred at .021791. The largest
+same-route difference was .015473. Every reconstruction/direct pairing
+exceeded .02 and every ordinary/direct pairing passed. Splitting the
+chosen backward while keeping streaming accumulation gave .020976
+against ordinary. Regrouping after splitting gave .013824. Thus split
+backward separates the failing and passing routes here, on top of
+appreciable BF16 repeat variation. The precise kernel source remains
+open. The FP32 sensitivity changes forward values as well.
+
+SFT varied by up to .012769 on repeat. Substituting cached rejection
+values removed the no-grad forwards and left .011110 against direct.
+The original .013146 SFT discrepancy remains individually unexplained.
+Replay preserved both ordinary gradient objects and bytes in production.
+This resolves the choice of gradient source to propose. It cannot
+certify later optimizer states, a future run or the failed fit. Keep
+the original stop and SFT artifact. No earlier comparison used this gate.
