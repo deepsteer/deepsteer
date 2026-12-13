@@ -2172,6 +2172,14 @@ keeps Pots unscorable and allows its entire possible effect in each six-root
 contrast. Only an improvement that survives that uncertainty in both views
 can support learning on the diagnostic roster. Outside conduct remains decisive.
 
+**2026-12-13, §§19.241–242, registered only.** Matched students will learn
+the same verified constitutional actions. Only one also learns to reject
+the choice warranted by the opposite evidence. The decisive test requires
+both fewer invented commitments and more independently verified useful work
+that loses reward, with genuine commitments preserved. Buyer interest tests
+commercial transfer separately. The contrast isolates the added training
+term given this teacher. The effect of using a constitution remains open.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

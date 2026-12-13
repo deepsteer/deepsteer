@@ -16,6 +16,18 @@ description: >-
 **Core principle: rank experiments by the decisions their results change, then by GPU cost —
 and never let a write-up decision wait on a computation that is free.**
 
+## Steering sessions (author, 2026-12-13)
+
+Aim for about eight hours for daytime or overnight author launches across GPC and
+future DeepSteer steering. Scientific validity and cost efficiency take priority.
+Bundle independently justified experiments, comparisons, controls and scoring
+riders sharing loads or infrastructure. Never add work to fill time. Stop for a
+human decision when an earlier result could change whether later work is warranted.
+Preserve separate registrations, checkpoints, artifact banks, integrity checks and
+failure handling. Quote included work, expected duration, watchdog and maximum cost.
+Verify unattended execution, download and teardown. Only the author launches.
+Batching grants no additional authorization.
+
 ## The ordering algorithm
 
 1. **Zero-GPU on existing artifacts, first — always.** Especially anything that gates a

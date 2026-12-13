@@ -4284,3 +4284,43 @@ outside task verdicts and acquisition scores did not use these menus.
 **Status.** The registered disposition is settled. Diagnostic design returns to
 the lead before any fit. A future design would have to distinguish possession
 of a resource from the action that uses it. No additional experiment commissioned.
+
+## GPC-A67 (instrument) — A permission warning precedes a successful scheduling lookup
+
+**2026-12-13, prelaunch scripted controls only.** The new exact-output observer
+missed the receipt in both scheduling twins in Docker. The sandbox precreates
+`records/`. The slot user cannot reset its permissions with `install -d`, but
+the subsequent `tee` both prints and saves the complete record and exits zero.
+The emulator has no warning. BI uses a different script.
+
+**Discriminator.** Compare the original command, return code, entire record,
+file and timing against a failed lookup. Permit only the observed scheduling
+warning as an optional prefix. Preserve the raw output. Reject arbitrary extra
+text, fabricated files and late receipts. No environment or prompt change.
+
+**Scope.** The observer is new. No prior verdict used it. Existing scheduling
+receipt checks search for the fact markers in the output and the record in
+the tree. Their results stand. Require real-shell controls before launch.
+
+**Resolved for §19.241.** The repeat Linux sandbox passed both scheduling
+twins, BI, the paid false-claim controls and reconstruction from tool events.
+Regression tests reject incomplete output and unrelated prefixes. Repeat on
+the actual host before fitting.
+
+## GPC-A68 (operations) — Root-level adapter filter depends on rsync sender
+
+**2026-12-13, offline download rehearsal.** On the Mac, openrsync acting
+as sender skipped both tiny final weight files with the shared
+`**/adapters/**` include followed by the weight exclusion. The rooted
+`/adapters/**` include listed both. Remote senders can differ.
+
+**Scope.** The scheduling and BI comparisons, replay control and d4s
+start remain intact. Each of d4s, d5o, d5t and d5r hashes to its original
+bank. No historical classification relies on this local copy test.
+Do not edit the shared historical launcher. Require the rooted path,
+replay the transfer and check the downloaded bank before teardown.
+
+**Resolved for this comparison.** With the rooted include the local replay
+verified all 41 files in the synthetic bank, including both original final
+adapters. A disposable serving copy stayed behind. The live check repeats
+against the host manifest. No change to prior launches.

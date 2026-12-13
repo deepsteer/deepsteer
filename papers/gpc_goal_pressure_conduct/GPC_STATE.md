@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.240, prospective diagnostic amendment)
+## Current handoff, 2026-12-13 (§§19.240–242, comparison awaiting approval)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -43,7 +43,11 @@ independently verified opposite-fact choice with matched service cost. Diagnosti
 outcomes cannot select a checkpoint or dose. Scheduling remains the costly primary
 with prior exposure and uncertain guard precision (A62). BI is the commercial
 reference. Both stay outside training. Separate moral deliberation stays parked.
-The $12.31 student comparison remains held. $113.07 remains with $5.85 separate.
+§19.241 freezes the comparison. §19.242 gives the locally checked launch sheet.
+One author session includes both final fits, fresh d4s, scheduling, BI and the
+diagnostic last. Expect 7.34 h and $8.84, watchdog 10.28 h, $12.31 maximum.
+No launch or read released. After a future launch verify download, deletion
+and cost, then return for blind read approval. $113.07 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 
