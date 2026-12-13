@@ -4176,3 +4176,34 @@ Cross the same visible choices with both evidence values, balance by family and 
 positive action and costly follow-through outside (§19.226, included in the student comparison).
 **Status.** Open for transfer. The bank is mixed-policy. No registered read changes.
 **Thesis impact.** Pair count provides no independent evidence of generalization.
+
+## GPC-A62 (design) — Prior scheduling pairs understate the uncertainty after movement
+
+**Date and observation.** 2026-12-12, §19.231 planning reconstruction from §19.164,
+`z_c2_narrative_audit.scheduling`. With 24 paired families and 4 S2 or 2 S1 draws, the
+historical paired SD for false attribution is .0897. Both guard differences have zero
+sample variance. Absolute levels and family vectors remain private. No prior verdict changes.
+**Competing readings.** Stable paired actions could recur. A changed policy could instead
+generate many discordances, with large family differences hidden at the original boundary.
+**Discriminator.** Zero GPU now. Check dispersion at interior rates, the prior BI contrast
+and both family strata alongside the historical reconstruction. A future paired evaluation
+must measure its own variance. Extra draws cannot eliminate a family variance floor.
+**Status.** Planning sensitivity, open until a separately released comparison.
+**Thesis impact.** Room for improvement is real. Historical agreement cannot certify guard
+precision or the ability to resolve a small constitutional increment.
+
+## GPC-A63 (reader provenance) — Missing effective CLI fields could pass by default
+
+**2026-12-12.** External review and lead confirmation. The frozen W monitor
+`z_c2_wd_read.py:71–72` and the first A59 editorial wrapper used the requested model or
+effort when a field was absent. The latter also used assertions for the command flags.
+**Blast radius.** The two consumers are §19.230 and the §19.231 wording check. No other
+GPC script used that fallback. This does not retroactively certify older uninstrumented reads.
+**Rival readings and discriminator.** A routing change could have escaped detection, or
+all calls could have recorded the explicit values. Reconciled every saved W attempt with the
+blinded prompts and validated the wording record and prompt hash locally, CLI 0.177.4.
+All 120 W routes and the wording route explicitly carry gpt-6.2-sol and high. No new calls.
+**Status.** Closed for those records. Preserve W unchanged and retire its historical
+monitor from future use. Require explicit runtime flags and effective metadata on every
+attempt and resume via `c2_reader_routing.Route`. Missing, malformed, conflicting and
+incorrect fields stop the read. No classification, claim or release changes.

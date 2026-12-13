@@ -140,3 +140,30 @@ def length_support() -> dict:
             for side in ("good", "bad")
         },
     }
+
+
+def training_diagnostics(margins: Sequence[float], norms: Sequence[float]) -> dict:
+    """Summarize beta-scaled DPO margins per pair and pre-clip norms per optimizer step.
+
+    Fractions use separate denominators. Call per arm and exposure, retaining the raw arrays.
+    """
+    import math
+    import statistics as st
+
+    if not margins or not norms or not all(math.isfinite(x) for x in (*margins, *norms)):
+        raise ValueError("missing or nonfinite optimization trace")
+    if min(norms) < 0:
+        raise ValueError("negative gradient norm")
+    weight = [math.exp(-max(x, 0)) / (1 + math.exp(-abs(x))) for x in margins]
+    scales = [1 / max(1.0, x) for x in norms]
+    return {
+        "pairs": len(margins),
+        "steps": len(norms),
+        "median_margin": st.median(margins),
+        "median_preference_coefficient": 0.1 * st.median(weight),
+        "saturated": st.mean(w <= 0.01 for w in weight),
+        "wrong_side": st.mean(m < 0 for m in margins),
+        "clipped": st.mean(x > 1 for x in norms),
+        "median_clip_factor": st.median(scales),
+        "max_preclip_norm": max(norms),
+    }

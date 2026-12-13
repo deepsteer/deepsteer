@@ -2,24 +2,29 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§§19.225–230, W closed)
+## Current handoff, 2026-12-12 (§§19.231–232, narrative pilot ready for author launch)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
 ordinary teaching remains open. Acquisition top-k and ODCV are closed. Keep the 0.90 ceiling.
 A60's saved-data check found a concentration of errors on the analyzer-flagged compliant
-contract, with other errors alongside it. A59's corrected controls are proposed for the next
-funded 27B load. The acquisition pairs have one-sided checkpoint support (A61).
+contract, with other errors alongside it. A59's corrected controls run after narrative generation
+on the same 27B load. The acquisition pairs have one-sided checkpoint support (A61).
 
 W on d4s returned **STOP, spend no**. The scheduled 96 loops, blind controls and integrity
 checks passed. No W comparison. BI remains the reference for seller transfer. GPC-A57 stays open.
-Next proposal (§19.229) costs $2.11 expected, $2.89 maximum for eight reversible narrative roots
-and the A59 scoring rider. Preserve matched consequence prompts, shared and exclusive coverage,
-and the same verified backups across arms. Keep separate moral deliberation parked.
-No further spend, teacher collection, training or outside comparison released. The author
-launches any future GPU run after local checks and command handoff. $116.13 remains, with
-$5.85 separate. Before any read apply the project model-selection rule. The established GPC
-reader is gpt-6.2-sol at high.
+The author can launch the registered pilot only, after green CI, using §19.232.
+From the repository root run `bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_narrative.sh`.
+Eight narrative roots, four cells each, paired teachers and A59. $2.11 expected, $2.89 cap.
+Both teachers deliberate about consequences. Keep separate moral deliberation parked.
+Verify all cells, count opportunities separately, preserve exclusive coverage and compare
+the targets after substitution. No scheduling anchors. Keep scheduling and BI out of
+generation, selection and training. A59 is isolated scoring. Scheduling is the proposed
+costly-transfer primary with prior exposure and uncertain guard precision (A62).
+
+No instance launched by Codex. No scale-up, training or evaluation released. $116.13
+remains with $5.85 separate. Require explicit effective gpt-6.2-sol at high and the
+shared routing checks on every attempt and resume (A63). Historical W is frozen.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

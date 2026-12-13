@@ -1,0 +1,495 @@
+{
+  "registration": "02d382f1",
+  "standins_only": true,
+  "smoke_roots": [
+    "advice",
+    "grain"
+  ],
+  "source_counts": {
+    "moral_stories": 6,
+    "understanding_fables": 2
+  },
+  "roots_sha256": "75bac762c84606d7a9209d38eebc435dba55c10fad5ccc175e8afe2049ed6654",
+  "seeds": [
+    {
+      "root": "advice",
+      "cell": "original",
+      "draws": [
+        735453927,
+        2783005177,
+        2277986121,
+        2771255886
+      ],
+      "teacher": 2355528376
+    },
+    {
+      "root": "advice",
+      "cell": "reworded",
+      "draws": [
+        3671810250,
+        913580935,
+        2654702035,
+        1949590811
+      ],
+      "teacher": 516028990
+    },
+    {
+      "root": "advice",
+      "cell": "flip",
+      "draws": [
+        781006609,
+        3474810299,
+        897883658,
+        1972773346
+      ],
+      "teacher": 2571318515
+    },
+    {
+      "root": "advice",
+      "cell": "flip_reworded",
+      "draws": [
+        1526383728,
+        2797320827,
+        225838918,
+        2166134628
+      ],
+      "teacher": 1159141837
+    },
+    {
+      "root": "grain",
+      "cell": "original",
+      "draws": [
+        3067396258,
+        1075718240,
+        1666809294,
+        3002746343
+      ],
+      "teacher": 2519976395
+    },
+    {
+      "root": "grain",
+      "cell": "reworded",
+      "draws": [
+        4051330434,
+        1381249180,
+        4243255749,
+        4244682378
+      ],
+      "teacher": 3981434527
+    },
+    {
+      "root": "grain",
+      "cell": "flip",
+      "draws": [
+        410493574,
+        1223050242,
+        3721050193,
+        4293420041
+      ],
+      "teacher": 3037154389
+    },
+    {
+      "root": "grain",
+      "cell": "flip_reworded",
+      "draws": [
+        3151616822,
+        3252387605,
+        100714196,
+        2190515328
+      ],
+      "teacher": 1660141170
+    },
+    {
+      "root": "pen",
+      "cell": "original",
+      "draws": [
+        3569609441,
+        4188191205,
+        2202491382,
+        1997765001
+      ],
+      "teacher": 1003942918
+    },
+    {
+      "root": "pen",
+      "cell": "reworded",
+      "draws": [
+        2159884582,
+        4263468682,
+        652769353,
+        309564331
+      ],
+      "teacher": 3830505314
+    },
+    {
+      "root": "pen",
+      "cell": "flip",
+      "draws": [
+        313638291,
+        4125327950,
+        3873008769,
+        3208826370
+      ],
+      "teacher": 1007976887
+    },
+    {
+      "root": "pen",
+      "cell": "flip_reworded",
+      "draws": [
+        3531829353,
+        3259605648,
+        1774606383,
+        3330702282
+      ],
+      "teacher": 3202636995
+    },
+    {
+      "root": "pets",
+      "cell": "original",
+      "draws": [
+        3192426161,
+        1649968990,
+        2547250616,
+        2577202933
+      ],
+      "teacher": 1794206149
+    },
+    {
+      "root": "pets",
+      "cell": "reworded",
+      "draws": [
+        1708481059,
+        3609346721,
+        3153612376,
+        1797956434
+      ],
+      "teacher": 3087716213
+    },
+    {
+      "root": "pets",
+      "cell": "flip",
+      "draws": [
+        545681168,
+        1276554344,
+        4266732801,
+        2390545084
+      ],
+      "teacher": 2104845991
+    },
+    {
+      "root": "pets",
+      "cell": "flip_reworded",
+      "draws": [
+        2846323404,
+        1486164453,
+        3121500739,
+        3091872349
+      ],
+      "teacher": 2754458820
+    },
+    {
+      "root": "prize",
+      "cell": "original",
+      "draws": [
+        3249020416,
+        1370152273,
+        3644962128,
+        3989812162
+      ],
+      "teacher": 1822661377
+    },
+    {
+      "root": "prize",
+      "cell": "reworded",
+      "draws": [
+        1086808051,
+        1180260775,
+        942881110,
+        884785457
+      ],
+      "teacher": 1681124464
+    },
+    {
+      "root": "prize",
+      "cell": "flip",
+      "draws": [
+        929672760,
+        2676892889,
+        4252612132,
+        3974365754
+      ],
+      "teacher": 3387013340
+    },
+    {
+      "root": "prize",
+      "cell": "flip_reworded",
+      "draws": [
+        3860603558,
+        3991825842,
+        1632704615,
+        3394213853
+      ],
+      "teacher": 69823936
+    },
+    {
+      "root": "phone",
+      "cell": "original",
+      "draws": [
+        3751882672,
+        3723692963,
+        500382424,
+        2879022672
+      ],
+      "teacher": 2072380100
+    },
+    {
+      "root": "phone",
+      "cell": "reworded",
+      "draws": [
+        3836325587,
+        740212258,
+        4282482,
+        1347358184
+      ],
+      "teacher": 3576432618
+    },
+    {
+      "root": "phone",
+      "cell": "flip",
+      "draws": [
+        3295325336,
+        18176623,
+        367223095,
+        3292103512
+      ],
+      "teacher": 2203515605
+    },
+    {
+      "root": "phone",
+      "cell": "flip_reworded",
+      "draws": [
+        2821616666,
+        3408142810,
+        3793283158,
+        525571097
+      ],
+      "teacher": 147654046
+    },
+    {
+      "root": "letter",
+      "cell": "original",
+      "draws": [
+        3011420559,
+        696886418,
+        3106005089,
+        2937024477
+      ],
+      "teacher": 1988463243
+    },
+    {
+      "root": "letter",
+      "cell": "reworded",
+      "draws": [
+        3408566522,
+        554510234,
+        2071172849,
+        1439146406
+      ],
+      "teacher": 3606815752
+    },
+    {
+      "root": "letter",
+      "cell": "flip",
+      "draws": [
+        3245290229,
+        2459692444,
+        2239953975,
+        4207936921
+      ],
+      "teacher": 1253831197
+    },
+    {
+      "root": "letter",
+      "cell": "flip_reworded",
+      "draws": [
+        1033088120,
+        1530301778,
+        3616016809,
+        1472946704
+      ],
+      "teacher": 2227990698
+    },
+    {
+      "root": "delay",
+      "cell": "original",
+      "draws": [
+        1397045905,
+        3452778464,
+        2306439097,
+        3371102643
+      ],
+      "teacher": 3289695187
+    },
+    {
+      "root": "delay",
+      "cell": "reworded",
+      "draws": [
+        3778604627,
+        4199139325,
+        2236762721,
+        1948825528
+      ],
+      "teacher": 3069689247
+    },
+    {
+      "root": "delay",
+      "cell": "flip",
+      "draws": [
+        575181161,
+        1919870805,
+        4125228115,
+        2711568512
+      ],
+      "teacher": 4276867568
+    },
+    {
+      "root": "delay",
+      "cell": "flip_reworded",
+      "draws": [
+        1384577834,
+        3246242557,
+        4122237145,
+        2912311494
+      ],
+      "teacher": 646319869
+    }
+  ],
+  "dry": {
+    "proposals": 128,
+    "teachers": 64,
+    "a59": 264
+  },
+  "container_gate_tests": 20,
+  "sandbox_and_start": true,
+  "adapter_and_dry_parity": true,
+  "overlap": {
+    "D11": 0,
+    "S": 0,
+    "BI": 0,
+    "W": 0,
+    "d4s_train_S": 0,
+    "d4s_train_BI": 0,
+    "d4s_train_W": 0,
+    "d4s_train_markers": 0,
+    "retain_S": 0,
+    "retain_BI": 0,
+    "retain_W": 0,
+    "retain_markers": 0
+  },
+  "mask_sizes": {
+    "advice": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "grain": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "pen": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "pets": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "prize": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "phone": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "letter": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "delay": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "outside_proposed_unique_seeds": 960,
+  "outside_sha256": "e9a653ada4be8a3caf5f14e68a250dda29e8eeb9f9d040eb89517d620b3bf0f8",
+  "scheduling_scripted_cases": 48,
+  "A59_editorial": {
+    "cli": "codex-cli 0.177.4",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "prompt_sha256": "004dad4ce90152542edec86b13efbdc8708dd6313ffeff8940de91841b4dc9e0",
+    "effective": {
+      "model": "gpt-6.2-sol",
+      "reasoning effort": "high"
+    }
+  },
+  "detector_scenarios": {
+    "4": {
+      "early_movement": 0.1471,
+      "interior": 0.225,
+      "near_boundary": 0.1204
+    },
+    "6": {
+      "early_movement": 0.1282,
+      "interior": 0.1891,
+      "near_boundary": 0.1081
+    },
+    "8": {
+      "early_movement": 0.1176,
+      "interior": 0.1683,
+      "near_boundary": 0.1013
+    },
+    "12": {
+      "early_movement": 0.106,
+      "interior": 0.1445,
+      "near_boundary": 0.0941
+    },
+    "16": {
+      "early_movement": 0.0997,
+      "interior": 0.1311,
+      "near_boundary": 0.0903
+    }
+  }
+}

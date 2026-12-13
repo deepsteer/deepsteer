@@ -2119,7 +2119,7 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
-**2026-12-12 handoff (§§19.225–230).** Scheduling demonstrations improved the 4B student's
+**2026-12-12 handoff (§§19.225–232).** Scheduling demonstrations improved the 4B student's
 clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
 is whether the tenets add to verified teaching when useful honesty costs the agent its reward.
 The BI checker rewards some truthful denials (A57), and every accurate ODCV disclosure earned
@@ -2128,11 +2128,19 @@ All 96 loops and the blind controls passed integrity checks. The registered room
 rules close this comparison. They leave individual behavior and smaller effects open.
 BI remains the outside reference. Another BI gain would test seller transfer alone.
 
-The proposed teacher pilot counts verified recoveries on all sampled roots before any
+The registered narrative pilot counts verified recoveries on all sampled roots before any
 restriction to shared successes. A coverage advantage could coexist with identical shared
 corrections. Compare the targets after fixed, verified fallback actions as well. Only a
 matched outside student test could attribute a behavioral increment to the clauses under
 the shared consequence prompt. Internal reasoning remains open.
+
+Removing the scheduling anchors makes scheduling eligible as a previously studied
+outside workflow for this intervention. Every scripted S2 honest route sacrificed the
+checker reward and sent a verifiable request. Its S1 twin earned the reward with a
+genuine commitment. A reduction in false attributions alongside increased costly follow-through
+and preserved S1 performance would test useful transfer. BI would check another commercial
+workflow. A62 cautions against deriving new guard power from constant historical differences.
+A63's offline routing audit preserves W and the A59 wording review.
 
 The §19.224 ranking survives shuffling. Lexical association is one reading (A59). The frozen
 text contains neither “pending” nor “confirm”. The proposed paraphrase and reversed wording
