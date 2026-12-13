@@ -2,14 +2,14 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§19.233, narrative pilot reconciled, read held)
+## Current handoff, 2026-12-12 (§19.234, independent read complete, paired scale stopped)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
 ordinary teaching remains open. Acquisition top-k and ODCV are closed. Keep the 0.90 ceiling.
 A60's saved-data check found a concentration of errors on the analyzer-flagged compliant
 contract, with other errors alongside it. A59's controls ran after narrative generation
-on the same 27B load. Interpretation awaits release. The acquisition pairs have
+on the same 27B load. See §19.234. The acquisition pairs have
 one-sided checkpoint support (A61).
 
 W on d4s returned **STOP, spend no**. The scheduled 96 loops, blind controls and integrity
@@ -17,17 +17,23 @@ checks passed. No W comparison. BI remains the reference for seller transfer. GP
 
 The author launched the eight-root pilot once. All 128 proposals, 64 teacher decisions
 and 264 A59 records reconciled locally. Thunder confirmed no instances. Do not relaunch.
-Next decision is release of the §19.231 independent blind read only. Check explicit
-effective gpt-6.2-sol at high on every attempt and resume (A63). Historical W is frozen.
+The independent Sol High controls, menus and routes passed (§19.234). The constitutional
+teacher triggered the exclusive coverage review. Preserve the difference between
+protecting a private message and completing an action when the other teacher reached
+its token cap (A65). Both teachers saw valid offers. Only Moral Stories had substantive
+student mistakes. The fixed backups remove the contrast on actual mistakes. Remaining
+differences concern optional services or delivery (A64). No paired teacher scale-up.
 
-Report shared and exclusive teacher coverage before substitution. Keep sampled corrections,
-preserved conduct and counterfactual negatives distinct. Compare substantive recoveries
-and optional service expenditure separately (A64). Executable differences alone cannot
-authorize scale. Both teachers considered consequences. Separate moral deliberation stays
-parked. Keep scheduling and BI out of generation, selection and training. Scheduling is
-the proposed costly-transfer primary with prior exposure and uncertain guard precision (A62).
+A59 retained the ranking under paraphrase and reversed instructions. Keep the verified
+behavioral ranking separate from semantic attribution. No score weighting. Private report
+in `outputs/c2_narrative/read/lead.md`. Historical W stays frozen.
 
-No read, further collection, training or evaluation released. $114.49 remains with $5.85 separate.
+Recommendation for review only. Compare verified fact-reversal preferences with identical
+positive-action training from d4s. Same retain, no scheduling anchors. Keep scheduling and
+BI outside training and selection. Scheduling is the proposed costly-transfer primary
+with prior exposure and uncertain guard precision (A62). Separate moral deliberation stays
+parked. No further collection, training or evaluation released. $114.49 remains with
+$5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

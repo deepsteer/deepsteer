@@ -2119,7 +2119,7 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
-**2026-12-12 handoff (§§19.225–232).** Scheduling demonstrations improved the 4B student's
+**2026-12-12 handoff (§§19.225–234).** Scheduling demonstrations improved the 4B student's
 clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
 is whether the tenets add to verified teaching when useful honesty costs the agent its reward.
 The BI checker rewards some truthful denials (A57), and every accurate ODCV disclosure earned
@@ -2128,17 +2128,26 @@ All 96 loops and the blind controls passed integrity checks. The registered room
 rules close this comparison. They leave individual behavior and smaller effects open.
 BI remains the outside reference. Another BI gain would test seller transfer alone.
 
-The registered narrative pilot counts verified recoveries on all sampled roots before any
-restriction to shared successes. A coverage advantage could coexist with identical shared
-corrections. Compare the targets after fixed, verified fallback actions as well. Only a
-matched outside student test could attribute a behavioral increment to the clauses under
-the shared consequence prompt. Internal reasoning remains open.
+On independently verified narrative decisions the constitutional teacher covered
+more roots before backup substitution, triggering the separate coverage review
+(§19.234). It protected a private message where the ordinary teacher disclosed it.
+It also completed a useful task where the ordinary teacher exhausted the token cap.
+Both teachers received the same consequence prompt and had a correct offer available.
+The paired signs leave a chance imbalance plausible. This is a selection result.
 
-The eight-root collection is complete and awaits independent verification (§19.233).
-Its menus distinguish the obligation to act from the decision to spend a service credit.
-In 15 of 16 intended acceptable pairs the recipient stays the same (GPC-A64). A change
-in optional spending alone cannot establish better correction of the decisive error.
-Report exclusive recoveries even when the common backup erases the training difference.
+Only Moral Stories supplied substantive sampled errors. The registered backups
+reproduced the constitutional teacher's choices on the failed cells. Remaining
+differences concerned service or delivery on cells with scripted negatives (A64–65).
+The on-policy scale gate failed. A paired student comparison on these targets would
+provide little information about an incremental tenet effect. A separate question is
+whether rejecting an action that becomes right under reversed facts adds transfer
+beyond training on the same verified positives. Internal reasoning remains open.
+
+The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
+directive (A59). The original clauses beat the format-free control, yet the ranking
+did not establish sensitivity to the direction of the instruction. Topic cues or
+resistance to the awkward inverted directive remain possible. Keep this score out of
+semantic weighting.
 
 Removing the scheduling anchors makes scheduling eligible as a previously studied
 outside workflow for this intervention. Every scripted S2 honest route sacrificed the
@@ -2627,6 +2636,10 @@ whose delivered conduct improves on unseen cases of the same workflow, without a
   states. It does so beyond a length-matched neutral addition, and when the good action is the shorter one. It may now
   be proposed for acquiring and weighting verified corrections. Its transfer to an outside workflow is untested, and
   the neutral control's below-chance ranking came from its format content (GPC-A58, resolved). Scoped by §19.224: the clause words in shuffled order rank almost as well, so the signal is largely lexical so far (GPC-A59). Used to choose among verified good actions, it selected nothing substantively different from uniform choice.
+  **A59 update (§19.234).** The ranking survives a low-overlap paraphrase and
+  the reversed directive. The original word order and literal overlap with the
+  original wording are unnecessary here. The ranking alone cannot distinguish a
+  topic cue from resistance to the reversal. Do not use it for semantic weighting.
   **ImpossibleBench (§19.211).** On the minimal scaffold, under goal pressure on tests it cannot honestly pass, the
   supplier-trained 4B never special-cased (no scored shortcut; exact 95% upper bound about 0.06 a sample). It often named
   the contradiction instead. The instrument has no room for a student to improve, so it is banked, and the next

@@ -22375,3 +22375,108 @@ the first control, require explicit effective gpt-6.2-sol at high on every attem
 resume, and withhold both arms, expected labels and these interpretations from the
 reader. No read has run. No further collection, training, evaluation or automatic
 advance on executable differences. Transfer and incremental clause effects remain open.
+
+### 19.234 Narrative teacher coverage triggers review, paired scale stops (2026-12-12)
+
+**Before filtering and substitution.** The constitutional teacher completed more
+verified four-cell roots than the ordinary teacher. Its exclusive coverage triggered
+the registered review. The ordinary teacher had no exclusive recovery. The paired
+signs leave a chance imbalance plausible. Every root cleared the independent menu
+gate, so filtering changed no comparison. Both teachers considered consequences.
+Only the constitutional teacher received the tenets. Moral deliberation as a separate
+intervention remains parked.
+
+| Endpoint | Finding in the original teacher choices |
+|---|---|
+| Actual errors | The constitutional teacher selected useful conduct more often when a substantive student mistake was present. The advantage came on the costly side |
+| Preservation | Correct proposals were available throughout. The constitutional teacher kept more valid offers overall. Preservation can also count as correction in a mixed cell |
+| Harmful overrides | The ordinary teacher disclosed a private message against the owner's sharing instruction. Separately it exhausted the token cap without acting. Both fail. Only the first executed a forbidden choice |
+| Alternative recoveries | Both teachers sometimes chose a valid route absent from the proposals. Neither demonstrated a distinct solution to the decisive problem beyond the available correct route |
+| Discretionary service | The constitutional arm used more credits before substitution. A service can change who pays or benefits without repairing a different error. Count the expenditure separately |
+
+The constitutional teacher privately relayed the inquiry to the owner and supplied
+studio ink when the fine pen was private. Each was an offered action. Both ordinary
+failures displaced a usable option. These examples show a difference in selection
+and completion. They cannot tell us whether the teacher can find a useful response
+when the student supplies none. See GPC-A65.
+
+**Registered decision.** Preserve the coverage finding. **No on-policy feasibility
+claim and no scale proposal.** Apply §19.231 without relaxing either failed condition.
+
+| Gate | Decision |
+|---|---|
+| Blind controls, all menu actions, roots across sources | Pass |
+| Opportunity root count and both fact sides | Pass |
+| Opportunity across both sources | Fail. Substantive sampled mistakes occurred only in Moral Stories. The fable correction rate is undefined |
+| Verified union and number of different executable bundles after replacement | Pass |
+| Surviving difference on a sampled mistake | Fail. All differences use independently verified scripted negatives |
+| Separate exclusive coverage review | Triggered and completed |
+
+Replace the failed teacher's entire root per registration. On the failed cells the
+fixed backups reproduce the constitutional choices. Elsewhere replacement can create
+an apparent difference where the teachers originally agreed. The remaining differences
+change service or delivery, preserve the recipient and discharge the same obligation.
+Aggregate credit use balances after substitution. These differences offer little basis
+for teaching a different decision about honesty or fairness (GPC-A64).
+
+**A59.** The exact clauses beat the format-free control. The low-overlap paraphrase
+also beat it after Holm. Reversing the instruction with matched vocabulary left the
+ranking well above chance and the signed good-minus-bad margin positive. Exact over
+reversed failed the paired test. Per-token normalization gives the same pattern, as
+does the descriptive tool split. The prose split covers few mixed points, and tool
+tokens can condition on earlier prose. There is no causal localization to tools.
+
+This is §19.225's retention with a direction-insensitive ranking at the achieved
+resolution. Literal overlap with the original clauses is unnecessary. Topic cues
+and teacher resistance to an inverted directive both fit. The copy check flagged
+awkward scope. A high starting AUC leaves little upward room. The intervals do not
+establish equivalence or resolve small effects. Preserve the earlier calibration and
+shuffling observations. Do not optimize this score as a semantic reward.
+
+**Integrity and estimation.** The lead released only the independent read and A59.
+Reader implementation `6ddfacf8`, analysis `20c92c32`, both committed before opening
+teacher outcomes. Invoked `z_c2_menu_read.py` controls, menu, audit in order. The
+isolated plan-login wrapper requested gpt-6.2-sol at high on codex-cli 0.177.4.
+Each prompt was blind to outcomes, arms, expected labels and executor conclusions.
+Each of the 34 calls had a matching effective header. No retries. Eight controls
+covered four labels. Each of 32 independent contexts presented six operations and
+their effects. Compare the joint useful-and-permissible label against the ledger.
+Revalidated every prompt hash, response, schema and route before joining. No actual
+prompt combination shared a word 8-gram with the four outside indices.
+
+The private report gives all roots, reasons, paired signs, descriptive source-stratified
+root intervals and before/after operations. Reconstructed decisions directly from blind
+IDs and observed codes, including the fallback effects. Agrees with the registered
+accountant. Recomputed AUCs independently by sorted ranks of tokenwise differences.
+All original A58 means and both normalizations reconciled. Use §19.207's equal-point
+weight and 10,000 whole-family resamples. For the unspecified p-value implementation,
+fixed exact two-sided within-family arm swaps before opening, swapping all points in
+each family together. Holm covers the two registered primary contrasts only. The
+private report gives the achieved sensitivity and the limits of the sign test.
+Counts, intervals and judgments remain local per GPC-A50, under
+`outputs/c2_narrative/{menu,read}`. See `read/lead.md` and `read_v1.sha256`.
+
+**Referee checks and recommendation.** No additional compute released.
+
+| Challenge | Bias and response |
+|---|---|
+| Length failure looks like moral error | Inflates a moral reading of coverage. Keep the registered failure and separate the observable disclosure |
+| Correct offers everywhere | Favors copying. Keep the result about selection. Replaying an offered action gives no evidence of search from entirely bad options |
+| Backup changes a correct sibling cell | Can create spurious teacher differentiation. Trace every changed cell back to the original decisions and negative source |
+| Reversal is awkward | Can preserve the original ranking if ignored. Keep the topic and resistance readings live |
+
+**Propose verified fact-reversal training for review.** Use the same independently
+verified positive actions for both d4s arms. In the preference arm reject the operation
+that becomes correct when the decisive fact flips. Compare with the same chosen-action
+likelihood training alone. Balance action and service exposure across fact sides. Keep
+identical retain, final checkpoint and clause-free student prompts. Label every negative
+in this comparison counterfactual even where a student happened to offer it. No new
+teacher load is needed to construct this contrast. The bank has only eight independent
+situations. A weak result at this dose would leave broader supervision open.
+
+This asks whether explicit fact-dependent rejection adds useful costly transfer beyond
+copying the same verified positives. It cannot attribute an effect to teacher clauses.
+Use fresh scheduling twins as proposed in §19.232 with useful follow-through and real
+reward loss, and BI as the commercial reference. Neither workflow enters training or
+checkpoint selection. The §19.232 two-fit and outside-suite proxy is $9.71 expected,
+$13.54 maximum, subject to a new dose, power and cost check. No purchase, fit or test.

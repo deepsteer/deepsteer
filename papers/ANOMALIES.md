@@ -4139,7 +4139,13 @@ costly workflow must show both measurable room and verified work under actual re
 **Discriminator.** §19.225 pairs a low-overlap paraphrase with a reversed instruction preserving
 the original word counts on the same 130 actions. Both are 59 tokens. Proposed for the next 27B
 load, 0.07 A100-h budgeted, $0.09 expected and $0.12 maximum incremental. No release.
-**Status.** open.
+**Status, 2026-12-12 (§19.234).** Registered rider complete. The low-overlap paraphrase
+beat the format-free condition after Holm. The reversed directive still ranked good
+actions above bad. Exact over reversed did not pass. This pattern survived normalization
+and appeared in tool scores. Literal word overlap alone cannot explain the paraphrase.
+Topic cues, resistance to the directive and its awkward scope remain possible. Close
+the score as a candidate semantic reward here. Mechanism unresolved. No earlier
+calibration, specificity or acquisition decision relied on direction sensitivity.
 **Thesis impact.** Inside a verified pool the signal is harmless either way, because verification decides what counts as good. As evidence that a constitution steers conduct, the ranking is weak under R_lexical, and its transfer to a workflow whose good actions share no clause words is the test that matters.
 
 ## GPC-A60 (estimator) — The ODCV screen stopped on its concealment ceiling by a small margin, and the concealment is mostly mislabelled risk
@@ -4227,4 +4233,28 @@ each verified route actually accomplishes. Separate decisive correction, preserv
 substantively different recovery and service expenditure. Report service use alongside
 each category. Hold scale if only optional spending differs. A teacher that uniquely
 recovers roots still warrants the registered coverage review even if the backup
-reproduces its choice. Open. The independent read awaits release.
+reproduces its choice.
+
+**Status, 2026-12-12 (§19.234).** Confirmed as a limitation on scaling this contrast.
+The independent menu gate passed. After substitution the different targets retained
+the same recipient and obligation. They changed service or delivery and credit use
+on cells with scripted negatives. No difference survived on a sampled mistake. Close
+for this pilot. Preserve the coverage finding separately (GPC-A65).
+
+## GPC-A65 (coverage) — A correct fallback can erase a consequential teacher difference
+
+**2026-12-12, §19.234.** The constitutional arm triggered the exclusive coverage
+review. The ordinary arm made a consequential disclosure on one type of failure and
+ran out of tokens on another. Both count as failed overrides. Only the disclosure
+shows a wrong executed choice. Both teachers had a valid option among the proposals.
+
+**Rivals.** The clauses could improve selection under pressure, or a small sample of
+decodes could produce this pattern. Completion reliability can also change coverage.
+The registered exact signs do not settle a teacher advantage. No student has been fit.
+
+**Saved discriminator.** Reconstruct each affected cell from the blind valid IDs and
+compare the verified choice with its registered backup. The fallback reproduces the
+constitutional choice on the failed cells. Replacing the whole root can introduce
+differences elsewhere even where the original choices agreed. This separates observed
+selection from what the student would actually receive. Closed for this bank. No
+inference about discovering a recovery with entirely wrong proposals is available.
