@@ -22922,3 +22922,43 @@ model records, limits, rate, parity, projections, full ledgers and verified tear
 Reconcile private checksums and identities before requesting the independent read.
 No approval for the $12.31 comparison. The pre-launch balance remains $114.49
 with $5.85 separate. No collection charge has been booked.
+
+### 19.238 Constitutional intake reconciled, independent read held (2026-12-12)
+
+The author launched §19.237 once from `1a28755e`. Thunder A100 XL `poox3p9j`
+returned both completion records, exit zero and no failed stage. The download
+finished and Thunder listed no instances at 21:12 HST. Do not relaunch.
+
+The runner took 1.054 h. With the standard .15 h allowance, $1.18/h gives
+**$1.42** against $1.80 expected and $2.45 maximum. Creation to confirmed absence
+took about 65 minutes, roughly $1.27 at that rate. Both are estimates. The
+allowance balance is $113.07 with $5.85 separate.
+
+**Integrity only.** The frozen inputs, separate local control and audit digests,
+isolation, 23 remote tests, limits, pinned model revisions, d4s adapter digest,
+served parity, health checks and both batch projections passed. Ten situations
+with two facts and two wordings give 40 cells. Each has four d4s proposals and
+one constitutional teacher record. Reconstructed the actual offers and prompts,
+checked the clause placement, sampling, token lengths and 200 distinct scheduled
+seeds, and replayed every saved action effect. No dry rows. The generated teacher
+prompts passed the frozen D11, scheduling, BI and W overlap checks.
+
+SHA256 matched across the transfer for both JSONL ledgers, both projections and
+both completion records. The local manifest covers all 29 downloaded files.
+From `outputs/c2_expand/` verify with `shasum -a 256 -c poox3p9j.sha256`.
+Manifest SHA256 `f8fef10b1e1a9ab59a1f5bcc05180495730e35a1c17e30dba2bc932773ed1d63`.
+
+**Review before opening outcomes**
+
+| Concern | Registered safeguard |
+|---|---|
+| A deterministic replay can reproduce a mistaken label | Run the balanced controls and independent menu judgments first. Blind the ten intake and six diagnostic situations separately |
+| A returned record can still be a failed choice | Keep all ten roots in the denominator. Require four supported choices, factual reversal, wording stability, the required reward sacrifice and reciprocal service matching |
+| A lexical overlap check misses shared structure | Keep diagnostic roots out of training and selection. Only the separate scheduling and BI tests can establish outside movement |
+
+**Return to lead.** Request only the §19.236 independent read. Before the first
+control audit the §19.232 routing chain for gpt-6.2-sol at high, including retries
+and resumes. No behavioral tabulation or independent read has run. Fewer than
+eight eligible additions stops the expansion. Any unsupported diagnostic root
+returns to the lead. Even if both gates clear, require a fresh decision on the
+held $12.31 comparison. No training, held-out generation or outside evaluation.

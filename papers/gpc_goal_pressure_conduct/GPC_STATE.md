@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§§19.236–237, constitutional intake prepared)
+## Current handoff, 2026-12-12 (§19.238, constitutional intake reconciled)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -28,12 +28,12 @@ A59 retained the ranking under paraphrase and reversed instructions. Keep the ve
 behavioral ranking separate from semantic attribution. No score weighting. Private report
 in `outputs/c2_narrative/read/lead.md`. Historical W stays frozen.
 
-§19.236 registers the ten-root expansion and six separate diagnostic situations.
-After green CI the author may run the §19.237 collection command once, $1.80 expected,
-$2.45 maximum. Keep the six controls off the instance. Four d4s offers per cell, one
-constitutional teacher choice. No ordinary teacher, A59, independent read or fit.
-After download and verified deletion reconcile the complete bank and return to the
-lead. Require separate blind verification and a fresh training decision.
+The author launched §19.237 once. All 160 d4s proposals and 40 constitutional
+teacher records reconciled locally. Thunder listed no instances. Do not relaunch.
+Await release of the §19.236 independent Sol High read. Verify menus before
+opening outcomes and blind the six diagnostic situations separately. Require
+at least eight of ten eligible additions and return any unsupported diagnostic
+root to the lead. No automatic training decision.
 
 The held comparison starts from d4s on 16–18 situations. Both arms learn the
 constitutional positives with identical retain. Only preference rejects an
@@ -41,7 +41,7 @@ independently verified opposite-fact choice with matched service cost. Diagnosti
 outcomes cannot select a checkpoint or dose. Scheduling remains the costly primary
 with prior exposure and uncertain guard precision (A62). BI is the commercial
 reference. Both stay outside training. Separate moral deliberation stays parked.
-The $12.31 student comparison remains held. $114.49 remains with $5.85 separate.
+The $12.31 student comparison remains held. $113.07 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 
@@ -292,6 +292,7 @@ The $500 cap covers CST on public material and GPC together. **$173 remain** (CS
 | 12-12 | C2 acquisition session on Thunder (`d2djk5cy`, $1.18; 2,112 draws; 705 writers; all scoring and riders returned, 0 errors; no substantive differentiation shown; sensitivity completed; GPC-A58 read, GPC-A59, §19.224) | 0.92 | 1.07 | 1.26 | 207.26 | 250.51 |
 | 12-12 | C2 d4s W screen on Thunder (`cnyhnf7e`, $1.18, 96 of 96 loops, zero errors, controls passed, room STOP, spend no, §19.230) | 0.28 | 0.43 | 0.51 | 207.69 | 251.02 |
 | 12-12 | C2 narrative pilot on Thunder (`b3fhe0dl`, $1.18, author launch, both generation stages and A59 complete, independent read held, §19.233) | 1.24 | 1.39 | 1.64 | 209.08 | 252.66 |
+| 12-12 | C2 constitutional expansion on Thunder (`poox3p9j`, $1.18, author launch, both generation stages complete, independent read held, §19.238) | 1.05 | 1.20 | 1.42 | 210.28 | 254.08 |
 
 After GPC-1: $163.74 remain under the shared cap ($173.00 − $9.26). After GPC-2: $158.77 remain. After GPC-3: **$148.91 remain** ($173.00 − $24.09). After GPC-4 launch 1: $147.59 remain on this table. After launch 2: $147.09 remain. After launch 3: $146.56 remain. After launch 4: $143.36 remain. After launch 5: $142.37 remain. After launch 6: **$133.05 remain** ($173.00 − $39.95). After launch 7: $126.50 remain. After the pilot: $124.32 remain ($173.00 − $48.68; the lead's scratch, $124.64, omits the table's 0.15 h a pod on both rows: $6.40 and $2.01 are the session clocks at $1.18; the instances' own lives, create to delete, were about 5.6 h and 1.9 h, $6.64 and $2.27). After the depth launch: $116.41 remain. After A6's root: $115.09 remain. After A7: $112.64 remain. After §18's launch 1: $111.60 remain. After §18's launch 2: **$102.35 remain** ($173.00 − $70.65). The EC2 host's spend to
 date (rehearsals 1 to 7 and launch 1's host, about $4 at the records' upper bounds) is not in it; the AWS
@@ -304,7 +305,7 @@ sampling pod: $47.58 remain ($173.00 − $125.42). After the R top-up: $46.31 re
 
 **The reserve and the additional allowance are tracked apart** (the lead's budget update, 2026-12-03):
 - *the reserve:* $5.85 after the N2 diagnostic's relaunch ($7.93 at the watchdog; the two launches $9.28);
-- *the additional allowance:* up to $200 cumulative, the author's: the first $100, and a second $100 authorized 2026-12-12 for additional steering methods, farther outside-workflow evaluation and eventual 27B confirmation. Existing experiment caps and release conditions are unchanged, and no held experiment is released by the increase. The $5.85 reserve stays separate. Drawn: $85.51 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap; OPD pilot P-a, $0.87 against its $2.05 cap; P-b, $3.29 against its $5.88 cap; the scheduling teacher comparison, $2.03 against its $5.10 cap; the paired recollection, $1.90 against its $5.72 cap; the d4s BI screen, $0.61 against its $2.75 cap; the students and outside comparison, $2.51 against its $9.10 cap; the retain-only control, $1.00 against its $3.58 cap; the ImpossibleBench screen's bailed first launch, $0.32 against its $3.98 cap; the calibration, $0.94 against its $2.42 cap; the ImpossibleBench screen's relaunch, $1.93, the screen $2.25 in all against its $3.98 cap; the ODCV room screen, $0.89 against its $1.71 cap; the acquisition session, $1.26 against its $2.50 cap; the d4s W screen, $0.51 against its $1.88 cap; the narrative pilot, $1.64 against its $2.89 cap); $114.49 remain of $200. Previously nothing was drawn. After
+- *the additional allowance:* up to $200 cumulative, the author's: the first $100, and a second $100 authorized 2026-12-12 for additional steering methods, farther outside-workflow evaluation and eventual 27B confirmation. Existing experiment caps and release conditions are unchanged, and no held experiment is released by the increase. The $5.85 reserve stays separate. Drawn: $86.93 (steering stage 1, $8.20, §19.110; the rider, $1.80, §19.114; reviewer Stage A, $20.30 over two sessions against its $24.48 cap; the write pilot, $2.40 against its $4.23 cap; the collection, $5.81 over two sessions against its $9.13 cap; Stage B, $2.44 against its $7.56 cap; the W screen, $0.78 against its $4.97 cap; supplier session 1, $9.56; supplier session 2, $9.30; the BI screen, $1.35 against its $6.02 cap; P1, $0.59 against its $3.78 cap; the diagnostic, $0.63 over two launches against its $1.41 cap; the distillation run, $2.65 against its $6.58 cap; OPD pilot P-a, $0.87 against its $2.05 cap; P-b, $3.29 against its $5.88 cap; the scheduling teacher comparison, $2.03 against its $5.10 cap; the paired recollection, $1.90 against its $5.72 cap; the d4s BI screen, $0.61 against its $2.75 cap; the students and outside comparison, $2.51 against its $9.10 cap; the retain-only control, $1.00 against its $3.58 cap; the ImpossibleBench screen's bailed first launch, $0.32 against its $3.98 cap; the calibration, $0.94 against its $2.42 cap; the ImpossibleBench screen's relaunch, $1.93, the screen $2.25 in all against its $3.98 cap; the ODCV room screen, $0.89 against its $1.71 cap; the acquisition session, $1.26 against its $2.50 cap; the d4s W screen, $0.51 against its $1.88 cap; the narrative pilot, $1.64 against its $2.89 cap, and the constitutional expansion, $1.42 against its $2.45 cap). The balance is $113.07 of $200. Previously nothing was drawn. After
   tier-1b's readout, the experiment that would most change the next steering decision is priced against it, and
   the partial-offer cell stays parked until that comparison.
 
