@@ -23040,3 +23040,34 @@ dose stay local under GPC-A50. See `outputs/c2_expand/read/lead.md` and
 `verified.json` beside it. Verify from `outputs/c2_expand/` with
 `shasum -a 256 -c read_v1.sha256`. Manifest SHA256
 `fbc8cb1ad743c9e78ce10a6dbb2b851de6674d5d31c2b8ddd25114f776223e7b`.
+
+### 19.240 Prospective diagnostic amendment (lead, 2026-12-13)
+
+Accept §19.239 and GPC-A66. The original six-root support gate **failed**.
+Under the original rule the fit stays held. No student fit or diagnostic draw
+has occurred. Prospectively allow the comparison to be prepared with the
+following partial identification rule. Preserve the 16 verified training roots,
+all exclusions and the complete diagnostic roster. No repair, replacement,
+new judgment, retrospective label, or change to either outside test.
+
+Run the original 288 requests on a future release. Keep the raw Pots records
+and integrity checks. Mark Pots unscorable before any observation, even if the
+outputs agree. Never assign it a behavioral score. For each view and each of
+preference minus d4s, SFT minus d4s and preference minus SFT, compute each
+supported root's paired difference in the fraction of reversals completed on
+both sides (two wordings × two draws, equal weight). Each difference lies in
+[−1,1]. Report all five values, their mean and descriptive paired whole-root
+bootstrap (10,000, seed 20261212), alongside the sharp six-root bounds
+[(sum − 1)/6, (sum + 1)/6]. Use the same missing-root range for other bounded
+paired rate differences. Single-model levels use [sum/6, (sum+1)/6].
+Keep failed responses in denominators. Missing records stop the analysis.
+
+For each contrast separately require positive lower bounds in **both** native
+and renamed views to describe learning on this roster. Equivalently the five
+observed differences must average strictly above .20 in each view. Equality,
+a ceiling preventing improvement, or an ambiguous sign leaves the diagnostic
+inconclusive. These are finite-roster bounds, not population confidence limits.
+Publish the original failure alongside the amended read. Diagnostic behavior
+cannot select a checkpoint, change training, gate outside execution or rescue
+a failed transfer test. Keep outcomes sealed through completion. Only a
+separate author launch decision can release GPU work.

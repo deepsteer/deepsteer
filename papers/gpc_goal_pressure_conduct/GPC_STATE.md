@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§19.239, intake floor met, diagnostic hold)
+## Current handoff, 2026-12-13 (§19.240, prospective diagnostic amendment)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -33,11 +33,11 @@ teacher records reconciled locally. Thunder listed no instances. Do not relaunch
 Both separate Sol High control and routing gates passed before the outcome join.
 The §19.236 intake met the eight-addition floor. Keep the exhibit menu conflict
 and seating timeout excluded. The held pots menu failed independent agreement
-on securement (GPC-A66). **Return diagnostic design to the lead. Do not fit.**
-No repair, exclusion from the diagnostic requirement, replacement or rerun.
+on securement (GPC-A66). The original diagnostic failed. Keep Pots unscorable
+and bound its full possible contribution under §19.240. No repair or rerun.
 Private eligibility, opportunity and dose tables in `outputs/c2_expand/read/lead.md`.
 
-The held comparison starts from d4s on 16–18 situations. Both arms learn the
+The held comparison starts from d4s on 16 situations. Both arms learn the
 constitutional positives with identical retain. Only preference rejects an
 independently verified opposite-fact choice with matched service cost. Diagnostic
 outcomes cannot select a checkpoint or dose. Scheduling remains the costly primary

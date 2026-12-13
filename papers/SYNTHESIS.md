@@ -2167,6 +2167,11 @@ support is incomplete and the student comparison stays held. A future preference
 gain would still require useful outside action under pressure to establish
 transfer. No student result or incremental constitutional attribution follows.
 
+**2026-12-13, §19.240.** The support failure stands. The prospective comparison
+keeps Pots unscorable and allows its entire possible effect in each six-root
+contrast. Only an improvement that survives that uncertainty in both views
+can support learning on the diagnostic roster. Outside conduct remains decisive.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or
