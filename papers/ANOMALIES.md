@@ -4324,3 +4324,30 @@ replay the transfer and check the downloaded bank before teardown.
 verified all 41 files in the synthetic bank, including both original final
 adapters. A disposable serving copy stayed behind. The live check repeats
 against the host manifest. No change to prior launches.
+
+## GPC-A69 (operations) — The comparison launcher lost the interpreter at SSH
+
+**2026-12-13.** The sole §19.242 launch stopped on `python3 is not Python 3.11`
+before remote preflight. Thunder bring-up checks Python 3.11 explicitly and
+sets `CST_PYTHON=python3.11` on the client. The dedicated session command
+passed the repository path across SSH but omitted the interpreter. The runner
+fell back to the remote default. The offline session test mocked SSH and the
+runner test bypassed the live interpreter check. Neither tested this boundary.
+
+**Scope.** Only the new comparison uses this session script. The shared
+launcher already forwards the provider selection. No experiment stage began
+and no historical scientific verdict depends on this path. Keep the comparison
+and earlier banks frozen.
+
+**Discriminator.** Expand the actual remote command with the provider setting,
+pass it to a clean local shell with a different default Python, and compare
+with explicit propagation through the live version check. A missing 3.11
+must still stop. No provider calls or model work.
+
+**Reproduced locally.** In a clean shell with Python 3.14 as default and
+3.11 available, the original command gave the exact failure. Propagating
+the provider's selection in memory passed both the unmodified version
+check and the uploaded tree's frozen preflight. With 3.11 absent it
+stopped again. This identifies the missing handoff. The actual default
+minor version on the deleted instance was not recorded. No launcher
+change applied. Require a boundary regression before any future launch.

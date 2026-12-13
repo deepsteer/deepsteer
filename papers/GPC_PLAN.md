@@ -23330,3 +23330,39 @@ live CUDA parity, provider action or model read occurred.
   and reconcile actual cost before analysis. If deletion cannot be verified,
   check Thunder immediately. Stop for the lead after download and integrity
   reconciliation. No interpretation or reader on the instance.
+
+### 19.243 Comparison stopped before remote preflight (2026-12-13)
+
+**Incomplete. No read.** The lead released a single author launch of
+§§19.241–242 at `6976bf70` for at most $12.31. The only subsequent change at
+launch was a roadmap note. Thunder A100 XL `s0rks37q` started the runner at
+17:27:44 UTC. It immediately stopped on `BAIL: python3 is not Python 3.11`.
+The startup log and limits downloaded. Two Thunder status queries after
+exit listed zero instances. No models loaded, no optimization or sampling
+began, and no comparison checkpoint, evaluation trajectory or diagnostic
+response exists. The original support failure and the prospective amendment
+stand. No behavioral inference is available.
+
+**Reconciliation.** The CLI reported $1.18/h at 17:26:28 UTC. The runner
+started 76 s later and the final log has the same whole-second timestamp.
+The standard ledger charge is **$0.18** including .15 h overhead, rounded
+up. The roughly 85 s from rate record to confirmed absence implies about
+$0.03 at that rate. Neither estimate is an invoice. Drawn $87.11 of $200,
+remaining **$112.89** with $5.85 separate. Preserve the existing run directory
+and the four-file local manifest `outputs/c2_pair/s0rks37q_audit/startup.sha256`
+(SHA256 `94088f2224667f2fb57f06d9282d72b0498b470d6fc38c16c698b5747f8c1c71`).
+
+**Review before considering another attempt**
+
+| Concern | Check and consequence |
+|---|---|
+| The instance might lack 3.11 | Bring-up checks the interpreter and headers. The dedicated SSH command dropped the client's selection. GPC-A69 reproduced the failure with 3.11 present |
+| Green local checks hid a broken handoff | A clean receiving shell reproduced the error, passed on explicit propagation and stopped on a missing interpreter. Require the actual handoff in regression coverage |
+| A downloaded directory could be mistaken for a complete bank | Only rate, limits, initialization record and failure log exist. Preserve the directory and its overwrite refusal. No independent read to authorize |
+
+The $0 local check used the real launch command expansion, runner through
+its version check and a filtered local upload fixture. No SSH, provisioning
+or change to frozen code. Keep the strict Python requirement. A future fix
+would explicitly pass the provider-selected interpreter, preserve this
+attempt separately and refresh affected digests before a new author launch.
+The single authorization is consumed. No retry, extension or spend released.
