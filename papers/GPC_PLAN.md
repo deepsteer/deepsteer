@@ -23366,3 +23366,72 @@ or change to frozen code. Keep the strict Python requirement. A future fix
 would explicitly pass the provider-selected interpreter, preserve this
 attempt separately and refresh affected digests before a new author launch.
 The single authorization is consumed. No retry, extension or spend released.
+
+### 19.244 Interpreter handoff correction and one replacement launch (2026-12-13)
+
+**Operational amendment only.** The lead accepted §19.243 and GPC-A69.
+One replacement author launch is released once the corrected freeze is pushed,
+green in CI and passes local preflight. No further review if these conditions
+are met. No further retry, extension or independent read. Preserve §§19.240–242
+at `6976bf70` in full except for the handoff, freeze and attempt accounting
+below. Preparation used synthetic CPU fits only. No student or teacher ran.
+
+**Failure preserved.** Under `outputs/c2_pair/attempts/s0rks37q/` keep the
+original `run/`, the original freeze and `s0rks37q_audit/startup.sha256`.
+Verify the latter with `shasum -a 256 -c s0rks37q_audit/startup.sha256`
+from that directory. The startup manifest and four files matched before and
+after archival. Local preflight requires their original hashes. The replacement
+uses the original empty destination convention. Refuse any existing path
+including a dangling symlink and create the run directory exclusively before
+provisioning. A temporary checkout passed empty, refused occupied and preserved
+the sentinel.
+
+**Correction and parity with the shared launcher.** Thunder exports
+`CST_PYTHON=python3.11` locally. Require that value and pass it to the detached
+runner. Retain the remote version check. The shared and dedicated commands
+both pass `REPO_DIR` and unbuffered output. The dedicated runner reads
+`HF_TOKEN` from the same private file the provider writes. Verified with an
+inert fixture. The older token alias is unused by the comparison. The shared
+launcher's session selector applies to a different entry point. Its other
+experiment settings do not feed this runner. Limits, model revision, stack
+and serving configuration remain set by the frozen scripts.
+
+**Evidence for release.** Replacement manifest `data/c2_frozen_pair_v2.json`,
+SHA256 `891de78ff2ae9e241716b403345195d6cd969192a9922aae2a8cce6560da196a`.
+
+- Rebuild and direct comparison against the committed original agree. Only
+  `c2_pair_session.sh`, `z_c2_pair_check.py` and `test_c2_pair.py` differ among
+  181 pins. Both preflights enforce equality outside these three. All eight
+  uploaded input files and three local audit digests match. This includes
+  the full ordered steps, retain, masks, d4s, 960 outside and 96 diagnostic
+  seeds paired across models. Same objectives, final checkpoints, outside
+  hierarchy, diagnostic bounds, gates and handling of failures.
+- `bash papers/gpc_goal_pressure_conduct/runpod/c2_pair_handoff_local.sh`
+  runs the transfer filters and captures the actual expanded command at the
+  SSH boundary in a mocked provider session. Offline Linux receivers run that
+  command with real setsid and a clean environment. Default Python 3.12,
+  explicit Python 3.11 present passes the live interpreter and remote manifest
+  checks. Deliberately intercept sandbox setup immediately afterwards. With
+  3.11 absent the runner stops at the version check. A wrong provider setting
+  stops on the client. Neither case provisions an instance.
+- The filtered upload held exactly eight private files and passed all 40
+  tests including billing, teardown and failed downloads. Separate Linux
+  sandbox, real tool and ledger controls passed. Repeated synthetic CPU fits,
+  1,872 scheduling and 1,008 BI trajectory replays, 288 dummy diagnostic
+  records and 41 verified downloaded files including both dummy adapters.
+  These checks do not measure student behavior or live GPU throughput.
+
+**Author sheet.** Run the §19.242 check-only command at the corrected checkout.
+After green CI and successful local checks, the only author launch line is
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_pair.sh
+```
+
+One Thunder A100 XL at up to $1.18/h for both fits, concurrent d4s, scheduling,
+BI and the diagnostic last. Expected 7.34 h and $8.84. Cut 9.78 h, watchdog
+10.28 h, **$12.31 replacement maximum**, **$12.49 cumulative maximum** with
+the $0.18 startup stop. Keep the client awake and connected for automatic
+download and UUID-checked teardown. Preserve all records. Reconcile and
+confirm deletion before returning for independent read authorization.
+Until launch the balance remains $112.89 plus the separate $5.85 reserve.

@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.243, comparison stopped before training)
+## Current handoff, 2026-12-13 (§19.244, one conditional replacement author launch)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -47,9 +47,13 @@ The author used the single §§19.241–242 launch on Thunder `s0rks37q`.
 The dedicated session omitted the Python 3.11 selection across SSH (A69).
 The runner stopped before the remote hash check. Startup records downloaded,
 teardown confirmed, no model work or independent read. Preserve the failed run.
-Do not reuse the launch sheet. A correction needs a tested interpreter handoff,
-updated freeze and new approval. No retry or extension. $112.89 remains with
-$5.85 separate.
+§19.244 fixes that handoff, preserves the original logs and manifest under
+`outputs/c2_pair/attempts/s0rks37q/` and binds the replacement to the same
+scientific inputs. The lead authorizes one author launch on the v2 freeze
+after push, green CI and local preflight. No further retry, extension or read.
+Expected 7.34 h and $8.84, watchdog 10.28 h, $12.31 maximum ($12.49 cumulative).
+After download, reconciliation and verified deletion, return for read approval.
+$112.89 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

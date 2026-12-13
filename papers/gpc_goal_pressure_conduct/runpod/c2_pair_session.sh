@@ -8,6 +8,7 @@ RSYNC_EXCLUDE="$RC/rsync_exclude.txt"
 HF_TOKEN="${HF_TOKEN:-${HUGGING_FACE_HUB_TOKEN:-}}"
 source "$RC/session_lib.sh"
 source "$RC/provider_thunder.sh"
+[ "${CST_PYTHON:-}" = python3.11 ] || { echo "BAIL: unexpected Thunder interpreter"; exit 1; }
 dest="$REPO_ROOT/$SELF_PAPER/$RESULTS_SUBPATH"
 src="$REMOTE_DIR/$SELF_PAPER/$RESULTS_SUBPATH"
 finish() {
@@ -35,7 +36,8 @@ rp_wait_for_ssh
 rp_push_token
 rp_sync_up
 remote() { ssh "${SSH_OPTS[@]}" "$SSH_USER@$SSH_HOST" "$@"; }
-remote "cd '$REMOTE_DIR' && test ! -e .session_done && ( PYTHONUNBUFFERED=1 REPO_DIR='$REMOTE_DIR' setsid bash '$REMOTE_SCRIPT' >session.log 2>&1 </dev/null & ) >/dev/null 2>&1"
+# GPC-A69. A local export does not cross SSH. Keep the provider's explicit interpreter.
+remote "cd '$REMOTE_DIR' && test ! -e .session_done && ( PYTHONUNBUFFERED=1 REPO_DIR='$REMOTE_DIR' CST_PYTHON='$CST_PYTHON' setsid bash '$REMOTE_SCRIPT' >session.log 2>&1 </dev/null & ) >/dev/null 2>&1"
 seen=0
 while true; do
   if chunk=$(remote "cd '$REMOTE_DIR' && tail -n +$((seen+1)) session.log" 2>/dev/null); then

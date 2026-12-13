@@ -234,7 +234,7 @@ def test_billing_guard_on_mock_launcher(
 
 
 @pytest.mark.host_side
-@pytest.mark.parametrize("fail", ["once", "always", "price", "listed"])
+@pytest.mark.parametrize("fail", ["once", "always", "price", "listed", "interpreter"])
 def test_unattended(tmp_path: Path, fail: str) -> None:
     # Neither an exhausted download nor an unavailable quote may leave a paid hold.
     common = tmp_path / "papers/runpod_common"
@@ -242,7 +242,9 @@ def test_unattended(tmp_path: Path, fail: str) -> None:
     (common / "session_lib.sh").write_bytes(
         (GPC.parent / "runpod_common/session_lib.sh").read_bytes()
     )
+    # Load the real provider defaults. Replace all I/O before executing the local session.
     (common / "provider_thunder.sh").write_text(r"""
+source "$FIXTURE_PROVIDER"
 rp_require_bins() { :; }
 rp_require_disk() { :; }
 rp_provision_pod() { POD_UUID=dummy; }
@@ -252,7 +254,9 @@ rp_push_token() { :; }
 rp_sync_up() { :; }
 rp_refresh_endpoint() { :; }
 rp_free_gb() { echo 70; }
-ssh() { :; }
+ssh() {
+  case "$3" in *"setsid bash "*) printf '%s\n' "$3" >> start.cmd ;; esac
+}
 sleep() { :; }
 rsync() {
   [ "$5" = '/adapters/**' ] || return 1
@@ -271,9 +275,12 @@ tnr() { if [ "$FAIL" = listed ]; then echo '[{"uuid":"dummy"}]'; else echo '[]';
         FAIL=fail,
         SELF_PAPER="local",
         RESULTS_SUBPATH="run",
-        REMOTE_DIR="stub",
-        REMOTE_SCRIPT="unused",
+        FIXTURE_PROVIDER=str(GPC.parent / "runpod_common/provider_thunder.sh"),
+        REMOTE_DIR="/workspace/deepsteer",
+        REMOTE_SCRIPT="papers/gpc_goal_pressure_conduct/runpod/remote_c2_pair.sh",
     )
+    if fail == "interpreter":
+        env["CST_PYTHON"] = "python3"
     proc = subprocess.run(
         ["bash", str(GPC / "runpod/c2_pair_session.sh")],
         cwd=tmp_path,
@@ -281,11 +288,33 @@ tnr() { if [ "$FAIL" = listed ]; then echo '[{"uuid":"dummy"}]'; else echo '[]';
         capture_output=True,
         timeout=10,
     )
+    if fail == "interpreter":
+        assert proc.returncode and b"unexpected Thunder interpreter" in proc.stdout
+        assert not (tmp_path / "start.cmd").exists()
+        return
     assert (tmp_path / "cleaned").read_text().strip() == "0"
     assert (proc.returncode == 0) == (fail == "once"), proc.stderr
     if fail == "price":
         assert not (tmp_path / "attempts").exists()
     else:
+        # GPC-A69: a local export alone does not reach a clean receiving shell.
+        (command,) = (tmp_path / "start.cmd").read_text().splitlines()
+        assert "PYTHONUNBUFFERED=1 REPO_DIR='/workspace/deepsteer'" in command
+        assert "CST_PYTHON='python3.11' setsid bash '" + env["REMOTE_SCRIPT"] + "'" in command
+        assert "TOKEN" not in command
         assert len((tmp_path / "attempts").read_text().splitlines()) == (
             5 if fail == "always" else 2
         )
+
+
+@pytest.mark.host_side
+def test_replacement_equivalence() -> None:
+    # A refreeze must not silently change a roster, an objective or a spending limit.
+    original = json.loads(check.ORIGINAL.read_text())
+    check.check_equivalence(original, False)
+    for name in (check.SYNC[-1], check.SYNC[-2], check.SYNC[4], "scripts/c2_pair_train.py"):
+        changed = {**original, "sha256": {**original["sha256"], name: "drift"}}
+        with pytest.raises(ValueError, match="beyond"):
+            check.check_equivalence(changed, False)
+    with pytest.raises(ValueError, match="beyond"):
+        check.check_equivalence({**original, "max_usd": 12.32}, False)

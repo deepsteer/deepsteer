@@ -2184,6 +2184,11 @@ term given this teacher. The effect of using a constitution remains open.
 before any model loaded. GPC-A69 identifies a missing setting at the SSH
 boundary. The outside-transfer question remains untested.
 
+**§19.244, operational correction only.** The replacement forwards the
+provider-selected interpreter. The same training inputs, held-out rosters,
+diagnostic bounds and outside decisions remain frozen. No new behavioral
+evidence.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

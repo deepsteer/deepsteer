@@ -11,7 +11,11 @@ import time
 from pathlib import Path
 
 GPC = Path(__file__).resolve().parents[1]
-FROZEN = GPC / "data/c2_frozen_pair_v1.json"
+FROZEN = GPC / "data/c2_frozen_pair_v2.json"
+ORIGINAL = GPC / "data/c2_frozen_pair_v1.json"
+ORIGINAL_SHA = "e98041c46da6f43641db16bd5e429091d2f429976c5c7300aede3c4dba8c6e80"
+ARCHIVE = GPC / "outputs/c2_pair/attempts/s0rks37q"
+STARTUP_SHA = "94088f2224667f2fb57f06d9282d72b0498b470d6fc38c16c698b5747f8c1c71"
 SYNC = [
     "outputs/c2_d4/run/adapters/d4s/final/adapter_model.safetensors",
     "outputs/c2_d4/run/adapters/d4s/final/adapter_config.json",
@@ -32,6 +36,34 @@ AUDIT = GPC / "outputs/c2_pair/inputs/power.json"
 def sha(path: Path) -> str:
     """Digest an exact byte representation."""
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def check_archive() -> None:
+    """Keep the stopped attempt separately verifiable before any replacement launch."""
+    manifest = ARCHIVE / "s0rks37q_audit/startup.sha256"
+    if sha(ARCHIVE / ORIGINAL.name) != ORIGINAL_SHA or sha(manifest) != STARTUP_SHA:
+        raise ValueError("original attempt manifest drift")
+    for line in manifest.read_text().splitlines():
+        digest, name = line.split("  ", 1)
+        if sha(ARCHIVE / name) != digest:
+            raise ValueError("original attempt record drift")
+
+
+def check_equivalence(rec: dict, remote: bool) -> None:
+    """Permit only the handoff, verifier and offline test changes from §19.242."""
+    if sha(ORIGINAL) != ORIGINAL_SHA:
+        raise ValueError("original freeze drift")
+    old = json.loads(ORIGINAL.read_text())
+    if remote:
+        old.pop("local_only")
+    for name in (
+        "runpod/c2_pair_session.sh",
+        "scripts/z_c2_pair_check.py",
+        "../../tests/scripts/test_c2_pair.py",
+    ):
+        old["sha256"][name] = rec["sha256"][name]
+    if old != rec:
+        raise ValueError("comparison changed beyond the approved handoff")
 
 
 def dependencies() -> list[str]:
@@ -147,11 +179,13 @@ def main() -> None:
         return
     rec = manifest()
     if not args.remote:
+        check_archive()
         rec["local_only"] = {
             "held_sha256": sha(HELD),
             "power_sha256": sha(AUDIT),
             "read_sha256": sha(GPC / "outputs/c2_expand/read_v1.sha256"),
         }
+    check_equivalence(rec, args.remote)
     if args.freeze:
         with FROZEN.open("x") as f:
             json.dump(rec, f, indent=2)
@@ -164,7 +198,8 @@ def main() -> None:
             raise SystemExit("BAIL: private audit or held-out material on instance")
     if frozen != rec:
         raise SystemExit("BAIL: §19.241 file or price drift")
-    if (args.preflight or args.author_run) and (GPC / "outputs/c2_pair/run").exists():
+    run = GPC / "outputs/c2_pair/run"
+    if (args.preflight or args.author_run) and os.path.lexists(run):
         raise SystemExit("BAIL: output directory exists")
     print(">> comparison frozen hashes and limits passed", flush=True)
     if args.author_run:
@@ -191,6 +226,8 @@ def main() -> None:
             )
         ):
             raise SystemExit("use the dedicated launcher")
+        # Claim the single replacement atomically before the provider can be called.
+        run.mkdir(exist_ok=False)
         start = time.monotonic()
         child = subprocess.Popen(
             ["bash", str(GPC / "runpod/c2_pair_session.sh")],

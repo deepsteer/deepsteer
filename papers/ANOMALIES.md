@@ -4351,3 +4351,11 @@ check and the uploaded tree's frozen preflight. With 3.11 absent it
 stopped again. This identifies the missing handoff. The actual default
 minor version on the deleted instance was not recorded. No launcher
 change applied. Require a boundary regression before any future launch.
+
+**Corrected for the replacement, §19.244.** Require the provider's explicit
+`python3.11` and forward it across SSH. The offline test captured the expanded
+launch payload and ran it in clean Linux shells with Python 3.12 as default.
+With 3.11 installed the unchanged runner passed the version and remote freeze
+checks. Without it the runner stopped before remote preflight. No other
+setting used by the comparison depended on an omitted local export.
+Live confirmation awaits the author. The first failure remains banked.
