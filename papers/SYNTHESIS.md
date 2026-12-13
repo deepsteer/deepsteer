@@ -2195,6 +2195,12 @@ update despite matching initial losses across implementations (GPC-A70).
 Neither outside behavior nor narrative learning was measured. The added
 value of rejecting the opposite-fact action remains open.
 
+**§19.246, CPU audit.** On a small decoder, splitting the backward
+calculation to measure components changed the preference gradient.
+An independent replay preserved the ordinary gradient on the tested
+batches. This establishes an implementation risk. It does not explain
+the production discrepancies or change the failed comparison.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

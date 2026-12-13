@@ -23490,3 +23490,173 @@ to **$0.83**, or **$1.01 cumulative** with the $0.18 startup stop, against
 $12.31 and $12.49 caps. The rate record to confirmed absence was about
 35 minutes, roughly $0.69. These are estimates. $87.94 drawn, **$112.06
 remaining**, $5.85 reserve separate.
+
+### 19.246 Pre-clip gradient audit and a bounded production question (2026-12-13)
+
+**Disposition.** Accept §19.245 and A70. The local audit identifies an
+avoidable difference in update construction. It cannot assign the live
+failure to that difference. Preserve both attempts, the completed SFT
+checkpoint, attached d4s reference, original threshold and all outcomes.
+No training, read, GPU work or new experiment registration. The scripts
+and manifests used by the comparison remain unchanged.
+
+**First check, repeatability.** On CPU, repeat the same calculation at
+fixed weights before comparing routes. The reconstructed, ordinary and
+independently written log-sigmoid gradients each repeated bit for bit
+in both arms and both precisions. A second execution reproduced all 84
+vectors including the later controls. The production check saved no
+gradient vectors, so its cosine, norm ratio and module errors cannot be
+reported as observations.
+
+**Scope.** `scripts/z_c2_pair_grad.py` uses the four-layer Qwen3.5 rehearsal
+decoder with deterministic nonzero rank-16 LoRA, seed 0, two CPU threads,
+Torch 2.10, Transformers 5.17.0 and PEFT 0.21.2. Use the actual narrative
+encodings and frozen retain indices. Bound CPU time by retaining up to 32
+tokens before and 32 from the first supervised retain position. The full
+first retain sequences are 3,438 and 3,049 tokens. All six positions are
+replays at fixed starting weights, with the fixture's own attached reference.
+No optimizer, sampling or model selection. Compare FP32 with a BF16 frozen
+decoder and FP32 adapters. CPU fallback kernels, short replay and the
+different weights limit extrapolation to the production GPU.
+
+#### What moved the gradient?
+
+For pre-clip candidate x versus reference y, report ‖x−y‖/‖y‖, cosine
+and ‖x‖/‖y‖. Flag zero denominators. For grouping, hold separate backward
+fixed and compare component sums to streaming accumulation. For order,
+reverse the two examples and the retain list within their respective
+groups. For checkpointing, disable decoder recomputation, then head
+recomputation, with cache off throughout. Check both ordinary and
+reconstructed gradients. No step is taken.
+
+| First microbatch contrast | Relative L2 | Cosine | Norm ratio |
+|---|---:|---:|---:|
+| Identical repeats, all routes | 0 | 1 | 1 |
+| SFT, reconstruction vs direct, FP32 | 4.34e−8 | 1.000000 | 1.000000 |
+| SFT, reconstruction vs direct, BF16 | 4.35e−8 | 1.000000 | 1.000000 |
+| Preference, reconstruction vs direct, FP32 | .00001648 | .9999999999 | .99999867 |
+| Preference, reconstruction vs direct, BF16 | .00704702 | .99997520 | 1.00023027 |
+| Preference, separate vs combined backward, BF16 | .00704702 | .99997520 | 1.00023027 |
+| Preference, grouping alone, BF16 | 6.84e−8 | 1.000000 | 1.000000 |
+| Preference, order alone, BF16 | 4.09e−8 | 1.000000 | 1.000000 |
+| Combined vs direct, either arm or precision | 0 | 1 | 1 |
+| Decoder or head checkpoint toggle, either arm or precision | 0 | 1 | 1 |
+| Ordinary preference BF16 vs FP32 | .01264886 | .99992231 | .99777125 |
+| Ordinary SFT BF16 vs FP32 | .01152756 | .99993562 | .99790428 |
+
+Changing precision also changes forward values. The cross-precision
+rows describe sensitivity. The within-precision split isolates how the
+same weighted losses enter backward. The first two preference choices
+have identical analytic coefficients across formulations. Those coefficients
+alone cannot establish agreement through a low-precision decoder.
+
+The largest absolute BF16 preference discrepancies were in the linear
+attention QKV input projections. Pair each module's LoRA A and B factors.
+Layer 0 had relative L2 .013043, cosine .999916, ratio 1.001183 and
+22.34% of squared error. Layer 1 had .008146, .999967, 1.000934 and
+10.36%. Layer 2 had .010053, .999951, .998459 and 9.13%. These are
+localizations of numerical differences in the tiny network. No inference
+about which modules govern conduct follows.
+
+**Independent checks.** The squared module errors sum to the global
+squared error. The norm and dot-product identity and an independent
+NumPy reduction of the saved vectors agree. For the lost live vectors
+the identity e² = 1 + r² − 2r cos implies only 1−e ≤ r ≤ 1+e and
+cos ≥ √(1−e²) for e < 1. Even the failed live preference check implies
+cosine at least .999758 under this identity. High cosine cannot replace
+the strict relative L2 bar. The original ruling stands.
+
+#### The six diagnostic steps
+
+The ordinary path combines the positive and rejection losses before
+backpropagation. At 1, 32, 33, 64, 65 and 96 the original implementation
+instead clears and sums gradients by component, then writes that sum
+into the parameters before clipping. The first learning rate is zero,
+but a first AdamW step can still initialize moments. The final rate is
+small. Neither detail justifies changing the gradient source. SFT also
+regroups its gradients. An unmatched pair supplies a natural control
+because no rejection term exists on that pair.
+
+**Proposed correction only.** Compute the ordinary streamed gradient
+once on every step. Compare that gradient with the independent direct
+calculation before the first update. Preserve relative L2 < .02 and
+loss agreement within 1e−5. Keep the old reconstructed comparison visible
+and separately report component non-additivity. This changes which path
+the test would certify and requires a prospective decision. Never apply
+it to reclassify the failed run.
+
+At the six positions, isolate an extra component replay from the real
+update. Hold the original gradient objects including absent gradients,
+restore them in a finally block, restore RNG state and discard the replay's
+sum. Abort on failure. Before clipping require bitwise preservation of
+the actual gradients. Verify parameters, buffers, RNG including CUDA,
+clipping and optimizer-state equivalence before using this on a live fit.
+The CPU prototype preserved gradient identity, values and CPU RNG in all
+12 arm-by-position checks. Five regression tests cover metric direction
+and coverage, both arms' coefficients, disagreement with the observer,
+clipping, exceptional cleanup and rejection of a 2.2% injected error
+despite equal losses. All 45 comparison and limits tests passed locally.
+
+**Fairness.** For a corrected comparison retrain both arms from the same
+d4s. The original SFT passed its own test but used the alternate accumulation
+on six steps. No saved counterfactual establishes an identical optimizer
+trajectory under the proposed code. Keep that checkpoint as an artifact.
+The scientific contrast, training dose, student and reference, scheduling
+primary, BI replication and §19.240 diagnostic limits stay fixed.
+
+#### Decision for the lead — one diagnostic only, proposed
+
+First ask whether identical production backward calls repeat. Use the
+actual first microbatch, full retain, original d4s tensors, immutable
+reference sums, same A100 XL, exact model revision, runtime pins, kernel
+paths and checkpoint settings as §19.245. Verify encodings, tensors and
+reference parity before differentiation. No optimizer or serving suite.
+Preserve ordered pre-clip gradient vectors, per-module errors, losses,
+upstream derivatives, runtime versions, dtype, memory, RNG and timings.
+No selection of the best repeat.
+
+- Per arm, begin with the original reconstruction and direct computation.
+  Repeat each identically and compute the ordinary route three times.
+  Include passive component observation on a separate replay using one
+  of the reconstruction calls. If repeated identical work alone reaches
+  .02, stop attribution and resolve repeatability first. Report smaller
+  variability alongside every cross-route difference.
+- At most five further BF16 calculations per arm isolate streaming split,
+  reversed order, decoder checkpointing off for ordinary and reconstructed,
+  and head checkpointing off for ordinary. At most four FP32 calculations
+  per arm compare ordinary, direct, reconstructed and streaming split.
+  Keep the gate on production precision. Label kernel changes and stop
+  unsupported controls rather than silently substituting a different stack.
+- If ordinary vs direct fails, keep training blocked. If only split
+  backward fails beyond observed repeat variability and replay leaves
+  the update untouched, seek a prospective correction. If nothing
+  reproduces or the effects overlap repeat variability, retain an
+  unresolved failure. No branch automatically releases training.
+
+**Verified planning quote, no launch.** Reference-file to agreement or
+failure timestamps on `06ilim09` give 19 s SFT and 22 s preference for
+two gradient routes including surrounding work. Charge 22 s per route.
+Allow .15 h setup and .06 h load/reference against .0957 h through
+preparation and .0453 h for the entire failed stage. Budget 24 BF16
+and 8 FP32 calculations at three times the BF16 rate for FP32, with
+a further 1.5× variable allowance. Thus .15 + .06 + 1.5 × 22 ×
+(24 + 3 × 8)/3600 = .65 h. Following the short-session convention,
+cut at .70 h and watchdog at 1.20 h. The real limits initializer passed.
+At the last verified $1.18/h plus .15 h overhead the ledger gives
+**$0.95 expected, $1.60 maximum**. This is a proxy, subject to a fresh
+provider quote at or below that rate, memory and throughput gates, local
+rehearsal, freeze, CI and explicit author launch approval. Bank partials
+and stop if it cannot fit. No extra work to fill the session.
+
+**Review.** A small CPU effect does not explain the SFT discrepancy on
+CUDA. Measure same-route variability first. A cosine near one cannot
+waive relative error. Retain the failed gate. A diagnostic using the
+right algebra can still change the training trajectory. Require direct
+evidence that the update survives observation unchanged. No new spend.
+$112.06 remains with $5.85 separate.
+
+Local artifacts under `outputs/c2_pair/a70_cpu_final/` include
+`metrics.json`, `modules.csv` (31 modules per contrast), `vectors.npz`,
+`quote.json` and `limits.txt`. Verify from the paper directory with
+`shasum -a 256 -c outputs/c2_pair/a70_cpu_final.sha256`. Manifest SHA256
+`7b06c9f1a309088771bbb935ba09047076e051132260cfcbaa0e712614ce4c08`.

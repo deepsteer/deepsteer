@@ -4397,3 +4397,14 @@ the chosen and rejected sums are −.039375 and +.01125. These identities
 concern the loss inputs. They do not recover parameter gradients. The
 SFT discrepancy prevents attributing the whole difference to splitting
 the preference term. The source remains open.
+
+**§19.246 CPU diagnosis, 2026-12-13.** The special diagnostic route
+can change the pre-clip gradient. On the small decoder the preference
+error tracked separate backward through the chosen path, amplified in
+BF16. Grouping alone contributed less than 7e−8 relative L2. The ordinary
+combined path matched the direct formula exactly on this fixture. On both
+arms and all six scheduled batches a detached replay restored the original
+gradient objects and values. Keep this a CPU result. Neither the .0131
+SFT discrepancy nor the .0220 preference failure was reproduced at scale.
+No live vectors survived. Production repeatability remains the first
+unresolved question. No scope change to §19.245 or preceding comparisons.

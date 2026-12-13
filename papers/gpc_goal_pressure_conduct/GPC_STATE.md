@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.245, incomplete comparison, stop)
+## Current handoff, 2026-12-13 (§19.246, gradient diagnosis, no paid release)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -53,7 +53,12 @@ banked positive SFT and stopped at the first preference gradient check
 before any preference update (A70). No evaluation ran. The SFT hash and
 partial download reconcile. Thunder lists no instances. Preserve both
 attempts, the original .02 gate and the held read. No retry or extension.
-Return the gradient discrepancy to the lead. $112.06 remains with $5.85 separate.
+On a small CPU decoder, separate backward changed the preference gradient.
+The two production discrepancies remain unexplained. §19.246 proposes a
+no-update repeatability and arithmetic check on d4s ($0.95 expected, $1.60
+maximum) and a separate observer for any future corrected fits. Recommend
+retraining both arms if that path is adopted. No paid work or read released.
+$112.06 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 
