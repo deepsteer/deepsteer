@@ -2220,6 +2220,11 @@ throughout and retain the exact first gradient checked against independent
 differentiation. Component reconstruction is measured separately. The
 same transfer comparison and all behavioral gates stand.
 
+**§19.251, implementation check.** With separate observation, the local
+synthetic fits reproduced the ordinary-only clipping records and final
+adapter tensors in both arms. The production gate remains decisive.
+No new evidence of transfer follows from rehearsal.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

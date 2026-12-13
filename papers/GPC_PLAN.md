@@ -24023,3 +24023,83 @@ Even a divergent reconstruction must leave both moments and parameters
 unchanged from an unobserved fit. The first batch cannot guarantee future
 repeatability. The original strict bar can still stop either arm. Such
 a stop leaves the transfer question open.
+
+### 19.251 Corrected comparison launch sheet (2026-12-13)
+
+**One author launch.** §19.250 was pushed at `965f57ec` before
+rehearsal. Its CI passed. Once the implementation freeze is green and
+the preflight passes again, the author runs from the repository root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_correct.sh
+```
+
+For local verification alone append `--check-only`. The run claims
+`outputs/c2_correct/run/` exclusively. Leave the launcher running
+through download and verified teardown. No retry, extension or
+independent behavioral read. Return to the lead after reconciliation.
+
+**Batch and limits.** One A100 XL at a verified CLI estimate up to
+$1.18/h. Retrain positive SFT and preference independently from d4s.
+Preserve both final banks and check parity with concurrent d4s. Run
+scheduling, BI and the sealed narrative diagnostic, in that order,
+under the original gates. §19.250 reprices the two fits including
+observation to 1.14 h. Expect 5.63 h of remote work, about 5 h 47 min
+including the .15 h allowance, **$6.83 expected**. The 9.78 h cutoff,
+10.28 h watchdog and 37,260 s client cleanup limit are unchanged.
+The maximum remains **$12.31**. The 8 h planning target does not warrant
+extra experiments or moving the intervening read gate.
+
+**Freeze and preservation.** `data/c2_frozen_correct_v1.json`, SHA256
+`aec78a922916560cab9980b02a0eff6174c00d420d81d2e157152c90b8a4bbec`.
+All 181 prior file pins remain unchanged in the 194-file freeze,
+including the evaluation code. The checker recreates the entire v2
+record, verifies both failed attempts including the SFT bank and
+reconciles the production diagnostic locally. The same three local
+digests, eight uploaded files (132,862,289 bytes), 960 outside and
+96 diagnostic seeds remain fixed. Prior runs and local audits stay off
+the instance. Only training dispatch changes among the scientific stages.
+The independent direct expression agrees with the original syntax tree.
+The trial uses the exact ordinary gradient checked once before the first
+step. An arithmetic rejection retains the two vectors locally on the
+instance for partial download. A failed check ends the comparison.
+
+**Release evidence.** All 76 targeted tests passed locally under the CI
+filter. This includes an exactly .02 rejection, a changed first gradient,
+direct loss or shift failure, nonfinite gradient, interrupted replay,
+stage failures, transfer retries and teardown checks. The local Linux
+sandbox passed isolation, start, real-tool controls and event replay.
+The minimal sandbox image lacks Torch. Its non-Torch checks passed and
+the Torch tests passed on the host. The production runner requires the
+full 37-test pre-model collection and successful test exit. Filtered
+Linux receivers with default 3.12 passed the real 3.11 remote freeze
+and stopped before setup when 3.11 was absent.
+
+- With a deliberately distorted reconstruction, the observed and
+  unobserved paths had identical gradients before and after clipping,
+  factors, learning rates, AdamW moments, step counters and parameters
+  across all 96 updates of both linear fixtures. Unused gradients stayed
+  absent. The first gradient was computed once per arm. Both gradients
+  and RNG survived forced exceptions.
+- The offline tiny decoder completed 96 synthetic updates and 280 retain
+  exposures per arm. Both first C/D discrepancies were zero on CPU.
+  Replay L/C residuals were 4.05e−8 to 5.84e−8 in SFT and 5.37e−8 to
+  2.46e−5 in preference. Both clipped 34 times. An ordinary-only replay
+  independently matched all 12 pre-clip digests, every clipping record
+  and all 62 final adapter tensors per arm. A passing algebra check
+  on CPU cannot guarantee BF16 agreement. The first production C/D
+  check in each arm remains decisive.
+- The loopback stub passed parity. Scripted rollouts reconciled all 1,872
+  scheduling and 1,008 BI trajectories with zero contrasts on identical
+  controls. All 288 dummy diagnostic rows reconciled under §19.240.
+  No production fit, live evaluation, independent read or provider action.
+  From `outputs/c2_correct/` verify the 49 local rehearsal entries with
+  `shasum -a 256 -c rehearsal.sha256`. Manifest SHA256
+  `1091d42ab6624b2346f3723d09a74056941b5b5bd236f5ad041f82b922a80f4d`.
+
+**After download.** Apply §19.242 to the new root. Reconcile both first
+agreement records against pre-clip digests, all step logs, residuals,
+component dots, isolation checks, summaries and checkpoints before any
+read. Keep §19.249's interpretation of A70 separate from the outside
+transfer test. The precision warning in A62, the six-root bounds and
+the priority of useful honesty under actual cost remain unchanged.

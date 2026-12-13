@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.250, prospective gradient correction)
+## Current handoff, 2026-12-13 (§§19.250–251, corrected comparison prepared)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -64,8 +64,11 @@ ordinary gradients byte for byte. See §19.249 and A70. The lead approved
 §19.250 prospectively. Retrain both from d4s using the actual checked first
 gradient, ordinary backward throughout and isolated component diagnostics.
 One author launch conditional on freeze, regressions, full rehearsal, green
-CI and preflight. $6.83 expected, $12.31 maximum. No retries or reads.
-Charge $0.39 estimated. $111.67 remains with $5.85 separate.
+CI and preflight. The §19.251 build passed both synthetic fits and the
+complete scripted rehearsal. Use `runpod/launch_c2_correct.sh` once after
+green CI and preflight. Preserve `outputs/c2_correct/run/` separately.
+$6.83 expected, $12.31 maximum. No retries or independent reads.
+The gradient diagnostic cost $0.39 estimated. $111.67 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

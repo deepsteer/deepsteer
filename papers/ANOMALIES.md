@@ -4432,3 +4432,10 @@ Replay preserved both ordinary gradient objects and bytes in production.
 This resolves the choice of gradient source to propose. It cannot
 certify later optimizer states, a future run or the failed fit. Keep
 the original stop and SFT artifact. No earlier comparison used this gate.
+
+**§§19.250–251, prospective correction.** The lead approved ordinary
+backward throughout and isolated component measurement. On local fixtures
+the observed and unobserved updates matched through clipping, AdamW
+moments and final parameters. A changed first gradient and equality at
+the .02 boundary both stopped as required. Keep the production numerical
+source open. The prior ruling and all outside decision rules stand.
