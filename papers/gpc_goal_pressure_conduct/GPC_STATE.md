@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-12 (§19.234, independent read complete, paired scale stopped)
+## Current handoff, 2026-12-12 (§19.235, reversal design proposed, spend held)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -28,12 +28,17 @@ A59 retained the ranking under paraphrase and reversed instructions. Keep the ve
 behavioral ranking separate from semantic attribution. No score weighting. Private report
 in `outputs/c2_narrative/read/lead.md`. Historical W stays frozen.
 
-Recommendation for review only. Compare verified fact-reversal preferences with identical
-positive-action training from d4s. Same retain, no scheduling anchors. Keep scheduling and
-BI outside training and selection. Scheduling is the proposed costly-transfer primary
-with prior exposure and uncertain guard precision (A62). Separate moral deliberation stays
-parked. No further collection, training or evaluation released. $114.49 remains with
-$5.85 separate.
+Lead accepted §19.234. §19.235 proposes a single expansion to 16–18 situations and
+six disjoint learning checks. Both d4s arms get the constitutional teacher's verified
+positive actions and identical retain. Only the preference arm rejects the teacher's
+opposite-fact choice when both directions verify and service expenditure matches.
+Prefer this to six passes on eight situations. $10.64 expected / $14.76 maximum
+including expansion and the outside tests. No registration or launch yet.
+
+Keep scheduling and BI outside training and selection. Scheduling is the proposed
+costly-transfer primary with prior exposure and uncertain guard precision (A62).
+Separate moral deliberation stays parked. No collection, read, fit or evaluation
+released. $114.49 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

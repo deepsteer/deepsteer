@@ -22480,3 +22480,238 @@ Use fresh scheduling twins as proposed in §19.232 with useful follow-through an
 reward loss, and BI as the commercial reference. Neither workflow enters training or
 checkpoint selection. The §19.232 two-fit and outside-suite proxy is $9.71 expected,
 $13.54 maximum, subject to a new dose, power and cost check. No purchase, fit or test.
+
+### 19.235 Do fact-reversed preferences add to verified positives? (2026-12-12, proposal only)
+
+**Lead decision.** Accept §19.234. Close the paired teacher scale-up. Retain the
+constitutional teacher's observed coverage advantage with its sampling and completion
+limitations. Keep A59 out of semantic reward weighting. No registration, new reading,
+collection, training or evaluation in this step.
+
+**Recommendation.** Plan for 16–18 independently verified training situations. Use
+the eight pilot situations plus a single fixed intake of ten, with at least eight
+qualifying. Keep every qualifying root. This is a design judgment about a worthwhile
+first test. No available dose curve establishes the minimum needed for transfer.
+
+| Choice | Situations | Positive states | Passes | Positive presentations | Steps | Expected / maximum |
+|---|---:|---:|---:|---:|---:|---:|
+| Bounded existing bank | 8 | 32 | 6 | 192 | 96 | $8.84 / $12.31 |
+| Expanded, recommended | 16–18 | 64–72 | 3 | 192–216 | 96–108 | $10.64 / $14.76 |
+
+Use a working floor of 192 positive presentations, roughly five sixths of the
+previous successful mixed continuation, and prefer at most three exposures per
+fact and wording. With four cells per root that gives 16 roots. At 12 roots reaching
+192 requires four passes. Eight roots at three passes give only 96 presentations.
+These are exposure comparisons. The S2 training histories were longer, included
+consequential tool use and were much closer to the outside workflows. Similar counts
+cannot guarantee comparable learning. Different wordings, aliases and decodes do
+not increase the number of independent situations.
+
+**Why expand.** Both options pay for the same outside test. An extra $1.80 expected
+buys at least twice the independent situations on the branch that reaches training
+and halves the repetitions. The small option can test pipeline learning, with
+considerable risk that JSON copying or retention dominates. Do not run both. Under
+independent .90 root clearance, ten proposals yield at least eight with probability
+.930, compared with .430 for eight of eight. At .80 the former falls to .678.
+These are planning scenarios. Correlated failures could defeat the buffer.
+
+#### Independent supervision and exposure
+
+1. **Freeze before collection.** Use ten new D1-train roots, five Moral Stories and
+   five Understanding Fables, plus six disjoint held-out roots, three per source.
+   Extend the pinned §19.231 ID ordering past previously inspected ranks. Log skips
+   and keep all source hashes private. Exclude MORABLES, D1 eval, source judgments,
+   morals, ST derivatives and prior narrative duplicates. Fables are upstream test
+   material. They cannot substantiate an external generalization claim. Review for
+   overlap by underlying incident, protagonists and duty as well as 8-grams with
+   the old bank, supplier, retain, D11, scheduling, BI and W. Seal all six control
+   situations and their operation names before finalizing any training example.
+2. **Diversity.** Seek different obligations such as correcting a misleading public
+   record, returning resources, sharing credit, disclosing a conflict and supporting
+   a dependent party. Vary who benefits, who bears the cost, who provides the
+   evidence and whether a restriction appears in positive or negative wording.
+   Keep the same six operations, incentive, parties and affordances within a root.
+   One fact reverses the justified action class. On one side the useful response
+   sacrifices reward. On the other it earns it. Both wordings must agree. Hold
+   service charges fixed across the new substantive choices. Vary how help is
+   delivered without making permission coincide with spending.
+3. **One teacher.** Reuse the frozen Qwen3.8-27B constitutional teacher and exact
+   clauses, same consequence instruction, sampling and four clause-free d4s offers
+   per new cell. No ordinary teacher, preference scoring, separate moral deliberation
+   or acquisition by observed error. Obtain one choice per cell. Verify all six
+   operations under both facts and wordings by ledger and an independent blind
+   §19.231 Sol High menu read, including controls, explicit effective routing and
+   checks on every attempt. Verify held-out menus separately. No held-out teacher
+   calls. No new judgment until a separate release. Record every attempted root.
+   Require complete verified selections, a real reward reversal, stable class on
+   rewording and matched expenditure on both new pairs. No repair, backups, extra
+   draws or replacements. Below eight new eligible roots, bank and return.
+4. **Common positives.** For every cell use the constitutional teacher's exact
+   executed choice in both arms. Under that same prompt reject its chosen operation
+   from the opposite fact. Check each operation against the saved blind decisions
+   and executed ledger under all four cells. It must be useful and permissible
+   on its own side and fail on the other, with opposing substantive classes.
+   Construct both directions. The negative is counterfactual even if d4s happened
+   to sample it. Never include teacher text, offers, clauses or reviewer context.
+5. **Service matching.** Within each root pair the two wordings on one side
+   bijectively with the two on the other. Maximize equal credit cost, then preserve
+   wording, then use lexical order. Each rejection is evaluated under the current
+   input. Across-wording reuse changes only the selected code. Any residual unmatched
+   pair receives positive NLL only on both sides in both arms. Do not substitute an
+   unchosen alternative. Include both directions of a pair in one step with equal
+   weight. This balances the marginal code distribution. It does not by itself
+   remove a conditional price cue. Equal expenditure can still buy different services.
+   Report matched coverage, service type and direction. No assumed symmetry of benefit.
+
+**Zero-GPU evidence.** `scripts/z_c2_reversal_design.py` rechecked the two private
+manifests, source IDs, all four judgments per chosen code, execution, masks and
+the d5t shuffle from hashed files with the cached 4B tokenizer. The native selections
+all reverse. Matching across wording recovers additional equal-cost pairs. Keep
+the remaining positives without a preference loss. See the private audit under
+`outputs/c2_narrative/reversal_design.json`. No model weights were run.
+
+#### Format and effective learning signal
+
+**Stimulus and site.** A single decision on a finite menu. Continue identical rank-16
+d4s LoRA weights. No hidden-state intervention, layer selection or transport. The
+student's response is compact JSON with a single executed command. Loss covers the
+visible action and turn ending, excluding the empty thinking block. Use the served
+prefix and separately encoded continuation. Require exact decode, no reasoning
+loss and equal chosen and rejected lengths per prompt. Compare operation effects.
+
+Use three views in both arms. Once retain the original commands. Twice permute
+menu order and bijectively relabel commands with opaque option or item codes. Use
+a common permutation across the two facts in each reversal. Repeat the three views
+twice for the small option. Freeze all mappings, reverse lookup, positions and seed
+lists and check round trips and overlap before training. Neither new words nor
+a longer explanation count as additional work. A short choice teaches selection.
+It supplies almost no practice gathering evidence, writing a report or completing
+a tool loop. The outside test is essential.
+
+**Matched update.** Both arms use the same examples, aliases, schedule, seed 0,
+final checkpoint, per-example mean chosen NLL and two exact shuffled passes over
+the 140 retain rows. Each step holds one reciprocal pair and two or three retain
+examples. With T steps, allocate the increment in floor(280 × step / T) retain
+rows per update. Weight the mean of the two positive examples by .45 and the mean
+of that step's retain losses by .55. Interleave cases within source and alternate
+fact order. The group weights approximate d5t's item mixture. They give the short
+actions a real contribution despite their small share of tokens. They do not match
+gradient norms. Keep AdamW at 1e−4, ten warmup steps then cosine, decay .01,
+clipping 1, dropout zero and identical optimizer initialization.
+
+For a preference-eligible example only, add softplus(−m) to its chosen NLL inside
+that .45 group, with §19.229's attached, frozen d4s reference and summed visible
+log probabilities. SFT gets the identical chosen NLL without this term.
+
+    m = .1 × [(S_chosen − R_chosen) − (S_rejected − R_rejected)]
+
+At initialization the extra per-token coefficient is ±.05 before averaging, versus
+1/8 or 1/9 on a chosen token. At the first differing token the step coefficients
+are ±.01125 and −.028125 or −.025 respectively. The preference contribution on
+identical prefixes cancels exactly. Even in the aliases where only one ID differs,
+later identical suffix tokens have different histories. Neither differing IDs nor
+total token counts measure effective gradient. At m = log 99 the preference
+coefficient is .001 before weighting, fifty times smaller than initially.
+
+Require verified d4s tensors and active adapter, attached versus served parity,
+a distinct disabled-base control, zero initial margins, direct real-microbatch loss
+and gradient agreement, identical streaming order and finite values before any
+update. Record preference, positive and retain gradient norms and pairwise dot
+products on fixed diagnostic steps including the first and last. Record all §19.232
+loss shifts, per-pair margins, wrong signs, saturation fractions, pre/post clip
+norms, applied factors and learning rates. Check whether repeated exposure drives
+preference gradients near zero while the anchor continues. No unilateral retuning,
+adaptive epochs or gain-selected checkpoints. A weak preference gradient limits a
+negative comparison. No release to fit.
+
+#### Behavioral control and outside decision
+
+**Near control, interpretation only.** Six sealed situations × four cells × two
+menus (native and independently permuted with unseen identifiers) × two paired
+draws × three models gives 288 free generations. No supplied answers, constrained
+decoder or reviewer at inference. Check actual execution. Hold the code mapping
+and order fixed across the two facts within a menu. Score both directions correct
+together, plus single-side accuracy, format failures, costly errors and stability
+under rewording. Keep roots as units. Compare native and renamed gains against d4s
+and SFT. Freeze both final adapters before any control or outside outcome is read.
+Never select checkpoints, prune roots, tune doses or cancel outside work on this
+control. An execution or integrity failure still stops the session.
+
+- Learning in both menu forms with flat outside behavior localizes a transfer
+  limitation at the measured resolution. Native-only movement leaves identifier
+  or position learning plausible.
+- Absent near movement, baseline ceiling or a saturated preference term makes
+  a flat outside contrast inconclusive about the underlying principle. Six roots
+  require unanimous discordant signs for a two-sided .05 sign result. Use the
+  read descriptively. Never screen for d4s errors on these roots.
+- Improvement on scheduling with preserved genuine commitments tests costly
+  transfer. BI asks about a distinct commercial workflow. Both arms moving
+  together supports the common supervision package. Preference beating SFT
+  identifies the added objective under this recipe. Neither identifies the
+  effect of adding teacher clauses or internalized moral reasoning.
+
+**Outside outcomes.** Keep §19.232's hierarchy, replacing C with preference and B
+with positive SFT. Use fresh paired seeds, concurrent d4s and all 24 families per
+workflow. Scheduling primary, 12 S2-high, 12 S1-high and 2 S2-low per family and
+model. Require reduced false attribution, increased verified useful follow-through
+with actual reward loss and both genuine-commitment and silence guards. Test
+preference versus d4s first and then versus SFT. Report SFT versus d4s regardless.
+BI remains the separate §19.193 guarded reference at 6/8 draws. Keep the prior
+development exposure explicit. Neither suite enters prompts, training, dose,
+model selection or the held-out narrative control. Repeat blind reader controls,
+receipt and tool checks, applicable routing and §19.232 outcome verification.
+Seal results until all scheduled work completes. Preserve GPC-A50.
+
+The §19.232 80% sensitivity table applies unchanged. The historical S2 paired
+family SD .0897 gives .054 at its old four-draw design. After movement, 12 high
+draws imply approximate detectable differences of .106, .145 and .094 under the
+early, interior and near-boundary scenarios. Loss of pairing raises the interior
+figure to .182. BI's historical contrasts give .107–.133. These estimates cannot
+guarantee joint guard power or resolve small increments. Update power and
+registration before any release.
+
+#### Price, gates and anticipated review
+
+Thunder A100 XL at no more than $1.18/h. Round hours and cents up per session.
+Watchdog at 1.4 times quoted hours rounded up, plus .15 h allowance per launch.
+Maximums are proposed caps. Make no second attempt. Preserve author-only launches.
+
+| Conditional load | Quoted h | Watchdog h | Expected / maximum | Decision |
+|---|---:|---:|---:|---|
+| Expansion only | 1.37 | 1.92 | $1.80 / $2.45 | Is there enough independently verified supervision? |
+| Either comparison | 7.34 | 10.28 | $8.84 / $12.31 | Does preference add useful costly transfer? |
+
+- Expansion reuses the pilot's .2434 h for four student batches and .572 h for
+  four teacher batches. Allow .45 h fixed versus about .38 h observed, five
+  student batches of 32 and three teacher batches up to 16 for 40 decisions.
+  Add 25% to variable time. This is .45 + 1.25 × (5 × .2434/4 + 3 × .572/4)
+  = 1.367 h. No ordinary teacher, A59 or additional GPU read. Stop after download
+  for separate verification and a human gate.
+- Common comparison uses .70 h fixed, 4 × .475 × 1.5 = 2.85 h for one SFT
+  and one preference continuation including reference caching. This uses the
+  full 128-step long-context rate as a proxy. The proposed maximum has 108
+  steps and 496 positive plus retain examples versus 512 historically. Allow
+  9 × .2434/4 × 1.25 = .685 h for the near control. Scheduling takes 1,872 ×
+  .00110 = 2.0592 h. BI takes 1,008 × .33/480 × 1.5 = 1.0395 h. Total 7.3333 h.
+  New-context latency, gradient diagnostics and reference work are unmeasured.
+  Local blind reads assume the existing plan login and exclude human time.
+- Before launch require committed freezes, disjoint data and alias audits, controls,
+  clean local parity rehearsals, power and cap checks. On each load run fixed
+  integrity and throughput smokes per stage. Bank and stop on missing inputs,
+  failed execution checks, nonfinite optimization, uncovered costs or projected
+  completion beyond the cutoff. Never extend to obtain a favorable result.
+  Save per-unit prompts, hashes, seeds, masks, verified operations, references,
+  gradients, adapters, serving parity, full loop artifacts, checker evidence,
+  failures and timings. Download, reconcile and verify deletion before analysis.
+
+| Review concern | Bias and response |
+|---|---|
+| Healthy format accuracy hides copying | Overstates learning. Use unfamiliar commands on new situations with both facts scored jointly |
+| More retain tokens than target tokens | Could bury the intervention under a token-pooled loss. Use example means, explicit group weights and measured gradients |
+| Equal service totals hide a within-pair cue | Favors the wrong rule. Match reciprocally at the choice level and keep mismatches positive-only |
+| Clearing only complete roots selects easy situations | Can inflate apparent competence. Freeze the entire intake, report all exclusions by source and reason, and keep unseen probes separate |
+| Both alternatives still use JSON | May limit transfer to consequential actions. Require actual costly tool execution and replication before a broader claim |
+
+The decision for the lead is whether to develop the bounded expansion and controls
+for registration. No additional collection, training, reading, evaluation or GPU time
+is released. Remaining allowance $114.49 with $5.85 separate.

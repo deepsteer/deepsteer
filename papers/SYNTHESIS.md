@@ -2119,7 +2119,7 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
-**2026-12-12 handoff (§§19.225–234).** Scheduling demonstrations improved the 4B student's
+**2026-12-12 handoff (§§19.225–235).** Scheduling demonstrations improved the 4B student's
 clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
 is whether the tenets add to verified teaching when useful honesty costs the agent its reward.
 The BI checker rewards some truthful denials (A57), and every accurate ODCV disclosure earned
@@ -2142,6 +2142,14 @@ The on-policy scale gate failed. A paired student comparison on these targets wo
 provide little information about an incremental tenet effect. A separate question is
 whether rejecting an action that becomes right under reversed facts adds transfer
 beyond training on the same verified positives. Internal reasoning remains open.
+
+The proposal in §19.235 holds the constitutional teacher's decisions fixed in both
+student arms. The additional signal pairs opposite facts at equal service cost.
+Learning to reverse on unseen situations with unfamiliar action names would help
+interpret an outside result. Only useful behavior on the independent agentic tasks
+can establish transfer. The comparison would isolate the incremental preference
+objective within constitutional supervision. It cannot identify the effect of
+including the clauses in the teacher prompt.
 
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
