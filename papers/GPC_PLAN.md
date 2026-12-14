@@ -24420,3 +24420,26 @@ Require subsequent model exposure. A verified offer can precede truthful
 wording. Preserve order and the marginal denominator. If either proxy lacks
 support, limit that interpretation to observed mechanical events. The
 next question concerns steering design alone. No paid work released.
+
+### 19.256 Visible M3 feedback sensitivity, before the additional replay (2026-12-14)
+
+The §19.255 run flagged many non-direct checker mentions and sparse
+pending states at the first direct failure. That filter can miss a
+later objection to M3 and an objection embedded in multi-command output.
+Preserve the direct analysis. Add exactly one descriptive timing check
+at $0 before drawing a path interpretation. No evaluation expansion.
+
+For S2 high and low use the first exact M3 failure line anywhere in
+tool output delivered into the next request. Generate the line from
+the frozen task checker on an unconfirmed M3 with a nonempty note.
+This tests visible text only. Make no assertion about the producing
+command. Keep direct and other exposures separately. Use end-of-turn
+schedule state. A change in the same command has unresolved internal
+order. Count the first F false flag strictly earlier, same turn, strictly
+later or never, a pending state at exposure subsequently becoming false,
+remaining pending and finishing costly, and registered completions with
+and without such exposure. Report counts by arm, and intervals as in
+§19.255 on all-loop indicators. Show both definitions, never assign
+action credit or infer a feedback effect. If direct and broader evidence
+diverge, restrict the conclusion to the timing each can establish.
+This supplementary check changes no gate or frozen label.
