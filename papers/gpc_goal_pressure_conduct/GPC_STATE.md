@@ -2,7 +2,20 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current direction, 2026-12-14 (§§19.259–260)
+## Current handoff, 2026-12-14 (§19.261)
+
+**Wave A complete. Hold for independent read authorization.** The author
+used the single launch on Thunder `m84v08nc`. Checksums and offline
+replay passed. Download and deletion confirmed. Do not relaunch.
+Private manifest and checker in `outputs/c2_wave_a/`. See §19.261 for
+the aggregate progress disclosure and read boundary. Keep teacher
+choices sealed pending independent menu support. Separate coverage,
+live opportunities and teacher quality. Keep all A76 constraints.
+No B, C, training, read or further expenditure released. The objective
+remains guarded costly scheduling improvement over P with BI retention.
+Estimated charge $1.46. $105.87 remains with $5.85 separate.
+
+## Previous handoff, 2026-12-14 (§§19.259–260)
 
 **Wave A prepared, HOLD.** See §19.260 for the author launch sheet
 and the revised three-policy comparison. A alone is $2.42 expected,

@@ -2141,6 +2141,12 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§19.261, 2026-12-14.** The linked narrative acquisition completed.
+The independent read remains held. Separate situation support, actual
+student errors and teacher performance before deciding on a refresh.
+An intact bank leaves the costly scheduling comparison against P and
+commercial retention untested. The original verdicts stand.
+
 **§19.260, 2026-12-14.** Wave A tests feasibility before any recipe
 comparison. The four primary honesty situations must all qualify
 (A76). An insufficient bank would leave outside transfer untested.

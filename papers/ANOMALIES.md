@@ -4592,3 +4592,21 @@ combined content and coverage chance falls below half before any
 correction gate. Keep all gates and expose this risk to the lead before
 launch. Revisit any change prospectively with the author before data.
 Failure would diagnose feasibility on this roster, leaving transfer open.
+
+## GPC-A50 follow-up (2026-12-14) — Conditional turn counts in progress updates
+
+**Observation.** The private §19.261 progress update during teacher
+collection reported aggregate student turns. Subtracting the fixed
+starts from the total recovers continuation volume. The residual
+includes both invalid and terminal first actions. The completion
+update also gave aggregate reach. Exact counts stay local.
+
+**Scope.** These operational totals could influence expectations for
+the read. They do not identify the causes of early termination or
+teacher successes. The frozen order, unchanged prompts, single launch
+and final roster reconcile. No prior verdict used this bank.
+
+**Disposition.** Keep outcome-dependent counts out of subsequent
+progress messages. Report stage completion, integrity and time.
+At read release check isolation from this conversation and the
+private audit. Withhold the affected read if isolation fails.

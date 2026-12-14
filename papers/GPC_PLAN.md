@@ -25149,3 +25149,66 @@ stop and report failures. The repeated menu format could teach action
 matching. Only the outside comparison can establish improvement over P.
 Retain all original verdicts, diagnostic bounds and roadmap items.
 Balance unchanged at $107.33 with $5.85 separate.
+
+### 19.261 Wave A reconciled, independent verification held (2026-12-14)
+
+**Decision requested.** Release only the independent blinded verification
+under §19.259. The author launched the frozen collection once from
+`7d96311b` on Thunder A100 XL `m84v08nc`. Both completion records passed.
+Every stage exited zero, including both server shutdowns. Download and
+checksum verification finished. Thunder twice returned an empty list,
+first confirmed at 10:12 HST. No retry, extension or further session.
+This launch is consumed. No read, student update or outside evaluation.
+
+**Integrity.** The original freeze, sandbox checks, 26 remote tests,
+model revisions, d4s digest, served parity and both health checks
+passed. The feasibility screens allowed collection to finish within
+the unchanged limits. Reconciled both four-batch projections, all
+scheduled starts, conditional continuations, exact parent links,
+teacher offers and prompt histories. Verified distinct seeds, sampling,
+clause placement and token receipts with both pinned tokenizers.
+Replayed effects separately from the collector and checked the live
+prompts against D11, scheduling, BI, W and held content. No overlap
+under the frozen checks. No scores, choices or exclusions tabulated.
+
+**Disclosure (A50).** A private progress update gave aggregate student
+turn counts before the teacher finished. Those counts imply the pooled
+number of paths without a second action. The completion update included
+aggregate reach. Keep these details out of public records and reader
+inputs. No decision, sampling rule or prompt changed. The frozen order
+and single attempt precluded selection in response to the updates.
+
+**Review before opening teacher choices**
+
+- Reaching both facts can still leave unsupported situations. Require
+  the balanced controls and independent judgments of the menus in each
+  reached state first. Preserve the linked floor and all four primary
+  honesty cases (A76). A fallback cannot qualify a root.
+- A supported action may already match the student. Count executed
+  errors with live correction opportunities separately from preservation,
+  invalid outputs and constructed negatives. Keep the registered mix of
+  initial, subsequent and costly corrections.
+- A teacher response can miss the remedy or leave the original claim
+  uncorrected. Preserve pre-filter choices, exclusive recoveries and
+  verified completion. Distinguish poor teacher performance from sparse
+  opportunities and unsupported coverage before any decision on B.
+
+If released, audit effective gpt-6.2-sol High routing on every call,
+retry and resume. Withhold policy identities, frequencies, keys and
+expectations. Return for a fresh decision even on a pass. B and C remain
+held. Only later guarded scheduling improvement over P with BI retention
+can advance this steering recipe.
+
+**Private integrity records.** Under `outputs/c2_wave_a/` verify
+`shasum -a 256 -c m84v08nc.sha256` and under `run/` verify
+`shasum -a 256 -c bank.sha256`. All 12 in-scope remote entries matched.
+The 33-entry local manifest covers all 31 files in the download tree,
+the offline checker and its report. Remote and local manifest SHA256
+digests, respectively, are
+`4929cd8c791b8f84c0945240b5f44e3b2b035636cef9acbc78a2a38dab7d8f87`
+and `3f99b04b76816bfae749cc90f44451e5db5783dbce653517f2dbd10ffdd21dc7`.
+
+**Cost.** At $1.18/h, (1.0826 + .15) × 1.18 = $1.454468. Book **$1.46**
+against $2.42 expected and $4.25 maximum. The rate record to confirmed
+absence spans 3,994 seconds, about $1.31. Both are estimates. **$94.13
+drawn, $105.87 remaining** with the $5.85 reserve separate.
