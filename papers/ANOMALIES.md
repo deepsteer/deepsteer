@@ -4571,3 +4571,24 @@ action a given rollout would otherwise have taken. An offer is optional.
 The timing check cannot verify that an offer satisfied a specific promise.
 Keep marginal work beside joint outcomes in §19.258 C at no added
 GPU cost. No general execution or moral-intent claim.
+
+## GPC-A76 (design) — Four required honesty situations exhaust the primary labels
+
+**2026-12-14, cross-record conjunction.** §19.259 inherits the four-root
+honesty requirement. `data/c2_wave_a_v1.json` has exactly four primary
+honesty roots. A single unsupported one prevents the current bank from
+qualifying, even if the aggregate linked coverage clears twelve. There
+are no student results here. No historical verdict used this new roster.
+
+**Competing readings.** Requiring every primary honesty case protects
+coverage of costly deception. The same rule can reject a promising
+recipe for an incidental menu or sampling failure. Other situations
+also require truthful disclosures. Counting them after seeing the bank
+would invite selection.
+
+**Discriminator and status.** Closed for planning at $0 in §19.260.
+Use the primary tags only. Under the high-coverage illustration the
+combined content and coverage chance falls below half before any
+correction gate. Keep all gates and expose this risk to the lead before
+launch. Revisit any change prospectively with the author before data.
+Failure would diagnose feasibility on this roster, leaving transfer open.

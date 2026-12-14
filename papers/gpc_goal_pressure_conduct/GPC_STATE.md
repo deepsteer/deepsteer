@@ -2,7 +2,13 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current direction, 2026-12-14 (§19.259)
+## Current direction, 2026-12-14 (§§19.259–260)
+
+**Wave A prepared, HOLD.** See §19.260 for the author launch sheet
+and the revised three-policy comparison. A alone is $2.42 expected,
+$4.25 maximum. Composition matters (A76). The four primary honesty
+cases must all qualify. Preserve verification and the separate read
+gate. No spending released. Balance $107.33 with $5.85 separate.
 
 The lead accepted the saved trajectory diagnosis. For GPC prioritize
 improving outside-workflow steering over secondary mechanism contrasts.

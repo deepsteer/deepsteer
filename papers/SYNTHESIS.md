@@ -2141,6 +2141,13 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§19.260, 2026-12-14.** Wave A tests feasibility before any recipe
+comparison. The four primary honesty situations must all qualify
+(A76). An insufficient bank would leave outside transfer untested.
+The eventual decision needs both guarded scheduling improvement over
+concurrent P and commercial retention against P. Historical judgments,
+the closed scheduling branch and the single-seed limits stand.
+
 **2026-12-13, §19.254.** Learning to reject the constitutional teacher's
 choice from the opposite factual situation improved clause-free commercial
 conduct beyond learning the same verified positives alone. The preference
