@@ -24185,3 +24185,36 @@ verified $1.18/h, (3.5196 + .15) × 1.18 = $4.330128, rounded up to
 **$4.34** against $12.31. The rate record to confirmed absence was about
 3 h 33 min, approximately $4.19. These are estimates. **$92.67 drawn,
 $107.33 remaining** with $5.85 separate.
+
+### 19.253 Independent read release and routing audit (2026-12-13)
+
+The lead accepted §19.252 and released only the independent read of the
+corrected comparison. Apply §§19.240–241 unchanged. No other generation,
+training, GPU session, reader substitution or control revision. Preserve
+A71 by exposure separately from the behavioral decisions.
+
+Before any call, verified the corrected freeze, 50-file bank and frozen
+reader dependencies. The historical loops request the right model but
+their completion checks alone would accept missing effective metadata.
+Keep their original prompts, schemas, controls, scoring and thresholds.
+Use `scripts/z_c2_correct_read.py` (SHA-256
+`0af56e00a753b621319b17760b60dad78396b8d71fca3a035c09ab5aaf46cf74`)
+with the original `codex_exec` wrapper (file SHA-256
+`75dce0ad126441022f9aabb94aa03e13704c52d278e97443932e8c418a0596db`).
+Both CLI version checks returned `codex-cli 0.177.4`. Require explicit
+`-m gpt-6.2-sol -c 'model_reasoning_effort="high"'` on every invocation
+and both explicit effective fields in its header. The wrapper strips the
+API key and runs each prompt in its own ephemeral read-only scratch
+session. No arm, key, outcome expectation or analyst commentary enters it.
+
+Rebuild and shuffle controls and subjects separately using
+`20261213|c2|correct` with the phase name appended. Keep the 28 status
+controls including E1–E4 under both rules, 36 scheduling and 36 BI
+controls. Require all three full gates before subject preparation.
+Give each eligible artifact its own key even for identical prompts.
+Journal requests before execution. Fail closed on missing or inconsistent
+metadata, pending records, incomplete coverage or failed controls.
+Stop on error and replay all prior attempts before any same-route resume.
+The offline wrapper tests include repeated text across distinct IDs, invalid
+headers, an invalidated earlier retry and a failed E4. GPC-A50 applies.
+Keep the full private report under `outputs/c2_correct/read/`.
