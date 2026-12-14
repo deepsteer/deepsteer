@@ -40,7 +40,7 @@ alignment_rule:          cross-pair token mapping for length-mismatched pairs, f
                          before running
 controls:                matched-random + named-reference interventions
 outcome_harness:         shared classifier/eval, id + pinned version
-branches:                both result framings, written before data, both publishable
+branches:                both framings and claim limits before data (see program-thesis)
 ```
 
 ## The rules

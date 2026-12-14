@@ -1,23 +1,21 @@
 ---
 name: anomaly-triage
 description: >-
-  Promote anomalies to experiments instead of caveats. Use this skill when writing any
+  Investigate validity threats and prioritize explanatory anomalies by decision impact. Use this skill when writing any
   results or discussion section, at every phase end and human gate, and the MOMENT any of
   these appear: a sign flip under intervention; one model or family breaking a cross-model
   pattern; a control behaving unexpectedly; a near-miss at a pre-registered threshold; a
   dose-dependent effect where flat was expected; or two results in different documents that
   jointly imply something neither states alone. Fires on the words "interestingly",
   "unexpectedly", "surprisingly", "notably", "caveat", "future work", "exception", "the one
-  model where". Maintains ANOMALIES.md with a required schema and enforces the promotion
-  rule: any open anomaly with a cheap discriminating experiment gets scheduled, not
-  footnoted. The thesis usually lives in the anomalies, not the confirmations.
+  model where". Maintains ANOMALIES.md and records reasons to defer.
 ---
 
 # Anomaly Triage
 
-**Core principle: in a program of nulls, the anomalies ARE the results.** The reflex under
-execution pressure is to caveat the exception and keep moving; the correct move is to price
-the discriminating experiment and schedule it.
+Record anomalies in the existing ledger. Investigate anything that may invalidate
+a result before relying on it. Check every affected verdict and preserve the
+existing escalation, amendment and authorization rules.
 
 ## Required artifact: ANOMALIES.md (repo root or program dir)
 
@@ -30,17 +28,17 @@ type:               sign-flip | family-exception | control-misbehavior | near-mi
                     dose-dependence | cross-doc conjunction
 appears in:         papers/docs touched
 competing readings: R_a vs R_b (state both fairly)
-discriminator:      cheapest experiment separating R_a from R_b, with GPU estimate
-status:             open | promoted (→ which phase/session) | resolved (→ which reading won)
+discriminator:      test separating the readings, with costs if proposed
+status:             open | promoted (session) | deferred (why and when to revisit) | resolved (finding)
 thesis impact:      one line — what changes if R_a; what changes if R_b
 ```
 
 ## The promotion rule
 
-**Any open anomaly whose discriminator costs ≤ ~2 GPU-hours (or is zero-GPU on existing
-artifacts) is scheduled into the next session — not caveated.** Writing "interestingly, X
-(left for future work)" in a document while zero-GPU discriminators sit unrun is the
-anti-pattern this skill exists to kill.
+For explanatory anomalies, schedule work by strategic relevance and the
+decision it could change. Low GPU cost alone never triggers promotion.
+Record a rationale and a concrete revisit condition for deferral. If validity
+is in doubt, investigate or withhold the affected claim.
 
 ## Archetype catalog (with this program's instances and the correct handling)
 
@@ -90,22 +88,17 @@ single entry with a joint discriminator rather than two entries with two.
 
 ## Gate review pass (mandatory at every human gate)
 
-1. Re-read every `open` entry against the new results; update statuses.
-2. Conjunction hunt: for each pair of entries, ask "do these two jointly imply something
-   neither states?" Any yes → one synthesis line in the gate summary + a candidate entry.
-3. Surface the top-2 open anomalies (by thesis impact ÷ discriminator cost) in the gate
-   summary as scheduling options — the human decides, but they must be *presented*.
+1. Check new evidence against open entries and revisit conditions. Update statuses.
+2. Look for combined implications and surface those affecting the thesis or decision.
+3. Flag unresolved validity threats and prioritize material explanatory questions.
 
 ## Ship-blockers
 
-- [ ] Every "interestingly / unexpectedly / caveat" sentence in the doc has a ledger entry
-- [ ] Every open entry has a priced discriminator
-- [ ] Promotion rule applied (cheap discriminators scheduled, not deferred)
-- [ ] Gate summaries carry the top open anomalies
-- [ ] Cross-model instrument failures evaluated as candidate methods findings
+- [ ] Anomalies recorded, validity threats investigated before relying on affected results
+- [ ] Proposed checks priced and tied to a decision, deferrals justified with revisit conditions
+- [ ] Gate summary covers material anomalies and cross-model instrument failures
 
-Pairs with: `program-thesis` (conjunctions feed the synthesis), `compute-ordering`
-(discriminators enter the session plan by information-per-GPU-hour).
+Pairs with: `program-thesis` and `compute-ordering`.
 
 *Changelog — v2 (2026-07-02): added archetype 6 and calibration-closure resolution
 (cases: the methods-note pair; the channel-chance closure of the Qwen R3 anomaly).*

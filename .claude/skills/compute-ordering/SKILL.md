@@ -1,20 +1,20 @@
 ---
 name: compute-ordering
 description: >-
-  Sequence experiments for maximum information per GPU-hour under a fixed compute envelope.
+  Prioritize experiments by strategic value and expected progress within the budget.
   Use this skill when planning any experiment sequence, phase plan, paper plan, or pod
   session; when a publication or framing decision is pending; and when writing any plan that
   mixes analysis with model runs. Fires on: "plan", "phase", "session", "RunPod", "A100",
-  "GPU budget", "what should we run next", "sprint". Enforces zero-GPU-first ordering,
-  ranking experiments by which decisions their results change, batching by loaded model,
-  pilot gates before scaling generation, explicit cross-session data dependencies, and
-  per-pair/per-rollout artifact saving so future statistics stay zero-GPU.
+  "GPU budget", "what should we run next", "sprint". Covers cost, required local checks, batching,
+  pilot gates, cross-session dependencies and per-unit artifact saving.
 ---
 
 # Compute Ordering
 
-**Core principle: rank experiments by the decisions their results change, then by GPU cost —
-and never let a write-up decision wait on a computation that is free.**
+Rank experiments first by contribution to the author's objective, expected
+behavioral improvement, potential to generalize and decision value. Use compute,
+engineering and researcher time to choose among worthwhile candidates. Preserve
+high-upside exploration even when immediate explanatory value is limited.
 
 ## Steering sessions (author, 2026-12-13)
 
@@ -30,20 +30,14 @@ Batching grants no additional authorization.
 
 ## The ordering algorithm
 
-1. **Zero-GPU on existing artifacts, first — always.** Especially anything that gates a
-   publication, framing, or verdict decision. Before any pod is provisioned, enumerate what
-   is computable from committed .npz/JSON right now. (This program's Phase A — positive
-   bands, mutual projections, variance percentiles, continuity cosines, Δ-bootstraps — was
-   an entire calibration layer with zero GPU spend, and it changed how the flagship number
-   gets written up.)
-2. **Rank the GPU items by ΔDecision/GPU-hour.** For each candidate, answer: *which pending
-   decision does each branch of this result change?* An experiment decisive in **both**
-   branches (e.g. "sensitivity-confirmed validates seven papers / category-mismatch replaces
-   the instrument") outranks an experiment that only matters if it comes out one way. If
-   neither branch changes any decision, it doesn't get scheduled.
-3. **Batch by loaded model.** Group everything that touches the same weights into one
-   session (extractions, controls, sweeps ride along with the keystone measurement). Session
-   1 = loaded-model batch; session 2 = generation-heavy work.
+1. **Test the improvement directly.** For steering, compare the proposed recipe
+   against the strongest relevant intervention on the designated outcomes.
+   Defer secondary ablations unless needed for validity or the current decision.
+2. **Check existing evidence first.** Complete required local checks and use
+   saved data where it can change the decision before spending. Each extra
+   control or diagnostic must identify the decision it protects or changes.
+3. **Batch justified work** by model load, preserving human gates.
+
 4. **Pilot-gate anything generation-heavy.** Before scaling rollouts, run the smallest
    version that can kill the design (8 prompts × 8 rollouts) with an explicit proceed
    criterion ("≥ 6 prompts show mixed outcomes, else switch model and record the invariance
@@ -62,12 +56,10 @@ Batching grants no additional authorization.
 ## Artifact hygiene (what keeps future work zero-GPU)
 
 - **Save per-unit arrays by default** (per-pair diffs, per-prompt activations, per-rollout
-  traces), not just the mean direction. Every bootstrap, Δ-CI, and re-analysis then costs
-  nothing. This program had to queue re-extractions solely because early runs saved only
+  traces), not just the mean direction. This keeps later analysis off the GPU. This program had to queue re-extractions solely because early runs saved only
   the means.
 - **MISSING_ARTIFACTS.md ledger:** when an analysis needs an artifact that doesn't exist,
-  log it and queue regeneration into the next batched session — never silently regenerate
-  inline (conventions drift, and the pod bill grows).
+  log it. Prioritize any regeneration under the same rules and obtain authorization.
 - Pin model revisions, dataset commits, and extraction SHAs in every artifact's metadata so
   a re-run is a decision, not an archaeology project.
 
@@ -75,8 +67,8 @@ Batching grants no additional authorization.
 
 ```
 SESSION n (est. X h, model group: …)
-  keystone:      the ΔDecision-ranked item this session exists for
-  riders:        everything else needing these weights (controls, sweeps, re-extractions)
+  keystone:      the proposed advance and its comparator
+  riders:        justified additions and the decisions they protect
   pilot gates:   criterion → proceed/switch
   depends on:    data/artifacts that must exist before pod start (owner: which phase)
   saves:         per-unit arrays list (enforced)
@@ -85,9 +77,10 @@ SESSION n (est. X h, model group: …)
 
 ## Ship-blockers (for any plan document)
 
-- [ ] Zero-GPU items enumerated and scheduled before any GPU item
-- [ ] Every GPU item has the "which decision does each branch change?" line
-- [ ] Sessions grouped by loaded model; riders attached to keystones
+- [ ] Objective and expected advance clear, strongest relevant steering comparator named
+- [ ] Required local checks precede spend, branch implications stated
+- [ ] Each additional control or diagnostic has decision value, batching respects gates
+
 - [ ] Generation-heavy items have pilot gates with explicit criteria
 - [ ] Cross-session dependencies stated in the plan text
 - [ ] Per-unit artifact saving specified per task

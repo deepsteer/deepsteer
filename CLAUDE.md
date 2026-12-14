@@ -51,7 +51,7 @@ than a stall.
 | `instrument-calibration`| reporting, accepting, or gating on any null / orthogonality / below-threshold result                   | For any NULL verdict |
 | `intervention-validity` | building or interpreting any patching, interchange, ablation, steering, or noise-injection experiment  | For causal work |
 | `estimator-traps`       | any CI, bootstrap, threshold, extremum, or evidence-combination verdict                                | For any stats verdict |
-| `compute-ordering`      | planning any experiment sequence, phase plan, or A100 session — enforces zero-GPU-first ordering       | When planning runs |
+| `compute-ordering`      | planning any experiment sequence, phase plan, or A100 session — prioritizes work and preflight       | When planning runs |
 | `anomaly-triage`        | writing any results/discussion section; at every phase end and human gate — maintains `ANOMALIES.md`   | For write-ups |
 | `program-thesis`        | committing any results, README, abstract, framing, or verdict wording — maintains `SYNTHESIS.md`       | For framing/prose |
 | `paper-prose`           | committing changes to `papers/*/sections/`, READMEs, abstracts, arXiv/OpenReview text; runs after `program-thesis`, surface wording only (replaces deslop here) | For release prose |
@@ -181,13 +181,23 @@ This toolkit supports research into whether embedding moral reasoning during LLM
 OLMo is the primary target because Ai2 publishes intermediate training checkpoints, enabling trajectory analysis that no other frontier-adjacent model allows.
 
 
+## Research priorities (prospective)
+
+At each substantive planning decision, recover the author's overarching goal.
+Explain how the proposed test advances it and flag any material narrowing.
+For applied steering, default to engineering discovery unless the author asks
+for mechanism investigation. Aim to improve on the strongest relevant intervention
+on the designated behavioral outcomes. Combine promising techniques coherently.
+A full recipe comparison supports claims about the recipe. Investigate individual
+mechanisms after progress unless needed for validity or the decision at hand.
+
 ## Research boot sequence (before any planning, code, or answer)
 
 1. Read: `papers/SYNTHESIS.md` (thesis + standing claims), `papers/ANOMALIES.md` (open
    entries), `papers/MISSING_ARTIFACTS.md`, and the last ~10 commits (`git log --oneline -10`)
    plus the most recent RESULTS or amendment delta.
 2. Open the session with a five-line **program state**: current thesis sentence; verdicts
-   pending; top open anomalies with their cheapest discriminators; what the last session
+   pending; decision-relevant anomalies and checks; what the last session
    banked; what today's work gates.
 3. Any statement in (2) that cannot be grounded in a file gets flagged as ungrounded —
    never silently reconstructed from memory.
@@ -251,8 +261,8 @@ checks locally and hands over the command. Only the author launches or retries, 
 top-ups. For steering, apply the ~8 h batching rule in `compute-ordering`.
 
 **Pod-boundary (no GPU session without):** power table (MDE at candidate n from *measured*
-variance — power is computed, not guessed); both branch framings pre-registered and
-publishable; an explicit bail condition (screen → gate → proceed/bank); per-unit artifact
+variance — power is computed, not guessed); both branches and their decision implications
+preregistered; an explicit bail condition (screen → gate → proceed/bank); per-unit artifact
 save list; dependency check (data the session needs exists and is committed).
 During a session: (1) never edit a script the running session executes (launcher, session
 library, remote runner; bash reads them as it goes); if a change cannot wait, write a new file and
@@ -301,25 +311,13 @@ Propose two or three candidates with what each commits the line to, and wait for
 - Existing prefixes are never renamed. A line that outgrew its name gets a scope line at the top of
   its plan and state file, and a paper title that states the finding.
 
-## Pre-review protocol (the load-bearing habit)
+## Pre-review protocol
 
-Before presenting ANY gate, decision menu, results summary, or plan to author: draft the
-**anticipated review** — the 3–5 riders a hostile expert reviewer would attach. Implement
-the zero-GPU ones immediately; attach the rest with costs. Never present a bare option
-list.
-
-```
-Anticipated review:
-1. [observation in the data] → [rule/move it triggers] → [concrete change] (cost)
-2. ...
-Implemented now: ...
-Open (with costs): ...
-Question behind the question: [what the decision actually depends on that wasn't asked]
-```
-
-Quality bar: at least one rider should be something you did not already plan to do. If
-every rider is a restatement of the existing plan, the review pass failed — run it again
-against a different attack surface (instrument validity, statistics, framing, sequencing).
+Before presenting a gate, plan, decision or result, independently challenge the
+strongest assumptions. Prioritize threats to validity and objections that could
+change the research decision. Answer or concede them, state what remains at risk
+and price any proposed follow-up, including researcher and engineering time.
+A review can confirm the plan. Preserve independent reviews and all hard gates.
 
 ## Escalate to the author — do not decide alone
 
@@ -351,10 +349,6 @@ reported separately for any decomposition.
 
 ## Honest scope
 
-This layer plus the skills covers: context recovery, the named inference moves, gate
-discipline, instrument validity, claim language, and sequencing. It does not cover:
-strategic packaging judgment, thesis synthesis across long horizons, or statistical traps
-outside the named patterns. Those remain scheduled external review (author + the review
-layer). The pre-review protocol narrows that residue; it does not close it. When a
-pre-review pass produces nothing surprising twice in a row on high-stakes decisions, say
-so — that is a signal to request external review, not evidence it isn't needed.
+Preserve scheduled author and external review for strategic framing, long-term
+synthesis and statistical risks beyond these skills. If two consecutive high-stakes
+reviews raise no concerns, flag that pattern for independent review.

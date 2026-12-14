@@ -9,7 +9,7 @@ description: >-
   describe". Maintains SYNTHESIS.md (the program's one-paragraph positive thesis plus
   standing claims, each paired with its strongest counter-reading and the experiment that
   separates them). Enforces anchored adjectives, an intensifier ban without matching
-  controls, controls named by construction, both-branches-publishable preregistration, and a
+  controls, controls named by construction, prospective branch definitions, and a
   referee pass before any verdict ships.
 ---
 
@@ -93,11 +93,12 @@ in the queue.
 
 ## Both-branches preregistration
 
-For every pre-registered rule, write BOTH result framings *before* data, and confirm both
-are publishable. If one branch reads "uninformative," the experiment is misdesigned — fix
-the design, not the framing, before spending compute. (Pattern: "sensitivity-confirmed →
-the seven nulls are strong evidence" / "category-mismatch → the nulls are reframed, and the
-replacement instrument is X." Both branches move the program.)
+Before data, define both branches, their claim limits and the decisions they
+inform. State when uncertainty leaves a question unresolved. In engineering
+discovery, a meaningful advance, a justified change of direction or elimination
+of an unproductive approach can each be valuable. Exploratory work need not
+yield a standalone publishable mechanism. Attribute a recipe gain to the
+tested combination until evidence isolates a component.
 
 ## The referee pass (before any verdict or framing commits)
 
@@ -114,7 +115,7 @@ no answer, it becomes an ANOMALIES.md entry or a scope-limiting sentence — nev
 - [ ] No unanchored adjectives; no uncontrolled intensifiers; immutability words passed
       the intervenability check
 - [ ] Controls/metrics named by construction everywhere
-- [ ] Both branches of pending rules written and publishable
+- [ ] Both branches defined prospectively with claim limits and decision implications
 - [ ] Referee pass appended (3 objections, answered or conceded) — in the same commit as
       any RESULTS document
 - [ ] Post-hoc forks carry dated amendments + both-choice verdicts
