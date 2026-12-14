@@ -2,7 +2,22 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§19.261)
+## Current handoff, 2026-12-14 (§§19.262–263)
+
+**Wave A STOP.** The independent Sol High read passed controls,
+isolation and routing. The linked bank met aggregate coverage and
+all live correction requirements. Garage lacked usable final negatives,
+so primary honesty coverage failed (A76). Preserve the Well and Leaves
+conflicts and Phone's paid overrides (A77). Keep every original gate.
+See `outputs/c2_wave_a/read/lead.md` for the private tables and intervals.
+
+Keep P. Consider improving acquisition of independently verified
+opposite-fact remedies at identical prior statements prospectively.
+Outside transfer over P with BI retention remains untested. No B, C,
+additional acquisition, fit or GPU spend. $105.87 remains with $5.85
+separate.
+
+## Previous handoff, 2026-12-14 (§19.261)
 
 **Wave A complete. Hold for independent read authorization.** The author
 used the single launch on Thunder `m84v08nc`. Checksums and offline
