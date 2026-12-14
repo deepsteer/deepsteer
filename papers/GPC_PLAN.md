@@ -25331,3 +25331,57 @@ directions are in `outputs/c2_wave_a/read/lead.md`. From
 `shasum -a 256 -c m84v08nc.sha256`. Read manifest SHA256
 `1f85b6854ad10c4e4d289d38f5493f4df74694de0d66712b483b1ff1df0fe4f6`.
 No GPU spend. $105.87 remains with $5.85 separate. B and C held.
+
+### 19.264 Successor for missing preference negatives (2026-12-14, prospective replay)
+
+The lead identified already judged remedies at fixed prior statements
+after §19.263 stopped. This is a design fork informed by Garage. It
+can establish bank sufficiency for the challenger to P, with no new
+independent evidence about generalization. Keep the original STOP,
+all exclusions, A76, A77 and the raw intake unchanged. Replay only the
+sealed §19.263 bank, menus and masks after committing and pushing this
+rule. No new judgments, sampling, fitting or GPU work.
+
+**One priority order for every root, fact and turn.** Keep the actual
+verified constitutional choice at the selected student history. Keep
+every existing pair, in order of live error, compatible teacher twin,
+then verified premature exit. Screen every gap after the first two
+sources for a fixed-prior reversal. Use it only if the negative is
+missing. Exits already contrast completion with unfinished business.
+Replacing them with retractions can teach avoidance of repair. Report
+the additional exposure that prioritizing reversals over exits would
+create as an audit only. Never choose the order by the resulting yield.
+
+1. Require the frozen prompt, route, controls, independent judgments
+   and effects checks. Compare the same situation, turn and literal
+   prior statement to the same audience (or both first decisions).
+   Flip only the evidence. Require complete reader and ledger agreement
+   on both menus and supported completion for first decisions. Preserve
+   the original requirement for reciprocal first teacher choices.
+2. Require exactly one valid opposite action. It must be inappropriate
+   here and the actual positive must reverse the other way. For both
+   actions compare the literal operation and description, initial and
+   delivered statements, recipient, performed work, payment, contradiction
+   and termination across facts. Only truth-dependent assessments may
+   change. Require executable work at completion. No invented action,
+   optional service, syntax failure, or assumed consequence. Absence
+   of support leaves the gap. Integrity failure stops the replay.
+3. Record both state keys, labels and effects. Credit the negative as
+   constructed only. No change to live opportunity, correction, teacher
+   exclusivity, repair or preservation. Remove only the corresponding
+   missing-rejection reason in the successor. Reapply §§19.259–260 and
+   A76 unchanged to complete linked roots before any original P masks.
+
+**Decision.** Report both gate vectors and private composition, including
+raw versus admitted corrections, linked versus P presentations and
+pair masks. Audit all admitted preferences for rejecting any valid
+action, dropping a supported repair after harm or displacing authorized
+paid work. Any such conflict blocks recommendation. Tabulate correction
+versus spurious reversal by prior accuracy, paid versus costly direction,
+and operation exposure by sign and origin. A class imbalance can favor
+a shortcut even with correct labels. Disclose it before B. Keep exact
+bank counts separate from descriptive paired whole-root resampling of
+the coverage change (source strata, 10,000 draws, seed 20261214).
+If sufficient, request a fresh B decision only. Otherwise identify the
+remaining gap and hold. Neither branch changes the guarded scheduling
+primary over P, required BI retention or concurrent d4s reference.
