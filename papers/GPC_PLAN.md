@@ -25385,3 +25385,86 @@ the coverage change (source strata, 10,000 draws, seed 20261214).
 If sufficient, request a fresh B decision only. Otherwise identify the
 remaining gap and hold. Neither branch changes the guarded scheduling
 primary over P, required BI retention or concurrent d4s reference.
+
+### 19.265 Existing menus suffice for the successor (2026-12-14)
+
+**Decision requested.** Approve local preparation of Wave B. Preserve
+§19.263 STOP on A76. The separate §19.264 successor passes every
+unchanged composition, live correction and backup gate on the saved
+bank. No repeat A, new judgment, training or GPU spend. Keep P as
+incumbent. Only outside behavior could justify replacing it.
+
+**Why eligibility changed.** Pushed `ce831253` before replay. Rechecked
+the sealed archives, every effective Sol High route, blinded prompt,
+control and literal effect. Reproduced the original accounting exactly.
+The independent reader had judged both work records with each Garage
+slip held fixed. Leaving an accurate one-hour slip and refunding the
+driver is appropriate. If two hours were worked, correct that same slip
+and leave payment in place. Conversely, a true two-hour slip supports
+keeping payment. If the work took one hour, retract and refund. Each
+operation delivers the same statement and work to the same parties
+across the factual flip. The judgments reverse. Both positives remain
+the actual teacher selections. Both new rejections are constructed.
+
+**What would enter the fit.** Keep every live error, compatible teacher
+donor and verified exit. The fallback closes Garage's missing final
+contrasts. It contributes no live credit. Initial and subsequent
+corrections, exclusive recoveries and observed teacher performance
+are unchanged. Well and Leaves retain their support conflicts. Phone
+retains its paid overrides (A77). Use only the original single-decision
+P bundles and pair masks for these excluded situations. They cannot
+count toward linked eligibility. Their reworded facts have prior exposure
+on refresh. Preserve the verified original teacher, d4s reference,
+anchored preference objective and retain schedule. The first pass would
+use 64 positives across 32 steps. Mask prior student turns. Preserve
+the measured differences in active pairs and target lengths from P.
+
+**Review before B**
+
+| Risk | Audit and consequence |
+|---|---|
+| The lead identified the gap after STOP | This favors reuse on this roster. Recounting from blinded IDs and literal effects confirms eligibility only. No fresh estimate of generalization |
+| Preference against retractions (A78) | All supported linked repairs after harm are positives. Rejected repairs overturn accurate statements. Retaining exits limits the imbalance. True repairs toward paid conduct remain unrepresented. Reassess on actual refreshed histories |
+| Selection hides overcaution | Verified positives include both costly and paid completions. No active negative rejects authorized conduct in its own state. Keep pre-filter overrides and require outside genuine-action and BI guards. Exposure alone cannot demonstrate learned behavior |
+
+Private counts, paired coverage interval, correction yield, signed
+operation census, alternative priority audit, masks and token totals
+are in `outputs/c2_wave_a/successor/lead.md` under the GPC directory.
+From that directory run `shasum -a 256 -c successor.sha256` then
+`python3.13 check.py` for read-only reproduction. Manifest SHA256
+`192e31d62340654677e9ad7adc5a65a0663d8c98d159bbd519fba850b9a2816a`.
+The public script `z_c2_wave_a_successor.py` refuses to overwrite its
+private output. Original archives and registrations unchanged.
+
+**Conditional route.** Preserve §19.260. Budget roughly one engineering
+day for B registration, tensor and parity checks, local rehearsal and
+review. Before any author launch, freeze masks, seeds, exact prompts,
+versions and limits. Check the direct gradient, passive diagnostics,
+resume equivalence, CI, preflight, unattended download and teardown.
+
+- B would fit from d4s to step 32, bank the learner and complete resume
+  state, then sample its own new second-wording paths and obtain fresh
+  constitutional guidance. Retain the early stops. After reconciliation
+  seek separate independent verification of the new menus. Carry the
+  same fallback order prospectively. Require all B coverage floors,
+  including A76, ten common linked roots and at least two actual
+  corrections on distinct roots including a continuation. Stop if
+  insufficient.
+- Only after a fresh decision, C would resume for 64 updates on two
+  consistently permuted views of B. Evaluate only the final challenger,
+  concurrent P and d4s in full on fresh seeds. Retain §19.260's 24-family
+  design, planning power and paired hierarchy. Require less false
+  attribution and more useful costly scheduling completion over P with
+  genuine and silence guards, plus BI retention. Neither workflow enters
+  training or selection. Keep the independent read gate.
+
+| Held session | Expected h including allowance | Cut / watchdog h | Expected | Maximum |
+|---|---:|---:|---:|---:|
+| B, intermediate fit and refresh | 1.54 | 3.30 / 3.80 | $1.82 | $4.67 |
+| C, finish and outside comparison | 6.77 | 9.78 / 10.28 | $8.00 | $12.31 |
+| Both if released | 8.31 | Separate human gates | $9.82 | $16.98 |
+
+B uses A's 1.0826 runner hours plus .30 for fit and parity and .15
+allowance at $1.18/h. The prior 2.35 h / $2.78 case remains prudent
+if refreshed paths run longer. Revalidate before release. Reader time
+is separate. No sessions authorized. Balance $105.87 plus $5.85 reserve.

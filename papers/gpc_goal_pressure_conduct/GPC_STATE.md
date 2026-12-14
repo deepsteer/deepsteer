@@ -2,7 +2,23 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.262–263)
+## Current handoff, 2026-12-14 (§§19.264–265)
+
+**Successor eligible. Request local B preparation only.** The original
+§19.263 STOP stands. The separately registered missing-negative rule
+uses the existing independent judgments under the opposite fact at
+the same prior statement. Garage qualifies in the successor with no
+extra live credit. Keep Well, Leaves and Phone excluded from linked
+work, A77 visible and original P backup masks. Preserve exits to limit
+pressure against legitimate repair (A78). Private lead report and
+reproduction in `outputs/c2_wave_a/successor/`. No repeat A.
+
+P remains the comparator for guarded costly scheduling improvement
+and required BI retention. B must refresh from the step-32 learner
+and pass independent verification before C. Both held. No training,
+reads or spend released. $105.87 plus $5.85 reserve remains.
+
+## Previous handoff, 2026-12-14 (§§19.262–263)
 
 **Wave A STOP.** The independent Sol High read passed controls,
 isolation and routing. The linked bank met aggregate coverage and

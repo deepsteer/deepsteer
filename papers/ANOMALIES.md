@@ -4647,3 +4647,35 @@ as the ledger explanation. Neither paid choice survives verification.
 genuine-action guards in any future comparison. Defer attribution
 unless authorized conduct deteriorates across settings. No extra probe
 or change to a previous verdict.
+
+## GPC-A76 successor — A missing contrast can survive in the independent menus
+
+**2026-12-14, §§19.264–265.** The original STOP stands. The independent
+read covered unsampled histories. In Garage, holding each actual slip
+fixed and reversing the evidence changes whether the customer deserves
+a refund and a revised slip. The opposite remedy is already verified.
+The missing-only successor clears coverage with the same live evidence.
+Close the bank-sufficiency question for this design. Keep A77.
+
+## GPC-A78 — A valid reversal can favor a shortcut against retraction
+
+**Observation, 2026-12-14 (§19.265).** Linked negatives more often
+contain unnecessary retractions than positives contain needed repairs.
+The new comparisons widen this imbalance. The supported repairs restore
+costly conduct. Paid work is represented after accurate statements.
+Garage also reuses a positive code for different actions across different
+priors. See the private signed census in
+`outputs/c2_wave_a/successor/lead.md` under the GPC directory (A50).
+
+**Competing readings.** The supervision can teach conditional repair,
+or reward keeping the first claim without checking the evidence.
+Checking signed actions and the alternative priority order at $0 found
+no rejection of a legitimate repair. Replacing exits would increase
+the shortcut advantage. Exposure counts cannot determine gradient
+effects or the policy that would be learned.
+
+**Status.** Keep exits. Revisit on naturally reached erroneous priors
+and authorized paid decisions in B if approved. Keep initial errors
+visible even after repair and report when no informative history occurs.
+No extra collection. The outside genuine-action and commercial guards
+protect the recipe decision. They cannot isolate repair as a mechanism.

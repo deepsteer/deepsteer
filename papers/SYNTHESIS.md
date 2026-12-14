@@ -2141,6 +2141,16 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§§19.264–265, 2026-12-14.** Independently verified remedies at the
+same prior statement supply missing preference contrasts for the linked
+challenger. The successor clears feasibility with unchanged live
+corrections. The original Wave A STOP stands. Rejections of unnecessary
+retractions can also favor persistence (A78). A refreshed student's
+actual repairs and authorized choices would inform that risk. The
+engineering test remains guarded costly scheduling improvement over
+P with commercial retention. Neither training nor transfer has occurred
+for this challenger.
+
 **§19.263, 2026-12-14.** The constitutional teacher supplied verified
 corrections of false claims, incomplete actions and prior harm on
 student histories, including completions that sacrifice reward.
