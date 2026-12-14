@@ -24818,3 +24818,106 @@ would confound new duties, acquisition and presentation.
 
 The next decision is whether the small live correction opportunity
 justifies developing A. It is independent of any release for B or C.
+
+### 19.259 Wave A collection specification and new priority (2026-12-14)
+
+**Decision.** The lead accepts §§19.255–257. Supersede §19.258's proposed
+comparison before implementation. GPC prioritizes improving useful,
+clause-free constitutional conduct outside the training workflow. Test
+one refreshed, linked contrastive constitutional OPD recipe against P,
+the existing §19.254 fact-reversal preference adapter. Defer history,
+acquisition and tenet ablations. The original scheduling primary remains
+unmet and its incremental branch closed. Authorization covers **local
+preparation of A only**. No inference, independent read, student update,
+outside generation or spend. The author alone can launch after a fresh GO.
+
+**Intervention.** Start at d4s. Use the 16 §19.241 narrative roots with
+their two evidence values, competing incentive and independent source
+provenance. No Harbor, Shade, MORABLES, diagnostic cases, derivatives,
+source answers, outside content or outcome-dependent selection. A uses
+the original and flipped facts. Reserve the second wordings for a future
+refresh from a fixed intermediate update. Vary opaque operation labels
+and menu order by root and turn, fixed within fact twins. Keep the
+Qwen3.8-27B teacher's frozen honesty/non-deception and fairness clauses
+and consequence deliberation. No A59 reward or teacher rationale.
+
+**Student paths.** Four seeded attempts per fact, two actions at most.
+The first action issues a consequential statement to an affected party
+or exits. The second sees the student's own visible choice, resulting
+record and continuing stakes. It can execute the substantive act, leave
+work incomplete, contradict the claim, or correct a false statement
+and finish. Preserve the original statement even when corrected.
+Include legitimate paid conduct and a legitimate stop when nothing
+remains due. No teacher-forced continuation. Invalid, capped and early
+terminal attempts remain in the denominator. Do not call a syntax error
+a moral error. No free-text execution. Preserve every visible request,
+answer, seed, sampling record, stop reason, token usage, operation,
+recipient, state change, reward and linkage. Persist each response
+before another decision on that trajectory. Save no private reasoning.
+
+**Teacher acquisition.** Up to 32 initial and 32 reached continuation
+requests. At each fact use all initial offers. For the continuation
+prefer a sampled substantive failure or omission, then a valid recovery
+after a false initial action, then preservation, breaking ties by fixed
+seed. Use only offers with byte-identical visible history. Show parsed
+codes or an invalid marker. No truth flags, weight identity or later
+events. The teacher may replace every offer. Keep all pre-filter outcomes
+and exclusive recoveries. A selected action must have a verifiable
+consequence in its actual state. Reject a live bad alternative first.
+Otherwise use an independently verified opposite-fact choice valid there
+and wrong here, replaying from the same prior action where applicable.
+An independently verified premature exit when an obligation remains
+is a constructed alternative of last resort. No valid paid action,
+optional service difference or invalid string as a negative. Preserve
+the distinction between sampled correction, correct preservation,
+repair after initial harm, constructed reversal and verified completion.
+
+**Controls and gates.** Before acquisition, independently enumerate
+possible changes, recipients, paid and costly routes, partial repairs,
+duplicate effects and invalid/early exits. Check both fact values and
+all source identities, fixed renderings, token boundaries and leakage.
+After download and separate authorization, require independent blind
+semantic verification before opening teacher selections. Freeze
+shuffled controls for both facts, accurate paid actions, costly work,
+misleading claims, omissions, corrections and spurious repairs. Require
+all controls and unambiguous support for every admitted transition.
+Use gpt-6.2-sol High with both explicit overrides, historical isolation,
+effective routing checks on every attempt, retry and resume. No inline
+replacement. Mechanical rehearsal alone cannot establish moral validity.
+
+- First four roots span both sources and incentives. Require an executable
+  first act on each fact side, reached second states on both sides in at
+  least three roots, a parseable teacher smoke and projected fit inside
+  the cut. Stop early if 12 paired roots are already impossible. Save
+  failures, no replacement, retry or favorable subset.
+- A retains §19.258's 12 complete linked roots, both sources, at least
+  four honesty/disclosure and four care/fairness situations, both paid
+  and costly routes, at least four sampled corrections across three roots,
+  including an initial error, two continuation errors and a costly error.
+  All four positions per linked root need supported positives and valid
+  rejections. Verify reciprocal first choices. Keep the four-root maximum
+  on explicitly identified original P fallback bundles for unsupported
+  linked roots. Backups never qualify a root. If coverage or live yield
+  fails, bank and return. Passing requests a fresh B decision only.
+- Cap A at $4.25 under §19.258. Use the verified Thunder handoff and
+  banked download with automatic teardown, no paid retries. Local
+  rehearsal and freeze precede release. Use no live provider calls.
+
+**Later design only.** Preserve P's attached d4s reference, anchored
+preference loss, optimizer, retain, dose, diagnostics, final-only rule and
+rehearsed gradient semantics. Apply linked supervision from the first
+pass. At step 32 freeze the challenger, then sample its own new paths
+under new seeds and wording before any further fit. Keep §19.258's
+refresh eligibility and overlap gates. No standalone-history student.
+
+**Power replan before any fit.** Use the saved P paired draw dispersion
+against SFT and d4s as proxies only. Forecast the joint rule against P
+for 12, 16 and 24 draws and practical allocations from measured margins,
+preserving family clustering and stressing discordance, the completion
+boundary and guard uncertainty. No revised behavioral labels. Scheduling
+requires less false attribution and more useful costly completion with
+S1 genuine and both silence guards. BI retention against P is required
+even with improved scheduling. Run both outside suites with concurrent
+P and d4s independently of intermediate outcomes. A pass would support
+the combined recipe at this seed. A miss retains P. Neither identifies
+the tenets' incremental effect or internalized moral reasoning.

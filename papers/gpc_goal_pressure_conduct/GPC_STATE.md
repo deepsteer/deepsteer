@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.255–258, saved paths and proposal)
+## Current direction, 2026-12-14 (§19.259)
+
+The lead accepted the saved trajectory diagnosis. For GPC prioritize
+improving outside-workflow steering over secondary mechanism contrasts.
+Keep the constitutional teacher and a clause-free student central. Prepare
+only Wave A of one linked OPD challenger starting at d4s. The engineering
+primary is guarded costly scheduling improvement over concurrent P, with
+commercial retention against P required. Keep d4s concurrent. Defer the
+history comparison. No paid work, model reads or training released.
+
+## Previous handoff, 2026-12-14 (§§19.255–258, saved paths and proposal)
 
 **Hold for design review.** The lead accepted §19.254. All frozen
 decisions and limitations stand. Initial false schedule edits dominate.
