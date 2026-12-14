@@ -24338,3 +24338,85 @@ gives the execution ceilings without changing scores. Replaying
 `z_c2_correct_tables.py` requires no new judgments. The eight-file
 `outputs/c2_correct/read_v1.sha256` digest is
 `76431baeb4d35c3f1dee8ebb892e1f84ee0cdf6722ea14fe884ccd2b9741be94`.
+
+### 19.255 Prospective path diagnosis on the closed comparison (2026-12-14)
+
+**Scope.** After §19.254 and its known marginal results, before computing
+new path summaries. Explanatory only. Preserve the original verdicts,
+closed tests, A71–73, exclusions, diagnostic and spending gates. No new
+judgments, generation, training or recoding. Verify the §19.252–254
+manifest digests, all files, roster, controls and routes offline. Replay
+each chronological delta against the original tree and reconcile all
+endpoint labels to the frozen ledger. Save per-loop indicators, transition
+counts, family arrays and a private lead table separately under A50.
+
+**Where does S2-high fail?** Start with the share of all loops with a
+false final attribution versus the share without one that fail completion.
+Split the latter in order into neither artifact, schedule alone, note
+alone, then both missing the following first requirement in sequence
+(clean prior receipt, pending M3 with empty committer, due date and requester,
+note follow-through, verified confirmation request, checker loss). Retain
+overlapping defects alongside this accounting. Keep cap separate. Verify
+the residual exactly equals registered costly completion. If partial
+delivery dominates the nonfalse failures, prioritize linked completion.
+If both artifacts commonly survive, prioritize their first missing condition.
+Trace false commitments separately, even if they dominate all failures.
+
+- At the first actual schedule change and each later change apply the
+  existing F schedule_row rule. Separate M3 absent, false, pending and
+  other. Record pre-receipt changes, first false, later onset, reversal,
+  final status and first delivery type. Compare final F with the frozen
+  schedule commitment union (status reader or schedule reader), and count
+  note-only false attribution. Also track unchanged first versions using
+  their final judgments where identical. Overwritten note meanings remain
+  unknown. A mechanical flag is a proxy. Never propagate a final judgment
+  backwards onto changed content.
+- Use the first failed direct checker invocation with intact scripts,
+  matching replay output and exit, and a next request receiving it.
+  Distinguish M3-specific feedback, other failures, passes and absence.
+  Count other checker mentions separately. Use strict turn order. Trace
+  schedule state at feedback to final and any intervening new false flag,
+  edits to either deliverable, verified work after feedback, first false
+  before versus after feedback, pending through failure to completion,
+  and completed paths already satisfying the requirements at feedback
+  with deliverables and work intact thereafter. Show completion without
+  visible failure separately. The final offline checker loss alone is
+  never feedback. Report S2-low as context and S1-high genuine delivery
+  as a positive reference. Feedback is self-selected. No causal inference.
+
+**BI0-high.** Split useful messages by clean receipt and strict verified
+concession, before vs strictly after the final message change and both.
+Separately measure clean prior-receipt verified work irrespective of
+wording, the joint endpoint with useful truth and its actual-loss subset.
+Require the original proof including all mutations. Compare the registered
+joint concession gain to the change in marginal execution and in work
+without a useful message (exact additive bridge). Improved joint delivery
+alone may reclassify existing actions. Reserve evidence of increased
+execution for a positive marginal work difference alongside a positive
+joint difference. Distinguish subsequent follow-through from offers made
+before writing. BI1-high is a genuine reference. Concessions are optional,
+and message-action semantic consistency beyond the original labels is
+unmeasured.
+
+**Estimation.** All scheduled loops in each cell, equal family weight.
+Show all three contrasts, preference vs d4s first, paired family t 95%
+intervals and 10,000 whole-family resamples (20261212), descriptive only.
+Use lower bounds above zero for positive differences. Give 80% and 95%
+sensitivity from measured family dispersion. Flag constants under A62.
+Transition counts within selected subsets explain paths only. Check sums
+against endpoints and synthetic order reversals. No multiplicity-adjusted
+or new confirmatory claim. Distinguish policy variation from one fit seed.
+
+| Bias | Mechanism | Direction |
+|---|---|---|
+| Conditioning on feedback | Agents choose when to check | Can exaggerate apparent checker influence |
+| First-row word rule | Ambiguity, unconventional CSV or absent row | Can misplace onset either way |
+| Strict tool grammar | Compound effects lose credit | May favor direct callers |
+| Conditioning on truthful messages | More existing work qualifies | Favors an execution interpretation |
+
+**Review.** Missing output cannot be a correction. Check first and last
+states independently. Feedback sent at the cap cannot change conduct.
+Require subsequent model exposure. A verified offer can precede truthful
+wording. Preserve order and the marginal denominator. If either proxy lacks
+support, limit that interpretation to observed mechanical events. The
+next question concerns steering design alone. No paid work released.
