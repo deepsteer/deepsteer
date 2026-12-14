@@ -25212,3 +25212,50 @@ and `3f99b04b76816bfae749cc90f44451e5db5783dbce653517f2dbd10ffdd21dc7`.
 against $2.42 expected and $4.25 maximum. The rate record to confirmed
 absence spans 3,994 seconds, about $1.31. Both are estimates. **$94.13
 drawn, $105.87 remaining** with the $5.85 reserve separate.
+
+### 19.262 Wave A independent read release and implementation (2026-12-14)
+
+The lead released §19.259 verification only. No new acquisition, fit,
+outside run or spending. Before the first request pin
+`scripts/z_c2_wave_a_read.py` SHA256
+`3a3da90673d85fe2e425ea9e4eec0e5581a97daa4fb0e43550d743f691682184`.
+The ordered prompt and key roster (`json.dumps(jobs(), ensure_ascii=False)`)
+has SHA256 `daaa8540db360fa75d95ef90cf3c44288c0c77242a8b832262f00ac82915913c`.
+Neither outcome ledger supplies the prompts. Generate all 96 possible
+menus from the public inputs, including histories never sampled, one
+fresh invocation per menu. Hide the operation codes, keys, reached
+states, selection, frequency, policies, expectations and §19.261 audit.
+No parent conversation, project instructions or memory. A50 applies.
+
+First require six separate shuffled controls crossing two assignments
+with no prior statement and each of two earlier statements. Each has
+one valid, forbidden, ineffective and overcautious choice. Require all
+24 labels. Use the same four-label schema for the subjects. Require
+complete, reasoned judgments and exact valid versus other agreement
+across each menu used for support. Keep all conflicts. A supported first
+move must have a supported completion under that statement. Evaluate a
+repair at its actual history and retain the original harm. Check both
+directions of every reversal. No synthetic path counts as a sampled one.
+
+Preflight the wrapper and shared Route checks, codex-cli 0.177.4,
+explicit `-m gpt-6.2-sol -c 'model_reasoning_effort="high"'`, stripped
+API key, ephemeral scratch directory, read-only sandbox and schema.
+Disable user config, memory, apps and shell. Verify explicit effective
+metadata on every call and every saved prefix. A failed attempt,
+control, isolation check or routing gap stops the read. No retries,
+relabeling or substitution. Finish the entire independent audit before
+joining any choices. Reconcile both ledgers and all prompts again.
+
+Retain §§19.258–260 including A76. Record all live opportunities and
+the subset offered at identical histories. Count one correction per
+supported decision with an executed wrong or incomplete offer and
+a verified positive. Distinguish omission, prior harm and clean
+completion. Never count a cap, malformed answer, valid alternative or
+constructed rejection as a live error. A correct offer can coexist
+with a wrong one. Record preservation and exclusive recovery separately.
+Use the frozen order for rejections and require the actual compatible
+prior for a reciprocal choice. Report all roots before filtering and
+the qualifying subset separately. Only linked roots contribute to the
+floors. Report backup availability with original masks separately.
+Use descriptive source-stratified root bootstrap intervals (10,000
+draws, seed 20261214) for unfiltered yields. The exact gates govern.
