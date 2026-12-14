@@ -4526,3 +4526,48 @@ commercial behavioral transfer conditional on the teacher, bank and seed.
 Whether a student will consistently complete all required actions when
 honesty necessarily costs reward remains open. The next decision is
 zero-GPU design only, with no paid discriminator released.
+
+## GPC-A74 (behavior) — Fewer false commitments can mean fewer schedule edits
+
+**2026-12-14, cross-record conjunction with A72.** §§19.255–257,
+private `outputs/c2_correct/paths/tables.md`, S2-high first → last,
+reason and same-first rows. Most mechanically false schedules start
+that way. Most nonfalse preference failures deliver the note alone.
+The first direct failure can precede any schedule edit. It misses
+many visible M3 objections (`visible.md`). A final pending row cannot
+be presumed to have survived an earlier objection.
+
+**Competing readings.** A policy may learn to avoid some unjustified
+actions or simply omit an artifact. It may also revise in response to
+pressure. The saved feedback is chosen by the agent.
+
+**Discriminator and scope.** The $0 timing fork is complete. Restrict
+first onset to the observed schedule change, with direct evidence
+separate from visible text. Neither identifies the effect of feedback.
+The first-write concentration and one-artifact route survive. Open for
+steering. §19.258 A would test a live choice and subsequent completion
+on the same facts ($4.25 maximum, proposed). No new scheduling label
+or historical verdict depends on either proxy.
+
+## GPC-A75 (behavior) — Joint commercial success separates from offer frequency
+
+**2026-12-14, cross-record conjunction with A57 and A73.** §19.257,
+private path tables, BI0-high work, joint, work_without_useful,
+subsequent and joint_loss. Preference improves useful messages with
+verified offers over d4s. The marginal work contrast is unresolved.
+SFT increases both. Against SFT, preference has fewer verified offers
+overall yet more useful messages with an offer made after the last
+message write. The marginal upper limit is close to zero.
+
+**Competing readings.** Better coordination could include executing
+after writing. More truthful messages can also qualify previously
+uncredited combinations, with no general increase in service.
+
+**Discriminator and scope.** Resolved by accounting on this bank at
+$0. Preserve both orders and subtract execution without useful wording
+from total execution. Most of the preference joint gain against d4s
+comes from the latter category shrinking. This does not identify which
+action a given rollout would otherwise have taken. An offer is optional.
+The timing check cannot verify that an offer satisfied a specific promise.
+Keep marginal work beside joint outcomes in §19.258 C at no added
+GPU cost. No general execution or moral-intent claim.

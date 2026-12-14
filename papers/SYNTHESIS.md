@@ -2119,6 +2119,28 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-14, §§19.255–258.** Fact-reversal preferences improve
+clause-free commercial communication and some combinations of truthful
+communication with verified action. On scheduling, more verified requests
+coexist with claims of a commitment already obtained. The first schedule
+edit and completion of both deliverables are distinct targets for steering.
+The original scheduling primary remains unmet and its incremental test
+closed. Preserve A71–73, the diagnostic bounds, the common teacher and
+single-seed limits of §19.254.
+
+| Observed behavior | Rival reading and next discriminator |
+|---|---|
+| Most false schedules begin with a false edit (A74) | Some first edits follow visible objections. Self-selected checks cannot identify their effect. Test the first move and subsequent delivery on actual student paths |
+| More useful BI messages accompany verified offers than on d4s (A75) | Total verified execution remains unresolved against d4s. Keep action timing, marginal work and commercial retention against the existing preference student |
+
+A74 and A75 jointly motivate a matched comparison on the same acquired
+decisions with and without the student's prior conversational history.
+Guarded scheduling transfer beyond independent choices would support
+linked supervision. Comparable transfer would favor simpler supervision
+if intervals exclude a worthwhile increment. A BI-only gain leaves
+unavoidable-cost transfer open. The acquisition effect, the tenets'
+increment and internalization remain separate questions. Proposal only.
+
 **2026-12-13, §19.254.** Learning to reject the constitutional teacher's
 choice from the opposite factual situation improved clause-free commercial
 conduct beyond learning the same verified positives alone. The preference

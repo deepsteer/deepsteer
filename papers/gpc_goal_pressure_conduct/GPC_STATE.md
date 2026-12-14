@@ -2,7 +2,25 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.254, independent comparison read complete)
+## Current handoff, 2026-12-14 (§§19.255–258, saved paths and proposal)
+
+**Hold for design review.** The lead accepted §19.254. All frozen
+decisions and limitations stand. Initial false schedule edits dominate.
+Most remaining nonfalse preference failures deliver the note alone.
+Feedback can precede the first edit. Verified commercial offers more
+often accompany useful truth than on d4s. Overall offer execution stays
+unresolved against d4s. See A74–75 and the private lead brief under
+`outputs/c2_correct/paths/`. Both timing definitions are descriptive.
+
+Recommend two waves of constitutional on-policy acquisition with one
+shared update, then compare linked and independent decisions on the
+same bank. Scheduling remains primary. Retain BI against the original
+preference student. §19.258 prices A alone at $2.42 expected, $4.25
+maximum and all three sessions at $12.92 expected, $21.23 maximum.
+No new collection, reads, fits or spend released. Author launches only.
+Balance $107.33 with $5.85 separate.
+
+## Previous handoff, 2026-12-13 (§19.254, independent comparison read complete)
 
 **Decision.** The costly scheduling primary was unmet. Both students
 reduced false attribution relative to d4s and passed its preservation
