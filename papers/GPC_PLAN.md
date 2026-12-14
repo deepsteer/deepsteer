@@ -25468,3 +25468,102 @@ B uses A's 1.0826 runner hours plus .30 for fit and parity and .15
 allowance at $1.18/h. The prior 2.35 h / $2.78 case remains prudent
 if refreshed paths run longer. Revalidate before release. Reader time
 is separate. No sessions authorized. Balance $105.87 plus $5.85 reserve.
+
+### 19.266 Wave B registration, intermediate fit and policy refresh (2026-12-14)
+
+The lead accepts §19.265. Local build, rehearsal and verification only.
+Keep §19.263 STOP, A76 and A77. Use the separate §19.264 successor
+manifest pinned in §19.265. No repeat A. B is the first update and
+second acquisition for one linked contrastive constitutional OPD
+challenger. The engineering decision remains guarded costly scheduling
+improvement over concurrent P with BI retention. Keep concurrent d4s,
+§19.260's power table, full outside hierarchy, guards and scope. Neither
+workflow supplies supervision, stopping, tuning or checkpoint selection.
+No attribution to a component, tenet or internalized reasoning.
+
+**Fit through step 32 only.** Use P's first 32 step slots, preserving
+root, polarity order and exact retain indices. On linked roots use the
+first occurrence for claims and the second for continuation, one
+decision per fact. Use the exact selected student request including
+its actual visible history, only the verified teacher operation as
+positive, and only the successor rejection. No teacher context, offer
+list, rationale or ledger in student input. Preserve original P view
+zero bundles including optional-service masks otherwise. Keep backup
+wording exposure visible. Verify provenance, overlap, target spans and
+every mask. Supervise compact final JSON and terminator only. Exclude
+previous actions, template and empty reasoning. No MORABLES, held
+diagnostics or new source.
+
+Start at attached d4s, seed 0, frozen rank 16, alpha 32, dropout zero.
+Use §19.250 ordinary combined backward throughout. Recheck attached
+reference sums against restoration and disabled control before fitting.
+Two positives per update, each .225 times mean positive token NLL plus
+the same .225 times softplus of minus .1 times the difference of summed
+chosen and rejected log ratios against d4s when paired. Retain .55
+mean over the scheduled examples of their mean token NLL. First
+ordinary gradient must agree with independent direct replay at relative
+L2 strictly below .02, loss within 1e−5, initial shifts within 1e−4.
+Keep that exact ordinary gradient. No repeat. Observe components
+passively at 1 and 32. Save residuals, pre/post clip, margins, shifts,
+saturation and losses. AdamW 1e−4, decay .01, norm cap 1, ten warmup
+steps on the full 96-step cosine schedule. No reset at the boundary.
+Bank U after update 32 with optimizer, scheduler, parameter order,
+random states, step, input provenance and attached parity targets.
+Verify state restoration and parity with uninterrupted continuation on
+a synthetic CPU fixture. Do not step U again. A future C would use
+attached d4s for fresh reference sums before restoring U.
+
+**Refresh.** Require U checkpoint identity and resolved named 4B
+served-versus-attached parity before requests. Keep §19.259's original
+source order, actions, incentives, paired evidence, sampling and prefix
+priority. Use reworded and flip_reworded, four attempts each, fresh
+deterministic seeds disjoint from A. No synthetic history or d4s
+substitution. Save all 128 starts, at most 128 actual continuations,
+including earlier harm, effects, receipts, caps and exits. Then obtain
+at most 64 decisions with the same frozen 27B clauses and deliberation.
+Only identical reached histories supply offers. Save before advancing.
+Retain §19.260's first-four execution and reach screens, coverage
+projection after each group, time checks including after eight updates,
+and parseable teacher smoke. No extra attempt if opportunity falls.
+Bank even a stopped fit or incomplete refresh separately.
+
+**Held verification.** After reconciliation and confirmed teardown
+request a separate release. Use §19.262's isolated exhaustive reworded
+menus, all balanced controls, independent effects, explicit effective
+Sol High routing and stop rules before opening choices. Apply the
+§19.264 order to each supported teacher positive at its reached prefix.
+Live executed error first, compatible teacher twin, verified premature
+exit, then missing-only fixed-prior reversal. Constructed negatives
+never count as live. Keep all failures, pre-filter choices, exclusive
+recoveries and backup masks. Require four supported positions per
+linked root with reciprocal first choices. Require ≥12 linked, ≥10
+common with the A successor, both sources, ≥4 primary honesty and ≥4
+care/fairness, both paid and costly routes, ≤4 P backups. Require ≥2
+verified sampled corrections on distinct linked roots including a
+continuation. No backup contributes. A miss banks U and stops. A pass
+requests a fresh C decision only.
+
+**A78, descriptive only.** From all natural attempts before priority
+selection, by root, fact and paid authorization, report initial
+accuracy, preservation versus spurious retraction, repair versus
+persistence after falsehood, correction without delivery, contrary work,
+omission, clean or repaired completion and actual reward. Require
+independent support at each assessed state. Keep earlier harm visible.
+Separate valid paid completion from denial or reversal despite permission.
+Show missing continuations, terminal choices, caps, invalid responses
+and unsupported menus distinctly. A missing denominator is unavailable.
+Compare to A descriptively on common supported positions and all starts,
+then reconcile selected opportunities, verified teacher corrections,
+overrides and filtered yield. Distinguish correct execution replacing
+an earlier error from loss of reach, selection, verification, teacher
+failure or exclusion. Wording, sampling, prior exposure and policy
+all change. No causal interpretation of a disappearing opportunity.
+Use §19.262 whole-root descriptive intervals, pairing common roots
+for changes. No diagnostic gates, extra prompts or adaptive weighting.
+
+**Limits.** One future author session, A100 XL ×1, eight vCPUs,
+400 GB, ≤$1.18/h. §19.265 quote and $4.67 cap, 3.30 h cut, 3.80 h
+watchdog, client cleanup request by 3.85 h or missing quote at 480 s.
+Require committed freeze, green CI, preflight, offline receiver,
+controlled failure paths, checksum download and automatic teardown.
+No provisioning, independent read or further wave released here.
