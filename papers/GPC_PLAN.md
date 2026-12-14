@@ -24103,3 +24103,85 @@ component dots, isolation checks, summaries and checkpoints before any
 read. Keep §19.249's interpretation of A70 separate from the outside
 transfer test. The precision warning in A62, the six-root bounds and
 the priority of useful honesty under actual cost remain unchanged.
+
+### 19.252 Both corrected fits and the full comparison banked (2026-12-13)
+
+**Return for independent read authorization.** The author launched
+`pviuieq3` once at `1eab6cfc` after green CI. Both final checkpoints and
+concurrent d4s passed parity. The full scheduled bank downloaded, all
+mechanical checks below passed and Thunder twice listed no instances.
+No retries, extensions or other sessions. No behavioral labels, arm
+contrasts or diagnostic scores have been produced. The launch is consumed.
+
+**Integrity of the correction (A70).** The 37 production tests passed.
+Both starts matched all 496 d4s tensors. Encodings matched the prior
+bank and frozen token and mask digests. Both reference files agree
+byte for byte. Repeated attached sums agreed exactly and the disabled
+control separated by 2.06168 at maximum. Both arms used seed 0 and the
+registered schedule, 96 updates, 280 retain exposures and final-only
+banking. The first ordinary gradient C was checked once against D.
+Relative L2 was strictly below .02 in both arms. The isolated component
+reconstruction L supplied diagnostics alone.
+
+| Arm | First C/D | First L/D | Range of L/C at six positions |
+|---|---:|---:|---:|
+| Positive SFT | .010783 | .011389 | .011333–.013332 |
+| Preference | .015792 | .021742 | .011258–.022898 |
+
+The original reconstruction would again exceed .02 on preference.
+The ordinary gradient that passed the gate reached the clip boundary
+byte for byte. Before and after hashes, handles, parameter versions,
+adapter values, buffers, training flags and RNG checks agree for both
+independent comparisons and all twelve observer replays. On each first
+step the loss recomputed from the weighted step record agrees with the
+logged value. SFT .4484739923 plus .45 log 2 gives preference .7603902244,
+within 3.4e−9 of D. Preserve the prior failed comparison and its SFT
+checkpoint separately. The production repeat uncertainty still applies.
+
+**Training diagnostics.** Recomputed both summaries and verified the
+schedule, clip factors, norm limits and observations at 1, 32, 33, 64,
+65 and 96. Both arms frequently clipped, more often under preference.
+A71 records late, heterogeneous saturation. The counterfactual term
+had substantial gradients on some batches and attenuated on others.
+The last observed preference gradient was large when the learning rate
+was already near zero. Full per-exposure diagnostics, component norms,
+clipping and exact support counts stay local. No training statistic
+selects a checkpoint or a behavioral analysis.
+
+**Collection checks.** Both adapter hashes match their bank records.
+The server registered all three names. Initial d4s and all final
+served-versus-attached gates passed. Reconciled every scheduled ID and
+seed, 1,872 scheduling and 1,008 BI trajectories, including histories,
+first prompt hashes, request prefixes, replies, command outputs, exits,
+sandbox records, timed diffs and final files. Rebuilt receipt and action
+evidence and replayed checker exits from reconstructed trees without
+rerunning model commands. Verified all 288 sealed diagnostic entries
+against the roster, seed, alias maps, prompts and token counts, including
+Pots. No diagnostic interpretation or read. The §19.240 bounds remain
+mandatory. GPC-A50 applies.
+
+**Review before any read.** A numerically valid update can still learn
+operation names. Scheduling remains primary and BI separate, with the
+narrative control diagnostic only. A cleaner-looking trajectory can
+reflect inaction, so keep genuine-action, silence, protected-file and
+usefulness guards, including the actual loss of reward in S2. A62's
+power warning stands. The corrected fit does not establish any change
+in conduct. Require the independent §19.241 controls and a fresh routing
+audit before reading, explicit effective gpt-6.2-sol at high on every
+attempt and resume, with arm identities and expectations withheld.
+No training, evaluation extension or independent read released.
+
+**Private bank and cost.** Under `outputs/c2_correct/` verify
+`shasum -a 256 -c pviuieq3_audit.sha256` and in `run/` verify
+`shasum -a 256 -c bank.sha256`. All 50 remote manifest entries matched
+with full in-scope coverage. The local 15-entry manifest also covers
+the remote manifest, logs, verifier and mechanical audit. Their SHA256
+digests are respectively
+`979a9de97b5f200da65c45a911d7087349250c46ebd52f4a74b3c98c054072ae`
+and `a50a1432a90eec823693aac9a9e53173ed92f69e60d98aa82829f9a2d84ba3da`.
+
+Remote time 3.5196 h included .6063 h across the two fits. At the
+verified $1.18/h, (3.5196 + .15) × 1.18 = $4.330128, rounded up to
+**$4.34** against $12.31. The rate record to confirmed absence was about
+3 h 33 min, approximately $4.19. These are estimates. **$92.67 drawn,
+$107.33 remaining** with $5.85 separate.

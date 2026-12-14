@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§§19.250–251, corrected comparison prepared)
+## Current handoff, 2026-12-13 (§19.252, corrected comparison banked, read held)
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -37,7 +37,7 @@ on securement (GPC-A66). The original diagnostic failed. Keep Pots unscorable
 and bound its full possible contribution under §19.240. No repair or rerun.
 Private eligibility, opportunity and dose tables in `outputs/c2_expand/read/lead.md`.
 
-The held comparison starts from d4s on 16 situations. Both arms learn the
+The comparison starts from d4s on 16 situations. Both arms learn the
 constitutional positives with identical retain. Only preference rejects an
 independently verified opposite-fact choice with matched service cost. Diagnostic
 outcomes cannot select a checkpoint or dose. Scheduling remains the costly primary
@@ -60,15 +60,17 @@ batch every preference reconstruction/direct comparison exceeded .02 and
 every ordinary/direct comparison passed. Streaming split reproduced the
 discrepancy. The largest BF16 repeat difference was .015473. Caching SFT
 rejections did not consistently reduce error. Both observer replays restored
-ordinary gradients byte for byte. See §19.249 and A70. The lead approved
-§19.250 prospectively. Retrain both from d4s using the actual checked first
-gradient, ordinary backward throughout and isolated component diagnostics.
-One author launch conditional on freeze, regressions, full rehearsal, green
-CI and preflight. The §19.251 build passed both synthetic fits and the
-complete scripted rehearsal. Use `runpod/launch_c2_correct.sh` once after
-green CI and preflight. Preserve `outputs/c2_correct/run/` separately.
-$6.83 expected, $12.31 maximum. No retries or independent reads.
-The gradient diagnostic cost $0.39 estimated. $111.67 remains with $5.85 separate.
+ordinary gradients byte for byte. See §19.249 and A70.
+
+The author used the single §§19.250–251 corrected launch on Thunder `pviuieq3`.
+Both fits passed the .02 gate, preserved the checked first gradient and banked
+96-step finals. All 12 observer records reconciled. Interpret clipping and late
+saturation under A71. All serving gates, 50 download hashes, 2,880 outside
+trajectories and 288 sealed diagnostic records reconciled under §19.252.
+Thunder teardown confirmed. Preserve `outputs/c2_correct/run/` separately.
+Return for authorization of the independent blinded read, including the
+routing audit and controls. No outcomes scored, no retry or extension.
+Estimated charge $4.34. $107.33 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)
 

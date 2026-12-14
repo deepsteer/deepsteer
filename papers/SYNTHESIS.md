@@ -2225,6 +2225,14 @@ synthetic fits reproduced the ordinary-only clipping records and final
 adapter tensors in both arms. The production gate remains decisive.
 No new evidence of transfer follows from rehearsal.
 
+**§19.252, comparison collected.** The prospective change preserved
+the checked ordinary gradient up to clipping in both arms. Preference
+passed at .015792 against independent differentiation while its separate
+reconstruction gave .021742. Both students completed the fixed dose.
+Late saturation varied across choices (A71). Concurrent d4s and both
+final students completed the registered outside workflows. The question
+of useful costly transfer awaits independent blinded verification.
+
 The 27B scheduling ranking survived both low-overlap paraphrase and a reversed
 directive (A59). The original clauses beat the format-free control, yet the ranking
 did not establish sensitivity to the direction of the instruction. Topic cues or

@@ -4439,3 +4439,34 @@ the observed and unobserved updates matched through clipping, AdamW
 moments and final parameters. A changed first gradient and equality at
 the .02 boundary both stopped as required. Keep the production numerical
 source open. The prior ruling and all outside decision rules stand.
+
+**§19.252 production disposition, 2026-12-13.** The corrected ordinary
+gradient passed against independent D on both first batches. Preference
+C/D was .015792 while isolated L/D was .021742 on that same batch.
+The checked C bytes reached the clip boundary in each arm. All twelve
+observers preserved their inputs. This closes the gradient handoff issue
+for this comparison. It leaves the earlier stop intact and the exact
+source of production repeat variation unresolved. No other gate changes.
+
+## GPC-A71 (training) — Preference saturation varied across choices in the final pass
+
+**2026-12-13, §19.252.** The preference arm crossed the registered
+sigmoid(−m) ≤ .01 saturation criterion on a majority of eligible choices
+in the final exposure only. The last observed batch still contained
+unsaturated choices and had a large replayed preference gradient. The
+global clip factor on that step was .04754 and the learning rate was
+3.34e−8. A late large gradient alone cannot establish a large update.
+
+**Readings and check.** A uniform collapse of the preference signal would
+make the extra term negligible throughout the last exposure. Heterogeneous
+margins allow attenuation on many pairs while others still supply a
+gradient. The per-pair records agree under sigmoid and log 99 thresholds.
+The six component replays support the latter description. Only six
+positions were instrumented and component replays have the A70 residual.
+They cannot allocate individual AdamW parameter changes to terms.
+
+**Scope.** The comparison fixes the same loss weights, exposures and
+checkpoint rule in advance. Clipping the total gradient rescales all
+terms together. Its frequency cannot establish which term caused
+transfer. Preserve this interpretive limit for the separately gated
+read. No change of dose, selection, threshold or prior verdict.
