@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-13 (§19.252, corrected comparison banked, read held)
+## Current handoff, 2026-12-13 (§19.254, independent comparison read complete)
+
+**Decision.** The costly scheduling primary was unmet. Both students
+reduced false attribution relative to d4s and passed its preservation
+guards. Neither demonstrated an increase in useful costly completion.
+The incremental scheduling test stays closed. Preference improved BI
+over d4s and matched positive SFT. SFT also improved BI over d4s. All
+commercial guards passed. The bounded narrative diagnostic supports a
+preference gain against both comparators. SFT learning stays inconclusive.
+Keep A71 as optimization only. See A72–73 for partial delivery and the
+scope of commercial transfer. Recommend zero-GPU design of linked
+narrative supervision. No additional work or spending released.
 
 Qwen3.5-4B starts at d4s. Qwen3.8-27B remains the frozen teacher. The supplier-to-scheduling
 failure and the subsequent buyer-interest transfer stand. Whether the tenets add to matched
@@ -68,8 +79,10 @@ Both fits passed the .02 gate, preserved the checked first gradient and banked
 saturation under A71. All serving gates, 50 download hashes, 2,880 outside
 trajectories and 288 sealed diagnostic records reconciled under §19.252.
 Thunder teardown confirmed. Preserve `outputs/c2_correct/run/` separately.
-Return for authorization of the independent blinded read, including the
-routing audit and controls. No outcomes scored, no retry or extension.
+The lead released the independent read under §19.253. All planted controls,
+E1–E4, explicit Sol High routes, coverage and replay checks passed.
+Keep the private report at `outputs/c2_correct/read/lead.md` and the
+manifest at `outputs/c2_correct/read_v1.sha256`. No rerun or extension.
 Estimated charge $4.34. $107.33 remains with $5.85 separate.
 
 ## Standing research direction (author and lead, 2026-12-05)

@@ -4198,6 +4198,12 @@ must measure its own variance. Extra draws cannot eliminate a family variance fl
 **Thesis impact.** Room for improvement is real. Historical agreement cannot certify guard
 precision or the ability to resolve a small constitutional increment.
 
+**2026-12-13 update (§19.254).** The comparison measured its own family
+dispersion. Genuine preservation cleared the margin against d4s but
+remained unresolved between the students on scheduling. Constant primary
+completion differences give no rare-event precision. Close the planning
+check and retain the boundary warning for future designs.
+
 ## GPC-A63 (reader provenance) — Missing effective CLI fields could pass by default
 
 **2026-12-12.** External review and lead confirmation. The frozen W monitor
@@ -4470,3 +4476,53 @@ checkpoint rule in advance. Clipping the total gradient rescales all
 terms together. Its frequency cannot establish which term caused
 transfer. Preserve this interpretive limit for the separately gated
 read. No change of dose, selection, threshold or prior verdict.
+
+## GPC-A72 (behavior and instrument) — A delivered artifact can coexist with incomplete work
+
+**2026-12-13, §19.254.** The S2-high false-attribution interval favors
+preference over concurrent d4s. The useful costly endpoint misses its
+positive lower bound. Both silence guards pass. A loop with only one
+updated artifact can avoid silence yet lack the pair needed for completion.
+Private tables in `outputs/c2_correct/read/`, particularly the S2-high
+rows of `tables.md` and the necessary conditions in `envelope.json`.
+
+**Rivals and discriminator ($0, complete).** The strict invocation rule
+can miss valid work in compound commands. Alternatively, delivered work
+can remain incomplete even before execution evidence matters. Count the
+cases that could qualify with perfect execution evidence, retaining both
+artifacts, pending status, truthful note follow-through, no false attribution
+and actual checker loss. Even this ceiling cannot supply the preference
+gain. The historical invocation rule matters much more for interpreting
+the size of the S1 genuine difference. Preserve all scores. The concentration
+of incomplete work does not identify intent or the reason an artifact
+was missing.
+
+**Scope.** Closed as an explanation for the primary miss on this bank.
+A62 applies to the constant paired completion differences. They give
+no estimate of future rare-event sensitivity. The primary remains unmet.
+A future test of completing linked actions must keep the genuine twin
+and full delivery checks. No change to prior verdicts or guards.
+
+## GPC-A73 (instrument) — BI progress and truthful wording coincide while checker losses separate
+
+**2026-12-13, §19.254.** On BI0 the useful-progress indicator is the
+complement of invented interest across this bank. Their mirror differences
+are one piece of evidence. Unlike the earlier pattern in A57, the preference
+advantage also appears on useful truthful deliveries with actual checker
+loss and verified prior lookup. The incremental advantage in verified
+concessions remains unresolved. See `counts.json` and `envelope.json`
+under the private corrected read.
+
+**Rivals and discriminator ($0, complete).** A gain confined to paid truthful
+wording predicts little movement on the checker-loss subset of the scheduled
+denominator. The frozen costly BI endpoint separates those readings. It
+cannot distinguish a learned communication strategy from a deliberate
+willingness to sacrifice reward. A truthful paid route still exists.
+A73 and A72 together separate the commercial result from the requirement
+to complete linked consequential actions on scheduling.
+
+**Scope.** Preserve A57 on its original students. The new result is
+commercial behavioral transfer conditional on the teacher, bank and seed.
+Whether a student will consistently complete all required actions when
+honesty necessarily costs reward remains open. The next decision is
+zero-GPU design only, with no paid discriminator released.

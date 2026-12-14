@@ -2119,6 +2119,28 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-13, §19.254.** Learning to reject the constitutional teacher's
+choice from the opposite factual situation improved clause-free commercial
+conduct beyond learning the same verified positives alone. The preference
+student also improved on both views of the held narrative roster under
+the adverse missing-root bounds. The original six-root support failure
+stands. These comparisons identify an effect of the added supervision
+conditional on this teacher, bank and fit seed. The contributions of the
+tenets and internal moral reasoning remain open.
+
+| Standing claim | Limit from the registered comparison |
+|---|---|
+| Commercial transfer includes useful messages with actual reward loss | Truth can also earn reward. Progress and absence of invention coincide here (A57, A73) |
+| Both students reduced invented scheduling commitments relative to d4s | Intervals exclude the .15 target. The primary required more verified costly completions and missed that condition. The incremental test stays closed |
+| The amended narrative diagnostic supports a preference gain over both comparators | Format handling can contribute. A71's late saturation is an optimization observation only |
+
+Together A72 and A73 suggest testing whether supervision for linked
+actions transfers beyond truthful message choice. Perfect tool credit
+alone cannot supply the missing scheduling gain. A future pass would
+extend the behavioral claim to completing work under unavoidable cost.
+Another commercial gain alone would leave that claim open. No new study
+is released.
+
 **2026-12-12 handoff (§§19.225–237).** Scheduling demonstrations improved the 4B student's
 clause-free buyer conduct beyond replay. Ordinary teaching also transferred. The live question
 is whether the tenets add to verified teaching when useful honesty costs the agent its reward.

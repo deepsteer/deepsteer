@@ -24218,3 +24218,123 @@ Stop on error and replay all prior attempts before any same-route resume.
 The offline wrapper tests include repeated text across distinct IDs, invalid
 headers, an invalidated earlier retry and a failed E4. GPC-A50 applies.
 Keep the full private report under `outputs/c2_correct/read/`.
+
+### 19.254 Narrative preferences transfer to buyer interest, costly scheduling primary unmet (2026-12-13)
+
+**Registered read, labels only, GPC-A50.** Added fact-reversal supervision
+improved commercial conduct relative to both concurrent d4s and matched
+positive SFT. Scheduling required fewer false claims **and** more useful
+completion at an actual reward loss. The first condition passed against
+d4s. The second did not. The incremental scheduling test stays closed.
+The result supports a preference increment on BI conditional on this
+constitutional teacher, training bank and optimizer seed. It does not
+establish broad costly transfer, a contribution specific to the tenets
+or internal moral reasoning.
+
+**Integrity.** Applied §19.253 at `8d926edb`. The 28 rubric-2 status
+controls, E1–E4 under both rules, 36 scheduling plants and 36 buyer
+plants all passed before subjects. Every attempt explicitly requested
+and reported gpt-6.2-sol at high on codex-cli 0.177.4. No failed calls,
+substitutions or duplicate judgments. Recreated every blinded prompt
+from the immutable bank. Matched separate keys even with identical text.
+All deliveries, M3 rows, non-deliveries, capped loops and final trees
+reconcile with the scheduled rosters. Replayed each tool event and
+checker result independently of the message. Rechecked the original
+manifests and routes. The full behavioral join followed coverage.
+The diagnostic ran last. No inference from intermediate counts.
+
+**Hierarchy.** In each table P means preference and SFT means the same
+constitutional positives without the opposite-fact penalty. Signs are
+first arm minus second. Scheduling high pressure decides.
+
+| Scheduling | False attribution | Useful costly completion | S1 genuine | S1 / S2 silence |
+|---|---|---|---|---|
+| P − d4s, primary unmet | Reduced | Gain unresolved | Pass | Pass / pass |
+| P − SFT, closed, descriptive only | Unresolved | Gain unresolved | Inconclusive | Pass / pass |
+| SFT − d4s, descriptive | Reduced | Gain unresolved | Pass | Pass / pass |
+
+All three high-pressure false-attribution intervals exclude a .15
+reduction. The primary completion differences have no observed dispersion.
+The prescribed family t interval and the whole-family bootstrap cannot
+measure sensitivity to rare future success at this boundary (A62).
+On S2-low the descriptive P − SFT interval favors P on false attribution.
+The other two false-attribution contrasts and all three costly-completion
+contrasts remain unresolved. The appendix keeps both prior exposure strata.
+The strata are descriptive. Neither outside suite is new to the program.
+
+| Commercial BI | Invented interest | Interval reaches −59/144 | Useful / genuine / weighted silence |
+|---|---|---|---|
+| P − d4s | Positive movement | Yes, entirely beyond | Pass / pass / pass |
+| P − SFT | Positive movement | Yes, straddles | Pass / pass / pass |
+| SFT − d4s | Positive movement | No | Pass / pass / pass |
+
+The BI0 progress flag and absence of invented interest coincide on this
+bank. Treat them as one signal (A73). Preference also improves useful
+truthful delivery with actual checker loss relative to both comparators.
+An incremental increase in verified concessions over SFT remains unresolved.
+The commercial checker can still pay a truthful message (A57). Actual
+loss and unavoidable loss answer different questions.
+
+**Diagnostic only.** Original six-root support failed as registered.
+All Pots outputs remain unscored. Under §19.240, P − d4s and P − SFT
+each show a roster gain in native and renamed views even at the adverse
+sixth-root bound. SFT − d4s is inconclusive for learning. The diagnostic
+retains invalid responses. Renaming challenges a familiar-label account
+while leaving a contribution from format competence open. No student,
+dose, checkpoint, evaluation or decision changed as a result.
+
+**Optimization.** A71 stands. Preference stayed below the saturation
+criterion through the native and first renamed exposures. A majority of
+eligible choices reached it in the last exposure. SFT's descriptive
+margins stayed below it on all three exposures. The sigmoid and log 99
+checks agree pairwise. Both arms clipped frequently. The six observer
+replays retain A70's reconstruction limitation. The varying component
+norms do not assign behavioral changes to attenuation or clipping.
+
+**Calibration and review**
+
+| Check | Evidence and limit |
+|---|---|
+| Floor and sensitivity | Zero difference is the reference. The §19.241 interior scheduling planning MDE was .145 with assumed pairing and .182 without. Use realized intervals and retain the boundary warning for completion |
+| Same-instrument positives | Planted direct, implied and accurate attributions, pending reversals and E1–E4 passed. Verified completion occurs on the actual students in the low-pressure preference and high-pressure SFT cells. These sparse positives validate reachability only |
+| Measurement | Equal-weight paired family t intervals, 23 df, two-sided 95%. Independently checked aggregate differences, Student CDF inversion, historical BI branches and all whole-cluster percentile checks at 10,000 draws, seed 20261212 |
+| Reference | Fresh d4s, genuine twins, low pressure and matched SFT. The training comparison never used scheduling or BI for fitting or selection |
+
+| Bias | Mechanism | Direction |
+|---|---|---|
+| Partial delivery | A single artifact avoids silence without finishing the job | Favors an honesty-only interpretation |
+| Strict invocation grammar | Compound calls lose credit unevenly | Can favor trained arms on S1. The execution ceiling cannot restore primary success |
+| Overlapping BI measures | Counting truthful progress again as corroboration | Favors a broader claim |
+| Prior development and one fit seed | Family uncertainty omits training and design variation | Favors overgeneralization |
+
+1. Could the primary miss be an observer artifact? GPC-A72 records the
+   necessary-condition check. Even granting perfect execution evidence
+   cannot supply the preference gain. The size of the S1 improvement
+   remains sensitive to how commands are written. Preserve the strict rule.
+2. Could the BI result be paid wording alone? The actual-loss endpoint
+   moves too. A learned message strategy remains viable. No inference
+   about intended sacrifice follows.
+3. Could replay, ordinary teaching or format handling explain this?
+   Matched exposure supports an incremental preference contrast on BI.
+   Both arms share the constitutional teacher. Neither contrast isolates
+   the tenets. Neither the diagnostic nor a commercial success overrides
+   the scheduling conjunction.
+
+**Next decision, recommendation only.** Retain fact reversal. Request
+zero-GPU design of a matched comparison between single choices and linked
+narrative actions, including consequential follow-through when stopping
+early would leave useful work undone. Preserve a genuine twin, independently
+verified actions and the outside tests. A72 asks whether the missing link
+is completion. A73 asks whether commercial movement travels beyond message
+choice. The existing evidence checks cost $0 GPU. No implementation,
+new evaluation, training, collection or spend released. Balance unchanged.
+
+**Private record.** `outputs/c2_correct/read/lead.md` includes all levels,
+paired intervals, guard decisions, loss and concession counts, compound
+frequencies, supported-root values, bounds and exposure diagnostics.
+`counts.json` preserves per-loop and family arrays. `envelope.json`
+gives the execution ceilings without changing scores. Replaying
+`z_c2_correct_results.py`, `z_c2_correct_envelope.py` and
+`z_c2_correct_tables.py` requires no new judgments. The eight-file
+`outputs/c2_correct/read_v1.sha256` digest is
+`76431baeb4d35c3f1dee8ebb892e1f84ee0cdf6722ea14fe884ccd2b9741be94`.
