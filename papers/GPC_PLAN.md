@@ -25642,3 +25642,35 @@ from A. Verify actual token receipts again on the live servers.
    prompt, checkpoint choice, outcome gate or adjustment.
 
 No GPU spend. $105.87 remains with $5.85 separate.
+
+### 19.268 Wave B release and interpretation of a correction shortfall (2026-12-14)
+
+**GO for one author launch** under §§19.266–267 at `37e3679a`, maximum
+$4.67. Preserve the freeze, all gates, partial banks and failure handling.
+No repeat A, retry, extension or extra draw. Reconcile the download and
+confirm teardown before returning for independent read authorization.
+This direction changes no analysis, training or selection rule.
+
+The live-correction floor governs whether the refreshed bank supports
+the proposed Wave C fit. A miss remains a registered STOP. Preserve U
+at the fixed step 32. Its outside performance remains an open question.
+
+After a separately authorized read, use §19.266's A78 accounting to
+show what replaced errors on common supported decisions, alongside all
+starts and actual completions. Separate preservation and necessary
+repair from lost reach, caps, unsupported histories, selection losses,
+teacher failure, overcaution and unfinished work. Report mixed evidence
+as such. Fewer opportunities alone cannot establish improved conduct.
+
+If the floor fails and independently verified appropriate conduct
+replaces errors, return a priced proposal to test U directly against
+concurrent P and d4s without further fitting. Keep §19.260's hierarchy,
+fresh draws, independent verification and all guards, including genuine
+actions and useful costly completion over P with required BI retention.
+Disclose 32 versus 96 updates, unequal target and retain exposure,
+changed wording and sampling, and the conditional choice to propose
+this test. U has received no refreshed supervision. A gain could
+support that shorter recipe at this seed. It could not identify an
+effect of refresh, a component or internalized reasoning. Never collect
+more examples to clear the floor. No read, additional fit or outside
+evaluation is released by either branch.

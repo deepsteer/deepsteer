@@ -2141,6 +2141,15 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§19.268, 2026-12-14.** Wave B is released for one author launch.
+Insufficient live corrections stop the proposed refreshed training.
+If appropriate execution replaces mistakes, the fixed intermediate
+learner could merit a separate outside comparison. Loss of reach,
+support, authorization or delivery can also reduce observed corrections.
+Use A78 to distinguish these cases. The shorter learner has unequal
+exposure relative to P and cannot establish a benefit from refresh.
+Independent verification and any further experiment remain held.
+
 **§§19.266–267, 2026-12-14.** The registered refresh would test the
 availability of verified guidance after an intermediate update. Errors
 can disappear through appropriate conduct or through lost opportunities.

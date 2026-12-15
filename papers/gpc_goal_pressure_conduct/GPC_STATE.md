@@ -2,7 +2,20 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.266–267)
+## Current handoff, 2026-12-14 (§19.268)
+
+**GO for one author launch** of frozen Wave B at `37e3679a`, maximum
+$4.67, command in §19.267. Confirm download, reconciliation and teardown
+before requesting the independent read. No retry, extension or repeat A.
+If the live-correction floor fails, preserve STOP for the Wave C fit.
+If verified appropriate conduct replaces errors under A78, return a
+proposal for direct step-32 evaluation against concurrent P and d4s.
+Keep the original outside hierarchy, disclose unequal dose and separate
+lost reach, unsupported coverage, teacher failure, overcaution and
+unfinished work. No additional acquisition, read, fit or evaluation
+released beyond the single B session.
+
+## Previous handoff, 2026-12-14 (§§19.266–267)
 
 **Wave B prepared, HOLD for author launch decision.** See §19.267
 for the frozen command and checks. One step-32 fit from the verified
