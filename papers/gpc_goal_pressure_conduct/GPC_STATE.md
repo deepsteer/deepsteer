@@ -2,7 +2,19 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.264–265)
+## Current handoff, 2026-12-14 (§§19.266–267)
+
+**Wave B prepared, HOLD for author launch decision.** See §19.267
+for the frozen command and checks. One step-32 fit from the verified
+successor bank, then fresh learner paths and constitutional guidance.
+Expected $1.82, maximum $4.67. Original A STOP intact. No recollection.
+Reconcile the downloaded checkpoint, resume state and trajectories and
+confirm deletion before returning for separate read authorization.
+Keep A76 and A77. A78 is descriptive only. Distinguish improved conduct
+from missing or unsupported opportunities. No launch, read or C released.
+P remains incumbent. $105.87 plus $5.85 reserve.
+
+## Previous handoff, 2026-12-14 (§§19.264–265)
 
 **Successor eligible. Request local B preparation only.** The original
 §19.263 STOP stands. The separately registered missing-negative rule

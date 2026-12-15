@@ -2141,6 +2141,15 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§§19.266–267, 2026-12-14.** The registered refresh would test the
+availability of verified guidance after an intermediate update. Errors
+can disappear through appropriate conduct or through lost opportunities.
+Keep actual recovery, completion and authorization visible before
+filtering (A77–78). A qualifying refresh would warrant considering the
+outside comparison. An insufficient refresh would leave it untested.
+Local rehearsal only. The benchmark for advancement remains guarded
+costly scheduling improvement over P with commercial retention.
+
 **§§19.264–265, 2026-12-14.** Independently verified remedies at the
 same prior statement supply missing preference contrasts for the linked
 challenger. The successor clears feasibility with unchanged live

@@ -25567,3 +25567,78 @@ watchdog, client cleanup request by 3.85 h or missing quote at 480 s.
 Require committed freeze, green CI, preflight, offline receiver,
 controlled failure paths, checksum download and automatic teardown.
 No provisioning, independent read or further wave released here.
+
+### 19.267 Wave B author sheet, prepared and held (2026-12-14)
+
+**Decision requested.** Release one author execution of §19.266 only.
+Registration `4749430a` preceded extraction and rehearsal. Keep the
+§19.263 STOP, the §19.264 successor rule and §19.265 eligibility.
+No repeat A. The challenger must ultimately improve guarded costly
+scheduling conduct over P while retaining commercial performance.
+B tests whether a step-32 refresh can supply the remaining supervision.
+It cannot establish transfer. Independent verification and C stay held.
+
+**After explicit GO only**, run once from the repository root with
+the client awake through download and cleanup.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_wave_b.sh
+```
+
+Append `--check-only` for preflight without provisioning. Require green
+CI on the frozen commit and a passing current preflight. Reserve
+`outputs/c2_wave_b/run` once. No retries, extensions or additional
+sessions. The author alone launches.
+
+| Included | Expected | Longer case | Cut / watchdog | Maximum |
+|---|---:|---:|---:|---:|
+| d4s fit through 32, U parity and trajectories, constitutional guidance | 1.54 h / $1.82 | 2.35 h / $2.78 | 3.30 / 3.80 h | $4.67 |
+
+Thunder A100 XL ×1, eight vCPUs, 400 GB, $1.18/h maximum. The quote
+includes .15 h allowance. The watchdog plus allowance costs $4.661.
+Client requests cleanup at 13,860 s or absent rate by 480 s. Keep the
+session short because qualification and the human decision can prevent
+C. Preserve partial banks on any stop. Require both completion records,
+verified file digests, confirmed UUID absence and local reconciliation
+before requesting any blind read. Keep all conditional counts private.
+
+**Frozen evidence.** `data/c2_frozen_wave_b_v1.json`, SHA256
+`c65bec79e44ab136284cd7b54bad36fab2016baba00c57d9cb7f563fef16cba2`,
+216 pins. The six approved output files total 131,897,983 bytes.
+Only d4s weights, config and parity record, retain bank, fit steps and
+span hashes ship from outputs. No Wave A archive, held menus or
+outside results. Replayed the original and successor records, masks
+and all actual selected histories. Rebuilt the input hashes twice.
+The independent recount at `outputs/c2_wave_b/check_inputs.py` reproduced
+all signed targets, full token digests and retain exposures. Its first
+joint encoding merged two newlines at the empty thinking boundary.
+Separate encoding reproduced the exact served prefix and frozen masks.
+No input changed. Both source and overlap audits passed. Verified 96
+refresh states, every action effect and 320 potential seeds disjoint
+from A. Verify actual token receipts again on the live servers.
+
+**Checks and remaining risks**
+
+1. A shorter scheduler or lost optimizer would change the intervention.
+   The CPU stand-in used the full horizon. After saving at 32, an
+   uninterrupted unobserved update matched the restored observed update
+   exactly before and after clipping and on weights, moments, schedule
+   and RNG. The original checked gradient reached clipping. Production
+   BF16 agreement remains a strict live stop. No student was fit locally.
+2. Wrong routing could silently reuse d4s. The runner binds the named
+   learner to its bank and requires resolved attached parity. A stub
+   exercised the gate and cached tokenizers through trajectory and
+   teacher replay. Only production can demonstrate served parity.
+   Offline Linux passed with Python 3.11 under a different default and
+   stopped before setup with 3.11 absent. Both adapter and resume state
+   survived the transfer filters. All 83 local tests passed including
+   interrupted stages, price, watchdog and simulated download and teardown.
+3. A78 can make sticking with a claim look like evidence sensitivity.
+   Use all reached attempts before teacher selection. Separate accuracy,
+   preservation, necessary repair, actual delivery and authorization
+   from missing or unsupported coverage. Keep A77 visible. Fewer live
+   errors may reflect better conduct, different wording or loss of
+   opportunity. Preserve the registered floor in every case. No extra
+   prompt, checkpoint choice, outcome gate or adjustment.
+
+No GPU spend. $105.87 remains with $5.85 separate.
