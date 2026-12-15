@@ -26697,3 +26697,59 @@ Keep the development scope, single-seed limits and eventual untouched
 confirmation. Return after checksum download, full reconciliation and
 confirmed deletion for a separate independent read decision. Preserve
 A50. No other work released.
+
+### 19.279 Coupled launch stopped before model construction (2026-12-15)
+
+**Incomplete. Return for an operational decision.** The author launched
+the single approved §§19.277–278 session at `86da1aba`. Thunder A100 XL
+`ramv3vec` passed the remote freeze, isolation, 47 tests, both workflow
+renders and the input encoding check. The first loader call failed
+at an import before constructing the model (GPC-A83). The fit stage
+exited 1 at .0937 h. No gradient, optimizer update, new checkpoint,
+served comparison, trajectory or independent read. Absolute completion
+and falsehood rates and all contrasts are unavailable. The roster
+contains reservations only. P remains incumbent and U the reference.
+
+**Reconciliation.** Preserved the original run directory and overwrite
+refusal. The launcher transferred the partials. Exit preceded the
+remote bank manifest, so end-to-end checksum verification is unavailable.
+The local 13-file inventory includes the client's rate record. Rebuilt
+the ordered 9,408 reservations and the complete encoded actions and
+retain bank from frozen inputs. Both outputs reproduced byte for byte.
+Checked d4s identity, all token spans, session limits, setup projection,
+production gates and failure status. The two local manifests are
+under `outputs/c2_coupled/`.
+
+- `ramv3vec_audit/partial.sha256` SHA256
+  `65073967b7bd4bdd25d01b82b3ba52e0827b31dd645eaddea552c3cafa5452a9`.
+- `ramv3vec_audit/evidence.sha256` SHA256
+  `4502643ae28b1309a722dc61d30a50a494010f6ef20a2d52012e94ec14f2b6ee`
+  binds the local checks, receipts, partial manifest and teardown record.
+
+**Spend.** The CLI rate record at 19:11:58 UTC quoted $1.18/h.
+Thunder reported the UUID absent at 19:19:05 and again at 19:19:28.
+The first interval of 427 s implies about $0.14. Book (.0937 + .15) h
+× $1.18/h = $0.287566, rounded up to **$0.29** against $12.31.
+Both are estimates. Drawn $101.80 of $200, balance **$98.20** plus
+$5.85 separate.
+
+**Review before another launch**
+
+1. Did the optimizer or a gradient threshold stop the run? The trace
+   ends before the reference load. The only training file is the
+   matching encoding. No inference about the intervention follows.
+2. Did the GPU stack cause the failure? The filtered tree reproduced
+   it locally. Restoring four source modules alone passed that import
+   boundary. The local test stopped before loading any model.
+3. Would a green rerun of the same checks establish readiness? They
+   passed with the broken filter. Require a clean filtered rehearsal
+   through the actual training path, with the failing filter as a
+   regression fixture, before considering another launch.
+
+Recommend an operational correction only, preserving the registered
+inputs, decision rules, 1 GB transfer limit and original failed attempt.
+Allow about one engineering hour plus CI at $0 GPU cost for preparation
+if approved. A replacement at the same cap would require fresh approval
+and bring the cumulative upper estimate to $12.60. No correction to
+the frozen launcher, retry, extension, independent read or subsequent
+spending released.

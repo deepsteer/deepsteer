@@ -4790,3 +4790,31 @@ registered weights to the auxiliary check alone reproduced every
 interval and decision. The frozen outputs stayed byte-identical.
 No prior verdict used the auxiliary script. Use unequal cell rates
 in future weighting fixtures.
+
+## GPC-A83 — The filtered upload omitted a training dependency
+
+**2026-12-15, §19.279. Operational control failure.** Line 35 of
+`outputs/c2_coupled/run/logs/session_c2coupled_20261215T191311Z.log`
+records a missing `deepsteer.datasets.corpora` package on the first
+call to `pilot_pod_lib.load_model`. The coupled transfer excluded the
+whole directory at `runpod/c2_coupled_exclude.txt:54`. I treated it as
+data when reducing the upload below 1 GB. It also contains Python code
+imported by `deepsteer.datasets.__init__` through the steering package.
+
+**Discriminator.** A remote installation failure and a missing source
+dependency would both fit the traceback. The exact filtered copy passed
+the remote freeze locally, then reproduced the missing module in a fresh
+isolated Python process. Adding only the four tracked package modules
+in that temporary copy reached a deliberate stop at the model path
+lookup. No corpus records, model load or GPU needed. The full synthetic
+fit had run against the complete checkout. The filtered test imported
+the trainer but missed the imports inside the loader. The 47 production
+gate tests missed them too.
+
+**Resolved by scoping.** The exclusion is specific to this launcher.
+It invalidates §19.278's readiness assessment. No comparison ran and
+no earlier behavioral result depends on it. Preserve the intervention
+and failed upload. Before a future release, test the exact filtered
+tree through the actual loader in a clean process, with a negative
+fixture for the omitted modules. Keep corpus records out. This is
+a zero-GPU prerequisite for any replacement, with no retry authorized.

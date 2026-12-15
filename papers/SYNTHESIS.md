@@ -2119,6 +2119,12 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-15, §19.279, operational stop.** P remains incumbent and
+U remains the engineering reference. The coupled comparison stopped
+before model construction because the filtered upload omitted package
+code (GPC-A83). Its effect on useful honesty remains untested.
+No retry or independent read released.
+
 **2026-12-15, §§19.277–278, registered and locally rehearsed.**
 Test coupled fact reversals and verified completion pressure on the
 same moral situations. Require the full P comparison plus improved

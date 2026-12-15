@@ -2,7 +2,20 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§§19.277–278, awaiting GO)
+## Current handoff, 2026-12-15 (§19.279, incomplete)
+
+**The one author launch stopped before model construction.** The
+filtered upload omitted Python package code (GPC-A83). Preserved
+the partials, local checksums and failure evidence. Thunder deletion
+confirmed twice. No new student, trajectories, rates or verdict.
+P remains incumbent, U the reference. Charged an estimated $0.29,
+leaving $98.20 plus $5.85 separate.
+
+Keep §§19.277–278 and the original run intact. Return for a decision
+on an operational correction and clean filtered rehearsal. No retry,
+independent read, extension or additional spend authorized.
+
+## Previous handoff, 2026-12-15 (§§19.277–278, awaiting GO)
 
 **Author launch held.** The coupled challenger continues a copy of
 U through step 96. Linked starts and continuations are interleaved.
