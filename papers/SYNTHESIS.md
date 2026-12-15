@@ -2119,6 +2119,12 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-15, §§19.280–281, operational correction.** The isolated
+replacement upload reproduced the original synthetic training trace
+after restoring four package modules. The coupled recipe remains
+untested outside training. Keep P and the U comparison unchanged.
+The replacement launch and independent read both await authorization.
+
 **2026-12-15, §19.279, operational stop.** P remains incumbent and
 U remains the engineering reference. The coupled comparison stopped
 before model construction because the filtered upload omitted package

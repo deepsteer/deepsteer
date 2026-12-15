@@ -26779,3 +26779,75 @@ Confirm receipt replay and both interpreter branches. Check that the
 intervention, exposure, decision code, rosters, seeds, budget and
 failure handling remain fixed. Return for approval after green CI.
 No ladder or behavioral verdict changes follow from a packaging fix.
+
+### 19.281 A83 corrected author sheet, held for approval (2026-12-15)
+
+**Decision requested.** One replacement author launch under §19.280
+(`48c9031e`). Keep §19.277 scientifically unchanged. The original
+attempt remains incomplete. No paid retry or independent read released.
+
+**After explicit GO only**, from the repository root, keep the client
+awake through verified download and confirmed deletion. Run once.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_coupled_r1.sh
+```
+
+Append `--check-only` for a local check without provisioning. Use
+`outputs/c2_coupled/run_r1` exclusively. A preexisting path blocks the
+claim. The original `run`, 13-file partial inventory, teardown evidence
+and v1 freeze remain in place and are checked before provisioning.
+No reuse, extensions or automatic replacement. Keep all partials.
+
+**Unchanged quote.** One Thunder A100 XL, 8 vCPUs and 400 GB, at
+most $1.18/h. Continue a copy of U for 64 updates. Compare the final
+policy with concurrent U, P and d4s on 4,800 scheduling starts and
+4,608 buyer-interest starts. With §19.278's timing and allowances,
+expect **8 h 52 min and $10.47**. Cut 9.78 h, watchdog 10.28 h,
+client cleanup request 10.35 h. Maximum **$12.31** assuming timely
+deletion, **$12.60 cumulative** including the first $0.29. No further
+debit. Balance $98.20 with $5.85 separate.
+
+**Freeze and verification.** Relative to the GPC directory,
+`data/c2_frozen_coupled_v2.json` SHA256
+`47c614f0eb0f34bdb71e6e63cacdf25e93404f79b985c755052b4767f5b47ed9`.
+Every one of the original 252 file hashes is present unchanged among
+267. The 14 approved output inputs remain 653,678,537 bytes. The full
+upload measured 0.77 GB against 1 GB. The runner differs only in
+the output path and preflight. The session differs only in the
+exclusion file. The roster, 2,352 paired seeds, all applied Linux
+schedule rates from the parent comparison and 496 U optimizer moment
+sets were independently rechecked.
+
+1. **Can the host mask a dependency again?** The local regression
+   uses both real filters, fresh receiver directories, OS denial of
+   checkout access, isolated Python without site hooks, and checks
+   the origins of loaded project modules. The old upload passed its
+   freeze and reproduced A83 in the real loader. The new one includes
+   exactly the four package modules, with no corpus records. Rehearsal
+   is now mandatory for future filtered training uploads.
+2. **Did the repair change learning?** The isolated synthetic start,
+   step-32 and step-96 adapter files, every suffix step, agreement and
+   diagnostics match the earlier full-checkout fixture byte for byte.
+   Build the tiny model separately to preserve seeded initialization
+   (A83). Relative L2 was 1.40 × 10⁻⁷. All six observers, render
+   checks, stub parity and mechanical replay of 9,408 scripted starts
+   passed. Private `outputs/c2_coupled/rehearsal_r1.sha256` SHA256
+   `fd87f8671f0357efc950f01e506847417bc173b40f6b1d3e9b3864cb1db468cb`.
+   No real student fit or behavioral evaluation occurred.
+3. **Does the CPU rehearsal establish production readiness?** It
+   verifies packaging and local execution. The 47 launch checks and
+   108 local tests under the CI filter passed. The offline Linux
+   receiver with a 3.12 default accepted the 3.11 handoff and stopped
+   without it. Recheck CUDA state, BF16 agreement, memory, named
+   parity, isolation, time and rate live. Stop on any failed gate.
+
+Reproduce locally with `bash runpod/c2_coupled_r1_local.sh` on the
+author's Mac and `bash runpod/c2_coupled_r1_handoff.sh` for the offline
+Linux receivers. Production preflight refuses a missing or stale
+rehearsal receipt. Confirm green CI and the current preflight before
+release. Return after both rosters, checksum reconciliation and
+confirmed deletion. Preserve A50 and seek separate read authorization.
+The full P conjunction and both U tests still apply. Preserve absolute
+completion and falsehood rates and all six contrasts. No promotion
+follows automatically.

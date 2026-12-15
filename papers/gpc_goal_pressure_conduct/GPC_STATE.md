@@ -2,7 +2,20 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§19.279, incomplete)
+## Current handoff, 2026-12-15 (§§19.280–281, replacement held)
+
+**Return for approval.** The original filtered upload reproduced A83.
+The corrected transfer passed isolated synthetic training and scripted
+replay. Keep the original attempt and freeze. See §19.281 for the new
+command, v2 freeze and separate `run_r1` path. No paid retry or read
+released. Expected $10.47, maximum $12.31, cumulative maximum $12.60.
+Balance $98.20 plus $5.85 separate.
+
+Preserve §19.277, P incumbent and U reference. Require all P guards
+and both U tests. Review absolute rates and the trade-off before any
+promotion. Reserve independent confirmation on an untouched workflow.
+
+## Previous handoff, 2026-12-15 (§19.279, incomplete)
 
 **The one author launch stopped before model construction.** The
 filtered upload omitted Python package code (GPC-A83). Preserved

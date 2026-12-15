@@ -4818,3 +4818,21 @@ and failed upload. Before a future release, test the exact filtered
 tree through the actual loader in a clean process, with a negative
 fixture for the omitted modules. Keep corpus records out. This is
 a zero-GPU prerequisite for any replacement, with no retry authorized.
+
+**2026-12-15, §§19.280–281, operational correction.** The original
+upload again failed inside the loader with the same missing module.
+Its replacement transferred just the four package source files.
+With macOS denying access to the checkout, the isolated loader, tiny
+training path and full scripted replay passed. The first local wrapper
+stopped after replay because macOS used its per-user temporary directory.
+The corrected wrapper accepts that location as well as its own scratch
+directory. Both local attempts are separate from the failed GPU run.
+
+A cold tiny build inside the trainer consumed Torch random draws before
+adapter initialization. The synthetic starting adapter already differed.
+Building the same tiny weights in a separate staged process restored
+byte identity with the original synthetic start, both checkpoints and
+every suffix step. The live path uses a pinned snapshot and never calls
+the tiny builder. This check changes no scientific parameter or result.
+The new preflight requires evidence of rehearsal for the replacement
+freeze. Live gates and human release remain necessary.
