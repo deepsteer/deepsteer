@@ -25730,3 +25730,35 @@ Remote manifest SHA256
 The rate record to first confirmed absence spans 3,210 seconds,
 about $1.05 at the quoted rate. Neither estimate is an invoice.
 Total drawn $95.33. Balance $104.67 plus $5.85 separate.
+
+### 19.270 Wave B independent verification release (2026-12-14)
+
+The lead releases §§19.266–269 verification alone. No fit, acquisition,
+outside evaluation or GPU spend. Preserve §19.263 STOP, §19.264
+successor priority, §19.266 gates and §19.268 decision. Before any
+invocation pin `scripts/z_c2_wave_b_read.py` SHA256
+`35900b8d7d3c45e09d8cc92fc560c2a22ee6ca7f82e8046ab2b7fd9397af38be`
+and ordered prompt/key roster (`json.dumps(jobs(), ensure_ascii=False)`)
+`ad040398b395f2bf547b585dc56fe3cdac982d2bbd9ffb7b2ee34ec996c95161`.
+The new wording uses §19.262's exact rubric, wrapper, controls, flags,
+isolation and fail-closed routing. Require gpt-6.2-sol at high on
+codex-cli 0.177.4, explicit requested and effective fields throughout.
+No retries, repairs or substitutions. All 24 planted labels must pass
+before 96 fresh menus covering 410 operations. Complete semantic and
+independent effects checks before opening choices. Hide prior findings,
+policies, acquisition, frequency and expectations. Preserve A50.
+
+Lead privately with the student's own executed actions before selection.
+Match facts by root and polarity, never pair seeds. Show verified
+initial accuracy, clean delivery and final success including repair per
+scheduled start. Separate unavailable verification, caps, terminal
+exits and incomplete work. Also compare on common supported fact cells
+with the same menus supported across first and both possible priors.
+Show actual reached histories separately, including preservation,
+reversal, false persistence, recovery, work, reward and authorization.
+Retain empty denominators as unavailable. Use the registered paired
+root resampling for descriptive changes. Report live opportunities,
+then teacher performance before filtering and the linked subset,
+then qualification. No new behavioral criterion. Prior exposure,
+wording, seed and policy differ. A descriptive change cannot isolate
+the update or establish outside transfer.
