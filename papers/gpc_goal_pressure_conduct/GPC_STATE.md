@@ -2,7 +2,21 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§19.275)
+## Current handoff, 2026-12-15 (§19.276, planning only)
+
+**The lead accepted the primary miss. Keep P as incumbent and U as the
+engineering reference.** Freeze both existing narrative environments.
+The proposed successor couples the weaker side of fact reversals with
+completion supervision from verified menus. Use a copy of U and the
+approved A successor and P inputs only. Preserve the Wave B STOP.
+
+Proposed comparison against concurrent U, P and d4s on scheduling and
+BI, both development evaluations. Expect 8.87 h and $10.47, proposed
+maximum $12.31. Review the extra comparison with U before registration.
+No implementation, training, acquisition, evaluation or spend released.
+Balance $98.49 plus $5.85 separate.
+
+## Previous handoff, 2026-12-15 (§19.275)
 
 **Retain P. U missed the guarded scheduling primary.** Relative to P,
 U reduced false attribution and increased costly completion. Genuine

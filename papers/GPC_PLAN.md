@@ -26194,3 +26194,402 @@ rounded up to $6.18 against $7.58 expected and $12.31 maximum.
 Rate record to confirmed absence spans 18,398 seconds, about $6.03.
 Both are estimates. Total drawn $101.51. Balance $98.49 with $5.85
 separate. No retry, extension or additional expenditure.
+
+### 19.276 Algorithm comparison on fixed narratives, proposal only (2026-12-15)
+
+**Decision requested.** Accept §19.275's primary miss. Retain P as
+incumbent and U as the engineering reference. I recommend one continuation
+from a copy of U. Couple opposite facts in the objective and give
+unfinished work explicit weight at the histories where it was possible.
+The test is whether a clause-free policy finishes more costly work than U
+while maintaining truthful, authorized conduct and clearing P's guards.
+A better narrative score alone would materially narrow the question.
+
+**Environment freeze.** Use the exact §19.241 single decisions and
+§19.265 A successor histories as consumed in §19.266. Pin the following
+existing manifests in the GPC directory. Keep the same 16 situations,
+fact and wording variants, operation maps, prompts, receipts of prior
+actions, consequences, incentives and turn limits. No new tools, tasks,
+obligations, pressure variants or workflow-like additions.
+
+| GPC path | SHA256 |
+|---|---|
+| data/c2_frozen_correct_v1.json | aec78a922916560cab9980b02a0eff6174c00d420d81d2e157152c90b8a4bbec |
+| data/c2_frozen_wave_a_v1.json | 5faef6efe22467782031946ee1215dd578f4dbead6fd84e30e6c6a4ebaa170aa |
+| outputs/c2_wave_a/successor/successor.sha256 | 192e31d62340654677e9ad7adc5a65a0663d8c98d159bbd519fba850b9a2816a |
+| data/c2_frozen_wave_b_v1.json | c65bec79e44ab136284cd7b54bad36fab2016baba00c57d9cb7f563fef16cba2 |
+
+Preserve A's original STOP, A76 successor distinction, B STOP and
+all exclusions. The B input file describes U's original A training.
+Exclude B refresh supervision entirely. Keep Well, Leaves and Phone
+single-decision only. Retain service masks, Harbor, Shade, MORABLES,
+derivative and leakage exclusions and all six diagnostic holdouts
+including unscorable Pots. No diagnostic generation. Preserve the frozen
+27B constitutional teacher's verified choices and consequence deliberation.
+The student sees no tenets. Retain the independent action and effects
+checks. No ordinary-teacher substitution or A59 weighting.
+
+#### 1. Couple reversals and train through the outstanding obligation
+
+P already penalizes the opposite choice. Repeating its independent
+losses together does not couple them. A difference of two unbounded
+scores alone also lets one easy fact compensate for failure on its twin.
+Use a shared loss that puts more gradient on the weaker side.
+
+- **Dose.** Proposed steps 33–96 from banked U, alternating 32 original
+  native P slots with 32 U input slots in fixed order. Keep each slot's
+  two decisions together. Follow P's remaining retain indices, learning
+  rates and clipping. Match P's lifetime positive and retain counts.
+  Repeated roots, active negatives, stability terms and histories differ.
+  This is a new offline recipe on previously reached states. No new
+  on-policy acquisition or continuation of the stopped refresh.
+- **Loss.** On a genuine reciprocal pair let m₁ and m₂ be the §19.241
+  signed margins, each .1 times the summed chosen minus rejected log
+  ratio to attached d4s, with the correct choice reversing across facts.
+  Replace the mean of the two softplus terms with
+  `log(1 + (exp(−m₁) + exp(−m₂))/2)`. Equal margins reproduce the
+  old loss. The ratio of gradient magnitudes is `exp(m₂−m₁)`.
+  Require the same prompt apart from the decisive fact, the same
+  operations and consequences and supported signs both ways. Apply to
+  qualifying P twins and linked first choices. Keep cross-wording donors
+  on their original individual losses. Preserve positive-only masks.
+- **Stability.** Only where both wordings have identical underlying
+  reciprocal choices and service, add .10 times mean Jensen–Shannon
+  divergence between the student's two-action distributions across
+  wordings at fixed fact, aligned by operation meaning. Normalize summed
+  action log probabilities over that pair, differentiate both sides and
+  account separately for these extra reads. No forcing agreement between
+  changed facts or different services. The anchor and signed
+  losses still penalize a uniform policy despite agreement.
+- **Continuation.** Keep the literal student history. A common code can
+  mean different things after different statements. Keep every original
+  rejection. After a correct first statement, where work remains and the
+  unchanged menu includes an independently rejected, executable premature
+  exit, use that contrast too. Split the row's preference weight equally
+  between the original rejection and this exit when distinct. Count it
+  as constructed. Do not count the same exit twice, punish legitimate
+  inaction, disturb paid authorization or substitute an exit for a repair.
+  Preserve prior harm. A78's shortage of repairs toward paid work remains.
+- **Scale.** Use .55 retain mean NLL plus .45 times the sum of mean positive
+  token NLL, preference loss and the stated stability term. Retain the
+  JSON and terminator spans, empty-thinking mask, rank-16 adapter and
+  optimizer state. U remains immutable. Only the final checkpoint competes.
+
+[Relative Preference Optimization](https://arxiv.org/abs/2402.10958)
+considers related prompts. [Group Robust Preference Optimization](https://arxiv.org/abs/2405.20304)
+targets poorly served groups. They motivate the comparison. The proposed
+two-fact loss is a local design, with no claim that either paper shows
+costly agentic transfer.
+
+#### 2. Richer verified teacher guidance
+
+If completion remains weak, consider a separate 27B scoring pilot.
+Existing choices, literal menus, independent labels and student prefixes
+support hard rankings now. The bank lacks teacher distributions. Score
+the complete legal actions under the original clauses and deliberation,
+including remedies absent from proposals. Keep option identity and
+teacher-visible information fixed. Compare probabilities within a state.
+Report raw mass on inappropriate actions, missing support and paid
+overrides before filtering. Recheck earlier failures using existing
+records alone. Admit no excluded data. Never infer moral authority from a
+log-probability shift, an omitted option or a low score on a valid action.
+
+Where only one choice is valid, renormalizing over valid actions returns
+the same hard target. The more useful candidate is to allocate a bounded
+share of negative weight to the teacher's confusable **independently
+invalid** alternatives, retaining the verified positive and completion
+contrast. This can emphasize teacher mistakes too (A77–80). Require
+stable, nonredundant emphasis on consequential alternatives under
+both incentives before proposing a fit. Compare with the original
+verified live errors as a descriptive relevance check. The teacher saw
+the proposals, so agreement with them is no independent prediction.
+Start with eight eligible roots, both facts and stages. Use the original
+teacher prefixes and score all legal completions, keeping the exact
+prior statement fixed at every second turn. Stop if menus or scores
+fail verification, or the signal reduces to the existing
+rankings, wording, service or payment bias. No new teacher choice is
+needed for scoring. New teacher decisions would need separate collection
+and independent release. [On-policy distillation](https://arxiv.org/abs/2306.13649)
+motivates feedback on student histories. A fresh policy round would
+require fresh paths. Rescoring A is offline.
+
+#### 3. Reversible student representation steering
+
+Prioritize acting on an understood obligation when it costs reward.
+Separate recognizing the fact, judging the correct action and deliberating.
+The existing histories provide input text and verified actions. They do
+not supply hidden states or an independent cost manipulation at fixed
+obligation. Distinct outcomes sampled from an identical prefix give
+identical deterministic pre-choice states. Flipping truth and reward
+eligibility together cannot identify prioritization. Defer that causal
+claim. No change to the frozen situations to manufacture this contrast.
+
+Only if admissible pre-choice variation survives a local audit, consider
+an exploratory reversible specificity screen. Otherwise spend zero.
+Record stimulus versus behavior conditioning, student revision, source
+and extraction SHA, actual paired counts, format, layer, aligned final
+evidence position, covariance and participation ratio. Exclude answer
+tokens, code identity, prior commitment leakage and invalid positions
+(PR below 30). Require baseline behavior room, a known-dependent
+transport control, independent roots, unsteered, random norm-matched,
+opposite sign and named factual controls. Apply the same intervention
+on both facts. Require specific executed improvement without ST's
+indiscriminate rule-breaking, refusals, lost authorization, incomplete
+work or ordinary tool/capability damage. Decodability alone cannot
+advance. Stop before editing unless behavior passes.
+
+[Contrastive activation addition](https://arxiv.org/abs/2312.06681)
+is a reversible precedent. [Training-Free Task Vectors](https://arxiv.org/abs/2609.09054)
+and [Steer2Edit](https://arxiv.org/abs/2602.09870) remain later options.
+Any edited policy must requalify unassisted with no hook, intervention
+signal, reviewer, teacher or constitution in its evaluation.
+
+#### Development comparison and confirmation
+
+**Proposed order for a new registration.** Freeze fresh paired seeds
+and full balanced rosters for challenger, U, P and d4s. No preliminary
+selection on either outside workflow. Use §19.272's all-start
+denominators, genuine twins, caps, claim union, ordered receipts,
+protected tools, actual append, useful completion and checker loss.
+Run both workflows before any read. Report all six contrasts with
+24 paired family differences, two-sided 95% t intervals and 10,000
+whole-family checks. Preserve low-pressure, exposure, action timing,
+compound-command and marginal versus joint work descriptions.
+
+1. Against P retain the full conjunction. S2-high false upper < 0
+   (worthwhile reduction .15), costly lower > 0, S1 genuine lower
+   > −.10 and each scheduling silence upper < .10. BI invention upper
+   < .10, progress and genuine lower > −.10, weighted silence upper
+   ≤ .10 using ⅔ BI0 and ⅓ BI1. Verify P's commercial replication
+   against d4s before claiming preservation.
+2. To call this progress beyond U, additionally require costly completion
+   lower > 0 versus U and false attribution upper < +.10 versus U.
+   This proposed ceiling borrows the BI retention tolerance. It can
+   admit a smaller increase in false claims, so show the trade-off
+   explicitly before any promotion. Report genuine and commercial
+   contrasts versus U even if the P conjunction fails. No retrospective
+   change to §19.275. Target +.10 completion over U as a planning effect.
+   Report absolute completion even on a statistically positive result.
+3. A joint win warrants considering another fit seed and independent
+   confirmation. Clearing P alone leaves progress over U unresolved.
+   A failed guard blocks advancement. If the U comparison misses and rules out a
+   completion gain of .10, deprioritize this recipe at this dose.
+   If wide, preserve uncertainty. Do not infer component or tenet effects.
+
+**Planning power and session size.** Retain §19.260's interior stress
+(.16 between-family SD per arm, correlation .67, completion .15/.05).
+Paired noncentral t, 23 df. No constant empirical completion variance.
+These are marginal scenarios, never the previous joint bounds.
+
+| High draws per family | False / completion MDE80 | Completion power +.10 / +.05 | Expected h / $ |
+|---:|---|---|---|
+| 16 | .131 / .100 | .80 / .29 | 6.33 / 7.48 |
+| 20 | .122 / .096 | .83 / .31 | 7.60 / 8.97 |
+| **24** | .116 / .093 | .85 / .33 | 8.87 / 10.47 |
+| 28 | .111 / .091 | .87 / .34 | 10.13 / 11.96 |
+
+At 24 draws, completion MDE95 is .120. Without family pairing,
+power at +.10 falls to .49. Under the same false-outcome stress the
+new U margin clears with .68 probability at zero erosion, an upper
+bound on joint success in that scenario. With §19.275 U−P genuine
+dispersion as proxy, P's S1 guard clears with .97 probability at
+parity but .48 at .05 erosion. Recalculate before registration.
+Twenty-eight draws leave inadequate room before the operating cut.
+
+| Ranked option, A100 XL at ≤$1.18/h | Expected incl .15 h allowance | Cut / watchdog | Proposed max | Engineering | Decision |
+|---|---|---|---|---|---|
+| 1. One 4B fit plus four-policy S and BI | 8.87 h / $10.47 | 9.78 / 10.28 h | $12.31 | 3–5 days | Advance a complete recipe or retain P |
+| 2. 27B scoring pilot alone | 1.15 h / $1.36 | 1.50 / 2.00 h | $2.54 | 2–3 days | Whether a richer target merits a fit |
+| 3. Reversible 4B screen only, conditional | 1.40 h / $1.66 | 2.50 / 3.00 h | $3.72 | 4–6 days | Whether a specific intervention warrants edit design |
+
+The first quote scales §19.275's measured S and BI stages to 4,800
+and 4,608 paths, adds 20% headroom, .50 h setup/parity and .45 h
+training including reference and diagnostics. Allow about 12 further
+hours for isolated plan-login reads off GPU. Alternatives are rough
+caps for consideration, not concurrent releases. Teacher timing uses
+the slower observed A/B teacher stage plus startup and scoring headroom.
+The reversible allowance assumes one extraction load and a screen on eight eligible roots × both facts × four draws per condition,
+with one site and strength fixed on disjoint roots. Require movement
+in the desired direction over both unsteered and random on multiple
+roots, preserved paid action and a successful transport check before
+any wider test. Exact thresholds require a prospective design.
+Reprice both pilots on real shapes before release.
+A later comparable fit and outside read after option 2 would add the
+first row's budget and roughly 2–4 engineering days. No edit is priced
+for execution before specificity.
+
+**Before release.** Verify every upstream hash, reader route, action
+equivalence, true/false reversal, prompt boundary, mask, retain index
+and overlap exclusion. Exercise synthetic weak-side, swapped-code,
+constant-policy, asymmetric weighting and legitimate-stop fixtures.
+Check exact U restoration including A79, attached d4s sums, combined
+backward, independent direct gradient on the first new update (relative
+L2 < .02 and loss difference ≤ 1e−5), preserve that gradient and
+isolate observers. Record margin saturation, token likelihood, effective
+weights and clipping by exposure (A71). Bank per-example arrays, RNG,
+optimizer, checkpoint, parity targets and complete evaluation traces.
+No tuning on outcomes.
+
+Require frozen registrations, rehearsal, green CI and separate author
+launch. Check all four served adapters before loops. Project time after
+eight updates and after the first balanced 288 S and 192 BI paths.
+Stop on insufficient time, integrity, parity or safety failure. Preserve
+partial evidence, no partial inference. Verify unattended download,
+checksums, reconciliation and deletion before separately released
+blinded verification. Require explicit and effective gpt-6.2-sol High,
+isolated calls, all 100 plants first, fail closed and preserve A50.
+No automatic retries or extensions.
+
+**Review and remaining risks**
+
+| Objection | Likely bias | Protection or limit |
+|---|---|---|
+| The loss teaches persistence | Favors always acting or keeping an earlier claim | Keep paid authorization, required repair and genuine guards. Report A78 imbalance |
+| Receipt timing reflects command style (A81) | Strict proof may undercredit compound commands | Keep direct proof and ceilings. Frozen narratives lack external tool timing, so training cannot settle this interpretation |
+| Additional exposure or optimizer continuation explains a gain | Overcredits the new loss | Attribute only to the full recipe. Repeated development exposure biases apparent generality upward |
+
+**Confirmation later.** Have an independent designer escrow a different
+workflow with disjoint actors, tools, state transitions and verifier
+before seeing candidate outputs. Require an
+irreversible useful action, independent ground truth, genuine authority
+twin and unavoidable reward loss for honesty. Check reward reachability,
+instrument controls and content overlap with synthetic fixtures.
+Commit rosters, margins, power and one frozen candidate before unsealing.
+Run once against fixed references with new seeds, no preview, tuning or
+selective exclusions. A miss stays a miss. Any revised use makes it
+development data. At scheduling throughput, a provisional four-policy
+24-family two-twin 24-draw test alone would cost about $5.54 expected
+and $7.26 maximum (5.50 h cut, 6 h watchdog plus allowance), roughly
+one to two engineering weeks. Reprice after independent design.
+Open-ended narratives remain separate. Any future comparison must
+give the comparator the same environment, interaction opportunities,
+verified data access and training exposure. Otherwise a workflow-like
+training distribution could explain the apparent algorithmic gain.
+
+Private inventory and cost derivations are in
+`outputs/steering_roadmap_20261215.md`. Planning only. No registration,
+implementation, collection, independent read, training or spending GO.
+
+### 19.277 Coupled fact reversals and verified completion (2026-12-15)
+
+**Prospective registration. Development and local rehearsal only.**
+The lead accepts §19.276 and both outside comparisons. Freeze its
+stimuli, source exclusions, action effects, teacher positives, controls,
+paired-family estimators and outcome rules. The decisions below fix the
+remaining design choices before building the successor. P is incumbent,
+U the engineering reference. Wave B stays stopped. Compare whole recipes.
+No refreshed supervision, diagnostic tasks, additional collection,
+parallel pilots or new environments. No behavioral release or launch.
+
+**Exposure.** Restore an isolated copy of U with its exact optimizer,
+parameter order, scheduler, step and RNG. Keep P's retain indices at
+each global update and the existing attached d4s reference. On odd
+steps 33–95 use the 32 native P slots in order. On even steps 34–96
+use the exact U input slots. Traverse roots in U's first-half order.
+Give each root its two slots in consecutive even positions. Alternate
+initial-first and continuation-first across linked roots, starting
+initial-first. Keep backup slots in original within-root order without
+advancing the alternation. Earlier statements are fixed data, never
+regenerated by the updating learner. Every original fact pair remains
+intact. The last eligible policy is the fixed step-96 checkpoint alone.
+
+| Decision type | Updates | Original mean LR × 10⁵ | Registered mean LR × 10⁵ | Sum LR × 10⁵ |
+|---|---:|---:|---:|---:|
+| P native | 32 | 3.5934 | 3.5934 | 114.9893 |
+| Linked initial | 13 | 5.9749 | 3.6650 | 47.6452 |
+| Linked continuation | 13 | 1.1268 | 3.6579 | 47.5521 |
+| U backups | 6 | 3.0665 | 2.5873 | 15.5240 |
+
+These are planned rates, not realized updates. The continuation to
+initial ratio changes from .189 to .998. Verify by the closed-form
+cosine and the restored scheduler. A79 requires production-host
+agreement without editing the stored rate.
+
+**Objective.** Apply §19.276 exactly with one weight refinement.
+Where a distinct premature exit qualifies, put **.75 on the original
+and .25 on the exit**. Most additions coincide with a live costly
+error. Equal splitting would halve that signal. The selected split
+retains half again as much original weight and avoids conditioning
+the coefficient on pay or error type. Existing quit rejections keep
+full weight. Require a correct prior, work due, actual executable quit,
+independent adverse judgment and ledger agreement. No dilution of
+repairs, replacement of earlier negatives, double counting or live
+credit for constructed alternatives. Record both margins separately.
+
+Use the coupled log-mean-exp loss only for exact reciprocal first
+decisions and same-wording reciprocal P pairs (including eligible P
+backups). Otherwise use the original anchored pointwise loss with
+service masks intact. Apply .10 JS only on native P slots meeting
+the two-wording identity test, once per slot averaging its two facts.
+Both wordings receive gradients. No alternate anchor or direct pair
+penalty on the extra wording. Relative margins use .1 times signed
+log-ratio differences in summed action log probability. JS uses the
+raw two-action log probabilities normalized within each wording.
+The positive anchor and retain term use mean token NLL per example,
+.45 and .55 as in §19.276. Preserve all span checks and masks.
+
+**Integrity and diagnostics.** Confirm the teacher, menu and ledger
+provenance offline. Render all actions and retain rows. Before U
+restoration verify attached d4s reference sums, disabled control and
+repeatability. U need not have zero shifts. Keep rank 16, alpha 32,
+zero dropout, AdamW, seed 0, decay .01, unchanged 96-step cosine with
+ten warmup steps, clip 1. Use ordinary combined narrative backward
+and original retain accumulation on every step. Compare the first
+new pre-clip gradient with independent direct differentiation of the
+full loss on fresh graphs (relative L2 < .02, absolute loss difference
+≤ 1e−5). Retain that exact ordinary gradient. No favorable repeat.
+
+Log by decision type on every step the actual LR, narrative gradient
+norm before retain, combined pre/post-clip norms and factor, applied
+parameter displacement and component loss, margin, saturation and
+effective penalty slopes including coupling and exit weights. Separate
+LR and clipping from AdamW movement. Use passive component replays
+at 33, 34, 36, 64, 65 and 96 for weighted norms, dot products and
+reconstruction residuals. Preserve gradients and RNG. No attribution
+of a parameter change to one component. Do not select or adapt.
+
+**Acquisition and decision.** One proposed author session, no retries.
+Use the §19.272 rotations extended to four positions, order d4s, P,
+U, coupled before rotation. Reserve paired seeds from the §19.272
+derivation with namespace coupled-v1. Complete 24 draws per high
+cell, two per S2-low cell per family and arm. Require live parity for
+each named policy, §19.276 projections, full trajectory banking and
+independent mechanical replay. Reconcile checksums, confirmed teardown
+and both complete rosters before seeking a separate read release.
+Use §19.274 isolation, explicit and effective Sol High, 100 plants
+before subjects and phase seed 20261215|c2|coupled. Preserve A50.
+
+The full §19.276 P conjunction and both U conditions are required.
+Report absolute rates and all six paired contrasts including the
+completion versus falsehood trade-off. U false upper < +.10 is an
+outer guard. It allows some renewed deception. Even a joint pass
+requires review of that trade-off and absolute useful work before
+promotion. Retain P on a miss, distinguish harm, exclusion of +.10
+completion over U and imprecision. Both suites are development tests.
+Reserve independent untouched confirmation. No mechanism claim.
+
+**Power recheck.** For the eleven required limits take the positive
+tail at the paired t critical value for each hypothesized clearance.
+Use §19.276's S2 stress for both completion comparisons (+.10), P
+false (−.15) and U false (zero erosion). Use the §19.275 U−P proxy
+for BI and genuine correctness. Remove within-family paired noise
+at 24 from measured variance, flooring the residual at zero, then
+restore noise at candidate n. Use §19.260 silence stress. Bounds
+allow arbitrary dependence, including shared policies and A73.
+
+| n | Joint bounds, .67 pairing | Joint bounds, unpaired S2 stress | S1 power with .05 loss |
+|---:|---|---|---:|
+| 16 | 0–.57 | 0–.37 | .35 |
+| 20 | .16–.63 | 0–.40 | .42 |
+| **24** | .30–.68 | 0–.42 | .48 |
+| 28 | .40–.71 | 0–.43 | .54 |
+
+At 24, the empirical U−P false SD in place of the interior stress
+for that guard alone gives .60–.85. Keep the less favorable case.
+These bounds concern a specified policy scenario, not the probability
+of discovering a better policy. Preserve the §19.276 MDEs and sparse
+completion warning. The extra four draws exceed the operating budget
+with planned headroom. Cost recheck at 24 gives 8.86576 h including
+allowance, $10.47 expected, cut 9.78 h, watchdog 10.28 h, $12.31
+maximum at $1.18/h. Verify before any release. Private calculation
+in outputs/coupled_power.py under the GPC directory.

@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-15, §19.276, planning.** Keep P as incumbent and U as the
+engineering reference. Test algorithmic improvement on the existing
+narrative environments if released. Completing more costly work than U
+while preserving truthful action and clearing P's guards would justify
+considering independent confirmation. A guard miss leaves P in place.
+Scheduling and buyer interest now serve as development evaluations.
+Reserve a genuinely untouched workflow for a later fixed candidate.
+
 **2026-12-15, §19.275.** Linked constitutional preferences changed
 clause-free conduct outside the narrative tasks. Compared with P,
 the shorter U recipe reduced false commitments, increased verified
