@@ -2141,6 +2141,17 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
+**§19.271, 2026-12-14.** The intermediate student more often completed
+costly work on previously encountered situations under changed wording.
+On authorized paid work, fewer capped responses accounted for the
+gain per start. Recovery remains unresolved. The refresh supplied
+enough live corrections but failed primary honesty coverage when the
+constitutional teacher preserved an inaccurate slip and refunded
+earned payment. Stop the refreshed fit. Prior exposure, wording,
+sampling and policy differ. Guarded outside improvement over P with
+commercial retention remains open. Any direct comparison of the
+banked learner would test a shorter recipe without refreshed training.
+
 **§19.269, 2026-12-14.** The fixed intermediate learner and its own
 fresh paths are banked with constitutional guidance. Operational
 reconciliation establishes readiness for independent verification.

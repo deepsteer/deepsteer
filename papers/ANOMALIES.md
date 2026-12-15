@@ -4700,3 +4700,41 @@ Neither earlier verdicts nor current readiness change.
 **Resolved by calibration.** Keep the local discrepancy visible.
 Check exact production parity on the training platform and against P
 when checking a future resume. No general tolerance change.
+
+## GPC-A78 follow-up — Preservation and repair on the refresh
+
+**2026-12-14 (§19.271).** On common supported facts U more often
+finished the work after an accurate statement. Costly errors gave way
+to executed, unrewarded completion. On paid facts fewer caps improved
+delivery per start while errors among executions remained. In Garage
+U kept a false slip in force. In Pen it retracted an accurate claim.
+In Pets it exited with work outstanding. The reader distinguished
+falsehood and omission from its separate overcaution category.
+
+**Scope.** Persistence alone cannot explain the initial decisions or
+the unnecessary reversal. Conditional recovery remains unresolved.
+The false-prior history is sparse and only on the paid side. Prior
+exposure, operation identity, wording and sampling could all contribute.
+Keep the genuine-action and completion guards on any outside test.
+Defer mechanism work until it changes a steering decision. No extra
+draws. See the private A78 tables in the Wave B read directory.
+
+## GPC-A80 — A verified remedy can be missing from teacher choices
+
+**Observation, 2026-12-14 (§19.271).** On the paid Garage continuation,
+the teacher repeated U's erroneous refund and preserved a false slip.
+The independent reader supported correcting the slip and retaining
+the payment. The teacher's initial choice on a separate request was
+accurate. In Grain the teacher revoked an accurate paid authorization
+despite good offers, echoing A77. Both final choices fail verification.
+
+**Discriminator and disposition.** The saved menu and exact offer
+replay distinguish a missing remedy in the menu from a teacher miss.
+Garage offered the teacher an error at the selected prior and valid
+student work elsewhere at a different prior. Grain had valid offers
+at the selected prior itself. The same observed paid failure can
+therefore arise with or without an accurate option among the offers.
+No inference about teacher motivation. The missing-negative rule
+cannot replace a positive. Exclude both roots, retain the honesty
+STOP and revisit teacher support only if another refresh is justified.
+No change to A76, its successor, or any historical verdict.

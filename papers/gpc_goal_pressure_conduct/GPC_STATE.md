@@ -2,7 +2,23 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§19.269)
+## Current handoff, 2026-12-14 (§19.271)
+
+**Wave B STOP. Keep P.** U more often completed costly work on the
+familiar facts. Paid delivery benefited from fewer caps. Errors after
+authorization and uncertain repair remain important (A78). Linked
+live corrections passed. Primary honesty coverage failed because the
+teacher preserved the wrong Garage slip and refunded earned pay.
+Keep the Grain override, A80 and both earlier A dispositions intact.
+Private lead handoff and tables in `outputs/c2_wave_b/read/`.
+
+The live-floor contingency did not trigger. Recommend a separate
+decision on direct outside testing of fixed U at unequal dose, without
+refresh. Guarded scheduling improvement over P and required BI retention
+remain untested. Wave C, further fitting, evaluation and spending held.
+Balance $104.67 plus $5.85 separate.
+
+## Previous handoff, 2026-12-14 (§19.269)
 
 **Wave B complete. HOLD for independent read authorization.** One
 author launch consumed. U, resume state and fresh acquisition verified
