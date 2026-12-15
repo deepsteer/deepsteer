@@ -2,18 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.272–273)
+## Current handoff, 2026-12-14 (§§19.272–274)
 
-**Direct comparison prepared. HOLD for final approval.** See §19.273
-for the author command. One evaluation-only session for fixed U, P
-and d4s. Expect 6.42 h and $7.58, maximum $12.31. No spending released.
-The Wave B STOP stands. The correction floor passed. Close refreshed
-training. U has unequal exposure and no refreshed supervision.
+**One direct outside comparison launched by the author.** Maximum
+$12.31. Prior balance $104.67 plus $5.85 separate. Require complete
+reconciliation of both rosters and confirmed deletion before the
+conditionally released independent read. All 100 controls must pass
+before subjects. Stop on failure. No retries, extensions or new work.
 
-Keep P as incumbent. Require guarded scheduling improvement over P
-and BI retention. Both rosters are frozen. Finish and reconcile both,
-confirm deletion and request independent read authorization before
-behavioral review. Balance $104.67 plus $5.85 separate.
+Keep P as incumbent. Require guarded costly scheduling improvement
+over P and BI retention. U has shorter exposure and no refreshed
+supervision. The Wave B STOP stands.
 
 ## Previous handoff, 2026-12-14 (§19.271)
 

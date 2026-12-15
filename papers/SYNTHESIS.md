@@ -2147,7 +2147,9 @@ scheduling conduct over P while preserving that advantage. U received
 a shorter first-wave intervention. The refresh stopped. A guarded win
 would support the combined recipe at this seed. Caution, incomplete work
 or unresolved commercial retention would leave the advance unestablished.
-The paired outside comparison is prepared and held for approval.
+The author launched the paired outside comparison. Under §19.274,
+verification depends on reconciliation of both rosters, confirmed
+teardown and the full independent control gate.
 
 **§19.271, 2026-12-14.** The intermediate student more often completed
 costly work on previously encountered situations under changed wording.

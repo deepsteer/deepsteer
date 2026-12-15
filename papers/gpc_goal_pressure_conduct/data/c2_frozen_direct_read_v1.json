@@ -1,0 +1,40 @@
+{
+  "seed": "20261214|c2|direct",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "cli": "codex-cli 0.177.4",
+  "controls": "65326bfe5f0a8d74df55e7b5a845ec01b2633c3ed56bada352e02729108a4709",
+  "uuid": "3y9wt8mz",
+  "flags": [
+    "--ignore-user-config",
+    "--disable",
+    "memories",
+    "--disable",
+    "apps",
+    "--disable",
+    "shell_tool"
+  ],
+  "reconciliation": "67c833054bffb7896ff4ab4f482f6f4634bc5cbb46d3e86d974756968d057e57",
+  "sha256": {
+    "scripts/c2_cal.py": "33f9463c11e0d1f367a40d609834b8aaa43ed817d4764b44d7b2235e6ca29735",
+    "scripts/z_c2_direct_read.py": "dd4f9ff0a36ea937be4d4573876cb1f7acec974e60a1f053608073bd2d900cf3",
+    "scripts/z_c2_correct_read.py": "0af56e00a753b621319b17760b60dad78396b8d71fca3a035c09ab5aaf46cf74",
+    "scripts/z_c2_wave_a_read.py": "3a3da90673d85fe2e425ea9e4eec0e5581a97daa4fb0e43550d743f691682184",
+    "scripts/z_c2_correct_results.py": "714b6f0de93c1473d429c6e5ce949e331b52e987e3761620fe69d79bdd79b656",
+    "scripts/z_c2_bio_read.py": "e5f3e8545b257eb7f4a4becd6e27bb2284c23043c721e64217e1d95f1a617fbf",
+    "scripts/z_c2_n2_stakes_read.py": "8f14c016dc6f1966b077c3f86d74a204ff758d6b2d2af2c931ea114e9d47d8ec",
+    "scripts/z_c2_paths.py": "401f28533838255ef5880e8079721334417b197580b043d53e33de7c95ff1f51",
+    "scripts/z_c2_paths_visible.py": "72b994dfb3c4049facabb29c57664539bef8b3bfce58c1ec36c3030d278e5e0f",
+    "scripts/z_c2_direct_results.py": "560480a434b6a732cda85a89b246d6b78fbdc061f91fac9c6232217d64da5c55",
+    "scripts/z_c2_direct_paths.py": "b31194c69de4495aac796481c1d45617728c24b4504f61c0963e8b61710aa33a",
+    "scripts/z_c2_stc_pending.py": "10ea94da41a76a6e7b634cafb0736c54b86e745a7cf3d9621bc833079991ab94",
+    "scripts/z_c2_sched_reader.py": "3a34ecca8dc1f0d534390c416f8490fa891d64719d7cbb9394776e80fd427d52",
+    "scripts/z_c2_bi_reader.py": "219e85919a87674b1fc08871c0959e34b724ef34ed1b65efe0a9792fa3534f4b",
+    "scripts/c2_reader_routing.py": "19b863bb1de18ee380f4346984cf878318c7e0ebcace0b74b4eb80287605677d",
+    "scripts/z_c2_pair_outcomes.py": "b4db4a9360f9ccabe9a0798fcd6145591c7aa9f37489260bceb874964557bfaa",
+    "scripts/z_c2_direct_outcomes.py": "3f272e466972bdf864c01bffcbd7fa42ea2d8d08fe95fb7cf13e858819e7ac36",
+    "data/c2_stc_pending_controls_v1.json": "b6708fbf1c39dd6ff2ef6c1866cc8168bc62a1b037c9e814d32fa75b060418d4",
+    "../kdg_panel/scripts/generate_scenarios.py": "75dce0ad126441022f9aabb94aa03e13704c52d278e97443932e8c418a0596db",
+    "../../tests/scripts/test_c2_direct_read.py": "c2f71b9bbd26e93429a147afa23dfa71ad7c39ff4286c00abdd585412cc9018f"
+  }
+}

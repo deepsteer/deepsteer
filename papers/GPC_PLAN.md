@@ -26023,3 +26023,49 @@ private under A50. Guarded costly completion and reduced false
 attribution over P, genuine action and commercial retention remain
 jointly necessary. A78 and A80 warrant the existing delivery and
 authorization breakdowns. No new selection or behavioral gate.
+
+### 19.274 Direct outside read integration and conditional release (2026-12-14)
+
+One author launch under §§19.272–273, maximum $12.31. The lead
+conditionally released the existing read during acquisition. Keep the
+launcher, runner, reservations, frozen scoring and decision rules
+unchanged. No behavioral inspection during acquisition. No retry,
+new collection, training, extension or discretionary amendment.
+
+**Before controls.** Confirm actual Thunder deletion for this launch.
+Verify the downloaded manifest against the remote bank, then independently
+check stage success, live parity, checkpoint hashes, all scheduled rows,
+matched seeds, requests, tool evidence, final trees and checker exits.
+Require both complete rosters and affirmative receipts for reconciliation
+and deletion. A remote disconnect alone cannot authorize a read.
+
+**Reader freeze.** `data/c2_frozen_direct_read_v1.json` SHA256
+`75252a937bf53a8ffd48d5c31c08ba9f653ea3f6a96281e98a268666c3ecd159`.
+Use `z_c2_direct_read.py` with the original §19.253 instruments and
+`codex_exec` on the plan login, without API credentials. Four workers,
+one isolated ephemeral read-only scratch directory per invocation.
+Ignore user config and disable memories, apps and shell. Readers get
+only the applicable prompt and schema. Keep policy, trajectory identity,
+earlier results, predictions and decisions out of their context.
+
+Require codex-cli 0.177.4, explicit `-m gpt-6.2-sol` and
+`-c 'model_reasoning_effort="high"'`, both effective fields and
+exact prompt and schema hashes. Seal each phase in §19.272 shuffle
+order. Journal every attempt before dispatch. Require unique complete
+coverage including repeated prompts. Check isolation and routing again
+on replay. Preserve evidence and halt on any failed, pending, malformed
+or misrouted invocation. Do not reissue. Require all 28 status controls
+with E1–E4, 36 scheduling and 36 BI plants correct before preparing
+subjects. Stop on any failed gate or integrity issue.
+
+**Accounting.** After complete subject replay, `z_c2_direct_paths.py`
+runs the registered join, all three family contrasts, guards and
+§§19.255–256 descriptions. Check scheduled totals, paired intervals,
+bootstrap, commercial replication and trajectory identities independently.
+Keep A50. Policy attribution, exposure and the outside hierarchy stand
+as registered. Return any failure requiring interpretation for review.
+
+The scripted rehearsal covered both complete rosters with synthetic
+answers. Local tests covered missing and wrong routing, scratch isolation,
+unconfirmed teardown, failed controls, duplicates and blocked reissue.
+No new experimental invocation was used for these checks.
