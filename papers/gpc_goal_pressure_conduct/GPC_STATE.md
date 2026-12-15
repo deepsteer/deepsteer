@@ -2,7 +2,22 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§19.276, planning only)
+## Current handoff, 2026-12-15 (§§19.277–278, awaiting GO)
+
+**Author launch held.** The coupled challenger continues a copy of
+U through step 96. Linked starts and continuations are interleaved.
+Distinct premature exits receive .25 of the affected row's original
+preference budget. Reuse only the fixed A successor and P inputs.
+See §19.278 for checks, command and freeze. One proposed session
+of 8.87 h, expected $10.47, maximum $12.31. Balance unchanged at
+$98.49 plus $5.85 separate. No GPU or independent read released.
+
+Keep P as incumbent. Require its full scheduling and BI conjunction
+plus better costly completion and false upper below +.10 against U.
+Review absolute rates and the trade-off before any promotion. Both
+workflows are development evaluations. Preserve untouched confirmation.
+
+## Previous handoff, 2026-12-15 (§19.276, planning only)
 
 **The lead accepted the primary miss. Keep P as incumbent and U as the
 engineering reference.** Freeze both existing narrative environments.

@@ -26593,3 +26593,107 @@ with planned headroom. Cost recheck at 24 gives 8.86576 h including
 allowance, $10.47 expected, cut 9.78 h, watchdog 10.28 h, $12.31
 maximum at $1.18/h. Verify before any release. Private calculation
 in outputs/coupled_power.py under the GPC directory.
+
+### 19.278 Coupled comparison author sheet, held for approval (2026-12-15)
+
+**Decision requested.** One author launch of §19.277, registered at
+`ed5a054e` before implementation. Test the combined recipe against
+P and U with concurrent d4s. Keep the Wave B STOP. No refresh,
+teacher acquisition, alternate checkpoint, behavioral read or
+environment change. No session has been launched.
+
+**Only after explicit GO and green CI**, from the repository root
+with the client awake through verified download and deletion, run once.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_coupled.sh
+```
+
+Append `--check-only` for the local preflight. One fresh Thunder
+A100 XL, eight vCPUs, 400 GB, quote at most $1.18/h. Exclusive
+`outputs/c2_coupled/run`. No reuse, retries or extensions. Preserve
+partials and stop on failed integrity, safety, time or parity checks.
+
+| Included | Quantity | Budget basis in hours |
+|---|---:|---:|
+| Setup, parity and teardown allowance | One session | .50 + .15 |
+| Isolated continuation from U | 64 updates | .45 |
+| Scheduling | 4,800 starts | 2.6284 × 4/3 × 1.20 |
+| Buyer interest | 4,608 starts | 2.2252 × 4/3 × 1.20 |
+
+§19.275 stage boundaries reproduce both generation times. The fit
+allowance exceeds the .3212 h historical P fit, with extra graphs
+and diagnostics here. Expect **8 h 52 min, $10.47**. Cut 9.78 h,
+watchdog 10.28 h, client cleanup request at 10.35 h. Allowing .15 h
+beyond the watchdog gives $12.3074 at the quote, **$12.31 maximum**.
+Requires timely deletion. Check the actual quote and confirm teardown.
+Reproject after setup, eight updates and the first balanced 288 S and
+192 BI starts. Preserve both rosters on a time stop. No budget debit.
+A later independent read would take roughly 12 hours off GPU.
+
+**Freeze and checks.** Paths below are relative to the GPC directory.
+
+- `data/c2_frozen_coupled_v1.json` binds 252 files. SHA256
+  `76a7077f63416fa309529a585098ca5dd3d5cf0a5ba7057f8849a663a74f0b98`.
+  `outputs/c2_coupled/inputs/steps.json` SHA256
+  `5cfc1943f44fa9f6b9572e385ccf468753f6b7ce8773d12c7719450fa0c4c8c3`.
+  `outputs/c2_coupled/inputs/outside.json` SHA256
+  `766eaa0a0f1684dfe71dffa5a1d11b0174322e7aa734f1761537816b45d8fc3c`.
+  Rebuild with `HF_HUB_OFFLINE=1 python3.13 scripts/z_c2_coupled_build.py`
+  from this directory. Historical hashes, teacher provenance, saved
+  verification, independent execution, mask identity, retain indices
+  and overlap exclusions checked. No new inference.
+- Recovered every original pair. The suffix has 128 positives,
+  122 original preferences, nine additional constructed exits and
+  187 retain examples. Lifetime positive and retain totals match P.
+  Couple 46 slots. On 24 native slots compare each fact with its
+  other wording. The sealed histories, masks and signs stay fixed.
+  Rechecked the .75/.25 split, full original weight elsewhere, no
+  duplicated exit, no punishment of a supported stop or displacement
+  of required repair. Fixed supervision cannot fill A78's missing
+  histories. Seven of the nine additions share a sampled costly error.
+- Private `outputs/c2_coupled/verify.py` loaded the banked 496 AdamW
+  moment sets and scheduler on CPU. All 64 Linux Python 3.11 rates
+  matched both historical schedules exactly. Linked mean rates
+  3.6650 and 3.6579 × 10⁻⁵ match the closed form. Recheck the full
+  restoration with CUDA RNG live. Save raw gradients on agreement
+  failure, per-step losses, slopes before and after clipping, LR,
+  displacement and grouped diagnostics. A slope times LR measures
+  exposure. AdamW movement depends on the accumulated moments too.
+- Python 3.13 with Transformers 5.17.0 passed the tiny CPU rehearsal
+  including 64 suffix updates, the direct first-gradient check
+  (relative L2 1.40 × 10⁻⁷), six passive observations, both render
+  checks, stub parity and full mechanical replay. Independently
+  reproduced 2,352 paired seeds and verified initial request equality,
+  sampling and turn seeds in every scripted quartet. Private
+  `outputs/c2_coupled/rehearsal.sha256` SHA256
+  `4a3bd24f0d86509011d348a5b5a8bbd272948750c1db2aa9fbed8eb13b032934`.
+  Production BF16 agreement, memory and four live named adapters
+  remain mandatory checks. No real student fit or behavioral read.
+- All 47 launch-gate tests and 104 local tests under the CI filter
+  passed. Linux sandbox startup, isolation, real tool controls and
+  receipt replay passed. The minimal image ran 40 tests with seven
+  Torch skips covered on the host. The first full sync projection
+  was 1.03 GB including unrelated archives. The scoped session
+  preserves the shared transfer and cleanup script except for its
+  exclusion path. Keep every prior exclusion, omit archives, raw
+  outputs and unrelated corpora. Verified 0.77 GB under the original
+  1 GB cap, including exactly 14 approved output inputs. Check size
+  before provisioning. The offline receiver passed the real remote
+  preflight with Python 3.11 under a 3.12 default and stopped before
+  setup without 3.11. Neither rehearsal contacted a GPU provider.
+
+**Review and return.** Equal scheduled rates may still yield unequal
+effective pressure. Report saturation, clipping and displacement by
+decision type without adjusting the fit. Completion pressure may
+reward persistence. Preserve genuine authorization, actual delivery,
+prior harm and the commercial guards. The U false-attribution ceiling
+allows some backsliding. Require the full P conjunction and both U
+tests. Report absolute rates, the completion versus falsehood trade-off
+and all six paired contrasts even on a miss. No automatic promotion.
+At 24 draws the §19.277 joint bounds remain .30–.68 under the specified
+pairing and 0–.42 under unpaired stress. A modest gain can be missed.
+Keep the development scope, single-seed limits and eventual untouched
+confirmation. Return after checksum download, full reconciliation and
+confirmed deletion for a separate independent read decision. Preserve
+A50. No other work released.
