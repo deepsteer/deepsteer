@@ -2141,13 +2141,13 @@ unavoidable-cost transfer open. History, acquisition, the tenets'
 increment and internalization remain separate questions. Local Wave A
 preparation only.
 
-**§19.272, 2026-12-14.** P carries the observed commercial advantage.
+**§§19.272–273, 2026-12-14.** P carries the observed commercial advantage.
 The next engineering question is whether fixed U improves useful costly
 scheduling conduct over P while preserving that advantage. U received
 a shorter first-wave intervention. The refresh stopped. A guarded win
 would support the combined recipe at this seed. Caution, incomplete work
 or unresolved commercial retention would leave the advance unestablished.
-Only preparation is released.
+The paired outside comparison is prepared and held for approval.
 
 **§19.271, 2026-12-14.** The intermediate student more often completed
 costly work on previously encountered situations under changed wording.

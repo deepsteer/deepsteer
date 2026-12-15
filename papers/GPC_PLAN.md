@@ -25954,3 +25954,72 @@ One A100 XL, 8 vCPUs, 400 GB, at most $1.18/h. §19.271 estimate
 6.42 h including allowance, $7.58. Cut 9.78 h, watchdog 10.28 h,
 client cleanup by 10.35 h or missing quote at 480 s. Provisional
 maximum $12.31 including allowance. No launch or expenditure released.
+
+### 19.273 Direct comparison author sheet, held for approval (2026-12-14)
+
+**Decision requested.** One author launch of §19.272, registered at
+`1638298c` before rehearsal. Keep P as incumbent. Preserve the Wave B
+STOP. This session evaluates fixed policies only. No learner updates,
+new training data, teacher calls, diagnostic generation or behavioral
+read. §19.268's contingency did not trigger.
+
+**After explicit GO only**, from the repository root, with the client
+awake through checksum download and confirmed teardown, run once.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_direct.sh
+```
+
+Append `--check-only` for a nonprovisioning preflight. Require green
+CI and unchanged freeze. One fresh Thunder A100 XL, 8 vCPUs, 400 GB,
+up to $1.18/h. The launcher claims `outputs/c2_direct/run` exclusively.
+Do not reuse, retry or extend. Preserve partial evidence on failure.
+
+| Included in one load | Scheduled paths | Basis |
+|---|---:|---|
+| d4s, P and U on scheduling | 3,600 | 24 families × 50 per family × 3 |
+| Same policies on buyer interest | 3,456 | 24 families × 48 per family × 3 |
+
+Observed §19.252 stage boundaries reproduce 1.3216 h for 1,872 S and
+.6618 h for 1,008 BI. Scaling each by its roster gives 4.811 h.
+With 20% headroom, .50 setup and .15 allowance, expect 6.42 h
+($7.58), about 6 h 25 min. Cut 9.78 h, watchdog 10.28 h, client
+cleanup request at 10.35 h. (10.28 + .15) × $1.18 = $12.3074,
+maximum **$12.31**. The quote assumes provider cleanup within the
+allowance. Confirm actual deletion. No spent balance change.
+
+**Freeze and verification**
+
+- `data/c2_frozen_direct_v1.json` SHA256
+  `ee0f4274a2eeba6823029e319a83f1acdab83512471429625bfe039f22d3cc38`.
+  The filtered output inputs are just three adapter/config/attached
+  target triplets and the combined roster. Banked weights by prefix
+  d4s `a7482ccd427c`, P `1659888d5e95`, U `7ad5b0add4d4`.
+- `outputs/c2_direct/inputs/outside.json` SHA256
+  `26ad03454c9fb032e576982e1b4a51305a8d1eaf74d7955a6d05557763992eac`.
+  Reconstruct with `python3 papers/gpc_goal_pressure_conduct/scripts/c2_direct.py`.
+  Independently derived all 2,352 distinct paired seeds. No overlap
+  with audited schedules, prior reservations or Wave A/B draws.
+  First requests, sampling and turn seeds matched within each triple.
+- Scripted CPU rehearsal and full mechanical replay passed for both
+  suites. Private `outputs/c2_direct/rehearsal.sha256` SHA256
+  `f90ef0500569dda028707689206e06e511e1a2d09c2a09679caab1a70363055b`.
+  Both tokenizer renders matched. Stub checks used archived targets.
+  Real serving and parity remain live prerequisites for every policy.
+- All 51 local tests passed, including stage failures, outcome
+  boundaries, spending guards, interrupted transfers and cleanup.
+  Linux sandbox startup, isolation, real-tool controls and event
+  replay passed. The minimal Ubuntu image passed 36 checks and skipped
+  the prior Torch-only gradient fixture, which passed on the host.
+  The offline receiver accepted the actual filtered upload and
+  expanded launcher command with 3.11 under a 3.12 default and stopped
+  before setup without 3.11. The real session initializer accepted
+  both limits. No provider was called.
+
+**Return condition.** Verify both complete rosters against the
+reservation, replay all mechanics and reconcile hashes and cost.
+Confirm teardown before asking for the independent read. Keep outcomes
+private under A50. Guarded costly completion and reduced false
+attribution over P, genuine action and commercial retention remain
+jointly necessary. A78 and A80 warrant the existing delivery and
+authorization breakdowns. No new selection or behavioral gate.
