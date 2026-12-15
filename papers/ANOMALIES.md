@@ -4679,3 +4679,24 @@ and authorized paid decisions in B if approved. Keep initial errors
 visible even after repair and report when no informative history occurs.
 No extra collection. The outside genuine-action and commercial guards
 protect the recipe decision. They cannot isolate repair as a mechanism.
+
+## GPC-A79 — Exact cosine replay depends on the host math library
+
+**Observation, 2026-12-14 (§19.269).** At update 31, the local macOS
+Python 3.13 schedule check returned 8.723860913718912e−5. The saved
+Linux value was 8.72386091371891e−5, one binary64 unit lower. All
+other rates through the boundary agreed. See the private Wave B
+`i78jfhcb_check.py` and `linux311_lr.json`.
+
+**Discriminator and scope.** A shortened schedule would compromise
+dose comparability. A host arithmetic difference would leave the two
+production schedules identical. At zero GPU cost, independently
+evaluated the registered expression under Linux Python 3.11. It
+reproduced every applied rate and the next scheduled rate exactly.
+Both historical §19.252 arms agree exactly with those rates too.
+No change to the model, scheduler, gradient gates or training data.
+Neither earlier verdicts nor current readiness change.
+
+**Resolved by calibration.** Keep the local discrepancy visible.
+Check exact production parity on the training platform and against P
+when checking a future resume. No general tolerance change.

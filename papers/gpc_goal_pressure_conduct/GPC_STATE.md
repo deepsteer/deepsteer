@@ -2,7 +2,21 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§19.268)
+## Current handoff, 2026-12-14 (§19.269)
+
+**Wave B complete. HOLD for independent read authorization.** One
+author launch consumed. U, resume state and fresh acquisition verified
+and downloaded. Thunder teardown confirmed. No behavioral read or
+qualification verdict. Private manifest and checker under
+`outputs/c2_wave_b/`. See §19.269 for the hashes and A79 reconciliation.
+Booked $1.20. Balance $104.67 with $5.85 separate.
+
+Preserve the original A STOP and successor distinction, A76–78 and
+§19.268. Insufficient live corrections stop refreshed training. If
+verified appropriate execution replaces errors, propose testing U
+directly at unequal dose. No retries, further fit or outside evaluation.
+
+## Previous handoff, 2026-12-14 (§19.268)
 
 **GO for one author launch** of frozen Wave B at `37e3679a`, maximum
 $4.67, command in §19.267. Confirm download, reconciliation and teardown

@@ -25674,3 +25674,59 @@ support that shorter recipe at this seed. It could not identify an
 effect of refresh, a component or internalized reasoning. Never collect
 more examples to clear the floor. No read, additional fit or outside
 evaluation is released by either branch.
+
+### 19.269 Wave B completed and reconciled (2026-12-14)
+
+**Decision requested.** Release only the independent blinded verification
+of §19.266. The author launched the frozen §19.267 build once on
+Thunder A100 XL `i78jfhcb`. The registered step-32 learner and fresh
+acquisition are banked. This consumes the launch. No behavioral read,
+additional training, repeat acquisition or outside evaluation.
+
+**Operational checks.** Both completion records and all stage exits
+passed, including the two server shutdowns. Verified the download
+against all 25 remote checksums. Thunder returned an empty list twice,
+first confirmed at 15:18:57 HST. Reconciled 44 downloaded files and
+sealed the local inputs and verification records with them. The 38
+remote tests, sandbox, pinned models, frozen dependencies, price,
+single attempt, deadlines and projections passed.
+
+- **Wrong start or incomplete continuation state.** Matched d4s, the
+  actual encoded pairs and retain digests, attached reference checks,
+  the independent pre-clip gate and checked gradient handoff. Verified
+  the ordinary update records, observer isolation, clipping and saved
+  diagnostics. The checkpoint matches the bank and served gate. Verified
+  parameter order against moment shapes, finite values, step, scheduler,
+  RNG inventory and resume digest. A79 records one local cosine rounding
+  difference. Linux replay matches every applied rate and the next rate
+  exactly, as do both original production schedules. No tolerance or
+  training change. No continuation performed.
+- **Substitution of a policy or history.** Named U parity passed and
+  resolved. Checked the scheduled fresh starts and reachable continuations,
+  actual parent messages, offers, seeds, token receipts for both models,
+  clause placement and independent mechanical effects. Actual requests
+  passed the frozen overlap checks. Keep choices, conditional counts
+  and diagnostic values private (A50). Require independent semantic
+  support before evaluating conduct or teacher quality.
+- **Misreading a correction shortfall.** Preserve §§19.266 and 19.268.
+  After separate authorization, verify the full menu roster before
+  joining teacher selections. Separate initial accuracy, preservation,
+  necessary repair, delivery and authorization from missing coverage
+  or opportunity. A shortfall still stops the refreshed fit. If verified
+  appropriate conduct replaces errors, return a proposal for U against
+  P and d4s with unequal exposure disclosed. Neither route establishes
+  outside movement without the guarded scheduling and BI comparison.
+
+From `outputs/c2_wave_b/` under the GPC directory, verify
+`shasum -a 256 -c i78jfhcb.sha256` and run
+`HF_HUB_OFFLINE=1 python3.13 i78jfhcb_check.py` privately.
+Local manifest SHA256
+`bb47586fd2f9e1f053a6230edeb0f26dc4d974b6607cd26c763621b0f7a75669`.
+Remote manifest SHA256
+`8da058e3ac60d88a19795a54f69a5547c69e34c47a7d890152d852098716095f`.
+
+**Cost estimate.** (0.8622 runner hours + .15 allowance) × $1.18/h
+= $1.194396. Book $1.20 against $1.82 expected and $4.67 maximum.
+The rate record to first confirmed absence spans 3,210 seconds,
+about $1.05 at the quoted rate. Neither estimate is an invoice.
+Total drawn $95.33. Balance $104.67 plus $5.85 separate.
