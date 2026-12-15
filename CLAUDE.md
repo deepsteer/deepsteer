@@ -264,6 +264,9 @@ top-ups. For steering, apply the ~8 h batching rule in `compute-ordering`.
 variance — power is computed, not guessed); both branches and their decision implications
 preregistered; an explicit bail condition (screen → gate → proceed/bank); per-unit artifact
 save list; dependency check (data the session needs exists and is committed).
+For filtered training uploads, rehearse the exact filtered tree in isolation through
+the actual loader and synthetic training path. Block imports and file access from the
+original checkout. Repeat after changes to filters, inputs or executable code (GPC-A83).
 During a session: (1) never edit a script the running session executes (launcher, session
 library, remote runner; bash reads them as it goes); if a change cannot wait, write a new file and
 `mv` it over the old one. (2) Never run a pod-side helper that has not been executed locally first,

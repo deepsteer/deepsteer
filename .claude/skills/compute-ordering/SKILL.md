@@ -79,6 +79,10 @@ SESSION n (est. X h, model group: …)
 
 - [ ] Objective and expected advance clear, strongest relevant steering comparator named
 - [ ] Required local checks precede spend, branch implications stated
+- [ ] For filtered training uploads, stage the exact production file set in a clean
+      directory. Deny access to the original checkout, including editable installs.
+      Run the real loader and synthetic training path there, verify the checkpoint
+      and check a missing-dependency failure. Repeat on filter, code or input changes.
 - [ ] Each additional control or diagnostic has decision value, batching respects gates
 
 - [ ] Generation-heavy items have pilot gates with explicit criteria

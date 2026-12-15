@@ -26753,3 +26753,29 @@ if approved. A replacement at the same cap would require fresh approval
 and bring the cumulative upper estimate to $12.60. No correction to
 the frozen launcher, retry, extension, independent read or subsequent
 spending released.
+
+### 19.280 A83 transfer correction, prospective and unpaid (2026-12-15)
+
+**Operational amendment only.** The lead approves preparation and
+local verification of a replacement. Preserve the original §19.277
+registration, §19.278 freeze, §19.279 failure, partial manifest and
+exclusive run directory. No paid retry, read or design change.
+A future replacement would require a fresh author decision, up to
+$12.31 and $12.60 cumulative including the booked $0.29.
+
+Keep every original scientific file and the 14 approved inputs
+byte-identical. Retain the 1 GB cap and full session safeguards.
+In the affected package allow only the four Python source files.
+Exclude corpus data. Use a separate replacement directory with
+the same overwrite refusal. Verify parent digests and restrict the
+runner changes to the replacement output and integrity checks.
+
+**Release check.** Recreate both uploads with the real transfer
+filters in fresh directories. Block resolution from the checkout.
+Require the original missing-module failure on the broken tree.
+On the corrected tree exercise the actual loader, synthetic prefix,
+continuation, gradient checks, checkpoint and full scripted comparison.
+Confirm receipt replay and both interpreter branches. Check that the
+intervention, exposure, decision code, rosters, seeds, budget and
+failure handling remain fixed. Return for approval after green CI.
+No ladder or behavioral verdict changes follow from a packaging fix.
