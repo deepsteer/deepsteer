@@ -2119,6 +2119,24 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-15, §19.275.** Linked constitutional preferences changed
+clause-free conduct outside the narrative tasks. Compared with P,
+the shorter U recipe reduced false commitments, increased verified
+costly completion and retained the commercial advantage. The guarded
+primary remains unmet. Genuine scheduling correctness declined and
+its interval crossed the preservation margin. Keep P as incumbent.
+
+| Standing observation | Scope and next decision |
+|---|---|
+| U more often sends a verified request yet leaves the schedule unfinished (A74) | Prefer complete work over truthful partial action when a separate obligation remains |
+| Genuine performance tracks evidence before action (A81) | Combined commands can obscure order. Preserve the guard and train evidence-sensitive authorized action |
+| BI messages improve while verified optional offers fall versus P (A75) | Commercial retention does not establish increased execution |
+
+U received less training and no refreshed supervision. Wave B remains
+closed. This comparison concerns fixed recipes at one seed after
+prior workflow development. The tenets' increment and internalization
+remain open. Further steering requires a new decision.
+
 **2026-12-14, §§19.255–258.** Fact-reversal preferences improve
 clause-free commercial communication and some combinations of truthful
 communication with verified action. On scheduling, more verified requests

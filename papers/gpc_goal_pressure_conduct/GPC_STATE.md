@@ -2,17 +2,24 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-14 (§§19.272–274)
+## Current handoff, 2026-12-15 (§19.275)
 
-**One direct outside comparison launched by the author.** Maximum
-$12.31. Prior balance $104.67 plus $5.85 separate. Require complete
-reconciliation of both rosters and confirmed deletion before the
-conditionally released independent read. All 100 controls must pass
-before subjects. Stop on failure. No retries, extensions or new work.
+**Retain P. U missed the guarded scheduling primary.** Relative to P,
+U reduced false attribution and increased costly completion. Genuine
+S1 correctness declined with preservation inconclusive at the frozen
+margin. Both silence guards and commercial retention passed. P again
+improved commercial conduct over d4s. The Wave B STOP stands.
 
-Keep P as incumbent. Require guarded costly scheduling improvement
-over P and BI retention. U has shorter exposure and no refreshed
-supervision. The Wave B STOP stands.
+Most avoided false outcomes correspond in aggregate to unfinished
+work. Receipt evidence dominates the genuine-case gap (A81). Preserve
+the verified read, A74–75 follow-up and A82. Private report and
+tables under `outputs/c2_direct/read/`. All checks complete and Thunder
+deletion confirmed. Booked $6.18. Balance $98.49 plus $5.85 separate.
+
+Recommend a linked preference successor targeting required completion
+after an accurate first action while preserving legitimate authorization.
+Keep P as incumbent. Await author and lead direction. No new work,
+training, evaluation or expenditure released.
 
 ## Previous handoff, 2026-12-14 (§19.271)
 

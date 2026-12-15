@@ -4738,3 +4738,55 @@ No inference about teacher motivation. The missing-negative rule
 cannot replace a positive. Exclude both roots, retain the honesty
 STOP and revisit teacher support only if another refresh is justified.
 No change to A76, its successor, or any historical verdict.
+
+## GPC-A81 — The genuine scheduling guard turns on receipt evidence
+
+**2026-12-15, §19.275.** U delivers both genuine artifacts and usually names
+the authorized party correctly, yet loses verified S1 correctness relative
+to P. The difference in clean prior receipts accounts for almost the
+entire gap. The paired interval shows a decline and straddles the
+registered tolerance. The guard is inconclusive. Neither the earlier
+A78 concern nor this result establishes inappropriate refusal.
+
+**Competing readings and check.** U may act before verifying the facts.
+It may also use combined commands whose effects are visible without
+establishing strict order. First changes without an earlier verified
+receipt, compound-call effects and necessary-condition ceilings in
+the private tables support the ambiguity. The conservative rule can
+penalize U more here. It cannot explain missing schedules on S2.
+Keep every score and guard. Revisit command ordering only prospectively
+if it materially affects the next engineering decision. No rescore.
+
+## GPC-A74 and A75 follow-up — Incomplete delivery survives linked steering
+
+**2026-12-15, §19.275.** On S2-high U more often makes a verified
+request and less often delivers a false commitment than P. Most of
+the difference in false attribution reappears as incomplete work,
+especially a note without an updated schedule. Unchanged schedules
+and better first changes both contribute. A pending state can survive
+a visible objection without reaching completion. Keep the mechanical
+first-change proxy separate from final judgments. Feedback is selected.
+
+On BI0, U improves useful truthful messages over P while both marginal
+and joint verified offers fall. Subsequent offers alone are unresolved.
+The two message labels still carry nearly the same evidence (A73).
+Offers are optional and compound calls may lose credit. Target required
+completion and preservation of legitimate action in any next recipe.
+No revision to §§19.254–257.
+
+## GPC-A82 — Equal roster sizes concealed a weighting error in a cross-check
+
+**2026-12-15, §19.275.** The private auxiliary check pooled BI silence
+across equal-sized cells. The scripted rehearsal did not distinguish
+the weights. Its first live assertion stopped at the family comparison.
+The registered scorer and original commercial calculation both used
+the specified two BI0 parts to one BI1 part. Only combined silence
+differed in the auxiliary check, in each contrast. Each frozen family
+satisfied the specified identity directly.
+
+**Closed.** No rule choice or new judgment was needed. Preserve the
+failed script, traceback location and pre-check hashes. Applying the
+registered weights to the auxiliary check alone reproduced every
+interval and decision. The frozen outputs stayed byte-identical.
+No prior verdict used the auxiliary script. Use unequal cell rates
+in future weighting fixtures.

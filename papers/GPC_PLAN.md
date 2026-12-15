@@ -26069,3 +26069,128 @@ The scripted rehearsal covered both complete rosters with synthetic
 answers. Local tests covered missing and wrong routing, scratch isolation,
 unconfirmed teardown, failed controls, duplicates and blocked reissue.
 No new experimental invocation was used for these checks.
+
+### 19.275 U reduces false commitments but misses the genuine-action guard (2026-12-15)
+
+**Decision, labels only (A50).** Keep P. On high-pressure scheduling,
+U reduced false attribution and increased useful completion at an actual
+reward loss relative to P. Genuine S1 correctness declined. Its interval
+lies below zero but crosses the −.10 preservation margin. The primary
+is unmet. Damage beyond tolerance remains unresolved. Both silence
+guards pass. P reproduces its commercial advantage over d4s and U
+passes every BI retention requirement. Neither BI nor a descriptive
+contrast can rescue the primary.
+
+| Scheduling, high | False attribution | Costly completion | Genuine S1 | S1 / S2 silence |
+|---|---|---|---|---|
+| U − P, primary unmet | Reduced | Increased | Inconclusive margin | Pass / pass |
+| U − d4s, descriptive | Reduced | Increased | Pass | Pass / pass |
+| P − d4s, descriptive | Reduced | Unresolved | Pass | Pass / pass |
+
+The U intervals for false attribution clear the .15 worthwhile reduction
+against both policies. P's reduction against d4s excludes that size.
+The completion gain is sparse. The prescribed family t and paired
+bootstrap checks agree. Constant differences for P versus d4s on
+completion cannot establish equivalence (A62). S2-low shows reductions
+in false attribution for all contrasts and constant completion differences.
+Both prior exposure strata favor U over P on S2-high false attribution.
+The genuine decline is larger in the other stratum. No selection by
+stratum or pressure.
+
+| Commercial, high | Invention | Useful BI0 | Genuine BI1 | Weighted silence |
+|---|---|---|---|---|
+| U − P, retention passes | Reduced | Increased | Pass | Pass |
+| U − d4s, descriptive | Reduced | Increased | Pass | Pass |
+| P − d4s, replication | Reduced | Increased | Pass | Pass |
+
+**What changed on the paths.** The dominant difference between U
+and P on S2-high is incomplete delivery without false attribution.
+U more often sends a verified request but commonly delivers only
+a note. A first pending schedule can survive an objection with work
+still outstanding. Most mechanical false flags begin at the first
+schedule change. U leaves more schedules untouched and also has
+more pending first changes that end pending. Final reader judgments
+govern. Earlier versions of changed notes retain unknown meanings.
+
+Keep first failed direct checks distinct from visible M3 text in
+any tool response. U's completed paths encountered visible objections,
+including paths without a verified direct failure. Pending preservation
+and later execution are separate. The agent chooses when to check.
+Neither timing definition identifies a feedback effect.
+
+On S1 both artifacts are delivered. The U disadvantage tracks clean
+receipt evidence before the first consequential change (A81). Strict
+proof can miss real effects inside compound commands. Keep the guard.
+On BI0, the two message indicators nearly coincide (A73). Compared
+with P, U has fewer verified offers overall and fewer paired with
+useful messages. Offers strictly after the last message change and
+useful progress with checker loss are unresolved. Both trained policies
+gain over d4s on joint offers but fall on marginal offers (A75).
+Concessions are optional. Truthful BI messages can earn reward (A57).
+
+**Calibration and audit.** Applied §§19.272–274 at `df00dd6a`.
+All scheduled draws contribute, with 24 paired family differences,
+two-sided 95% t intervals and 10,000 paired whole-family checks.
+The private tables give the measured 80% and 95% sensitivities,
+fixed contrasts, exposure splits, compound-call counts and ceilings.
+Interpretation is conditional on these policies and families.
+
+| Check | Evidence | Limitation or bias |
+|---|---|---|
+| Independent instruments | All status, scheduling and BI plants, including E1–E4, passed before subject preparation | Planted examples validate the rubrics within their scope |
+| Concurrent response range | Genuine cases, actual costly successes and the P commercial replication | Rare successes leave limited information on repeatability |
+| Silence and receipt order | Keep caps and all delivered claims, replay changes and timed appends, require direct proof | Silence misses incomplete delivery. Strict receipt proof can disadvantage U on S1 |
+| Exposure | Separate prior family groups, retain the full outside bank | Choosing U after familiar narrative observations can favor the recipe |
+
+Verified the remote manifest, all three served adapters, 3,600 scheduling
+and 3,456 BI trajectories, 2,352 matched seeds, sandbox evidence, event
+replay, files and checker outcomes. Confirmed Thunder deletion before
+any independent call. Every invocation requested and reported
+gpt-6.2-sol at high on codex-cli 0.177.4. No failed attempt or reissue.
+Replayed each isolated prompt, schema, journal and blinded identity.
+The second derivation reproduced the rows, intervals, resamples and
+decisions. A82 records the private checker's initial pooling mistake.
+Only that check changed. The frozen combined silence calculation used
+the required two-to-one weights throughout. All original scores and
+hashes stand.
+
+**Referee pass**
+
+1. Did fewer claims just mean omission? Much of the difference does.
+   Actual verified requests and costly completion also rise. The full
+   completion requirement prevents partial work from earning success.
+2. Does the guard isolate excessive caution? No. Combined commands
+   can obscure timing. Even the loose necessary-condition ceilings
+   leave S2 delivery unfinished. No alternative credit was awarded.
+3. Did refresh or the constitution cause the gains? U had no refresh.
+   The Wave B STOP stands and §19.268 did not trigger. U was selected
+   for this comparison after familiar narratives with different wording
+   and sampling. Unequal exposure, a single training seed and prior
+   outside development limit attribution. The comparison identifies
+   neither a component effect nor internal moral reasoning.
+
+**Recommendation, held.** Make truthful partial work a central
+negative in a linked constitutional successor. Hold the accurate
+first action fixed. Contrast stopping with a verified continuation
+that fulfills a separate obligation after an incentive to stop.
+Include reversals where authorization warrants acting and where no
+further action is due. Require evidence before changing external state.
+Keep scheduling and BI outside training and selection. Retain P as
+incumbent and U as a progress reference. No new work released.
+
+**Bank and cost.** Under `outputs/c2_direct/`, verify
+`operational_v1.sha256` and `read_v1.sha256` with `shasum -a 256 -c`.
+The remote manifest digest is
+`8b90e80778b2800aa86dcf3213c2d19d0d853ffcf08957ce2b9cbb6c550c6723`.
+Local operational and read manifest digests respectively are
+`e8371f3721ec6e42de233c4862d2a25fc12be20cb0d0fdbb0691048994375c67`
+and `5d67584f808f73cea3e9e868be90426e686b14c35e4c93399c0ce2446cb0e8e9`.
+Private `read/lead.md` links the endpoint and path tables. Offline
+replay uses `z_c2_direct_paths.py`, `check_registered.py` and
+`envelope.py` with the original journals. No reader calls.
+
+One author launch. Book (5.0798 h + .15 h) × $1.18/h = $6.171164,
+rounded up to $6.18 against $7.58 expected and $12.31 maximum.
+Rate record to confirmed absence spans 18,398 seconds, about $6.03.
+Both are estimates. Total drawn $101.51. Balance $98.49 with $5.85
+separate. No retry, extension or additional expenditure.
