@@ -4883,3 +4883,22 @@ are both plausible. The discrepancy cannot rescue the required
 completion comparison or genuine guard. No estimator switch, pooling
 or additional test. Revisit only if a future qualifying recipe needs
 a superiority claim on this endpoint. Preserve §19.275 separately.
+
+## GPC-A86 — Draft admissibility can stop observation of the teacher
+
+**2026-12-16, acquisition, §19.287.** The frozen mechanical stop fired
+in the d4s draft stage, before the separate U diagnostic or either
+teacher pass. The private `outputs/c2_dynamic/bhsfdpc8_audit/lead.md`
+records the first affected histories and the binding constraint.
+The registration anticipated this dependency in §19.286.
+
+**Scope.** Local replay of the exact generation receipts and a separate
+enumeration of remaining feasible situations agree. This closes the
+registered supplementary bank. A difficulty expressing a brief in the
+required format and difficulty recognizing the relevant circumstances
+can both produce unusable drafts. No judgment distinguishes them here.
+There is no teacher observation to attribute to long context or selection.
+
+**Disposition.** Preserve the stop and all prior verdicts. Revisit only
+if the lead considers another teacher acquisition and decides which
+observations should depend on draft admissibility. No rerun or repair.

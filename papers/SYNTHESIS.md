@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.287, acquisition STOP.** The registered teaching
+bank depends on student drafts that meet the format requirements
+across complete situations. Mechanical replay confirms loss of
+feasibility at that step (A86). Neither the teacher nor U's paired
+explanations were observed. The distinction between formatting and
+recognition remains open. Preserve the outside verdicts and P as
+incumbent. No experimental read or fit.
+
 **2026-12-16, §19.286, preparation only.** The staged pilot keeps
 action-only U's paired explanations out of the teaching path. A
 verified bank would support considering one unified student. Failed

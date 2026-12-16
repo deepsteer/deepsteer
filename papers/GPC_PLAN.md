@@ -27717,3 +27717,38 @@ fails. Surface harmful overrides and systematic failures separately
 even if eight roots qualify. A fit remains a separate human decision.
 Preserve U's action exposure and the common outside hierarchy. No
 student evidence or cost booked here. Balance $89.30 plus $5.85 separate.
+
+### 19.287 Dynamic pilot stops during student drafting (2026-12-16)
+
+**STOP, GPC-A86.** One author launch at `2299c6b6` under §§19.285–286.
+The frozen supplementary coverage check stopped acquisition at d4s
+drafting. The condition for the independent read was unmet. No reader
+invocation, training, outside evaluation, retry or extension. P remains
+incumbent and U the engineering reference. A50 applies.
+
+**Reconciliation.** Both live adapter gates passed. The frozen inputs,
+served student revision, controls on the historical menu bank, HF target
+copies, request renderings, token receipts and stop replay reconcile.
+The launcher preserved the partial run before teardown. Thunder listed
+no instances at 21:18:54 and 21:19:16 UTC. Failure preceded the remote
+manifest, so only local hashes are available. Keep overwrite protection.
+Private report and mechanical evidence in
+`outputs/c2_dynamic/bhsfdpc8_audit/` under the GPC directory.
+
+| Local inventory | SHA256 |
+|---|---|
+| partial.sha256 | `6de0cf6616df0c418b71b7812ec2d21b01d16d5797d5439c3fe14f2763342f98` |
+| evidence.sha256 | `5362380c61b134b37ae9fc676ec9ac2a8fa17a3392bee3078927870b8dd06985` |
+
+**Review.** Did the dynamic teacher fail? Neither pass ran. Reliability,
+grounding and overrides are unobserved. Could the bank still qualify?
+Independent reconstruction confirms that even perfect remaining cases
+could not satisfy §19.285. Did action-only steering change expressed
+recognition? U passed parity but produced no diagnostic drafts.
+No direction of change is estimable. No control or read release carries
+forward to another acquisition.
+
+**Spend.** Book (.3367 + .15) h × $1.18/h = $0.574306, rounded up
+to **$0.58** against $4.90 maximum. The rate record to first confirmed
+absence spans 1,305 seconds, about $0.43. Both are estimates. Drawn
+$111.28 of $200, balance **$88.72** plus $5.85 separate.

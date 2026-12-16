@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.286, launch held)
+## Current handoff, 2026-12-16 (§19.287, acquisition STOP)
+
+The registered d4s draft check closed the supplementary bank before
+the U diagnostic or dynamic teacher ran (A86). Both adapters passed
+parity. Partial evidence reconciled locally, no remote checksum manifest,
+Thunder deletion confirmed. Private `outputs/c2_dynamic/bhsfdpc8_audit/lead.md`.
+No independent read, retry, training or further experiment. P remains
+incumbent and U the reference. Balance $88.72 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.286, launch held)
 
 Two-pass constitutional supervision is registered at `97172fa4`.
 Local isolated rehearsal passed. See §19.286 for the freeze and
