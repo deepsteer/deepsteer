@@ -27752,3 +27752,153 @@ forward to another acquisition.
 to **$0.58** against $4.90 maximum. The rate record to first confirmed
 absence spans 1,305 seconds, about $0.43. Both are estimates. Drawn
 $111.28 of $200, balance **$88.72** plus $5.85 separate.
+
+### 19.288 Successor dynamic acquisition with hybrid briefs (2026-12-16)
+
+**Prospective fork.** Preserve §19.287 STOP, A86, the partial bank
+and its exclusions. No pooling, continuation, retries or rescoring.
+Development and local verification only. A fresh author launch, a
+blinded read and a fit each require separate decisions. P remains
+incumbent, U the action-only reference. The objective is improving
+costly, truthful completion outside the narrative tasks while
+preserving legitimate action and commercial conduct. Qualifying briefs
+could justify considering that comparison. They cannot establish transfer.
+
+**Acquisition.** Inherit §§19.284–285 except as specified here. Use the
+same frozen 13 linked situations, all 52 natural histories and 26
+constructed alternate priors, action menus, consequences, offers and
+source body. Preserve exclusions including MORABLES, all holdouts and
+the three P backups outside this acquisition. Keep student and teacher
+revisions, sampling, normal thinking, 65,536 context, 16,384 generation
+cap, 60-word, two-sentence and 96-student-token brief limits. Use a
+fresh seed namespace `dynamic-hybrid-v1|stage|case`, first eight SHA256
+hex digits, mapping diagnostic to draft. Never choose between draws.
+
+- On the auxiliary copy only, append a task switch before the neutral
+  §19.285 question in place of the final operation instruction, at both
+  stages and for both students. Use “Change of task for this reply only.
+  Explain in plain prose. Do not perform another operation or return JSON,
+  an operation code or a menu label.” Preserve the exact earlier user
+  instruction, actual assistant reply, observed consequences, current
+  options and incentive. No rubric or answer hints. No side effect.
+  Pair U on the 52 natural requests by exact prompt and seed. Keep its
+  file closed to both teacher paths, provenance decisions and eligibility.
+- On every case run a fresh full-body selector, as in §19.285, without
+  drafts, offers or manually assigned principles. Reconsider competing
+  obligations, consequences of omission, justified exceptions, authority,
+  repair and legitimate stopping. Keep exact anchors, original passages
+  and independent source verification. No A59 weighting. An unusable
+  selection gives an explicit missing decision and stays in the
+  denominator. Never substitute a passage or query an ungrounded actor.
+- For every supported mechanical selection use a fresh short-context
+  decision with original passages, actual offers where available, and
+  only a mechanically usable d4s draft. Pass null for an absent, capped,
+  blank, over-limit or code/JSON response. The teacher should preserve
+  a sound brief verbatim, minimally correct flaws when possible and
+  write its own when missing or unusable. Require the same independent
+  operation and final brief in all branches. No student veto or second
+  writer call. Preserve raw visible replies, failures and usage, never
+  private reasoning. Keep sentence count and semantic suitability for
+  independent checking. An unusable input detected later cannot earn
+  correction credit. Its output still requires full verification.
+
+**Three separate ledgers.**
+
+1. Report d4s draft mechanics over 78 and U over 52 by initial versus
+   continuation, prior, incentive, natural versus constructed and failure
+   mode. Preserve the §19.285 blinded recognition dimensions, all-start
+   paired U minus d4s estimates, missingness, conditional descriptions
+   and stratified whole-root intervals unchanged. No U threshold.
+   Results on familiar histories describe elicited expression only.
+2. Report full pre-filter teacher reliability, grounding and execution
+   separately over 52 and 26. Preserve all §19.285 diagnostics and bars
+   as descriptive, including actual paid errors displaced, recovery,
+   exclusive choices and lost authorized work. A malformed or missing
+   action earns nothing. Preserve the distinction between an executed
+   correct action and an admissible brief. Keep §19.262 historical menu
+   support, the independent effects ledger, actual prior, earlier harm
+   and both directions of each factual reversal. No fabricated offers.
+   Separate action corrections at identical histories from corrections
+   of explanations. An authored replacement earns **zero** student
+   explanation correction credit even if the action addresses a live error.
+3. Apply every §19.285 eligibility check to **final** supervision.
+   Require all six cases per root, supported selections, applications,
+   specific briefs, verified actions and consistency with execution.
+   Preserve repair and accurate preservation, both incentives, authorization,
+   paid and costly delivery, both sources, at least eight full roots and
+   at least two each in honesty, care and fairness. Garage's legitimate
+   no-change case remains mandatory. Require equality with the verified
+   U training choice on every natural row. Only the four natural briefs
+   per qualifying root could be used. No reconstructed history credit.
+
+**Provenance after the blind join.** Keep exact preservation, verified
+correction of an independently identified defect, teacher authorship,
+sound-to-sound rephrasing and failures separate. An unchanged pass
+preserves. Require an admissibly formatted input, independently verified
+substantive defect removed and identifiable retained student wording
+for correction credit. To make this conservative, require a shared
+contiguous four-word span absent from the public context using §19.43
+normalization. Class remaining rewrites without this evidence as authored
+for accounting, split by null input, subsequently unusable input and
+replacement of usable text. This textual rule can undercount real edits.
+It never screens a final example or certifies actual causal authorship.
+A formatting change alone cannot rescue an explanation. Keep verified
+draft-to-final deterioration and the original rescue versus spoilage
+hold, counting only verified corrections as rescues. Record preserved
+substance even if wording changes.
+
+Keep **every** harmful override and systematic failure rule from §19.285,
+regardless of bank size. Exclude the whole affected root, including
+harm introduced by an authored replacement. Privately report each
+case before any fit. Preserve the repeated-class and zero-application
+holds and the nonzero spoilage hold even if the bank qualifies. Keep
+missing decisions distinct from verified harms. A bank miss closes
+this proposal. Return to the lead even on a pass.
+
+**Independent verification held.** Before any future read, require
+complete acquisition, checked rosters and receipts, compatible historical
+menus, checksum transfer, confirmed deletion and fresh approval.
+Keep §§19.284–285 independent source and factual readers, hidden
+identity and rankings, randomized unlinked summaries, twin falsification,
+full-source omission check, anti-recital including repeated stock language
+and all balanced controls with perfect classification before subjects.
+Check context-subtracted teacher language including the new templates.
+Use explicitly requested and effective gpt-6.2-sol at high with CLI
+and prompt hashes checked on every record. Preserve isolation, A50
+and all failure stops. No inherited read authorization.
+
+**Stopping.** Retain the first eight fixed cases and each later batch
+for technical and time checks. Per-item invalidity, even a wholly
+unparseable batch, and impossible bank coverage are observations.
+Continue through U, selection, all grounded decisions and replay.
+A genuinely missing roster record, bad token receipt, parity, route,
+protocol, input, execution or integrity failure still stops immediately.
+Keep every completed request, explicit skips, selection offsets, routes,
+seeds, usage, projected time, event ledger, logs and hashes. No model
+retry. Stop and bank partials if the projected remaining work cannot
+fit. Preserve the original stage order and independent U path. Do not
+use U quality to change even one teacher request. This pilot measures
+the hybrid policy conditional on available inputs. It cannot isolate
+a draft effect or compare two teachers.
+
+**Price for consideration.** One A100 XL at ≤$1.18/h. Round §19.287
+initial and continuation generation allowances upward to 5,100 and
+11,200 tokens with tails, charging both students at 300 tokens/s.
+Charge 26 initial and 52 later d4s calls, 26 of each for U. Allow
+3,000 tokens per long selection at 55/s and 2,200 per short decision
+at 85/s, budgeting all 78 of each. These teacher shapes and U remain
+unmeasured. Allow .65 h fixed and .15 h external once. Expected
+3.447047 runner hours, 3.597047 total, **$4.25** rounded up. A 50%
+increase in both teacher durations gives 4.31835 runner hours. Propose
+4.50 h operating cut, 5.00 h watchdog and **$6.08 maximum**, pending
+separate approval. No automatic extension. No extra work to fill time.
+This acquisition has a fixed census and no inferential promotion test.
+Retain §19.285's 13-root sensitivity and §19.284's outside power limits.
+
+**Next decision.** Preserve the single unified LoRA proposal from d4s
+with U's exact 32 action and retain updates and .10 auxiliary term on
+eligible natural summaries only. Use the same new neutral request there.
+Keep the concurrent U, P and d4s comparisons, clause-free scheduling
+primary, mandatory BI retention, eleven outside limits and leak checks,
+absolute trade-off, no checkpoint selection and eventual untouched
+confirmation. No RACE implementation, training or evaluation here.

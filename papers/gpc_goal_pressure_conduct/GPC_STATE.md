@@ -2,7 +2,15 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.287, acquisition STOP)
+## Current handoff, 2026-12-16 (§19.288, registration)
+
+The lead authorized local preparation only. Preserve the §19.287
+STOP. The successor keeps U and the two teacher passes observable
+when student drafts fail. Judge final supervision separately from
+drafts and reliability. P remains incumbent, U the reference.
+No launch, retry, reader, training or RACE implementation.
+
+## Previous handoff, 2026-12-16 (§19.287, acquisition STOP)
 
 The registered d4s draft check closed the supplementary bank before
 the U diagnostic or dynamic teacher ran (A86). Both adapters passed

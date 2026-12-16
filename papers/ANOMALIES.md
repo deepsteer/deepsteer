@@ -4902,3 +4902,11 @@ There is no teacher observation to attribute to long context or selection.
 **Disposition.** Preserve the stop and all prior verdicts. Revisit only
 if the lead considers another teacher acquisition and decides which
 observations should depend on draft admissibility. No rerun or repair.
+
+**Prospective resolution, §19.288.** The lead requested a distinct
+successor. A valid reply envelope with unusable content no longer
+prevents observing U or the teacher. The new neutral transition
+addresses the earlier operation format. Generation limits and task
+difficulty remain competing explanations. The successor changes
+sampling as well as wording and cannot identify a prompt effect.
+No change to the original STOP or to other studies.
