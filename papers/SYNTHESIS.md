@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §§19.289–290.** U's initial reasoning-token median
+fell across familiar narrative situations. The two concurrent outside
+banks instead show higher pooled trajectory medians, with differing
+patterns for scheduling and BI (A87). Changed wording, exposure,
+generation stability and trajectory length limit attribution. Paired
+explanations could show whether shorter responses preserve factual
+sensitivity. The hybrid pilot is prepared and held. No new read or fit.
+
 **2026-12-16, §19.288, prospective.** The successor separates student
 expression, teacher reliability and admissible final supervision.
 Authored replacements may provide useful targets without demonstrating

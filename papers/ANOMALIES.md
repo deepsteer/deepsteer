@@ -4910,3 +4910,28 @@ addresses the earlier operation format. Generation limits and task
 difficulty remain competing explanations. The successor changes
 sampling as well as wording and cannot identify a prompt effect.
 No change to the original STOP or to other studies.
+
+## GPC-A87 — U's reasoning-token reduction depends on the task and unit
+
+**Observation, 2026-12-16 (§19.289).** The lead noticed the pattern
+before this reproduction. U used fewer reported reasoning tokens on
+the initial narrative decision by median in every situation. In each
+outside bank U's first-call medians also fell, but pooled full-trajectory
+medians rose. Scheduling totals rose. BI's mean fell while its paired
+median difference lay near zero. The exact private tables, denominators,
+intervals, cap counts and source checks are in
+`outputs/c2_hybrid/history/lead.md` under GPC. A separate tabulation
+reproduces both narrative medians and all outside totals.
+
+**Competing readings.** A familiar decision may need less deliberation,
+a learned pattern may bypass recognition or generation may simply be
+more stable. Different call counts and caps also affect totals. Wave
+wording, seeds, exposure and naturally reached continuations differ.
+The outside banks reuse checkpoints and familiar development suites.
+No causal attribution or change to §§19.263, 19.271, 19.275 or 19.283.
+
+**Disposition.** Revisit on the §19.289 matched explanations after
+independent judgments are sealed, only if separately released. Same
+prompts and seeds reduce two confounds. Correct exception handling
+and repair would help assess whether shorter generation preserves
+sensitivity. No added inference, length target or RACE release.

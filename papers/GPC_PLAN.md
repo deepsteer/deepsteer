@@ -27982,3 +27982,103 @@ familiar pattern recognition or more stable generation. Short answers
 that lose exceptions could instead reflect premature closure. None
 identifies a mechanism or warrants adaptive deliberation. Outside
 costly conduct remains decisive.
+
+### 19.290 Historical usage check and hybrid pilot launch sheet (2026-12-16)
+
+**Metadata only, GPC-A87.** Reproduced the lead's retrospective
+observation under §19.289. U's median initial reasoning usage fell
+in every narrative situation. Both concurrent outside banks show
+smaller first-call medians but larger pooled trajectory totals by
+median. Scheduling totals rose. BI had fewer calls and lower mean
+usage with paired median intervals spanning zero. Keep these
+workflow-specific descriptions separate. Independent matching by
+family, condition and draw reproduced the seed-based pairing. No
+new behavior read or change to any gate. See the limitations and
+bias directions in §19.289. Private report, distributions, intervals
+and checks under GPC `outputs/c2_hybrid/history/`. Manifest
+`history.sha256` digest
+`6f1667372e3cea2fdbc9c20c4ffc9b406541f0914cfbf9da14a3a43790601027`.
+Use `scripts/z_c2_usage_history.py` to reproduce from the sealed banks.
+
+**A86 check.** Earlier JSON-only instructions and the actual JSON
+operation remain in the continuation history alongside an explicit
+remaining-operation prompt. The partial receipts show both operation
+format carryover and reasoning-budget exhaustion before visible output.
+The latter has no visible operation to classify. Fact, prior and
+difficulty could also matter. The switch in §19.288 preserves all
+history. Independent teacher authorship removes the draft bottleneck
+even if the switch does little. No inference on new prompts yet.
+
+**Decision requested.** One future author launch of §§19.288–289
+(`b0ba6f6d`, `cdf1b6bd`), conditional on green CI and separate GO.
+The original §19.287 STOP and both launches' distinct paths stand.
+From the repository root, only after release
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_hybrid.sh
+```
+
+Append `--check-only` to run the non-provisioning preflight. The
+exclusive destination is `outputs/c2_hybrid/run`. Preserve overwrite
+refusal. The 251-file `data/c2_frozen_hybrid_v1.json` SHA256 is
+`59976d744794c9d97ec8359c3c62c1602032901f5db39e281690c243f5747454`.
+It includes the §19.286 freeze and all underlying pins. No old
+generation outputs or reader labels enter the upload.
+
+**Timing and exposure.** Single Thunder A100 XL, 8 vCPUs, 400 GB,
+at ≤$1.18/h. Include d4s, U, the full-document selector and a fresh
+short application for each grounded selection. Normal thinking,
+no additional calls for §19.289. Budget for full coverage even if
+no root qualifies. Preserve the registration's technical and time
+stops. No stretch work, retry or extension.
+
+| Block | Budgeted seconds |
+|---|---:|
+| Fixed setup, load, parity and banking | 2,340 |
+| d4s | 2,383.3 |
+| U | 1,412.7 |
+| Selector | 4,254.5 |
+| Application | 2,018.8 |
+| External allowance | 540 |
+
+About **3 h 36 min and $4.25** including allowance. The first
+student batch's observed aggregate throughput exceeded the 300/s
+planning rate. Short teacher rates from A/B exceed the 85/s proxy
+on different prompts. Dynamic teacher throughput, KV capacity and
+U's explanation lengths remain unknown. A 4.50 h cut and 5.00 h
+watchdog give **$6.08 maximum** with allowance. This requires a
+new decision above §19.286's $4.90 ceiling. Client requests
+cleanup at 5.05 h from launcher start or after 480 s without a
+valid quote. No eight-hour bundling across the read and fit gates.
+
+**Verification and objections.**
+
+1. Does a missing draft censor the teacher? Synthetic whole-batch
+   failures at each stage ran through U, selection, grounded actions
+   and replay, recording missing decisions after failed selections.
+   Missing records, altered seeds and invalid receipts still stop.
+   Teacher input availability is recorded separately from verified
+   provenance. No credit from teacher-authored replacements.
+2. Could the diagnostic affect selection? Prompt reconstruction
+   checks all paired natural seeds and histories. No U record is
+   opened by the teacher. Altered usage leaves teaching inputs
+   identical. Keep the future blind join held. The unobserved
+   quality of a shorter answer cannot be inferred from length.
+3. Is this a live capacity check? Only the filtered payload was
+   exercised locally. An empty untracked temporary directory initially
+   ended the size pipeline. Exclude root scratch and output directories
+   in this upload. The exact 0.37 GB transfer under the 1 GB limit
+   passed with the checkout denied, eight approved output files,
+   offline tokenizers, synthetic adapter checks, all four stages and
+   literal effects replay. Longest selector 39,764 tokens with 9,388
+   spare after reservation. Offline Linux verified the actual command
+   with default Python 3.12, stopping without 3.11 and passing preflight
+   with it. Local regression suites passed 124 tests, including mock
+   checksum failure, teardown, limits and usage isolation. Live adapter
+   parity, teacher identity and prefix equality remain mandatory.
+
+Require checksum verification, independent mechanical reconciliation
+and confirmed deletion. Preserve partials and their available hashes
+on failure. Return for a new independent read decision only on success.
+Keep labels-only disclosure. No launch, retry, read, fit, outside run
+or RACE work released. Balance $88.72 plus $5.85 separate.

@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.288, registration)
+## Current handoff, 2026-12-16 (§19.290, approval pending)
+
+Preserve §19.287 STOP. The prospective hybrid pilot observes U and
+the dynamic teacher even if draft coverage fails. §19.289 adds
+paired usage from existing receipts only, with quality joins held.
+See A87 and private `outputs/c2_hybrid/history/lead.md` for the
+historical check. §19.290 has the author command and freeze.
+Expected $4.25, proposed maximum $6.08. No launch, retry, read,
+training, evaluation or RACE implementation. P remains incumbent,
+U the reference. Balance $88.72 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.288, registration)
 
 The lead authorized local preparation only. Preserve the §19.287
 STOP. The successor keeps U and the two teacher passes observable
