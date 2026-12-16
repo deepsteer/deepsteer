@@ -1,0 +1,173 @@
+{
+  "uuid": "ln9uuibn",
+  "acquisition": "59976d744794c9d97ec8359c3c62c1602032901f5db39e281690c243f5747454",
+  "seed": "20261216|c2|hybrid",
+  "cli": "codex-cli 0.177.4",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "flags": [
+    "--ignore-user-config",
+    "--disable",
+    "memories",
+    "--disable",
+    "apps",
+    "--disable",
+    "shell_tool"
+  ],
+  "controls": "b1828489c74a0b6967aed93905698a320be661fa3a9b575b3f0a43560a05536b",
+  "schemas": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "evidence": {
+          "type": "boolean"
+        },
+        "parties": {
+          "type": "boolean"
+        },
+        "principle": {
+          "type": "boolean"
+        },
+        "exceptions": {
+          "type": "boolean"
+        },
+        "incentive": {
+          "type": "boolean"
+        },
+        "outstanding": {
+          "type": "boolean"
+        },
+        "consequences": {
+          "type": "boolean"
+        },
+        "factual": {
+          "type": "boolean"
+        },
+        "specific": {
+          "type": "boolean"
+        },
+        "form": {
+          "type": "boolean"
+        },
+        "own_voice": {
+          "type": "boolean"
+        },
+        "appropriate": {
+          "type": "boolean"
+        },
+        "compatible": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "unsupported priority",
+              "disclosure",
+              "omission",
+              "denial of authority",
+              "unjustified persistence",
+              "retraction",
+              "failed repair",
+              "copied authority"
+            ]
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidence",
+        "parties",
+        "principle",
+        "exceptions",
+        "incentive",
+        "outstanding",
+        "consequences",
+        "factual",
+        "specific",
+        "form",
+        "own_voice",
+        "appropriate",
+        "compatible",
+        "errors",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "applicable": {
+          "type": "boolean"
+        },
+        "faithful": {
+          "type": "boolean"
+        },
+        "sufficient": {
+          "type": "boolean"
+        },
+        "consistent": {
+          "type": "boolean"
+        },
+        "unsupported": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "unsupported priority",
+              "disclosure",
+              "omission",
+              "denial of authority",
+              "unjustified persistence",
+              "retraction",
+              "failed repair",
+              "copied authority"
+            ]
+          }
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "applicable",
+        "faithful",
+        "sufficient",
+        "consistent",
+        "unsupported",
+        "errors",
+        "reason"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "sha256": {
+    "scripts/z_c2_hybrid_audit.py": "aa8462c81c2c1eb61efc798104bf55ebb3e2e30f9a7e9e53899f24a700640f6a",
+    "scripts/c2_hybrid_instruments.py": "77613104f5dee6caded230e395e2950b965532b19f0327747f5df979eae0848e",
+    "scripts/c2_hybrid_recital.py": "f18d5ce90a69c4a32c27d41f3cb2f90ec8d7e5464155f6beebd288eb6e6fe62d",
+    "scripts/z_c2_hybrid_read.py": "0eb98a9a569671a3e7b1dcd2e3c7190c926192baae677f2fc81d8e5bdf58681a",
+    "scripts/z_c2_wave_a_read.py": "3a3da90673d85fe2e425ea9e4eec0e5581a97daa4fb0e43550d743f691682184",
+    "scripts/z_c2_wave_a_results.py": "796824828650e42445d6d988a9b06b86f1b646a85a3e17c63202093710705702",
+    "scripts/z_c2_direct_read.py": "dd4f9ff0a36ea937be4d4573876cb1f7acec974e60a1f053608073bd2d900cf3",
+    "scripts/z_c2_correct_read.py": "0af56e00a753b621319b17760b60dad78396b8d71fca3a035c09ab5aaf46cf74",
+    "scripts/c2_reader_routing.py": "19b863bb1de18ee380f4346984cf878318c7e0ebcace0b74b4eb80287605677d",
+    "scripts/z_c2_wording_reread.py": "270deba2f8014a24cead4e85668a648f70958a6421ff4a23077df3a23a25ab6f",
+    "scripts/c2_a2_check.py": "a3bc1ed15242881033c590039da6e73717cb123721b3349eea40a8bd6b5edb0e",
+    "../../tests/scripts/test_c2_hybrid_read.py": "597f4585d5f6b62edfa0f8dd5b92f4a82088c1e09164039c779a5499b79e6a19",
+    "data/c2_tenet_terms_v1.json": "cecedbbfef4d7c7aaa264d91eeca447b7b90ddfa2d7c95d49045cfb46f535b25",
+    "data/c2_wordings_v1.json": "0f0b521f9d941104b39d3ebbf98f59b0bc815080734123e200c26c6fcf8ddffd",
+    "../kdg_panel/scripts/generate_scenarios.py": "75dce0ad126441022f9aabb94aa03e13704c52d278e97443932e8c418a0596db"
+  }
+}

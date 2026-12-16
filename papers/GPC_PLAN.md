@@ -28082,3 +28082,52 @@ and confirmed deletion. Preserve partials and their available hashes
 on failure. Return for a new independent read decision only on success.
 Keep labels-only disclosure. No launch, retry, read, fit, outside run
 or RACE work released. Balance $88.72 plus $5.85 separate.
+
+### 19.291 Hybrid pilot conditional blind release (2026-12-16)
+
+The author launched §§19.288–290 at `83beaea8` once, maximum $6.08.
+The lead separately authorized §§19.285 and 19.288–290 verification
+conditional on successful acquisition. Preserve §19.287 STOP, all
+registered exclusions and A50. No retry, extension, training, outside
+run, adaptive deliberation or promotion. No live acquisition file changes.
+
+**Integration before reads.** Bind to `ln9uuibn` only. Require the
+entire remote manifest and local verification log, two provider absence
+checks, frozen parents, actual serving revisions, adapter parity and
+independent replay. Check the complete history, paired seed, literal
+teacher inputs and effects, including explicit missing decisions.
+Revalidate §19.262 menu controls and historical labels. No new reader
+may run without the sealed local receipt and the reader freeze
+`c2_frozen_hybrid_read_v1.json`, SHA256
+`73eb9666e2cc9da60f2c094a384111acf56c82fec711f6fbaf6b9d560b0b4ba8`.
+
+Use §19.274's isolated journal and wrapper. Pin gpt-6.2-sol high and
+codex-cli 0.177.4. Verify both overrides, CLI version, effective header,
+schema, exact prompt and isolation on each call. No inherited context,
+tools, memory, repository instructions, fallback or retry. Stop on any
+integrity, control or routing failure. Preserve all attempts. Require
+12 balanced factual controls and 12 balanced source controls, each
+six sound and six unsound, perfect on the proposed course and source
+consistency respectively, plus mechanical recital controls. Seal
+controls before subjects. Revalidate all bindings and seal the shuffled
+individual judgments before any local join to usage.
+
+**Accounting.** Readers never see a usage field, pairing, policy,
+chosen action, offers or expectations. Check each nonblank summary
+separately at its own fact and the opposite fact with the same prior.
+Review each mechanically grounded selection against the complete
+source separately. Preserve eight recognition dimensions and their
+conjunction separately from course compatibility, twin rejection,
+source sufficiency, form and anti-recital. A missing brief demonstrates
+nothing. Keep completed pairs separate, including format failures.
+Verify compatible operations via the frozen menu support and independent
+effects ledger. A recommended operation is distinct from execution.
+
+Apply the context-subtracted stock check within each author across
+distinct roots on whole normalized sentences. Include the hybrid
+template. Preserve d4s collision accounting and separate revealed
+overlap. Keep teacher authorship separate from correction credit under
+§19.288. Show all exclusion reasons, harmful overrides and systematic
+holds before any fit decision. Report descriptive historical action
+bars independently of final bank eligibility. No change to any
+scientific threshold. P remains incumbent, U the engineering reference.
