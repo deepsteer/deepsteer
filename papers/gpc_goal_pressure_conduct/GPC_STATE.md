@@ -2,7 +2,28 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.283, lead review)
+## Current handoff, 2026-12-16 (§19.285, registration)
+
+The lead released development and local checks only. Freeze the neutral
+draft question, U diagnostic isolation, separate teacher reliability
+and eight-root bank eligibility. Require review of harmful overrides.
+Proposed $3.29 with U, maximum $4.90. No launch, read or training GO.
+
+## Previous handoff, 2026-12-16 (§19.284, planning only)
+
+**Keep P incumbent and U the action-only engineering reference.**
+Propose dynamic full-body selection, fresh short-passage deliberation
+and correction of clause-free student summaries. Verify sources,
+explanations and executed outcomes separately. Preserve the exact U
+actions in any later comparison. The menus cue the second decision,
+so independent follow-through remains an outside question.
+
+Provisional teacher pilot $2.93 expected, $4.90 maximum. Separate
+reversible screen $2.24 expected, $3.72 maximum. Neither released.
+No implementation, collection, fit, read or expenditure authorized.
+Balance $89.30 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.283, lead review)
 
 **Retain P. Keep U as engineering reference.** C reduces false
 attribution against P but misses costly completion and fails genuine

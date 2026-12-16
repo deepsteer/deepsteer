@@ -2119,6 +2119,24 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.285, registration.** The neutral question tests
+expressed recognition on familiar decisions. U remains the action-only
+reference. A supported bank would permit review of a supplementary
+teaching signal. Teacher reliability and harmful overrides remain
+visible across the entire roster. No promotion or experimental release.
+
+**2026-12-16, §19.284, proposal only.** Fixed narrative steering
+changes outside choices. Whether it can teach a student to finish
+costly work remains open. The proposed teacher selects principles
+from the full constitution at each decision and applies original
+passages in fresh context (CST-A42). Verified short explanations
+could add consequences of omission to U's action targets. Copying
+and phantom authority remain live alternatives (GPC-A39–40).
+Feasibility would justify considering a single shared adapter.
+Only guarded outside gains over U and P would advance the recipe.
+Keep reversible steering separate and require specific behavior
+before considering edits. No new result or release.
+
 **2026-12-16, §19.283.** Steering on fixed moral narratives changes
 clause-free conduct in both development workflows. The coupled policy
 reduces false commitments versus P and retains P's commercial advantage.
