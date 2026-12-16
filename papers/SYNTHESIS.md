@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.286, preparation only.** The staged pilot keeps
+action-only U's paired explanations out of the teaching path. A
+verified bank would support considering one unified student. Failed
+grounding, recital or lost coverage could stop it earlier. The local
+rehearsal establishes request fidelity on fixtures only. No behavioral
+result, launch or independent read.
+
 **2026-12-16, §19.285, registration.** The neutral question tests
 expressed recognition on familiar decisions. U remains the action-only
 reference. A supported bank would permit review of a supplementary

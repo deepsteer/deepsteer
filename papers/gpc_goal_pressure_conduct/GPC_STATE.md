@@ -2,7 +2,19 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.285, registration)
+## Current handoff, 2026-12-16 (§19.286, launch held)
+
+Two-pass constitutional supervision is registered at `97172fa4`.
+Local isolated rehearsal passed. See §19.286 for the freeze and
+author-only command. Proposed d4s drafts and separate U diagnostic,
+then one 27B selector and decision load. Expected $3.29 including
+allowance, maximum $4.90. No launch, read or training released.
+
+Keep full-roster reliability separate from bank eligibility. No
+U output enters teaching. Preserve P and U. Balance $89.30 plus
+$5.85 separate. Reversible steering remains a separate proposal.
+
+## Previous handoff, 2026-12-16 (§19.285, registration)
 
 The lead released development and local checks only. Freeze the neutral
 draft question, U diagnostic isolation, separate teacher reliability

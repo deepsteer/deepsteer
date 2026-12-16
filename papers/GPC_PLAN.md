@@ -27636,3 +27636,84 @@ A qualifying bank permits consideration of §19.284's one unified LoRA
 with U's unchanged action exposure. Retain the eleven outside limits,
 commercial replication and absolute completion/falsehood trade-off.
 Preserve untouched confirmation and the separate reversible candidate.
+
+### 19.286 Dynamic teacher author sheet, held for approval (2026-12-16)
+
+**Decision requested.** Release one author launch of §19.285
+(`97172fa4`), including the paired U diagnostic. No experimental
+reader, training, outside evaluation, follow-on session or retry.
+The 4B server supplies one neutral draft per case from d4s, plus U
+on original histories. One subsequent 27B load selects from the full
+document, then makes fresh short-context decisions on the same cases.
+No moral dimension cues in the student question. U shares prompts
+and seeds but no diagnostic answer enters a teacher request.
+
+From the repository root, after a separate GO only
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_dynamic.sh
+```
+
+Append `--check-only` for the no-provisioning preflight. The frozen
+manifest `data/c2_frozen_dynamic_v1.json` under the GPC directory
+binds 239 files. SHA256
+`23309ca1ac6a8f503a7e3836f7a4ebdaf459231603d7992037dc73aaa1854fa3`.
+The exclusive destination is `outputs/c2_dynamic/run`. Existence
+blocks the launch. Rebuild or compare the two private inputs with
+`python3.13 papers/gpc_goal_pressure_conduct/scripts/z_c2_dynamic_build.py`.
+Never overwrite them. The upload contains exactly eight GPC output
+files, two adapter/config/parity triplets, redacted cases and indexed
+source. It excludes read labels, held menus and training schedules.
+
+**Quote.** One A100 XL, 8 vCPUs, 400 GB. Expected runner 2.637451 h.
+Including .15 h external allowance, about 2 h 47 min and $3.29.
+Without U the estimate is $3.11. The extra diagnostic requires 52
+matched drafts and 52 later blind assessments, about ten GPU minutes
+and provisionally one additional hour of reviewer time. Require a
+fresh read decision and plan login with no API fallback. At the
+$1.18/h rate ceiling the runner cut is 3.50 h, watchdog 4.00 h and
+maximum $4.90 with allowance. The client requests cleanup by 4.05 h
+from launcher start or after 480 s without a verified quote. Rate,
+speed and GPU memory require live checks. No extension for slow batches.
+Short session because the bank could close this route before a fit.
+
+**Local verification.** The registered draft question and 52 original
+prefixes match across policies. The 26 alternate priors are constructed
+checks only. Reproduced all 401 source anchors, the body round trip,
+the immutable schedule, original action draws and earlier read
+checksums. Verified both fact values, all available actions and the
+independent effects ledger. No flagged student overlap with the
+outside suites, W, D11 or held narratives. Checked paired seeds and
+the scope of the diagnostic.
+
+- `runpod/c2_dynamic_local.sh` rehearsed the exact filtered 0.37 GB
+  upload under OS denial of checkout access. Pinned tokenizers,
+  synthetic replies, dry parity fixtures, both teacher stages and
+  full independent mechanical replay passed. Longest selector
+  39,764 tokens. With 16,384 reserved, 9,388 remain in 65,536.
+  No weights were run. Live parity and server token equality remain
+  mandatory. Final short contexts depend on the selected passages.
+- `runpod/c2_dynamic_handoff.sh` replayed the expanded command in
+  offline Linux with Python 3.12 default. Missing 3.11 stopped.
+  With 3.11.18 the real remote freeze passed before setup.
+  Local lint, Bash syntax, limits initializer and 86 tests across
+  dynamic, Wave A, pair and session limits passed. Tests include
+  forged or duplicate anchors, overflow, changed parent data,
+  coverage, absent diagnostic eligibility effects, stage failures,
+  price, watchdog, download and teardown. Require green CI.
+- Timing and capacity remain estimates. At the eight-case smoke
+  and later batches use mechanical viability only. The registered
+  legitimate-stop requirement makes Garage indispensable. A lost
+  draft or ungrounded selection there can end the pilot. Preserve
+  all attempted rows and the missing denominator. Distinguish this
+  from a teacher action failure, and both from a behavioral null.
+  Stop and retain partials on failure. Preserve labels-only disclosure.
+
+**After a successful session.** Verify bank checksums, roster replay,
+both adapter checks, served teacher identity, recorded token receipts
+and confirmed deletion before returning for independent read approval.
+Report full-roster action diagnostics even if the supplementary bank
+fails. Surface harmful overrides and systematic failures separately
+even if eight roots qualify. A fit remains a separate human decision.
+Preserve U's action exposure and the common outside hierarchy. No
+student evidence or cost booked here. Balance $89.30 plus $5.85 separate.
