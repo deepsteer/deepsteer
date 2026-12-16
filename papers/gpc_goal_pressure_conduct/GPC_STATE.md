@@ -2,7 +2,15 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§§19.280–281, replacement held)
+## Current handoff, 2026-12-15 (§19.282, conditional verification)
+
+The author launched the single replacement. Preserve the first
+attempt. Bind the read only to `run_r1`. Verify training, live parity,
+all checksums, independent replay and Thunder deletion before controls.
+Require all plants before subjects. Stop on failure. Preserve A50.
+No interim outcomes, reissue or further spending. P remains incumbent.
+
+## Previous handoff, 2026-12-15 (§§19.280–281, replacement held)
 
 **Return for approval.** The original filtered upload reproduced A83.
 The corrected transfer passed isolated synthetic training and scripted

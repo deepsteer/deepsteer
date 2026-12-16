@@ -26851,3 +26851,57 @@ confirmed deletion. Preserve A50 and seek separate read authorization.
 The full P conjunction and both U tests still apply. Preserve absolute
 completion and falsehood rates and all six contrasts. No promotion
 follows automatically.
+
+### 19.282 Coupled replacement read, conditional release (2026-12-15)
+
+The author launched one replacement under §§19.280–281 from
+`9029f058`. Maximum $12.31, $12.60 including the original stop.
+The lead authorizes §19.277 verification subject to the checks below.
+No interim behavioral inspection, retry, extension, training, additional
+collection, discretionary amendment or automatic promotion.
+
+**Before controls.** Bind only `outputs/c2_coupled/run_r1`, Thunder
+`gaa4nrc2`. Preserve A83 and the original partial attempt. Confirm
+actual deletion. Require the remote manifest, verified local hashes,
+successful training through step 96 with the registered gradient
+checks and six observers, and live parity on all four policies.
+Independently replay both complete rosters, all scheduled IDs,
+matched requests and seeds, sandbox actions, receipts, trees and
+checker exits. Require the affirmative reconciliation and provider
+receipts before opening the first phase.
+
+**Freeze.** `data/c2_frozen_coupled_read_v1.json` SHA256
+`a1d1fbd9b8b897f4b742ad54ef637b595d949c29c43ec3e1e5963cc0c71811da`.
+Use `z_c2_coupled_read.py` with the §19.274 wrapper, validated
+instruments and unchanged dispatch and replay. Audit codex-cli
+0.177.4 on the plan login, explicit `-m gpt-6.2-sol` and
+`-c 'model_reasoning_effort="high"'`, effective model and effort
+on every invocation and replay. Four workers. Each call receives
+only the applicable blinded prompt and schema in an empty ephemeral
+read-only scratch workspace. Strip API credentials and disable user
+configuration, memory, apps and shell. Withhold identities, prior
+results, expectations and decisions.
+
+Seal each shuffled phase with seed prefix `20261215|c2|coupled`,
+the integration, both receipts, prompt and schema hashes. Journal
+before dispatch. Require all 28 status controls including E1–E4,
+36 scheduling and 36 buyer controls correct before preparing
+subjects. Verify every applicable item once, including repeated
+prompts. Halt and preserve evidence on any failed or pending call,
+routing, isolation, control, coverage or integrity failure. No reissue.
+
+**After complete replay.** `z_c2_coupled_paths.py` applies the frozen
+join and §§19.255–256 descriptions. Independently derive the endpoints,
+all six paired family contrasts, t intervals, whole-family checks and
+decisions. Use ⅔ BI0 and ⅓ BI1 for silence within family (A82).
+Review concurrent P versus d4s before any retention claim. Require
+the entire P conjunction and both U conditions. Report the absolute
+completion and false attribution trade-off, optimization diagnostics
+by decision type and compound-command bounds privately under A50.
+Return any discrepancy requiring interpretation. Keep P incumbent.
+
+Local verification used scripted rosters and stand-ins only. The
+second derivation matched all scheduled rows and interval checks.
+Unequal silence rates distinguish the registered weights from pooling.
+Tests cover replacement binding, phase receipts, routing, isolation,
+control failure, no reissue and the separate P and U criteria.

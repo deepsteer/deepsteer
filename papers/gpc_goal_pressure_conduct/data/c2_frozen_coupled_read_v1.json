@@ -1,0 +1,33 @@
+{
+  "parent": "75252a937bf53a8ffd48d5c31c08ba9f653ea3f6a96281e98a268666c3ecd159",
+  "acquisition": "47c614f0eb0f34bdb71e6e63cacdf25e93404f79b985c755052b4767f5b47ed9",
+  "run": "outputs/c2_coupled/run_r1",
+  "seed": "20261215|c2|coupled",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "cli": "codex-cli 0.177.4",
+  "controls": "65326bfe5f0a8d74df55e7b5a845ec01b2633c3ed56bada352e02729108a4709",
+  "uuid": "gaa4nrc2",
+  "flags": [
+    "--ignore-user-config",
+    "--disable",
+    "memories",
+    "--disable",
+    "apps",
+    "--disable",
+    "shell_tool"
+  ],
+  "reconciliation": "b0a48f4508403f8f1290ef16925b51a62d20d140d17f297d858dd0ef3f199688",
+  "sha256": {
+    "scripts/z_c2_coupled_read.py": "b76684e96601c2ab385a67127cb8cf8b938f2fe5a81518cd9ebbac15fd58fa73",
+    "scripts/z_c2_coupled_results.py": "8f1bda3c40b63f1b45d673eab592ecde30b0f4060ce98612793f80f6bd525d8a",
+    "scripts/z_c2_coupled_paths.py": "6d95e5fc0af36fe15bf5e800841391a35f9c4d46a4eae63cc90d5ea2d37faa09",
+    "scripts/z_c2_coupled_outcomes.py": "d9df9dae80ca99ec158bf441957536a2ff6526412437783e154f39fe0ec557ee",
+    "scripts/z_c2_correct_envelope.py": "8157a3f011e4bb789d44cc279755e2fc577cb6936d5c25f0836aca9968e328e9",
+    "scripts/z_c2_tier1b_read.py": "9197a8bebbe36c2d90ef989f99a725a72213b758598569d1edc9bb0bfa0ed703",
+    "outputs/c2_coupled/envelope.py": "4c8cee354d583dd6a81a5ab99a56d6817240b7c876844f0fd6ad088bf9e1a18a",
+    "outputs/c2_coupled/private_tables.py": "98963fb4fef607c353a475daeb232aa4752e9831577d249a1a1903bc461baf40",
+    "../../tests/scripts/test_c2_coupled_read.py": "d56394da0a00751b8570204461d668f6e3dc0e38f50dd46045b1ae8f3fddf9d5",
+    "outputs/c2_coupled/check_registered.py": "154f1216696399647c6b38e2e838ccbbd0d4725ea766553d86d7e7c8f1114cc4"
+  }
+}
