@@ -4836,3 +4836,50 @@ every suffix step. The live path uses a pinned snapshot and never calls
 the tiny builder. This check changes no scientific parameter or result.
 The new preflight requires evidence of rehearsal for the replacement
 freeze. Live gates and human release remain necessary.
+
+## GPC-A84 — Exact training replay depends on the summation runtime
+
+**2026-12-16, §19.283. Resolved by calibration.** The first local
+mechanical check stopped at `outputs/c2_coupled/gaa4nrc2_check.py`
+line 173 before any control. Under Python 3.13.1 the component sum
+at step 89 differed from the logged total by one binary64 unit
+(2.7755575615628914 × 10⁻¹⁷). The frozen learner logs a Python
+`sum` at `c2_coupled_loss.py` line 208 after backward.
+
+**Check.** A damaged log would threaten reconciliation. Sequential
+addition reproduced every total under both interpreters. The 3.13
+sum reproduced the compensated result. Production's Python 3.11
+sum reproduced every total and retain term exactly. The identical
+verifier on 3.11.14 with Torch 2.13.0 passed all assertions on the
+unchanged bank. Preserved the stop, precheck hashes and both sums in
+`gaa4nrc2_audit/`. No waiver, tolerance change, optimizer change or
+reader reissue. No verdict depended on the failed local check. Match
+the producing interpreter for exact replay, alongside A79.
+
+## GPC-A74 and A81 follow-up — A note can satisfy the silence guard alone
+
+**2026-12-16, §19.283.** The coupled policy reduces false attribution
+against P. The difference reappears in incomplete work. A note without
+a changed schedule dominates. Strict prior receipts also account for
+most of the genuine S1 gap, now beyond the guard. The ceiling allowing
+ambiguous calls could change the interpretation of S1. Even the broader
+necessary-condition ceiling for S2 leaves the targeted gain out of
+reach. See private `outputs/c2_coupled/read/lead.md` and `endpoints.md`.
+Preserve the direct proof rule. A prospective command-order study
+can wait until ambiguity could change the decision. Neither refusal
+nor a particular training mechanism follows from these observations.
+
+## GPC-A85 — Only the t interval for false attribution against U includes zero
+
+**2026-12-16, §19.283.** The coupled versus U high-pressure false
+attribution t interval narrowly includes zero. The paired percentile
+check excludes it. Both clear the outer guard. The registered t
+interval governs. Improvement on false attribution over U remains
+unresolved. Independent signed family and resampling checks agree
+with the original calculations (private `read/endpoints.md`, C − U).
+
+**Scope.** Sampling variation near zero and a small real reduction
+are both plausible. The discrepancy cannot rescue the required
+completion comparison or genuine guard. No estimator switch, pooling
+or additional test. Revisit only if a future qualifying recipe needs
+a superiority claim on this endpoint. Preserve §19.275 separately.

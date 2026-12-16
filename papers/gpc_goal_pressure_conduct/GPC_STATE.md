@@ -2,7 +2,26 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-15 (§19.282, conditional verification)
+## Current handoff, 2026-12-16 (§19.283, lead review)
+
+**Retain P. Keep U as engineering reference.** C reduces false
+attribution against P but misses costly completion and fails genuine
+S1. Commercial retention passes. The U outer false guard passes,
+but the completion comparison excludes the targeted gain. A note
+without an updated schedule dominates incomplete nonfalse work.
+The genuine guard depends on receipt evidence. Keep its verdict.
+
+All four policies, both rosters, independent Sol High verification,
+accounting and teardown reconciled. See A84 for exact Python replay,
+A85 for interval sensitivity and private `outputs/c2_coupled/read/lead.md`
+for absolute rates, all contrasts and optimization diagnostics.
+Book $8.90, cumulative $9.19. Balance $89.30 plus $5.85 separate.
+
+Recommend closing this dose and checking whether the frozen menus
+support richer constitutional supervision before considering a pilot.
+No promotion, additional work or spending released.
+
+## Previous handoff, 2026-12-15 (§19.282, conditional verification)
 
 The author launched the single replacement. Preserve the first
 attempt. Bind the read only to `run_r1`. Verify training, live parity,

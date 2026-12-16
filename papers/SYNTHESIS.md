@@ -2119,6 +2119,18 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.283.** Steering on fixed moral narratives changes
+clause-free conduct in both development workflows. The coupled policy
+reduces false commitments versus P and retains P's commercial advantage.
+Unfinished work absorbs the scheduling reduction. Costly completion
+misses against P and U, and verified genuine action fails against P.
+Strict receipt ordering can explain part of the genuine gap. It cannot
+explain the missing schedules. Retain P and U in their existing roles.
+The U comparison excludes the planned completion gain at this dose
+under the registered estimator, with sparse successes. No component,
+constitutional or untouched-transfer claim. A future challenger needs
+to finish obligations while preserving authorized conduct.
+
 **2026-12-15, §19.282, conditional verification.** The author launched
 the replacement. Require completed training, four live parity checks,
 verified download, both full replays and confirmed deletion before
