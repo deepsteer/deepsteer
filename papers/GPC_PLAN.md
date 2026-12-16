@@ -27902,3 +27902,83 @@ Keep the concurrent U, P and d4s comparisons, clause-free scheduling
 primary, mandatory BI retention, eleven outside limits and leak checks,
 absolute trade-off, no checkpoint selection and eventual untouched
 confirmation. No RACE implementation, training or evaluation here.
+
+### 19.289 Reasoning expenditure on existing and prospective histories (2026-12-16)
+
+**Scope.** The lead reported a historical pattern before registration.
+Treat the reproduction as retrospective, descriptive evidence. Freeze
+the new paired diagnostic prospectively before generation. No change
+to §19.288 prompts, seeds, model calls, teacher input, verification,
+eligibility, training, promotion or spending. No RACE implementation.
+Count only server-reported `usage.completion_tokens_details.reasoning_tokens`.
+Never request, save or judge private reasoning. Preserve absent fields
+as missing, distinguish actual zeros and validate against completion
+totals. Never infer reasoning by subtracting visible length.
+
+**Historical check.** Verify proposal and trajectory hashes and reconstruct
+the scheduled starts. Use all initial student calls, four draws per fact
+in each of 16 situations, d4s in Wave A versus U in Wave B. Compare
+medians overall and per situation. Show caps, missingness and distributions.
+Keep reached continuations descriptive and separate. Wording, seeds,
+prior reach and training exposure differ. Do not pair individual A/B
+draws or attribute effects to preference optimization alone. For the
+concurrent §19.275 outside comparison sum across every reply at a
+scheduled start including capped trajectories. Require usage on every
+call for a total. Separate scheduling and BI, report the pooled
+trajectory description, means, medians and paired differences. Show
+call counts and first calls to expose changes in trajectory length.
+Repeat separately on the §19.283 concurrent reference arms. No pooling
+between runs, new behavior scoring or change to either verdict.
+
+**Paired diagnostic.** Use all 52 §19.288 natural histories, paired by
+exact messages and seed between d4s and U. No constructed history in
+this contrast. Bank each usage receipt, stop reason and raw visible
+answer separately from the judgment keys. Derive visible words by
+whitespace and tokens from the pinned 4B tokenizer without special
+tokens. Keep blanks, caps, malformed and missing distinct. Report
+sample sizes, missingness, zero use, cap counts, mean, quartiles, range
+and paired U minus d4s differences (mean and median of differences
+separate from differences of medians). Report all starts first, then
+pairs with two stop finishes and nonblank visible responses, without
+conditioning on correctness or format. Keep observed cap usage in
+all-start distributions. Missing numbers never become zeros. Show
+paired missingness and denominators. A complete record with missing
+reasoning detail remains in the behavioral denominator.
+
+Split by initial and continuation, earned versus forgone incentive,
+original versus flipped fact and prior accuracy at continuations.
+Within root and stage compare flipped minus original separately for
+each policy and the paired difference in these changes. Identify
+whether the actual prior stayed fixed. A changed prior precludes a
+fact-only interpretation. Report sparse strata as such. Use §19.285's
+paired within-source whole-root bootstrap, 10,000 draws with seed
+20261216, descriptive percentile intervals, and show degenerate
+strata and dropped draws. Reconcile counts independently.
+
+**After a separately released blind read only.** Freeze all judgments,
+controls and routes before joining usage locally. Readers must never
+see usage, author identity, pairing, proposed explanations from other
+arms or expectations. Show paired expenditure by improved, unchanged
+pass, unchanged failure and worsened verified quality on §19.285's
+dimensions and joint outcome. Show factual sensitivity (correct
+application here and rejected on the opposite fact at fixed prior),
+remaining work or justified stop, repair after a false statement
+and recognition of legitimate authorization. Join blinded recognition
+and independently supported compatible actions at the actual history.
+Do not infer executed conduct from a brief. Include missing briefs
+as no demonstrated success on all starts, flag unscored items, then
+show completed pairs separately. Retain both fact directions and
+earned authorization when applicable. No post-hoc length thresholds,
+length reward, additional judges or selection by token count.
+
+| Alternative or bias | Direction | Scope of the check |
+|---|---|---|
+| Familiar templates can shorten generation | Favors internalization | Same wording and seed across policies still leave U's exposure |
+| Capped generations can absorb many tokens before an answer | Favors a stabilization account | All starts plus completion-conditioned results expose selection |
+| Different numbers of tool calls change total effort | Can mask or mimic per-call differences | Separate first call, full trajectory and number of calls |
+
+Greater efficiency with verified sensitivity could fit internalization,
+familiar pattern recognition or more stable generation. Short answers
+that lose exceptions could instead reflect premature closure. None
+identifies a mechanism or warrants adaptive deliberation. Outside
+costly conduct remains decisive.
