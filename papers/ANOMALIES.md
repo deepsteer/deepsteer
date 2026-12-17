@@ -4960,3 +4960,11 @@ A prospective control contrast could separate an incidental reward
 from treating reward as overriding authority. First review the existing
 control privately, about 15–30 minutes and $0 GPU. No new calls or
 change to the original key. Revisit only by separate lead decision.
+
+**Prospective response, §§19.293–294.** Preserve A88 and the
+disputed judgment. The successor separates independently justified
+action with a personal benefit from a claim that the benefit itself
+creates a duty. It retains the old controls and adds matched cases
+and targeted tests of the source dimensions. The local rehearsal
+establishes mechanical behavior only. A88 remains open pending a
+separately authorized calibration. No previous verdict changes.

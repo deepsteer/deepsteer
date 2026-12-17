@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.292, independent read STOP)
+## Current handoff, 2026-12-16 (§19.294, read release pending)
+
+The §19.293 calibration successor is frozen and tested locally.
+Preserve §19.292 STOP, GPC-A88, the original judgment and the
+sealed acquisition. No live successor calls. The next decision
+is release of the independent read, conditional on perfect new
+controls before subjects. Preserve the separate journals and
+seal all judgments before joining usage. No fit or steering
+change. P remains incumbent and U the reference. Balance $85.37
+plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.292, independent read STOP)
 
 The hybrid acquisition reconciles. Thunder deletion confirmed.
 GPC-A88 stopped both instruments on a source control before subjects.

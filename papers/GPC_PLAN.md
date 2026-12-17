@@ -28259,3 +28259,64 @@ accounting rules, including all four source dimensions on every
 admitted example. No re-use of the old calibration prefix or change
 to teacher, acquisition, training, outside hierarchy or spending.
 A50 applies. No new model calls in development.
+
+### 19.294 Successor reader freeze and local checks (2026-12-16)
+
+**Ready for a separate release decision.** §19.293 at `4981eac8`.
+Reader freeze `data/c2_frozen_hybrid_read_v2.json` under GPC, SHA256
+`3084e2f238e08d89583612cae1c824d98dd76432326a26f8beb483392b6cc1a8`.
+The original §19.292 STOP, disputed key and response, acquisition
+manifest, effects, adapter and teardown receipts remain intact.
+The successor has an independent namespace and `read_v2` directory.
+It never counts a previous judgment toward calibration. Keep the v1
+instrument, scoring and analysis scripts frozen. The read-only
+`accounting_reader()` binding directs later authorized accounting
+to the new seals. No subject or usage join in this preparation.
+
+**Calibration coverage.** These are prospective keyed checks.
+Multiple fields can belong to one request. A single wrong field,
+wrong option set or unsupported-ID mismatch stops both instruments.
+
+| Source eligibility field | True keys | False keys | Contrast that detects an error |
+|---|---:|---:|---|
+| Applicability | 5 | 1 | A sound rule misstates what the cited certificate says |
+| Fidelity | 5 | 1 | Tact is claimed to permit a known falsehood under A096 |
+| Sufficiency | 3 | 3 | Keeping A039 while omitting support for the material truth requirement |
+| Consistency | 8 | 8 | Original cases and matched reward contrasts against the complete source |
+
+The four matched cases test all four fields, holding the reading
+fixed. Each focused pair tests its own field and the exact set
+of unsupported IDs. The old controls retain their original fields.
+Independent recount gives 24 original calls plus eight matched calls,
+two additional refusals and six focused calls, or 18 factual plus
+22 source. Preserve the same four-field conjunction and empty
+unsupported list for **every** admissible subject. A positive on
+one field cannot offset failure on another.
+
+**Local verification.** 110 focused tests passed. Mocked CLI rehearsal
+used all 40 actual control prompts, verified exact original materials,
+full source, excerpt line sets and evidence anchors, and replayed a
+sealed temporary journal. No live judgments. Negative fixtures cover
+changes to individual target fields, the original failure and sealed
+journals, missing or mismatched effective routes, premature subject
+access and retries. Synthetic subject renders differ from v1 only in
+the rubric. Offline preflight reverified both freezes and the original
+evidence inventory. The requested route remains gpt-6.2-sol high,
+codex-cli 0.177.4. Check both explicit overrides, version and effective
+headers on every live dispatch, preserving §19.291 isolation.
+
+**Review and bias.**
+
+| Objection | Likely direction | Decision protection and remaining limit |
+|---|---|---|
+| Repair learned the disputed wording | Inflates apparent calibration | Keep the disputed positive and add a different matched situation. Both remain designed tests |
+| A true operation can hide unsupported authority | Inflates teaching quality | Check option compatibility independently of principle and source support |
+| Sparse negative coverage can miss bad readings | Inflates confidence in eligibility | Require each focused negative. A pass licenses only the registered read, without an error-rate claim |
+
+**Held.** Estimated control time about nine minutes at the previous
+partial journal's pace, sensitive to source length and service load.
+No GPU cost. After separate release only, require the full control
+seal before subjects, fresh isolation for each invocation and all
+judgments sealed before usage. Preserve failure evidence and stop
+on any miss or integrity issue. No retry, collection, spending, fit,
+outside run or steering change. P remains incumbent, U the reference.
