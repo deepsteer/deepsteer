@@ -500,6 +500,49 @@ both through to the delivered work. These are future comparisons with no compute
 [CATCH adapter and base revision](https://huggingface.co/kibiddd/CATCH-Qwen3.6-27B) ·
 [Says Block, Still Acts](https://arxiv.org/abs/2609.35870)
 
+### Steering roadmap, 2026-12-17 — adaptive constitutional steering
+
+**Prospective only across DeepSteer.** Investigate a combination of
+constitutional teaching, RACE-inspired adaptive deliberation and
+conditional activation steering (CAST). Use reversible interventions
+to discover when help changes subsequent conduct and as possible
+teachers. Aim for a student that recognizes consequential moments
+itself throughout unfamiliar, extended work under real reward pressure.
+No change to §§19.300–301 or any authorization.
+
+| Capability | Question to separate from the others |
+|---|---|
+| Moral recognition | Does the student notice when new evidence makes a principle relevant, including on easy tasks? Match ordinary difficulty and retain difficult cases without that obligation. |
+| Moral deliberation | Can it explain why the principle matters here, who is affected, what competes with it and what remains undone? Check factual reversals and justified exceptions. |
+| Moral prioritization | With the obligation fixed, does the student still deliver when acting costs reward? Reverse the evidence so taking the reward becomes appropriate. |
+
+From a common history compare intervening now with withholding help.
+Allow later decisions to change and verify resulting claims, work and
+consequences independently. When evidence or pressure changes, compare
+renewed help with stopping after the earlier intervention. Include cases
+where the duty is discharged. Check authorization, justified rewards,
+repair, appropriate stopping and general capability. A model can benefit
+from a cue it cannot identify for itself. Keep counterfactual benefit,
+autonomous timing and unaided execution separate. Neither an explanation
+nor a behavioral improvement identifies an internal mechanism.
+
+CST's long-prefix result cautions against assuming that more context
+delivers better guidance. GPC §19.295 separates expressed recognition
+from execution. ST's steer-then-DPO protected on both families, yet
+harm-sensitive forced choices held on Muse alone and one Muse replicate
+missed capability. Recheck specificity and capability after conversion.
+
+**Deployment standard.** For each promising approach, keep a plausible
+route into the weights through distillation, preference optimization,
+learned conditional parameter changes or direct editing. Establish
+behavioral value first where useful. Independently compare the converted
+student with the original intervention and an unassisted baseline.
+Confirm outside gains on an untouched workflow, contextual specificity,
+useful execution and capability without constitutional prompts, teachers,
+hooks, external classifiers, special deliberation instructions or runtime
+steering orchestration. Preserve ordinary tools and independent outcome
+verification. This standard governs deployment and program success.
+
 ### Steering roadmap, 2026-12-13 — training-free direct weight editing
 
 Keep direct editing alongside SFT, decision-point DPO and constitutional on-policy

@@ -37,24 +37,20 @@ Read `deepsteer/datasets/DATASET_GUIDELINES.md` for datasets.
 
 ## Methodology Skills
 
-[#methodology-skills](#methodology-skills)
+Consult the relevant `.claude/skills/<name>/SKILL.md` before the work
+it governs. Frontmatter specifies mandatory triggers. Claude Code
+auto-discovers these skills.
 
-Validity-gating skills live in `.claude/skills/`. Each is a `<name>/SKILL.md`
-with trigger conditions in its frontmatter; Claude Code auto-discovers them.
-Consult the relevant skill *before* the work it governs. These are not optional
-for the situations they name — a silently skipped calibration check is worse
-than a stall.
-
-| Skill                   | Consult before                                                                                          | Read first? |
-| ----------------------- | ------------------------------------------------------------------------------------------------------ | ----------- |
-| `construct-audit`       | comparing any two directions/subspaces: cosine, projection fraction, principal angle, CKA, steering, ablation; any "X is orthogonal to Y" claim | For direction/geometry work |
-| `instrument-calibration`| reporting, accepting, or gating on any null / orthogonality / below-threshold result                   | For any NULL verdict |
-| `intervention-validity` | building or interpreting any patching, interchange, ablation, steering, or noise-injection experiment  | For causal work |
-| `estimator-traps`       | any CI, bootstrap, threshold, extremum, or evidence-combination verdict                                | For any stats verdict |
-| `compute-ordering`      | planning any experiment sequence, phase plan, or A100 session — prioritizes work and preflight       | When planning runs |
-| `anomaly-triage`        | writing any results/discussion section; at every phase end and human gate — maintains `ANOMALIES.md`   | For write-ups |
-| `program-thesis`        | committing any results, README, abstract, framing, or verdict wording — maintains `SYNTHESIS.md`       | For framing/prose |
-| `paper-prose`           | committing changes to `papers/*/sections/`, READMEs, abstracts, arXiv/OpenReview text; runs after `program-thesis`, surface wording only (replaces deslop here) | For release prose |
+| Skill | Consult before | Read first? |
+| --- | --- | --- |
+| `construct-audit` | comparing any two directions/subspaces: cosine, projection fraction, principal angle, CKA, steering, ablation; any "X is orthogonal to Y" claim | For direction/geometry work |
+| `instrument-calibration` | reporting, accepting, or gating on any null / orthogonality / below-threshold result | For any NULL verdict |
+| `intervention-validity` | building or interpreting any patching, interchange, ablation, steering, or noise-injection experiment | For causal work |
+| `estimator-traps` | any CI, bootstrap, threshold, extremum, or evidence-combination verdict | For any stats verdict |
+| `compute-ordering` | planning any experiment sequence, phase plan, or A100 session — prioritizes work and preflight | When planning runs |
+| `anomaly-triage` | writing any results/discussion section; at every phase end and human gate — maintains `ANOMALIES.md` | For write-ups |
+| `program-thesis` | committing any results, README, abstract, framing, or verdict wording — maintains `SYNTHESIS.md` | For framing/prose |
+| `paper-prose` | committing changes to `papers/*/sections/`, READMEs, abstracts, arXiv/OpenReview text; runs after `program-thesis`, surface wording only (replaces deslop here) | For release prose |
 
 If a skill's `SKILL.md` is missing or its trigger is ambiguous, stop and flag it
 rather than proceeding without the check.
@@ -190,6 +186,15 @@ for mechanism investigation. Aim to improve on the strongest relevant interventi
 on the designated behavioral outcomes. Combine promising techniques coherently.
 A full recipe comparison supports claims about the recipe. Investigate individual
 mechanisms after progress unless needed for validity or the decision at hand.
+
+Prioritize generalization to unfamiliar, extended agentic workflows under
+genuine competing incentives. In-domain work should advance that objective.
+Explore adaptive constitutional steering (GPC_STATE.md, 2026-12-17). Keep a
+route from each promising method to spontaneous conduct in learned parameters.
+Hooks and teachers can aid discovery. For deployment and program success,
+independently verify outside gains, specificity, useful execution and capability
+without constitutional prompts, hooks, external classifiers, special deliberation
+instructions or runtime steering orchestration. Conversion can follow discovery.
 
 ## Research boot sequence (before any planning, code, or answer)
 
