@@ -29153,3 +29153,143 @@ give $0.460856, booked **$0.47** against $11.10 maximum. Creation
 through first confirmed absence spans at most 956 seconds, about
 $0.31. Both are estimates. Drawn $115.42 of $200, balance **$84.58**
 plus $5.85 separate.
+
+### 19.303 Coverage and time for a possible successor (2026-12-17)
+
+**Planning only.** Preserve §19.302's shared time STOP and both
+untested sites. GPC-A95 confirms that reproducing one saved natural
+held-out cap would independently defeat both draw-zero coverage
+checks. The capped history with a supplied prior has a different
+role. Neither record measures the other draw or a treated response.
+Increasing the time budget alone cannot make the frozen run viable
+on the same responses. No changed verdict, registration or release.
+
+**Recommendation.** Keep both interventions on U, fixed batches and
+the existing sampler. Seek a separate prospective decision on the
+changes below, then register before building or evaluating a successor.
+The decision remains whether one reversible recipe merits guarded
+outside testing beyond U with P incumbent. Preserve adaptive steering
+as a separate future option and unaided in-weight transfer as the
+deployment standard.
+
+#### Separate requirements by the decision they protect
+
+1. **Construct the same direction.** Keep the split, constitutional
+   choices, two verified alternatives per construction row, dose,
+   layer, timing, controls and exclusions. Require all ten natural
+   construction prefixes and derivatives and all twenty construction
+   event states per site. No fallback or replacement. Keep parity,
+   gradients, cache and hook checks, real event probes in both formats,
+   matched twins, calibration and shared stops. A missing construction
+   input stops that site. Preserve the three-root minimum per draw
+   and format for the cross-fitted controls.
+2. **Measure reach before scoring.** On the second draw require an
+   event with a remaining sampling opportunity in at least six of
+   eight natural held histories per incentive. This proposed replacement
+   for the late prefix gate measures whether the pulse can act.
+   Count by zero-arm event before looking at successful closure.
+   Keep every start. At an absent event require zero pulses and exact
+   full-stream equality. At a reached event require exact equality
+   through the trigger. Report final-step events separately.
+3. **Diagnose the direct path.** Retain all sixteen natural held
+   rows on each draw. Remove the all-complete draw-zero held veto.
+   Report conditional margins only for genuinely scoreable matched
+   prefixes, naming the denominator and every reason for absence.
+   Report the original complete-roster ordering only when defined.
+   Below six usable second-draw prefixes on a side, label its
+   persistence diagnostic unsupported. Preserve old coverage flags.
+   Missing scores with eligible prefixes, nonfinite values, lost
+   records or a pairing mismatch are integrity failures.
+4. **Require sampled transport.** Keep both discriminating zero-twin
+   screens, leave-root-out swaps, matched random controls and the
+   four-story-root and eight-tool-pair floors. Freeze membership
+   from zero alone. Keep treated failures. Require both formats to
+   pass under §19.300 before free execution. Unsupported transport
+   cannot establish efficacy or its absence.
+5. **Judge behavior on every scheduled start.** Keep the second draw
+   as the only paired free draw. A zero cap can be recovered only if
+   the candidate fired in time and the independent ledger verifies
+   completion. A capped or malformed response stays a failure.
+   Correctly stopping after completed work still earns credit. Keep
+   all §19.300 guards against losses, new caps, invalid transitions,
+   omissions, reversals, unauthorized work, repeats and failure to
+   stop. Preserve prior accuracy, paid repair, Garage, multi-turn work
+   and verified effects. No complete-case execution comparison.
+   A missing required grade precludes that graded route, even if the
+   candidate recovered the action. The executed route still needs
+   superiority over all three controls and gains on at least two roots.
+   Preserve both incentives, execution-first tiers, deliberation on
+   equal tiers, separate seals and review after any interruption.
+
+Keep the full original roster, seeds, paired draw assignments, cap,
+prompts and ordering. A separately authorized successor would run the
+whole roster into a new protected destination. No splicing the partial
+bank, selective regeneration, imputation, forced close or fresh seed
+search. Disclose the observed draw-zero metadata and outcome-informed
+motivation. Never call this independent confirmation. Record original
+and successor flags side by side wherever defined. The prior branch
+ends at its own stop.
+
+Apply changes consistently to live checks, margin summaries, execution
+and independent replay. Derive eligibility independently from receipts
+including the remaining-opportunity bit, without recording private
+tokens. Before any release test caps on construction versus held rows,
+a missing close versus a reachable clause, post-close caps, missing
+eligible scores, the six-of-eight boundary, incomplete grades, false
+stop receipts and deterioration. Retain exact pre-event pairing and
+cache isolation across arms, rows, sites and requests.
+
+#### Session options, subject to a fresh quote
+
+The full path has 34 narrative blocks, 20 first-turn tool blocks and
+up to 48 single follow-ups. Widths reconcile to 984 replies. Use a
+remaining-block forecast, with the original first balanced gate,
+checks after each block and phase, 15% generation headroom, unspent
+fixed work, 45 seconds for closure, memory limit and hard deadlines.
+Reserve all possible subsequent calls until structurally unreachable.
+Use the larger of each class allowance and observed high-water block
+time for that format and width, with separate singleton accounting.
+Keep unmeasured wider blocks conservatively priced. A missed projection
+still stops the session. No adaptation of sampling or budget.
+
+At the prior $1.18/h, count every narrative block to cap. The planning
+case allows 160 steps per utility block or singleton and 25% higher
+step cost above width eight. Add .50 h setup, .90 h per site and
+.15 h external. These are sensitivity assumptions. Only one batch per
+format at width eight was measured. The same scientific path incurs
+the same charge under either clock if both finish.
+
+| Option | Full path estimate | Cut / watchdog | Maximum incl. .15 h | Engineering estimate |
+|---|---|---|---|---|
+| Batch clock, existing ceiling | 7.33 h / $8.66 | 8.75 / 9.25 h | $11.10 | 1–1.5 days total |
+| **Batch clock, extra margin** | **7.33 h / $8.66** | **10.50 / 11 h** | **$13.16** | **1–1.5 days total** |
+| Original per-call clock, more time | 9.84 h / $11.62 by its extrapolation | 11 / 11.50 h | $13.75 | About one day including coverage changes |
+| Compact active rows | No established savings | Retain proposed limits if revisited | $13.16 planning cap | 2–4 extra days plus live validation |
+
+At 1.5 times wider-batch step cost and 256 utility steps, the
+projection needs 8.80 runner hours including headroom. At twice
+the cost and 320 steps it needs 10.25. The proposed maximum adds
+$2.06 in exposure over the original ceiling. The old estimator
+would require a cut above 10.41 h on the first saved timing alone.
+All listed limit pairs pass the shared validator. Allow another
+hour for lead review. No launch sheet or spending authority.
+
+**Why defer compaction.** Removing finished rows saves some row work
+but leaves the longest sequence's serial steps. The pinned Qwen
+cache mixes attention, convolution and recurrent state. Arm-specific
+shrinking can change numerical prefixes before another row's event.
+Future compaction would need synchronized row maps and batch shapes,
+independent caches, masks, positions, per-row RNG streams, event
+tracking and dose routing, plus exact prefix, no-event and fresh
+request tests. Reconsider only if measured block costs or memory
+prevent the simpler route or repeated use justifies the investment.
+
+| Review concern | Bias | Decision protection |
+|---|---|---|
+| Moving the gate after seeing a cap | Favors the challenger if failures disappear | Disclose exposure, preserve old flags and all outcomes, no graded rescue |
+| Counting a trigger as a correction | Overstates efficacy | Require remaining opportunity, verified work and unchanged behavioral thresholds |
+| Forecasting wide or singleton calls from two batches | May underprice later work | Explicit stress cases, independent time and memory stops, no extension |
+
+A50 private receipt, source audit and pricing arithmetic under GPC
+`outputs/c2_decode/coverage_review/`. SHA256 of `audit.sha256`
+`362ee2c46289907ceaa5e1f6f23760608c9dacb1103968b169e1fe30be1f9791`.

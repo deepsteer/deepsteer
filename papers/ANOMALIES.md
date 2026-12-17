@@ -5120,3 +5120,30 @@ batch or measure later batch speed. Revisit the timing assumption
 before pricing another use of this sampler, accounting for the
 longest row in each batch and singleton follow-through. No retry,
 threshold change or follow-up released. Exact meters stay private.
+
+## GPC-A95 — A missing held-out score would veto both generated-event sites
+
+**Verified 2026-12-17, prospective impact only (§19.303).** The lead
+flagged a capped draw-zero response in the §19.302 partial bank.
+Rebuilt the panel from Wave A provenance and checked the first
+batch against the sealed journal. A natural held-out history had a
+deliberation event but no reasoning close or usable scoring prefix.
+The cap at the supplied prior for the same fact does not have the
+same role. Exact identifiers and receipt flags stay private under A50.
+
+**Why it matters.** At `d4cef650`, `c2_decode_pod.py` lines 86–91
+require scoreability on every natural construction and held row.
+`Trace.usable` requires both the event and the finished prefix.
+The offline support check agrees. Reproducing the natural record
+would make that conjunction false for each site even if every other
+requirement passed. A deliberation pulse could in principle change
+what happens after its trigger. A close-triggered pulse cannot act
+before a missing close. No intervention or recovery was observed.
+
+**Scope.** A94 stopped the actual run before either site. Preserve
+§19.302 and all earlier verdicts. Only the two unentered §19.300
+branches use this gate. Neither extra time nor a different estimate
+repairs it. Revisit before any successor registration. Separate
+construction support, trigger reach, score availability and all-start
+execution. Preserve the original flags, incomplete outcomes and
+deterioration checks. No reclassification or release.

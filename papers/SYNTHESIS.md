@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.303, prospective.** The same partial journal
+distinguishes a reachable deliberation event from an unavailable
+fixed-prefix diagnostic (GPC-A95). Repeating that natural held cap
+would stop both original coverage checks. A successor could retain
+all incomplete starts while requiring complete direction construction,
+positive transport and independently verified work. Neither site
+ran. The timing STOP stands.
+
 **2026-12-17, §19.302.** Frozen U reproduced the attached reference
 on the live parity check. The first binding shared projection stopped
 generation before either reversible intervention (GPC-A94). Both

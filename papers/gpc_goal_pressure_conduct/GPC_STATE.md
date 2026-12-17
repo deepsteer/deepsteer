@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.302, shared timing STOP)
+## Current handoff, 2026-12-17 (§19.303, design only)
+
+GPC-A95 confirms a separate coverage obstacle if the saved natural
+cap recurs. Keep §19.302 and both untested candidates. Proposed
+successor separates event reach, conditional scoring and all-start
+execution. Keep native batches, project by block and defer compaction.
+Planning estimate $8.66, proposed maximum $13.16. Private note in
+`outputs/c2_decode/coverage_review/lead.md`. Await lead decision.
+No implementation, registration, retry or expenditure. P incumbent,
+U engineering reference. Balance $84.58 plus $5.85 separate.
+
+## Previous handoff, 2026-12-17 (§19.302, shared timing STOP)
 
 The registered projection stopped the common zero draws before
 deliberation or pre-action steering. No site verdict or selection.
