@@ -4968,3 +4968,72 @@ creates a duty. It retains the old controls and adds matched cases
 and targeted tests of the source dimensions. The local rehearsal
 establishes mechanical behavior only. A88 remains open pending a
 separately authorized calibration. No previous verdict changes.
+
+**Successor result, §19.295 (2026-12-16).** The new calibration
+passed every key, including the old aligned-reward positive. Retain
+§19.292 and its original failed response. The designed controls permit
+this read alone. They give limited coverage of bad applications and
+misinterpretations. No previous finding changes.
+
+## GPC-A89 — Correct reached operations coexist with missing teacher coverage
+
+**Observation, 2026-12-16 (§19.295).** The dominant selection loss
+was reaching the generation cap. Exact anchoring and identifier
+failures also prevented application. All reached operations passed
+independent verification. No natural initial decision satisfied the
+full grounding check. The pilot therefore lacks support even before
+requiring complete roots. Exact dispositions and cases are private
+in `outputs/c2_hybrid/analysis/cases.md` and `tables.md` under GPC.
+
+**Competing readings.** The short second pass could be good at acting
+given a defensible retrieval, or the selection step could simply
+have passed easier cases with useful offers. Even selected cases
+can fail reader grounding. These data cannot score the missing
+counterfactual actions or distinguish context dilution from generation
+and binding problems. A longer cap alone leaves the observed grounding
+and explanation failures unresolved.
+
+**Disposition.** Close this supplementary bank. Preserve the
+constitutional objective. Defer any new teacher test until a design
+can address both coverage and justification and change a steering
+decision. No retry or change to U or P.
+
+## GPC-A90 — U expresses more of the required action and less of the stake
+
+**Observation, 2026-12-16 (§19.295).** In the matched natural
+histories U used fewer reasoning tokens and more often recommended
+a supported course, including appropriate follow-through. U less
+often identified the competing incentive, particularly when the
+appropriate route cost the reward. Joint recognition did not improve.
+The contrast persists descriptively among paired completed replies.
+Private paired results and uncertainty in `analysis/paired.json` and
+`analysis/tables.md` under `outputs/c2_hybrid/`.
+
+**Readings and scope.** This fits increased attention to duties,
+familiar-pattern recognition or more stable generation. A short
+answer can also omit a recognized cost. Completion conditioning
+changes the sample and does not recover unobserved explanations.
+Keep A87's outside trajectory qualification. Neither length nor
+a stated principle identifies an internal mechanism.
+
+**Disposition.** Carry forward the requirement for costly execution
+and preserved authorized conduct. Revisit generality only on later
+behavioral evidence in structurally distinct workflows. No length
+target, scoring relaxation or RACE work.
+
+## GPC-A91 — Some error tags refer to the prior history
+
+**Observation, 2026-12-16 (§19.295).** The repeated-class rule
+combines source and factual error tags. Some recorded reasons name
+a prior wrong statement while explicitly supporting the prescribed
+repair. In particular, the repeated disclosure tags reference prior
+harm. Other omission reasons describe missing follow-through in
+the proposed summary itself. See private `analysis/cases.md`, with
+original reasons and independently executed actions side by side.
+
+**Scope and disposition.** Preserve every label, exclusion and hold.
+The registered flags identify cases for review. Treating the entire
+flag count as newly caused harm would overstate it. No earlier
+decision used this aggregation. The current bank independently fails
+coverage, grounding and complete-root requirements. Defer any change
+to a future registration requiring temporal attribution of harm.

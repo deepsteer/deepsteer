@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.294, read release pending)
+## Current handoff, 2026-12-16 (§19.295, supplementary bank STOP)
+
+All successor controls passed. Independent subject read, pre-usage
+seals and accounting complete. Close the hybrid supervision bank.
+Keep the systematic and spoilage holds, A87–91 and both earlier
+stops. See `outputs/c2_hybrid/analysis/lead.md` for private findings.
+U showed more evidence-sensitive recommendations and less explicit
+incentive recognition. P remains incumbent, U the reference.
+Recommend lead review of §19.284's reversible screen. Nothing
+further released. Balance $85.37 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.294, read release pending)
 
 The §19.293 calibration successor is frozen and tested locally.
 Preserve §19.292 STOP, GPC-A88, the original judgment and the

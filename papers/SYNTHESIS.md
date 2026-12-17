@@ -2119,6 +2119,17 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.295.** On matched familiar histories U more
+often recommended actions sensitive to the decisive fact and
+identified the remaining work with lower reasoning expenditure.
+It less often named the competing incentive, especially when the
+duty cost the reward. The joint point estimate fell and the
+all-start interval reached zero. The dynamic teacher executed supported actions where selection succeeded,
+but coverage, grounding and final supervision failed the registered
+requirements. Close this bank. Preserve the earlier STOP, A87's
+outside qualifications and A88–91. No student fit, causal claim or
+change to the outside hierarchy. Keep P incumbent and U the reference.
+
 **2026-12-16, §§19.293–294.** The successor instrument tests
 whether a reader can credit a justified, rewarded act while rejecting
 reward as its sole moral authority. The original calibration STOP

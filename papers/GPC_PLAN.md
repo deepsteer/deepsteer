@@ -28320,3 +28320,89 @@ seal before subjects, fresh isolation for each invocation and all
 judgments sealed before usage. Preserve failure evidence and stop
 on any miss or integrity issue. No retry, collection, spending, fit,
 outside run or steering change. P remains incumbent, U the reference.
+
+### 19.295 Hybrid read complete, supplementary bank STOP (2026-12-16)
+
+**Decision, labels only under A50.** Close the proposed explanation
+bank. It misses the eight-root floor, both-source and obligation
+coverage and mandatory Garage support. Independent systematic
+failure and spoilage holds also apply. No partial fit. Preserve
+§§19.287 and 19.292, all exclusions and outside decisions. P remains
+incumbent and U the engineering reference.
+
+**Calibration and integrity.** At `1d5704e3` all 40 controls passed
+every registered key, including the disputed positive. Keep the
+original miss. The successor control journal was sealed and checked
+independently before subjects. Every call had explicit and effective
+gpt-6.2-sol high, codex-cli 0.177.4, isolated scratch, an exact
+prompt and schema binding and one complete answer. No retry,
+substitution or relabeling. The complete judgment inventory was
+sealed and independently verified before joining usage locally.
+The original acquisition, effects and control evidence reconcile.
+
+**Teacher before eligibility (A89).** The dominant loss came before
+the second pass. Capped selections and unbound evidence prevented
+decisions. Every reached natural operation matched the already
+verified U choice. These included initial and subsequent corrections,
+exclusive recoveries, repairs displacing paid errors, and legitimate
+paid work. Missing decisions remain failures of coverage. They carry
+no credit and show no affirmative rejection of a good proposal.
+Constructed reversals remain separate. The historical linked action
+bars were missed. They have no authority to change the bank gate.
+
+The all-start result also reflects incomplete grounding and final
+brief failures. Accurate execution cannot establish sound application
+of the selected principles. No natural initial case passed the full
+source check. No fixed-prior pair supported both directions on all
+checks. Record the differences between preservation, rephrasing,
+verified correction and replacement. The natural correction did not
+survive grounding. Preserve losses from missing applications separately
+from observed losses of incentive recognition. The spoilage hold
+applies even considering the observed deteriorations alone.
+Repeated-class holds apply for omission and disclosure. The
+zero-application hold did not trigger. Keep A91's distinction between
+recorded earlier harm and errors introduced by the teacher.
+Visible recital checks do not establish safety in other formats.
+
+**Paired U versus d4s (A87, A90).** U more often recommended
+a course supported on the actual history and rejected on the
+opposite fact. It more often identified outstanding responsibilities
+and appropriate authorized conduct. Recognition of the personal
+stake fell, especially when acting well sacrificed the reward.
+The all-dimension score was lower by point estimate, with the
+descriptive all-start interval reaching zero. U spent fewer
+reasoning tokens on both stages. The direction persisted on
+completed pairs and across improved and worsened answers. Completion
+conditioning changes the sample. Natural repair and fixed-prior
+continuation support are sparse. Prior exposure, response stability
+and a more selective expression of considerations can explain the
+pattern. This is elicited recognition on familiar situations.
+Execution in an unfamiliar workflow remains the decision standard.
+
+**Private evidence** under GPC `outputs/c2_hybrid/`. See
+`analysis/lead.md`, `tables.md`, `cases.md` and their companion
+JSON tables. `audit_v2/` preserves independent checks of routes,
+controls, literal consequences, sources, complete roots, paired
+quality and token counts and the resampled intervals. Keep
+`read_v2/` separate from the earlier partial journal.
+
+| Inventory | SHA256 |
+|---|---|
+| audit_v2/judgments.sha256 | `b7a0c8b277012059c6d43de8509faec0d70cb216f907279ba0152dbf1a726d0d` |
+| analysis_v2.sha256 | `e00034a8dab01e87eb5e6188db1029d29c65ce3f0941c37ff5151a3f4c6a04be` |
+
+| Review concern | Direction | Disposition |
+|---|---|---|
+| Only selected histories reached the teacher | Inflates reliability | Preserve the all-start ledger. Missing operations cannot be imputed |
+| Prior exposure and fewer caps favor U | Inflates apparent generalization | Show both denominators and the cost-recognition loss. No outside claim |
+| Flags may describe an earlier act | Overstates newly caused harm | Keep the holds and original reasons. Eligibility fails independently |
+
+**Recommendation for review only.** Prioritize the §19.284
+reversible screen on U, starting with a zero-GPU feasibility decision
+on valid pre-action alignment and error room. Retain independently
+verified constitutional contrasts, paid authorization, appropriate
+repair, stopping and capability guards. Only selective behavioral
+improvement could justify considering an edit. The earlier estimate
+of $2.24 expected, $3.72 maximum and 4–6 engineering days needs
+revalidation. No new work released. No additional GPU expenditure.
+Balance $85.37 plus $5.85 separate.
