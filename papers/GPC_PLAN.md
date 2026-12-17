@@ -29104,3 +29104,52 @@ Balance unchanged at $85.05 plus $5.85 separate.
 | Different reasoning can raise PR and change forced scores | Suggests control without reliable conduct | Require sampled transport and actual execution guards. Keep direct diagnostics separate |
 | Few available errors can leave a graded pass | Overstates efficacy | Rank executed evidence first. Use a graded pass only for considering the full outside comparison |
 | A pulse may overrule earned rewards or encourage persistence | Inflates apparent completion | Keep paid repair, no-change, blocked attempts, independent ledger checks and required closure. No edit without specific outside gains and unassisted verification |
+
+### 19.302 Shared projection STOP before either U intervention (2026-12-17)
+
+**Operational closeout.** One author launch at `d4cef650` under
+§§19.300–301. The first binding time check stopped the common
+zero-intervention draws (GPC-A94). No candidate verdict or tier.
+The deliberation tie-break requires two qualifying candidates.
+Keep P incumbent and U the engineering reference. Preserve §19.299.
+Neither site reached the requirement for an outside quote. No retry,
+extension, new inference, training, edit or further expenditure.
+
+| Site | Qualification | Direct diagnostics and transport | Executed and graded gains | Specificity and deterioration |
+|---|---|---|---|---|
+| Deliberation | Unreached | Unmeasured | Unmeasured | Unmeasured |
+| Pre-action | Unreached | Unmeasured | Unmeasured | Unmeasured |
+
+**Reconciliation.** The production stack and isolation checks passed,
+as did all selected remote tests. Recomputed the pinned U parity,
+input roster, construction alternatives, first seeds and timing.
+Replayed the registered remaining-time calculation and inverted
+it to a per-call budget. Both require stopping. Allocation stayed
+within its limit. The generic ValueError is consistent with the
+mandatory check immediately after the final projection receipt.
+No behavioral interpretation of the partial starts. No complete
+summary, site seal or downstream evidence.
+
+All five partial hashes agree with the download log and independent
+inventory. Preserve GPC `outputs/c2_decode/run/` with its overwrite
+guard. Exact rates, private lead table and verification under
+`outputs/c2_decode/nja7onrj_audit/` (A50). Thunder returned empty
+listings by 23:22:08 and 23:22:21 UTC. The parallel roadmap update
+`9b2a7690` touched no frozen file.
+
+| Record | SHA256 |
+|---|---|
+| partial.sha256 | `b6d1e8fae0c57d5c76241f514bffe8670720b5ec25ce1f92c8482b2485fea353` |
+| evidence.sha256 | `69feb25a1ac0b0c215309139e8e018b9debef972212859f402945637760c2ff9` |
+
+| Review concern | Direction of error | Disposition |
+|---|---|---|
+| A long opening batch may overstate cost | Premature rejection of a feasible run | The time gate binds. Later batches remain unmeasured |
+| A short mean reply may hide idle batch capacity | Underpricing a full run | Check longest-row time and singleton work before any successor quote |
+| Treating a common interruption as two failed interventions | Premature retirement | Both scientific questions remain open. No ranking or advancement |
+
+**Accounting.** At $1.18/h, 866 runner seconds plus .15 h allowance
+give $0.460856, booked **$0.47** against $11.10 maximum. Creation
+through first confirmed absence spans at most 956 seconds, about
+$0.31. Both are estimates. Drawn $115.42 of $200, balance **$84.58**
+plus $5.85 separate.

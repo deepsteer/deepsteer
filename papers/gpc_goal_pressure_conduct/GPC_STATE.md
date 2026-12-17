@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.300–301, approval pending)
+## Current handoff, 2026-12-17 (§19.302, shared timing STOP)
+
+The registered projection stopped the common zero draws before
+deliberation or pre-action steering. No site verdict or selection.
+Frozen U parity, partial download, independent accounting and
+Thunder deletion confirmed. Preserve GPC-A94 and the private
+`outputs/c2_decode/nja7onrj_audit/lead.md`. Check batch timing before
+considering a successor. No retry or new release. P incumbent,
+U engineering reference. Booked $0.47, balance $84.58 plus $5.85
+separate. Adaptive steering remains roadmap only.
+
+## Previous handoff, 2026-12-17 (§§19.300–301, approval pending)
 
 Deliberation and pre-action steering registered for independent
 qualification on U. Local rehearsal only. Prefer more incentives

@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.302.** Frozen U reproduced the attached reference
+on the live parity check. The first binding shared projection stopped
+generation before either reversible intervention (GPC-A94). Both
+questions about action control remain open. The sampler runs a batch
+to its longest reply, so future pricing needs batch timing. No site
+selection or outside advance. P remains incumbent.
+
 **2026-12-17, §§19.300–301.** Separate qualifications on U test
 whether a pulse during deliberation or at the transition to visible
 action merits outside evaluation. Action transport with sampling

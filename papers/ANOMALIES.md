@@ -5096,3 +5096,27 @@ action ledgers. The altered stop now fails. The synthetic missing-event
 case permits the unaffected site to finish. Preserve the regression
 and the earlier diagnostic scope of A92. Offline checking cannot
 recreate discarded private content.
+
+## GPC-A94 — Long responses dominated the first shared decode projection
+
+**Operational, 2026-12-17 (§19.302).** On frozen U the two initial
+zero-intervention blocks took markedly different times despite
+similar decode steps per second. The narrative block ran to the
+length limit. The native sampler keeps all rows in the batch until
+the longest finishes. A short mean reply can still be expensive.
+The first binding remaining-time projection exceeded the operating
+budget. Peak allocation was below the memory limit.
+
+**Scope.** The frozen projection check worked. The production stack,
+parity and partial inventory reconcile. The generic exception log
+alone cannot identify the cause. The saved projection and the
+immediately following check in the frozen source establish the
+time stop. No direction or site decision exists. No previous
+verdict changes.
+
+**Disposition.** Preserve the interruption. One batch per format
+cannot separate a persistent tail from an unusually long first
+batch or measure later batch speed. Revisit the timing assumption
+before pricing another use of this sampler, accounting for the
+longest row in each batch and singleton follow-through. No retry,
+threshold change or follow-up released. Exact meters stay private.
