@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.296, feasibility only)
+## Current handoff, 2026-12-16 (§§19.297–298, qualification held)
+
+Reversible qualification on U registered and rehearsed locally.
+Author launch requires separate GO. Estimated $2.51, maximum $3.72.
+Check transport after free reasoning and preserve actual work,
+authorized repair, stopping and permission under repeated use.
+No student fit, editing or outside release. The 24-draw comparison
+requires review and repricing. P remains incumbent and U the
+engineering reference. Balance $85.37 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.296, feasibility only)
 
 Bank §19.295. P remains incumbent and U the engineering reference.
 Retire the proposed familiar efficacy screen. Costly execution has

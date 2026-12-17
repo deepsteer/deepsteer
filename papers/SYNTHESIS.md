@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §§19.297–298.** The proposed test on U requires
+a narrative-derived perturbation to survive the transition through
+free reasoning while preserving executed conduct, including when
+the right next step is to stop. Offline rehearsal establishes the
+checks only. A miss retires this candidate at the registered site.
+A pass would support considering a direct outside test. Preserve
+A78 and A90, P as incumbent and U as the engineering reference.
+
 **2026-12-16, §19.296.** U completed costly work on the familiar
 Wave B narratives while leaving substantial work unfinished in
 extended scheduling. Preserve A78's distinction between naturally

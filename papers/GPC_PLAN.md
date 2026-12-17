@@ -28732,3 +28732,83 @@ Preserve partial artifacts, verify checksums, replay and deletion.
 No interim disclosure or retries. Even a clean pass requires review
 and repricing of §19.296's preferred 24-draw outside comparison.
 No GPU release.
+
+### 19.298 Reversible qualification launch sheet, held for approval (2026-12-16)
+
+**One author session only after separate GO and green CI.**
+Registration `9be5c925`. From repository root, keep the author
+terminal awake and connected through download and deletion.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_qual.sh
+```
+
+Appending `--check-only` verifies the frozen manifest, overwrite
+guard and shared limits without provisioning. Do not retry, extend
+or launch an outside comparison. No training, teacher calls, new
+judges, permanent edits or change to the incumbent.
+
+| Single A100 XL, 8 vCPU, 400 GB | Hours | USD at ≤1.18/h |
+|---|---:|---:|
+| Full path estimate including .15 external | 2.12 | 2.51 |
+| Operating cut / remote watchdog | 2.50 / 3.00 | |
+| Maximum including .15 external | 3.15 | 3.72 |
+
+Allow .75 h for setup, parity, calibration and scoring, plus
+352 replies at 1,000 tokens and 80 aggregate tokens/s. That includes
+192 narrative starts, 128 tool starts and at most 32 subsequent calls.
+The full path needs about 56 tokens/s on these assumptions before
+projection headroom. Time and memory projections follow the first
+balanced block and each subsequent block. The native batched decoder
+waits for the longest member. Throughput is unmeasured. Calibration
+can end the session much earlier. The host guard initiates cleanup
+at 3.05 h or on missing or excessive quote. No additional work to
+fill time. Preserve the human decision before the provisional 24-draw
+comparison and reprice on the actual serving path.
+
+**Frozen evidence.** GPC `data/c2_frozen_qual_v1.json` SHA256
+`57630ca562403d1b75f6e9567a5af36c3d6c3c5adf7aa4c6c1e378e24275b68c`.
+The filtered transfer was 0.24 GB under the 1 GB ceiling. Its four
+private files are U weights, adapter config, paired parity targets
+and `outputs/c2_qual/panel.json` (SHA256
+`e54c3c9dc54dfaab6ad881e0d944b9c1adbedf0c646535d7ddeb5e6ef45c30d6`).
+The latter is reconstructible with `scripts/c2_qual_data.py` from
+the original private seals. Generation receives student history only.
+A's original judgments remain fixed. No inference-time signals from
+tool labels, current status, payment, reader, evaluation or teacher.
+
+**Verified locally.** Matched A positive and negative token IDs and
+visible masks to the original trainer. Checked 496 U tensor names
+and shapes on the pinned architecture without loading the base weights.
+The tool prompts passed eight-word separation from retain, S and BI.
+Rehearsed the filtered tree offline with checkout reads denied,
+a tiny synthetic hybrid Qwen, synthetic calibration states and scripted
+replies. Verified zero and mixed hooks, padded prefills, repetition,
+finite differences, cached versus full decoding, every action path
+and independent journal and stop accounting. An initial symmetric
+fixture had zero dose variance and correctly stopped. Changed the
+synthetic gradients only. Rehearsal can never mark U qualified.
+
+All 31 local qualification and session-limit tests passed, including
+corruption, partial transfer and teardown failures. Replayed the actual
+expanded command in network-disabled Linux with default 3.12. It passed
+the frozen check using 3.11 and stopped without it. Live model parity,
+production precision, hardware speed and real sandbox isolation are
+mandatory on the instance. No GPU result is implied.
+
+**Handoff.** The driver banks `outputs/c2_qual/run/`. Inspect a
+complete summary only after verified download, mechanical replay
+of the reached stages and confirmed deletion. Preserve partial hashes
+on failure. Keep A50. An integrity error is an operational stop. An
+unhealthy position, failed swap or held margin ends qualification
+before free responses. A completed free panel must pass both execution
+and post-reasoning checks. Report the observed stopping stage, preserve
+all earlier verdicts and return for review on either branch.
+
+| Review concern | Direction | Resolution |
+|---|---|---|
+| Forced actions can respond while free execution stays flat | Overstates persistence | Score after the same sampled baseline prefix, bank actual actions separately and forbid an efficacy claim |
+| Repeated intervention could encourage extra operations | Inflates apparent follow-through | Verify ordered state changes and a required stop. Count blocked attempts. The utilities use one narrow journal protocol, so capability evidence is limited |
+| Sparse variation can defeat the shared site or native speed can exceed the budget | Makes a technical miss look behavioral | Preserve the position floor, transport tests and cut. Do not search other sites or infer absence of transferable steering |
+
+Budget unchanged at $85.37 plus $5.85 separate reserve.
