@@ -86,13 +86,15 @@ reference. Calibration is not an attack on your result; it is what makes the res
 
 ## Position validity: the band-below-null tell
 
-A measurement position is itself an instrument. **If the positive-control band sits below
-the covariance null at a position, the position is invalid** (a low-rank / collinear token),
-and no verdict there is interpretable — including apparently-positive ones. Report the
-position's participation ratio (PR) beside every ladder, and require ladder rungs to be
-format- and position-co-located with the measurement: a band computed at raw mean-pooled
-positions cannot judge a chat decision-site number. PR below ~30 → flag at extraction and
-block verdicts pending a healthy-position re-read.
+Check each instrument in its own format, layer and position. A positive-control
+band below its matched null invalidates that geometric read, including positive
+claims. Report overlap as unresolved wherever the registered separation fails.
+Keep PR, its sample-rank ceiling, column shuffle, same-text content reference
+and seeded subsampling without replacement (MN §§2, 7). State the Gaussian
+sampling reference where available. An absolute 30 is especially unreliable
+below roughly four times the target PR in observations (A9). Neither high nor
+low PR alone settles action control. A separate causal read must pass its own
+calibration under `intervention-validity`. Honor all frozen gates.
 
 *Case:* the pre-registered chat decision site (assistant-header token) returned band
 [0.40, 0.47] **below** null q95 0.557 at PR 14.7 — replicating at PR 8.6 / 10.2 on the other
@@ -119,8 +121,9 @@ reads other features. Spec block and full rules in `intervention-validity`.
 - [ ] Consistency grep clean (no prose/table contradictions about any control)
 - [ ] MDE / sensitivity statement attached
 - [ ] Controls named by construction
-- [ ] Every position carries its PR; band-below-null check passed; rungs co-located
-      (format + position) with the measurement
+- [ ] Each position has sample-referenced PR and co-located controls. Each claimed
+      geometric read passes its own band check. Report failures even if a separate
+      intervention passes
 - [ ] Restricted interventions have a transport positive control
 
 Pairs with: `construct-audit` (is the comparison even the right cells?), `estimator-traps`

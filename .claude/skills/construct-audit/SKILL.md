@@ -32,8 +32,11 @@ layer(s):           headline + band
 model:              id + revision
 n_pairs:            per cell
 known_covariates:   what else this contrast varies (see genealogy)
-participation_ratio: PR of the position's activation sample (PR < 30 → position-invalid
-                    flag at extraction time, not discovery at verdict time)
+participation_ratio: centered sample PR, n, independent units, rank ceiling,
+                    shuffle and same-text content references, normalization and
+                    subsampling uncertainty (MN §§2, 7). Flag concentration at
+                    extraction and name the affected instrument. The historical
+                    PR 30 flag is sample-dependent (A9, W4-07, D2-09).
 outcome_variable:   for any object headed into a causal cell — which behavioral/readout
                     variable it is built to move
 extraction_commit:  repo SHA

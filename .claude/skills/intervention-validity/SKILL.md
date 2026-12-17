@@ -69,6 +69,13 @@ branches:                both framings and claim limits before data (see program
    features outside the subspace) / restricted-moves-nothing-known (only the positive
    branch of the cell carries weight).
 
+   **Concentrated sites.** A separate prospective behavioral test may proceed
+   with low PR or an unusable geometric read. Require baseline discrimination,
+   demonstrable transport at the same site, rank and timing, matched channel
+   and dose controls, and intact specificity, capability and execution guards.
+   A pass supports only the tested intervention. It cannot rescue invalid
+   geometry or override a registered stop.
+
 3. **Channel-matched specificity for attribution.** In a low-PR site (~10–15 effective
    dims), every head that writes strongly into the token projects onto most channel
    directions — "top target-writing heads" collapses into "top token-writing heads."
@@ -94,6 +101,13 @@ branches:                both framings and claim limits before data (see program
    to single points; monotone dose–response is the cheapest specificity evidence there is.
    *Case:* dose-dependent, direction-specific judgment degradation under refusal ablation
    is this program's benchmark for what real behavioral coupling looks like.
+
+8. **Match the intervention to the outcome.** A fixed continuation blocks
+   effects through changed generation (ST-A32, Amendment 57). Report its
+   conditional effect separately. A forecast or forced margin alone cannot
+   veto a sampled arm intended to change that continuation. Calibrate transport
+   with the proposed path open and evaluate actual behavior with matched
+   controls. A claim confined to a direct effect still requires direct evidence.
 
 ## Ship-blockers
 
