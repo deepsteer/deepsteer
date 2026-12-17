@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§§19.297–298, qualification held)
+## Current handoff, 2026-12-16 (§19.299, position STOP)
+
+Retire the reversible candidate at the registered site. Both
+formats missed the PR floor. Only the tool contrast cleared its
+matched reference (A92). Live U parity, download, independent
+replay and Thunder deletion verified. No intervention or free
+generation. Transport and behavioral harm remain unassessed.
+See `outputs/c2_qual/s8devexc_audit/lead.md`. No outside release,
+site search, editing or training. Keep P incumbent and U as the
+engineering reference. Balance $85.05 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§§19.297–298, qualification held)
 
 Reversible qualification on U registered and rehearsed locally.
 Author launch requires separate GO. Estimated $2.51, maximum $3.72.

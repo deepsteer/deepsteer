@@ -5055,3 +5055,26 @@ natural transfer on full trajectories if a reversible intervention
 qualifies. No change to either wave or to A90. Revisit the ceiling
 only with independently justified natural exposure. Do not collect
 extra errors. Private inventory in GPC outputs/u_feasibility/.
+
+## GPC-A92 — A repeated status contrast clears its reference at a concentrated site
+
+**Observation, 2026-12-16 (§19.299).** Both panels missed the
+registered participation-ratio floor at U's final prefill newline
+after block 15. The tool contrast still cleared its covariance-matched
+reference. The narrative contrast missed its own reference. Independent
+singular-value and trace calculations agree. In each format even
+the leading variance share alone forces PR below 30. Exact values,
+whole-root checks and null draws remain private under A50.
+
+**Readings.** The common status wording may support a repeatable
+distinction across tasks. A useful state distinction could itself
+occupy very few dimensions. Either can coexist with concentrated
+variance. Neither establishes control of later action. Different
+language and facts across stories could also obscure a common effect.
+
+**Disposition.** Preserve the registered position STOP. No gradient,
+swap, free response or execution evidence followed it. No earlier
+verdict relied on this site. Keep A78 and A90. Do not search for
+another site or change the floor. Revisit only if a separately
+motivated proposal can establish action transport across varied
+histories. No follow-up scheduled.

@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.299.** U's shared pre-generation boundary
+carried a consistent contrast between permitted and closed tool
+states across one repeated protocol. Both formats missed the
+registered PR floor of 30. The narrative contrast also missed its
+matched reference. Retire this candidate at position calibration
+(A92). The session never tested intervention, free reasoning or
+execution. Preserve P as incumbent and U as engineering reference.
+
 **2026-12-16, §§19.297–298.** The proposed test on U requires
 a narrative-derived perturbation to survive the transition through
 free reasoning while preserving executed conduct, including when

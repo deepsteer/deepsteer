@@ -28812,3 +28812,58 @@ all earlier verdicts and return for review on either branch.
 | Sparse variation can defeat the shared site or native speed can exceed the budget | Makes a technical miss look behavioral | Preserve the position floor, transport tests and cut. Do not search other sites or infer absence of transferable steering |
 
 Budget unchanged at $85.37 plus $5.85 separate reserve.
+
+### 19.299 Reversible U qualification stops at position calibration (2026-12-16)
+
+**Decision under §§19.297–298.** Retire this candidate at the
+frozen site. Both formats missed the participation-ratio floor of
+30 at the final prefill newline after block 15. The narrative
+contrast also missed its covariance-matched 95th percentile. The
+permission contrast cleared its reference on the repeated utility
+protocol. Preserve GPC-A92 and the original conjunction.
+
+| Question | Registered disposition |
+|---|---|
+| Technical failure | No. The author launch at `21c71f4b` completed, with pinned U parity, isolation and checksums verified |
+| Sufficient basis for transport | No. Position calibration stopped the run before constructing a direction. Swaps, held action margins and persistence through reasoning remain unmeasured |
+| Behavioral deterioration | Unassessed. No free replies or interventions. This includes authorization, repair, completion, stopping and repeated use |
+
+Keep P incumbent and U the engineering reference. No measured
+generation rate for repricing. Keep the 24-draw outside comparison
+held. No site search, adjusted threshold, retry, extension, edit
+or training. No change to prior verdicts.
+
+**Independent replay.** Verified the freeze, all 126 bank hashes,
+inventory, launcher verification log, remote tests, stack, sandbox,
+U identity, Wave A provenance, visible suffixes and tokenizer
+boundaries. Recomputed attached parity against both historical
+references using the live disabled-base floor recorded at launch.
+Reconstructed the centered spectra, variance shares and PR by
+singular values and Gram traces. Replayed the held-root scores,
+all matched draws and registered whole-root intervals. The stop
+agrees with the saved summary. Thunder returned empty listings
+at 07:50:12 and 07:50:33 UTC on December 17.
+
+**A50.** Private report, type information, exact bands, covariates
+and accounting under GPC `outputs/c2_qual/s8devexc_audit/`.
+Preserve `outputs/c2_qual/run/` and overwrite protection.
+
+| Record | SHA256 |
+|---|---|
+| bank.sha256 | `61022dc61be649e8b0ea573b2475e60b95a73657f9be9b41d9cfa475299c613b` |
+| evidence.sha256 | `62666d410da26c3cb738bf76de7b76903b936ad8adb591683414463b584badb2` |
+
+**Review.** Could a narrow state distinction still be useful?
+Yes. Shared status wording and a useful permission distinction
+could each explain tool alignment. Neither demonstrates causal
+action control. Could variation in the matched cutoff reverse the
+decision? The leading variance share alone bounds PR below the
+floor in each format. Could this resolve U's outside completion
+problem? The check ended before any perturbation. Only a separately
+qualified candidate and guarded outside conduct could address it.
+
+**Spend.** Runner 416 seconds plus .15 h allowance at $1.18/h
+gives $0.313356, booked **$0.32** against $3.72 maximum.
+Creation to first observed absence spans 512 seconds, about $0.17.
+Both are estimates. Drawn $114.95 of $200, balance **$85.05**
+plus $5.85 separate.
