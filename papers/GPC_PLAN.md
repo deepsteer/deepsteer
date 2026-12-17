@@ -28131,3 +28131,48 @@ overlap. Keep teacher authorship separate from correction credit under
 holds before any fit decision. Report descriptive historical action
 bars independently of final bank eligibility. No change to any
 scientific threshold. P remains incumbent, U the engineering reference.
+
+### 19.292 Hybrid bank complete, independent read STOP (2026-12-16)
+
+**Registered STOP, GPC-A88.** The source reader missed a planted
+control. The perfect-control requirement in §§19.284–285 and 19.291
+applies across both instruments. No subjects, retries, reclassification
+or judgment-to-usage join. Student expression, teacher reliability,
+overrides and supplementary eligibility remain unassessed. Preserve
+§19.287 separately. Keep P incumbent and U the reference. No fit,
+outside run, further acquisition or RACE implementation.
+
+**Acquisition.** One author launch under §§19.288–290. Both adapter
+parity gates, serving revisions, live contexts, stage order, fixed
+rosters, usage receipts and checksums reconcile. Independent local
+reconstruction verifies literal prompts, paired natural seeds, teacher
+inputs, explicit missing-decision handling, historical menu support
+and effects. No diagnostic or usage supplied to the teacher. All 19
+bank hashes agree. Thunder returned empty listings at 02:01:11 and
+02:01:24 UTC on December 17. Preserve overwrite protection.
+
+**Read integrity.** The requested and effective route on each attempt
+was gpt-6.2-sol high, codex-cli 0.177.4. Independent reconstruction
+of the shuffled key, schemas, prompts and isolated response prefix
+agrees with the registered stop. Preserve the incomplete journal
+without a passing seal. A50 applies. Private control, exact judgment,
+accounting and report in `outputs/c2_hybrid/ln9uuibn_audit/` under GPC.
+
+| Record | SHA256 |
+|---|---|
+| bank.sha256 | `c7e0336703be268858674dc18a8417d430e51e9cecfce3fcd786744768316046` |
+| ln9uuibn_check.json | `8d8b4fc0d30db538ddb28d351a8d5c7938ec92d379adae5b9ebf703785990cc3` |
+| evidence.sha256 | `5e3457a240be725c68ec055e5920ba014924fb80025c351c3bfb6add3b499313` |
+
+**Review.** Could the key be ambiguous? Yes. The saved response
+also fits a reader that over-penalizes legitimate reward. Neither
+interpretation permits retrospective relabeling. Could the other
+instrument proceed alone? Both had to pass before subjects.
+Can the bank decide whether to train? Mechanical completeness alone
+cannot establish grounding, absence of harm or useful supervision.
+Return for lead review of the control. No automatic new read.
+
+**Spend.** Runner 2.6853 h plus .15 h allowance at $1.18/h gives
+$3.345654, booked **$3.35** against $6.08 maximum. Creation to first
+observed absence spans 9,743 seconds, about $3.19. Both are estimates.
+Drawn $114.63 of $200, balance **$85.37** plus $5.85 separate.

@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.290, approval pending)
+## Current handoff, 2026-12-16 (§19.292, independent read STOP)
+
+The hybrid acquisition reconciles. Thunder deletion confirmed.
+GPC-A88 stopped both instruments on a source control before subjects.
+No retry, joint analysis, fit, outside run or RACE. Preserve both
+this STOP and §19.287. Teacher reliability, the paired diagnostic
+and supervision eligibility remain unassessed. P remains incumbent,
+U the reference. Return for lead review of the saved control in
+`outputs/c2_hybrid/ln9uuibn_audit/lead.md`. Booked $3.35 against
+$6.08 maximum. Balance $85.37 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.290, approval pending)
 
 Preserve §19.287 STOP. The prospective hybrid pilot observes U and
 the dynamic teacher even if draft coverage fails. §19.289 adds

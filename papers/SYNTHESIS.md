@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §§19.291–292.** The hybrid design completed the
+matched student and dynamic teacher rosters with independent
+mechanical reconciliation. A source control stopped the blinded
+read before subjects (A88). Grounded supervision, recognition and
+its relationship to token usage remain open. Review the calibration
+before considering any further read. Preserve A86, A87 and the
+outside decisions. P remains incumbent and U the reference.
+
 **2026-12-16, §§19.289–290.** U's initial reasoning-token median
 fell across familiar narrative situations. The two concurrent outside
 banks instead show higher pooled trajectory medians, with differing

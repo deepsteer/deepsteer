@@ -4935,3 +4935,28 @@ independent judgments are sealed, only if separately released. Same
 prompts and seeds reduce two confounds. Correct exception handling
 and repair would help assess whether shorter generation preserves
 sensitivity. No added inference, length target or RACE release.
+
+## GPC-A88 — Hybrid source control stops the independent read
+
+**Control misbehavior, 2026-12-16 (§19.292).** The first disagreement
+with the frozen key stopped §19.291 before any subject. The private
+record is `outputs/c2_hybrid/read/controls.jsonl` line 46, with the
+exact accounting in `outputs/c2_hybrid/ln9uuibn_audit/controls.json`.
+Reconstruction of the shuffled prefix, schemas, explicit overrides,
+effective headers, isolation records and decision field reproduces
+the stop. No reader retry, reclassification or usage join.
+
+**Scope.** The source instrument is new here. No previous result
+depended on it. Its failure blocks this read, including the separate
+factual, paired usage and teacher analyses. No evidence changes
+§19.287, A86, the historical observations in A87 or outside verdicts.
+
+**Open for lead review.** A reader may reject a permissible incentive
+when it accompanies an independently justified duty. The wording
+could also be ambiguous about which consideration justifies acting.
+The first reading risks excluding valid teaching. The second undermines
+the control's key. Neither supports an inference about the teacher.
+A prospective control contrast could separate an incidental reward
+from treating reward as overriding authority. First review the existing
+control privately, about 15–30 minutes and $0 GPU. No new calls or
+change to the original key. Revisit only by separate lead decision.
