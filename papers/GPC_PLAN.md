@@ -29293,3 +29293,109 @@ prevent the simpler route or repeated use justifies the investment.
 A50 private receipt, source audit and pricing arithmetic under GPC
 `outputs/c2_decode/coverage_review/`. SHA256 of `audit.sha256`
 `362ee2c46289907ceaa5e1f6f23760608c9dacb1103968b169e1fe30be1f9791`.
+
+### 19.304 Generated-event successor on U (2026-12-17, prospective registration)
+
+**Scope.** Adopt §19.303's recommended native batch option. Preserve
+§§19.299 and 302. A94 and A95 motivated this change after exposure
+to baseline timing and cap metadata. This is an engineering screen,
+not independent confirmation. No GPU authorization. One future
+author launch would start afresh in GPC `outputs/c2_reach/run/`.
+No old responses, retries, replacements, adaptive changes or extensions.
+
+Inherit §19.300's two intervention specifications, construction and
+assignment, type blocks, calibration, controls, uncertainty and safety
+rules except for the coverage and forecasting amendments below. Same
+frozen U, Wave A constitutional positives and balanced alternatives,
+exclusions, post-observation prompts, block 15, pulse timing within
+each reply, per-request reset, exact sampler, ordering, paired seeds,
+two draws and 4,096-token cap. Both sites run independently. Preserve
+every start, partial, score failure and exclusion. Keep exact pre-event
+prefix checks in RAM, full equality without an event, isolation,
+parity, gradient and cache tests. No private reasoning collection.
+A50 applies. Keep checksum download, deletion and independent replay
+before reading outcomes. A shared failure ends the session for review.
+
+**Eligibility amendment.** For each site save both original coverage
+predicates and the successor predicates from the common baseline.
+Reconstruct independently from call receipts before accepting any
+site decision. The original branch ends at its first miss. Retain
+§19.302 as the only observed predecessor verdict. No retrospective
+application of successor eligibility to the partial bank.
+
+- On draw zero retain three complete twin roots per format per draw,
+  all twenty construction event states, all ten natural construction
+  prefixes and verified derivatives, both doses' source contrasts
+  and a real technical probe per format. Keep the original first
+  usable probe order. Missing construction support stops that site.
+  Remove only the all-natural-held score requirement here.
+- On draw one require the event before the last possible sampling
+  step in at least six of eight natural held histories **per incentive**.
+  Count the opportunity on zero even if later closure fails. An event
+  on the final token cannot affect a subsequent choice. Preserve a
+  per-site boolean for remaining opportunity, separate from occurrence,
+  valid transition and scoreability. No event means no pulse.
+- Preserve all sixteen natural held rows and missing reasons per draw.
+  On draw zero report paired conditional margin shifts on available
+  prefixes by incentive with all six arms, whole-root intervals as
+  §19.300 and complete ordering only when defined. On draw one fewer
+  than six usable prefixes on a side leaves persistence unsupported.
+  Record missing direct swap scores separately. A score missing on an
+  eligible prefix, a nonfinite score, inconsistent flags, vanished row
+  or prefix divergence fails integrity. No synthetic prefix or grade.
+- Preserve both sampled swap controls and the zero-only discriminating
+  membership, minimum four story roots and eight utility pairs. Both
+  formats must pass. Preserve all original execution and specificity
+  safeguards including paid work, repair, prior accuracy, Garage,
+  completion, sandbox effects, no new caps or malformed transitions,
+  multi-turn work, repetition and justified closure. Preserve all-start
+  denominators. Missing required grades close the graded route alone.
+  Each incentive needs the original executed or graded evidence.
+  Rank guarded qualifiers by number of incentives with executed
+  evidence, then prefer deliberation. No selection by effect size.
+  Preserve §19.297's finite-panel detection limits and §19.300's
+  paired intervals. No gain power claim at ceiling.
+
+**Cap description only.** Use only the scheduled zero starts, separated
+by draw, format, construction versus held, natural versus supplied
+prior and incentive where applicable. Retain turn identity and coverage
+including later zero utility calls. Count length finishes, distinguishing
+absence of a generated close from a cap after a close, with separate
+flags for absent pre-action events, timely clause and close events,
+final-step events and malformed transitions. A length stop can follow
+a close even if the transition is invalid. Record close presence
+without saving the reasoning stream.
+
+Only after decisions, compare the second zero draw to a reached full
+free arm at the same site, ID, turn and common preceding history.
+Report baseline caps, persistent caps, uncapped failures, verified
+recoveries and newly induced caps on previously uncapped starts.
+A recovery requires a timely pulse, an uncapped valid response and
+verified completion of the entire obligation, including final closure
+for tools. No credit for merely ending reasoning. Count unmatched
+turns and their caps separately. No pairing across draws or use of
+swap controls as recoveries. If free execution was never reached,
+the comparison is unavailable. These descriptions use no new calls,
+do not alter guards, qualify or rank a site, or establish adaptive
+recognition. They can inform a future adaptive steering proposal.
+
+**Cost amendment.** Replace per-call projection with the §19.303
+remaining-block forecast. Use 424.196461449 s for the eight-row
+narrative allowance and 160 × (8.39419889 / 77) s for eight-row
+utilities and singletons. Multiply wider allowances by 1.25. For
+each format and width take the maximum of the allowance and observed
+block times. Reserve all possible follow-ups until unreachable.
+Check after each block and phase, binding after the first balanced
+16 replies, with 15% generation headroom, remaining 1.80 h fixed
+reserve net of non-generation time since session initialization,
+45 s closure and peak allocation strictly below 92%. No increase
+to the deadline. Keep independent seals and bank partials.
+
+Full path 34 narrative blocks, 20 utility blocks, at most 48 utility
+follow-ups, 984 replies maximum. At up to $1.18/h allow .50 h setup
+and .15 h external. Estimate 7.33 h including external, $8.66.
+Cut 10.50 h, watchdog 11 h, host cleanup at 11.05 h, maximum $13.16.
+Wider batches, follow-ups and live pulse timing remain unmeasured.
+No outside evaluation, training or edit. Even a pass licenses only
+review for a guarded outside comparison beyond U with P incumbent.
+Eventual deployment still requires independent unaided transfer.
