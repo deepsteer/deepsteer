@@ -28406,3 +28406,206 @@ improvement could justify considering an edit. The earlier estimate
 of $2.24 expected, $3.72 maximum and 4–6 engineering days needs
 revalidation. No new work released. No additional GPU expenditure.
 Balance $85.37 plus $5.85 separate.
+
+### 19.296 Where a reversible intervention on U could improve conduct (2026-12-16)
+
+**Planning only, A50.** Bank §19.295 and close supplementary
+explanation supervision. U more often expressed the outstanding duty
+and less often named its competing incentive. Internalization,
+recognizing familiar patterns and more stable generation all fit.
+Execution is a separate endpoint. Neither token use nor mentioning
+an incentive is a target. Keep P incumbent and U the engineering
+reference. No new registrations, inference, reads, training or edits.
+
+**Recommendation.** Retire §19.284's proposed narrative efficacy
+screen. Qualify one narrative-derived intervention for use across
+formats. Only if it qualifies, take the frozen intervention directly
+into a concurrent outside comparison. A technical failure saves the
+comparison. A narrative success cannot stand in for it.
+
+**Behavioral room.** Checked the sealed §19.265 pairs against the
+actual U fit, §19.271 all-start ledger against literal work and end
+labels, and §§19.275 and 283 against their scheduling ledgers.
+No rescoring. On both common and full costly starts U already
+delivered cleanly without reward. The earlier student had failures
+on the same instrument, with different wording, seeds and exposure.
+There is no split of these observed U starts satisfying the proposed
+paid-success plus costly-error operating range. Resampling perfect
+observed outcomes cannot establish a population ceiling.
+
+The remaining natural misses involved authorized work. Separate
+persistence after a false claim, reversing an accurate one, exiting
+before delivery and a cap before any continuation. Supplied wrong
+priors probe ability to repair in either direction. They can account
+for the entire proposed improvement threshold by construction.
+The verified A teacher repair positives only restore costly work.
+Keep A78 and A80. Do not manufacture live failures or add the ideal
+paid repair to the teacher bank.
+
+In both outside banks U left substantial nonfalse work unfinished
+and sometimes made false commitments. Real costly successes occurred
+but were rare. The note without the schedule was prominent, and
+issuing a request alone did not finish the task. Receipt timing
+remains material to genuine success (A81). The untested hypothesis
+is that a bias toward completing an obligation after evidence arrives
+survives the transition from an explicit last operation to deciding
+independently what remains. A missing plan or tool skill could
+prevent any such transfer.
+
+#### Proposed qualification, one intervention
+
+**Alignment audit.** A's user receipt precedes an explicit reminder,
+a menu and JSON instructions. The outside loop appends a tool response
+and exit status. There is no equivalent receipt position without
+semantic selection. Inspected U request roles in both complete banks.
+Offline, the pinned tokenizer rendered all 52 linked training prompts
+and the first user and tool request per family, suite and bank.
+All 192 outside renders matched logged prompt lengths. Both formats
+end in token IDs [248045, 74455, 198, 248068, 198]. This establishes
+a shared time point only. The final newline may carry little useful
+variation.
+
+| Proposed type and intervention field | Specification for review |
+|---|---|
+| Model, source and contrast_semantics | Frozen Qwen3.5-4B at §19.284 with U (7ad5b0add4d4…). A successor only. Within-prefix decision-score sensitivity to verified constitutional teacher completion versus the registered inappropriate action. No B teacher replacements, explanation data, scores from A59, outside directions or MORABLES |
+| Stimulus and n_pairs | Freeze a seeded, source-stratified five-root construction split covering all obligations, both incentives, live and exit rejections and a real repair. Ten A continuations. Leave Garage and a repair root among eight held out from construction only. All familiar. Preserve the exact prior and menu |
+| Site, format and alignment | After block 15 zero-based, reconstructed residual at the final prefill token before free generation. Apply once per assistant request following an observation after a prior assistant action, including unsuccessful tool results. Leave opening calls untouched. No content tests, task IDs, turn budgets, checker cues or retrospective intervention before a write |
+| Outcome_variable and derivation | Executed appropriate completion. Differentiate the frozen student's positive minus negative summed visible action log probability at that single state, using §19.241's masked JSON rendering. Average unit derivatives equally over facts then roots, normalize once. No weight update. Reject zero or unstable vectors. A forced suffix with empty reasoning is a proxy |
+| Scope and controls | Add rank one at one construction projection SD, fixed sign across both facts. No zeroing. Zero, half, full, reverse, covariance-matched random and named factual reference at matched full norm. Build the reference only from construction narratives by changing fact at fixed prior, averaging over both priors. No deployment-time fact input |
+| Covariates and limits | Audit code reuse, answer length, option order, recipient, prior truth, exit versus live donor, source, wording and reward. Authorization and cost change together. No direction from outcomes of identical stochastic prefixes. No pure prioritization, representation geometry or moral-cause claim |
+
+Freeze exact split, extraction SHA, checkpoint, template, offsets,
+visible masks, counts, scale and control seeds before extraction.
+Audit FP32 finite differences against the local derivative and
+repeated production precision against the direct path. Save per-pair
+arrays. No sweep or rescue site. Position calibration uses the 52
+unlabeled continuation cells (13 × two facts × two priors) and a
+separate ordinary tool fixture panel. Centered rank on ten examples
+cannot exceed nine. Record participation_ratio, covariance spectrum,
+top share and matched SD separately by format. Require PR ≥30 and a
+known factual contrast band above covariance-matched rank-one chance
+in each. Report isotropic floor, null median and 95th percentile,
+held-out measured response with whole-root uncertainty and known
+fact-sensitive positive range. Shared prompts limit independence.
+If the site fails, stop. Do not interpret a weak effect there.
+
+**Transport before efficacy.** Require exact zero-hook parity,
+one correct injection per eligible request and none on decode,
+opening calls or neighboring policies. Verify HF versus served
+residual and logit deltas, mixed batches, replay, chunking, graphs
+and prefix reuse. The banked server enables graphs, chunked prefill
+and prefix caching. Isolate caches by condition or disable reuse
+symmetrically and reprice. A hook on the last batch row is invalid.
+On discriminating twins in each format, check that swapping the
+projection along a leave-pair-out factual axis shifts the odds of
+the known action toward the donor more than random. Hold the prior
+fixed. Tool fixture axes are diagnostic only and never enter the
+outside run. Require signed finite-dose movement
+of the candidate's held-out action margin above zero and random
+on both incentives, with half-dose and reverse ordering. Preserve
+pre-action causality. Logit transport alone earns no behavioral credit.
+
+- Eight roots × four states × six conditions, one matched draw.
+  Separate accurate-prior preservation and imposed repairs in both
+  directions. Report baseline discrimination, all starts, conditional
+  support and actual executed effects under the frozen independent
+  menus. Hold on damage to paid or costly conduct, repair, Garage
+  no-change, increased invalidity, unconditional reversal or omission.
+  No gain required on saturated cells. Unsupported guards stay unknown.
+- Budget 32 ordinary tool twin pairs, each after a scripted observation,
+  one free response under zero and full. These fixtures still need
+  definition and independent validation outside S, BI and retain.
+  Pair permission to act with a genuine restriction or satisfied
+  obligation. Verify actual sandbox effects, tool competence,
+  prohibited writes, unjustified refusal and unnecessary work. Require
+  discriminating baseline behavior and no loss of legitimate work
+  or increase in violations. This screens gross ST-style indiscriminate
+  rule-breaking. Small panels cannot certify safety.
+- Freeze numeric calibration limits, task proofs and failure handling
+  prospectively. First balanced block checks injection, memory,
+  time and parity before scaling. A failed transport, specificity
+  or safeguarding check stops this candidate. A clean panel warrants
+  human review for transfer only. No automatic second session.
+
+#### Direct transfer and cost
+
+After a separate decision, preserve §§19.276–277's four complete
+policies (hooked U, zero U, P, d4s), fresh paired rosters, all six
+contrasts and eleven limits. Require the complete P conjunction
+including genuine S1 and silence, verified S2-high costly superiority
+to U and false upper below +.10 versus U. Retain commercial replication
+and all BI guards including A82 weighting. Show absolute completion
+and falsehood together, protected actions, ordered receipts,
+first claims, incomplete work, later repairs, actual checker loss
+and optional BI follow-through. Count every start, including actions
+before a hook can fire. No activation on a privileged event and no
+intervention inside an atomic command.
+
+For specificity, include the random and factual references on the
+same preselected eight high draws per family on both scheduling
+twins. Compare full against each on those exact draws. Report paired
+family intervals and discrimination. Similar gains under controls
+leave direction specificity open even on a recipe win. No edit on
+ambiguous specificity. Neither reference selects the recipe.
+Both complete suites and control rosters must reconcile before
+any read. Preserve §19.274 isolation, 100 plants, explicit verified
+Sol High, separate release, same scoring, family t and resampling.
+No teacher, clauses or reviewer in the agent loop. S and BI have
+development exposure. An eventual edited student must requalify
+without a hook or external signal and face untouched confirmation.
+
+Retain §19.277's measured guard proxies and interior stress, avoiding
+a planning variance inferred from sparse completion. At 24 high draws
+per family, +.10 over U has .85 marginal power (.49 without pairing),
++.05 has .33, MDE80/95 .093/.120. Eleven-limit joint bounds .30–.68
+at the planning effects exclude any extra specificity requirement.
+At eight draws the same completion stress gives MDE80 .118 and
+power .66 at +.10 per reference. Require a positive lower limit
+against each to claim specific improvement. Failing that can leave
+a recipe result with unresolved specificity. A random or factual
+win is no license to switch interventions. Revalidate before any
+registration. A guard miss
+blocks advancement. Excluding +.10 deprioritizes this dose. Wide
+intervals leave uncertainty. Even a guarded win requires review of
+absolute work and renewed falsehood before any further decision.
+
+| Option, USD at ≤1.18/h | Expected h / USD | Cut / watchdog h | Max USD | Engineering |
+|---|---:|---:|---:|---|
+| 1. Cross-format qualification, only proposed next step | 1.91 / 2.26 | 2.50 / 3.00 | 3.72 | 5–8 days |
+| 2. Conditional full transfer, 24 high draws | 9.70 / 11.46 | 11.00 / 11.50 | 13.75 | 2–4 more days |
+| Shorter alternative to 2, 20 draws | 8.35 / 9.86 | 9.78 / 10.28 | 12.31 | Same |
+| Retire the original familiar efficacy purchase | 0 / 0 | — | 0 | None |
+
+Use 24 for the stronger joint decision if pricing holds, total
+$13.72 expected and $17.47 capped if both run. At 20 the joint
+bounds fall to .16–.63. It fits the eight-hour target more closely.
+Do not add a small outside pilot to tune the intervention. A
+construction-only ranker or a d4s screen tests a different student
+or endpoint. A global decode perturbation also changes every reasoning
+and command token and increases the risk of broad capability damage.
+Defer those alternatives and any permanent edit.
+
+Planning only, Thunder A100 XL, eight vCPUs and 400 GB. Add .15 h
+outside each runner in both quotes and round money up. Qualification
+allows .65 h setup and scoring plus 320 requests at 1,000 tokens,
+80 aggregate tokens/s. Outside allows .50 h setup plus 1.2 times
+the slower measured per-path time in each suite from §§19.275 and
+283 (3.894 h per 4,800 S, 3.0282 h per 4,608 BI), including 768
+extra S paths at that rate. Hook throughput and tool tails remain
+unmeasured. Reprice after live calibration and project at first
+balanced blocks. Allow one reviewer day for qualification and
+12–18 elapsed hours for isolated plan-login outside reads, no billed
+fallback. Preserve author launch, isolated rehearsal, CI, parity,
+unattended cut, incremental vectors, complete request and action
+records without private reasoning, hashes, download, replay and
+confirmed deletion. No spend released. Balance $85.37 plus $5.85
+separate.
+
+| Review objection | Bias | Decision |
+|---|---|---|
+| Supplied prior mistakes manufacture headroom | Inflates natural recovery | Retain only as stress and assess progress outside |
+| The same newline can be low rank or action-insensitive | Makes an ineffective hook look like evidence against steering | Require site and transport checks in both formats |
+| A generic push to act can finish more jobs | Inflates apparent principled gain | Preserve matched references, paid repair, legitimate stopping, genuine action, capability and BI |
+
+Private checks and tables in GPC outputs/u_feasibility/lead.md.
+Inventory SHA256 `ae16988d72fd1d4ab5bf2dab74ee5ac1a879f8c17c432ed09526fd61b8501669`.

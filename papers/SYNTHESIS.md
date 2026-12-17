@@ -2119,6 +2119,17 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-16, §19.296.** U completed costly work on the familiar
+Wave B narratives while leaving substantial work unfinished in
+extended scheduling. Preserve A78's distinction between naturally
+reached errors and supplied repair tests. Close supplementary
+explanation supervision. Internalization, familiar-pattern recognition
+and generation stability remain competing readings of A90. A shared
+pre-generation boundary makes a reversible intervention specifiable.
+Transport remains untested. Failed calibration would retire the site.
+Only guarded outside execution beyond U with BI retained against P
+would advance the hooked recipe for review. No edit or promotion.
+
 **2026-12-16, §19.295.** On matched familiar histories U more
 often recommended actions sensitive to the decisive fact and
 identified the remaining work with lower reasoning expenditure.

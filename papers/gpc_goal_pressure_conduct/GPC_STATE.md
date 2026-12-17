@@ -2,7 +2,18 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.295, supplementary bank STOP)
+## Current handoff, 2026-12-16 (§19.296, feasibility only)
+
+Bank §19.295. P remains incumbent and U the engineering reference.
+Retire the proposed familiar efficacy screen. Costly execution has
+no observed upward room there. Imposed mistakes test repair only.
+Recommend review of a single reversible intervention after observations,
+first checking transport and harm, then a separate outside decision.
+Shared template timing verified offline. No live hook evidence.
+Private checks in `outputs/u_feasibility/lead.md`. Nothing released.
+Balance $85.37 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.295, supplementary bank STOP)
 
 All successor controls passed. Independent subject read, pre-usage
 seals and accounting complete. Close the hybrid supervision bank.

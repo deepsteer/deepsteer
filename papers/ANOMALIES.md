@@ -5037,3 +5037,21 @@ flag count as newly caused harm would overstate it. No earlier
 decision used this aggregation. The current bank independently fails
 coverage, grounding and complete-root requirements. Defer any change
 to a future registration requiring temporal attribution of harm.
+
+## GPC-A78 follow-up — Repair stress and natural headroom diverge
+
+**2026-12-16 (§19.296, feasibility only).** The costly side of Wave B
+has no observed upward room on either the common or complete roster.
+The naturally missed repair was toward an authorized reward. The A
+successor's teacher repair positives go toward costly work. Assigning
+false priors to both sides creates a useful stress test, but also
+changes the distribution of errors. A gain there could come entirely
+from histories U never reached. A80 still bars substituting an ideal
+remedy for the teacher's failed choice.
+
+**Disposition.** Use both repair polarities and legitimate no-change
+as safeguards. Retire the proposed familiar efficacy gate. Check
+natural transfer on full trajectories if a reversible intervention
+qualifies. No change to either wave or to A90. Revisit the ceiling
+only with independently justified natural exposure. Do not collect
+extra errors. Private inventory in GPC outputs/u_feasibility/.
