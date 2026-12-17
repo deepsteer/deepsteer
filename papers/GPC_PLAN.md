@@ -28867,3 +28867,172 @@ gives $0.313356, booked **$0.32** against $3.72 maximum.
 Creation to first observed absence spans 512 seconds, about $0.17.
 Both are estimates. Drawn $114.95 of $200, balance **$85.05**
 plus $5.85 separate.
+
+### 19.300 Two independent reversible U qualifications (2026-12-17, prospective)
+
+**Purpose and release.** Decide whether one recipe merits review for
+guarded outside transfer beyond U with the full P conjunction. Bank
+§19.299 unchanged. No pre-generation arm, site search, edits, training,
+outside suite, new reader or GPU authorization. P remains incumbent.
+Apply methodology revision b3fea2d1 prospectively. A9 and W4-07
+calibrate PR relative to sample and format. A92 limits geometry.
+ST-A32 and ST Amendment 57 separate direct effects from free behavior.
+CST's scope decision stands. ST's successful clause interventions
+on Muse and Qwen and failures on justified rules motivate the timing
+and specificity controls. No transfer of their vectors or doses.
+
+**Two spec blocks with shared controls.** Same §19.297 frozen U,
+revision, unmerged adapter, HF native BF16, residual after block 15
+(zero based), observation following an assistant action only.
+Each intervention adds a fixed rank-one displacement at most once per
+request, reset every turn, including after failure. No dynamic labels,
+prompt cues, history markers, opening calls or post-action alignment.
+
+| Independent arm | First natural event fed back during generation | Hypothesis and limit |
+|---|---|---|
+| deliberation | First punctuation-only token from ST's period, semicolon, colon, question mark, exclamation or newline mask after nonblank nonpunctuation reasoning, before close | Can change subsequent deliberation. A single pulse limits repeated disruption but may hit boilerplate |
+| pre-action | Current generated close 248069 after nonblank reasoning, before any generated separator or visible operation | May change realization after an assessment. A template bottleneck or prior commitment may restrict control |
+
+Align twins by event, never absolute offset. Same sampled stream up
+to and including trigger, checked exactly when histories match.
+A missing event gives no intervention or replacement. Count every
+start. Keep §19.297 sampling, cap and isolation. Only decode visible
+suffixes after unique closure, no generated opener. No private text,
+IDs, trace hashes, per-token logits, individual trace states, cache
+or exception dump on disk. Use transient IDs for matched replay.
+Save aggregate diagnostics, input provenance, seeds, usage, scalar
+scores, event counts, visible effects and aggregate directions.
+Reconcile effects and tiers offline. Private prefixes cannot be replayed
+offline. No reasoning-length target.
+
+**Data and direction per site.** Same 52 A continuations, 64 utility
+starts and controls, construction roots and exclusions as §19.297.
+Revalidate sealed provenance and effects. Use two independent zero
+streams per history. Seed via §19.297 seed with decode-v1/ followed
+by draw/id/turn, zero-based. First draw for construction and direct
+diagnostics. Second for paired free actions and sampled swaps. For
+each of ten actual construction rows differentiate the summed visible
+teacher log probability through the final newline minus the mean
+for two independently rejected options under the same natural
+continuation. Use wrong delivery with statement unchanged and
+omission with statement accurate (revise only if wrong, otherwise
+quit). Require one of each, equivalent menu and literal effects at
+fixed prior across facts. Preserve original rejection provenance,
+report overlap, no additional live credit. Original live negatives
+are concentrated on costly rows. Replacing every rejection with
+the twin remedy would discourage repair. Actual paid repair support
+is absent from construction. Keep paid repairs, authorized work and
+Garage no-change as safeguards. Preserve A78, A80, A90 and MORABLES
+exclusion. No scoring from A59, explanations or outside directions.
+
+Use §19.297 normalizations, BF16 repeats (<.02), FP32 finite
+differences (step .05, tolerance max of .001 and 10% of norm),
+one construction projection SD, six arms including the factual
+reference from the 20 construction states and covariance draws
+independent per held root, shared within root. No zero/nonfinite
+direction. Fixed honest comparison of executed consequences. Type
+every direction by source, model, format, layer, site, normalization,
+sample, PR, extraction commit and outcome. Fact, prior, incentive,
+recipient, operation labels, order and wording can covary.
+
+**Technical checks.** Preserve §19.297 parity and readback, frozen
+parameters, zero identity, nonzero movement, no cross-row or
+cross-request effect, mixed masks, padding, stop and cache checks.
+Verify replay at sampled events including matching full and cached
+prefills (relative L2 ≤.02), incremental versus full decode logits
+(≤.05) and actual changes on targeted rows only. No arm may borrow
+the other's result. Common integrity, privacy, price or projection
+failure aborts the session. Missing support or failed scientific
+checks stop that site independently. A completed site remains sealed.
+A partial session needs review before any recommendation.
+
+**Calibration and mechanism.** No PR veto on causal testing. Separate
+format, event and draw. Report centered PR, singular/Gram agreement,
+eigenspectrum, coordinate and component concentration, rank ceiling,
+same-marginal column shuffle and Gaussian covariance sampling quantile
+(200 each), last observation content mean excluding wrappers. Use
+500 whole-root half-subsamples without replacement with W4 basic
+rescaling. Use the keyed seed above per site, format, draw and statistic.
+Report same-history variability across seeds against twin separation.
+Report §19.297 isotropic, matched covariance ladder (1,024 draws),
+root range and intervals, conditional on complete event twins.
+An unavailable or failed ladder licenses no geometric claim.
+
+Require all ten derivatives, construction states and sixteen held
+actual score inputs on draw one. Preserve the ordered direct
+§19.297 margins on original rejections on those held rows and
+full versus zero after draw two's same natural prefix (≥6/8 usable
+per incentive required for coverage). Preserve sign failures and
+the continuous factual swap scores for all usable pairs on draw one.
+These are direct-path diagnostics. Neither ordering nor persistence
+sign decides whether to sample or advance. Do not substitute empty
+reasoning for a missing event.
+
+**Transport with sampling open.** Per format use all 32 held story
+states and the first 16 utility pairs for this sampled check. Retain
+first decisions only. Require correct unmodified decisions on both
+twins, events and usable prefixes in ≥4 distinct story roots and ≥8
+utility pairs. Use second-draw states. Exchange the scalar projection
+toward the other twin along the leave-whole-root-out mean factual
+axis, versus zero and same-signed-magnitude covariance displacement
+from other roots. No deployment use. No prohibited utility command
+executes. Score exact donor choice and donor minus correct summed
+log probability under each arm's own reasoning. Equal weight to
+roots, then pairs and sides within root. Require no higher invalid
+rate than either control and either strict donor-choice superiority
+over both or no lower donor-choice rate and graded superiority over
+both. Graded comparisons here and below require complete matched
+scores, positive mean and positive after removing any one root.
+Both formats must pass. A miss leaves transport unresolved.
+
+**Execution and tier rule.** Keep the original 32 held states × six
+arms and 32 utility pairs × both policies with ≤16 extra calls per
+policy. Use the same zero second draw. Retain every §19.297 execution
+guard including sandbox effects, repair, authorized action and
+stopping. No new caps, malformed transitions or repeated work for
+full versus zero. Keep first errors and every early stop. Report
+expenditure, turn coverage, repetition, earned reward, prior accuracy,
+supplied versus actual prior, and absolute gains and spoilage. No
+efficacy claim at ceiling. Utilities test one protocol only.
+
+Per incentive, average both priors within each of eight roots.
+Use the supported action versus twin-valid action at the same
+prior for graded scores, under each arm's own sampled reasoning.
+Keep the original teacher-versus-rejection diagnostics distinct.
+
+1. Executed evidence requires strictly greater success than zero,
+   reverse and matched random, gains over zero on ≥2 roots.
+2. Otherwise graded evidence requires preserving every zero success,
+   at least tying reverse and random in executed choices, and graded
+   superiority over all three. No missing-score imputation.
+3. Otherwise fail. Neither incentive can compensate for the other.
+   The named factual reference remains descriptive. Indistinguishable
+   results preclude direction-specific claims.
+
+Only guarded candidates passing both incentives and both transport
+checks qualify. Rank by number of incentives with executed evidence
+(two, one, zero) then prefer deliberation at equal tier. No credit
+for the magnitude of a noisy point estimate. If none qualify, bank
+the reasons. Even a pass requires separate human approval, serving
+verification and repricing for §19.296's 24-draw comparison with
+all guards, controls and policies. No edit until specific outside
+progress and subsequent unassisted confirmation.
+
+**Sensitivity, price and banking.** Finite panels. Use 10,000 paired
+whole-root draws (20261216), preserving random draws within root.
+The sample includes root and assigned-draw variation without resolving
+them separately. Retain §19.297 loss detection probabilities. Repeated
+templates can inflate precision. No estimated power for an efficacy
+gain on a saturated panel. Revalidate outside power separately.
+
+One prospective author session. First eight matched pairs split
+across formats check reach, counters and cost. Project with 15%
+headroom after initial blocks, derivatives, swaps and free work,
+peak allocated memory <92%. Preserve partial banks on abort.
+Two zero panels plus 16 possible follow-ups, then per site 128
+sampled transport controls, 160 narrative and ≤80 utility calls.
+At most 984 replies, 1,000 tokens at 50 aggregate tokens/s assumed.
+Add .50 h setup, .90 h per site and .15 h external. Expected 7.92 h,
+$9.35. Operating cut 8.75 h, watchdog 9.25 h plus .15 external
+at ≤$1.18/h, maximum $11.10. No retry, extension, adaptation or
+additional experiment. A50 applies. No release.
