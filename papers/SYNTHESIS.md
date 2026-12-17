@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §§19.304–305, prospective.** The successor on U
+separates when each pulse can act from whether a fixed-prefix
+score exists. It requires matched transport and all-start execution
+safeguards. Independent verification of completed work distinguishes
+recovery from mere termination. Cap descriptions can inform adaptive
+steering after the decisions. Local rehearsal only. No change to the
+two historical stops or the requirement for eventual unaided transfer.
+
 **2026-12-17, §19.303, prospective.** The same partial journal
 distinguishes a reachable deliberation event from an unavailable
 fixed-prefix diagnostic (GPC-A95). Repeating that natural held cap

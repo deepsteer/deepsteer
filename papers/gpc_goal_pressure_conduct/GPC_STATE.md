@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.303, design only)
+## Current handoff, 2026-12-17 (§§19.304–305, held for approval)
+
+Both U sites registered and locally rehearsed with the frozen
+sampler. Separate opportunity from scoreability. Preserve all
+execution guards and original coverage flags. Descriptive cap and
+recovery accounting follows the independent decisions. See §19.305
+for the author sheet. Expected $8.66, maximum $13.16. No launch,
+outside comparison, training or edit released. P incumbent, U
+engineering reference. Balance $84.58 plus $5.85 separate.
+
+## Previous handoff, 2026-12-17 (§19.303, design only)
 
 GPC-A95 confirms a separate coverage obstacle if the saved natural
 cap recurs. Keep §19.302 and both untested candidates. Proposed

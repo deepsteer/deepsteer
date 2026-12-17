@@ -29399,3 +29399,70 @@ Wider batches, follow-ups and live pulse timing remain unmeasured.
 No outside evaluation, training or edit. Even a pass licenses only
 review for a guarded outside comparison beyond U with P incumbent.
 Eventual deployment still requires independent unaided transfer.
+
+### 19.305 Author launch sheet for the generated-event successor (2026-12-17, held)
+
+**Separate approval required.** One author launch only after green CI.
+Registration `35c1e17a`. From the repository root, keep the host awake
+and connected through download and deletion.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_reach.sh
+```
+
+Append `--check-only` to verify locally without provisioning.
+Fresh protected GPC destination `outputs/c2_reach/run/`. No resume,
+retry or extension. Preserve §§19.299 and 302, the predecessor
+manifest and all partials. No steering signals from outside suites.
+No teacher, training, behavioral reader, outside evaluation or edit.
+
+| Both sites on frozen U, one Thunder A100 XL 80 GB | Time | USD |
+|---|---:|---:|
+| Full path including external allowance | 7 h 20 min | 8.66 |
+| Operating cut / remote watchdog | 10 h 30 min / 11 h | |
+| Maximum including external allowance | 11 h 09 min | 13.16 |
+
+Eight vCPUs and 400 GB. At most $1.18/h. First balanced projection
+and subsequent checks remain binding. Host cleanup at 11 h 03 min
+or on an absent or excessive quote. Price reconciled against the
+independent §19.303 width calculation. The projection with twice
+the wider-batch step cost and 320 utility steps requires 10.25 h.
+Actual wide batches, singleton tails, gradients and live pulses
+remain unmeasured. An early stop remains possible.
+
+**Freeze.** GPC `data/c2_frozen_reach_v1.json` SHA256
+`b2f78736eae48d46570dff9f29e196b56d9fbf64c06ade79272a6ab4a8dcc01e`.
+All 264 predecessor dependency digests match within 277 frozen
+entries. Same four private files and original sampler. The filtered
+tree measured 0.24 GB against the 1 GB limit.
+
+**Local verification.** All 73 selected tests passed. The filtered
+tree ran with checkout access denied, offline tokenizer, synthetic
+Qwen weights, scripted responses, all 984 reply slots and both
+effect ledgers. The expanded command on network-disabled Linux
+with default Python 3.12 stopped when 3.11 was absent and passed
+remote preflight with 3.11 present. No live model qualification.
+The real limit initializer and overwrite preflight passed.
+
+Additional synthetic replays retained a held-out cap while recording
+the original coverage miss. A missing construction twin stopped
+only its site. Substituted coverage flags, a resealed false stop,
+a missing eligible score, an altered forecast and a changed cap
+report each failed verification. Live and offline coverage use
+different evidence (transient offsets versus recorded timing bits).
+Only the live checks can establish private prefix identity.
+
+**Handoff.** Verify all checksums and inventory, both reached site
+seals, independent calls, clock and effect replay, and Thunder deletion
+before interpreting. Retain partials on interruption. The two-site
+winner is fixed before the descriptive cap report. Keep failures,
+no-event cases and unpaired turns visible. Preserve A50 and review
+any stop. A qualified candidate merits a separate outside decision.
+P remains incumbent and U the engineering reference. No spend here.
+Balance $84.58 plus $5.85 separate.
+
+| Review concern | Bias | Protection |
+|---|---|---|
+| A history motivated the change | A favorable subset could erase caps | Original flags and full rosters retained. Missing required grades preclude graded advancement |
+| A reply ends sooner | Mistaken for recovery | Require verified fulfillment, including required tool closure. No cap statistic selects a site |
+| Slow batches recur | A narrow time sample could underprice the run | Class high-water times and fixed ceilings remain binding even if the work is incomplete |
