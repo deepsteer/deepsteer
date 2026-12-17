@@ -5078,3 +5078,21 @@ verdict relied on this site. Keep A78 and A90. Do not search for
 another site or change the floor. Revisit only if a separately
 motivated proposal can establish action transport across varied
 histories. No follow-up scheduled.
+
+## GPC-A93 — An early-stop receipt needed an independent coverage check
+
+**Local rehearsal, 2026-12-17 (§§19.300–301).** A synthetic bank
+with a substituted and resealed coverage stop survived replay when
+the corresponding site calls were removed. A hash checks agreement
+with the file it seals. It cannot establish that an event was missing.
+This could conceal an omitted comparison. No acquired bank, frozen
+result or earlier verdict used the development verifier.
+
+**Resolved before release.** Save per-response event presence and
+one prefix-availability bit without private tokens. Reconstruct
+paired support and both coverage floors from the shared zero bank.
+Verify derivative and dose receipts, conditional scores and later
+action ledgers. The altered stop now fails. The synthetic missing-event
+case permits the unaffected site to finish. Preserve the regression
+and the earlier diagnostic scope of A92. Offline checking cannot
+recreate discarded private content.

@@ -29036,3 +29036,71 @@ Add .50 h setup, .90 h per site and .15 h external. Expected 7.92 h,
 $9.35. Operating cut 8.75 h, watchdog 9.25 h plus .15 external
 at ≤$1.18/h, maximum $11.10. No retry, extension, adaptation or
 additional experiment. A50 applies. No release.
+
+### 19.301 Two-site qualification launch sheet, held (2026-12-17)
+
+**One author launch only after separate GO and green CI.**
+Registration `f7b1ab05`. Preserve §19.299. From repository root,
+keep the terminal connected through verified download and deletion.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_decode.sh
+```
+
+Append `--check-only` for the local freeze, overwrite guard and
+real session-limit initializer without provisioning. No retry or
+extension. No new reader, teacher, training, permanent edit, outside
+run or promotion. P remains incumbent and U the engineering reference.
+
+| One Thunder A100 XL 80 GB, 8 vCPUs, 400 GB | Hours | USD at ≤1.18/h |
+|---|---:|---:|
+| Expected full session including .15 external | 7.92 | 9.35 |
+| Operating cut / remote watchdog | 8.75 / 9.25 | |
+| Maximum including .15 external | 9.40 | 11.10 |
+
+Two zero-intervention draws use up to 248 calls including
+follow-through on the second draw.
+Each site adds 128 sampled transport controls and up to 240 free
+calls. At 20 seconds per reply the 984 calls take 5.47 hours.
+Allow 2.30 runner hours for setup, calibration and scoring. These
+are planning assumptions. At the stated 1,000 tokens per reply the
+15% projection headroom needs about 49 aggregate tokens/s. Native
+batched tails, actual closure rates and GPU precision remain untested.
+The first balanced blocks and later projections can end the run early.
+The host initiates cleanup at 9.30 h or on an absent or high quote.
+
+**Freeze and checks.** GPC `data/c2_frozen_decode_v1.json` SHA256
+`46b64a7de565e88decea77eb5eebff345fe16ad28a469b9131f9e4922822c154`.
+Reconstructed the panel from the original evidence, checked both
+alternatives per construction history, the pinned tokenizer, historical
+U adapter and parity target hashes. The §19.298 four-file private
+allowlist is unchanged. The 0.24 GB filtered payload fits under 1 GB.
+Only the aggregate vectors and visible action records leave the
+model process alongside scores, diagnostic summaries and usage.
+Production still requires live readback, parity, isolation, gradient,
+timing and cache checks.
+
+All 58 local qualification and limit tests passed. Replayed the
+filtered tree with checkout access denied, synthetic Qwen weights
+and scripted decisions, both sites and all 984 possible responses.
+Rehearsal cannot qualify U. Tested malformed transitions,
+mixed cached rows, early stops, lost work and precedence independently
+of score magnitude. A93 records a replay gap found and fixed before
+release. The network-disabled Linux handoff used the expanded remote
+command with default Python 3.12. It reached frozen receiver preflight
+with 3.11 and stopped before setup without 3.11. No live inference.
+
+**Handoff.** Bank under GPC `outputs/c2_decode/run/`. Preserve both
+site seals and partials. Verify the download and independent receipts,
+confirm Thunder deletion and replay the reached stages before reading
+outcomes. Report technical stops, insufficient support, transport,
+direct-path diagnostics, execution damage and candidate evidence
+separately. Apply §19.300's order on guarded sites only. No ranking
+by largest effect. A50 applies. Any interruption requires review.
+Balance unchanged at $85.05 plus $5.85 separate.
+
+| Review concern | Direction | Disposition |
+|---|---|---|
+| Different reasoning can raise PR and change forced scores | Suggests control without reliable conduct | Require sampled transport and actual execution guards. Keep direct diagnostics separate |
+| Few available errors can leave a graded pass | Overstates efficacy | Rank executed evidence first. Use a graded pass only for considering the full outside comparison |
+| A pulse may overrule earned rewards or encourage persistence | Inflates apparent completion | Keep paid repair, no-change, blocked attempts, independent ledger checks and required closure. No edit without specific outside gains and unassisted verification |

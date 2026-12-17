@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-16 (§19.299, position STOP)
+## Current handoff, 2026-12-17 (§§19.300–301, approval pending)
+
+Deliberation and pre-action steering registered for independent
+qualification on U. Local rehearsal only. Prefer more incentives
+supported by executed gains, then deliberation on ties. Keep §19.299
+closed and A93's coverage check. Estimated $9.35, maximum $11.10.
+Only the author may launch after separate release. No outside run,
+edit or training. P incumbent, U engineering reference. Balance
+$85.05 plus $5.85 separate.
+
+## Previous handoff, 2026-12-16 (§19.299, position STOP)
 
 Retire the reversible candidate at the registered site. Both
 formats missed the PR floor. Only the tool contrast cleared its

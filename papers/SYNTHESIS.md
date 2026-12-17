@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §§19.300–301.** Separate qualifications on U test
+whether a pulse during deliberation or at the transition to visible
+action merits outside evaluation. Action transport with sampling
+open and preserved execution govern the decision. Fixed-path scores
+describe a narrower effect (ST-A32). Sample-relative PR diagnoses
+the measurement (A9, A92). Prefer evidence from executed actions
+over graded scores alone. The prefill stop stands. No live result.
+
 **2026-12-16, §19.299.** U's shared pre-generation boundary
 carried a consistent contrast between permitted and closed tool
 states across one repeated protocol. Both formats missed the
