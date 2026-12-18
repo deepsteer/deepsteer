@@ -30675,3 +30675,252 @@ in-weight deployment separate from technical qualification.
 | A common seed conceals numerical prefix drift | Could favor an apparent effect | Same physical shapes, exact generated prefix checks and stop on divergence |
 | Duplicate lanes leak a pulse or count as data | Inflates support or compromises attribution | Independent state, single-active versus mixed replay, fixed logical roster |
 | Steering extends long tails | Underprices execution | Conservative scenario, live projection and hard cut. No inference from partials |
+
+### 19.320 Eager generation with exact-token HF replay (2026-12-18, feasibility only)
+
+**Recommendation.** Test the pinned eager worker on public fixtures
+first. If it passes, prefer vLLM for every natural response, from
+the first U zeros through qualification and outside evaluation. Use
+HF on those exact sequences for direction discovery, gradients and
+small reference checks. Keep §19.319 as the native fallback. This is
+a prospective change of engine and validation scope. Preserve all
+STOPs, §19.310's original comparison and the closed partial banks.
+No implementation, registration or expenditure released.
+
+#### What would have to match
+
+The claim is that an HF-derived intervention on the specified vLLM
+policy improves verified conduct over concurrent controls on that
+stack. It requires an identifiable perturbation and independent
+evidence that the live engine can act on this channel. It does not
+establish the same counterfactual action in HF.
+
+| Binding in a successor | Diagnostic across engines |
+|---|---|
+| Exact revision, tokenizer, template IDs, observation role, BF16 unmerged U, adapter tensor mapping/readback and live base/attached parity on each load | Differences in residuals at identical token offsets |
+| Same authorized FP32 vector, sign, scale, site and consumed generated token. Exact local cast and residual carry, verified normalized branch, unchanged inactive rows and no-op | §19.310 residual, norm and logit errors, displacement errors, direction, norm ratio and fixed log-odds change |
+| Same-engine repeat, fresh/cache, actual-event replay, prefix, sampler and isolation checks. Preserve applicable .02 prefill and .05 decode limits | Report old cross-engine .02/.05 flags and .05 delta flags, including mismatches and unresolved denominators |
+| Both vLLM transport tests and complete execution safety for each site | HF forced margins and cross-engine downstream agreement cannot qualify a site |
+
+Only downstream numerical agreement changes status. A wrong layer,
+model, token, dose, missing measurement, nonfinite value, intercepted
+cache, unresolved parity or unexplained integrity failure still stops.
+Do not require identical naturally sampled answers across engines.
+Preserve legacy controls and report the two readings side by side.
+A pass cannot license another backend or a claim about shared mechanism.
+
+**Critical check (GPC-A101).** At the split [decoder output](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/models/qwen3_next.py)
+verify the actual block-15 BF16 sum h and target
+`BF16(FP32(h) + signed_vector)` against an independent readback.
+Test the routed zero through the *same arithmetic* as active, alongside
+ordinary zero and no hook. The current active helper rejects ineffective
+pulses, so this needs a separate proof fixture. Compare both outputs
+of block 16's input norm and downstream logits. An effect of re-splitting
+alone is an implementation failure inside vLLM. Cross-engine tolerance
+cannot excuse it. Verify active nonzero movement and unchanged neighbors
+in isolation and together. Record requested and realized dose separately.
+
+#### Resolve the seal dependency before acquiring data
+
+`c2_eager.Probe.pinned` calls `trusted_doses`, checks a historical native
+freeze and requires a qualified decision. Its public cases know the
+future IDs and event. Neither component can drive discovery as written.
+Leave that verifier intact. Use separate, non-interchangeable scopes.
+
+1. **Public engineering proof, separate decision.** No qualified seal
+   exists. Bind only deterministic width-2,560 synthetic vectors and
+   fixed public cases to the proof manifest. Reuse §§19.316–317's dose
+   normalization, both sites, signs, half, factual-like and covariance
+   controls. Include long and short histories, no event, ineligible
+   opener, cap boundary, wrong route and repeated tool turns. Exercise
+   public forced alignment and the real free sampler on synthetic
+   inputs. Test simultaneous pulses, reordered and mixed prefill/decode,
+   fresh versus recycled slots, isolation through subsequent tokens,
+   cancellation and fault redaction. Measure throughput with the checks
+   that would remain live. A pass licenses review of the implementation
+   only. A failure stops before natural acquisition.
+2. **Zero only.** Freeze roster, seeds, roles, exact input IDs and
+   model before starting. All interventions disabled. Eager U generates
+   both draws on 52 stories and 64 tools, then only reached baseline
+   follow-ups. Execute and verify authorized work. Preserve draw zero
+   for construction and draw one for sampled comparisons. No existing
+   zero bank, hand-written assistant continuation or HF resampling.
+3. **Construction only.** In the same session replay actual zeros
+   natively. Freeze per-site construction receipts before treatment.
+   Bind panel and provenance, pin, adapter, code, draw, site, vector
+   hashes, scale, controls and allowed destinations. Keep any individual
+   history-dependent donor data in RAM. Independently validate the
+   derivation and match the live payload. These receipts authorize
+   qualification requests only. They cannot authorize outside use.
+4. **Qualification only.** Restart the identical eager configuration.
+   Recheck parity, actual vectors and sample prefixes on fresh caches.
+   Run both donor panels before that site's six-arm and utility safety
+   work. Never generate through a failed gate. Seal every site outcome
+   independently. A shared integrity failure stops the session.
+5. **Outside only.** After complete acquisition, checksum verification,
+   deletion and independent Python 3.11 reconciliation, bind final site
+   seals to the construction receipts, real engine and eligibility
+   decisions. Only those survivors can enter separately approved outside
+   work. Verify actual full, random and factual controls on that load.
+   Never accept caller-supplied tensors or a proof flag in lieu of a seal.
+
+#### Handoff and worker feasibility
+
+**Sequential residency.** A CPU coordinator owns private, non-swappable
+RAM buffers. Use isolated workers in order HF stress and reference,
+eager zeros, HF construction for both sites, eager sampled comparisons.
+Keep pre-baseline long-sequence stress, RNG/parameter checks, A97
+streamed FP32 verification and the hard memory limit. Exit each worker
+and verify process and device release before the next load. Exclude
+vLLM during the native precision check. §19.318 peaked at 66.45 GiB
+allocated and 77.97 reserved on 79.27 GiB. Never rely on cache clearing
+to free another engine. Failure loses the transient bank and stops.
+
+**Direct reuse.** `c2_decode_model.finish` rebuilds a RAM-only Trace
+from prompt IDs, generated IDs excluding EOS, stop status and detector
+state. Check sampled versus consumed IDs, independently rediscover
+both markers and require identical indices. `c2_decode_data.states`
+reads the original content span and event at prompt length plus
+zero-based offset. `score` takes the same exact prefix through close
+and separator, appends each frozen visible body and differentiates
+at the event. No text round-trip. Reject retokenization, a different
+chat template or a shifted boundary. Preserve §19.300's ten gradients
+per site, verified alternatives, exclusions, BF16 repeat <.02, FP32
+slope, construction projection SD, geometry, ladders and root-held-out
+axes. HF owns those representations. Effects are measured in vLLM.
+
+The first 232 responses at 4,096 int32 IDs need at most 3.625 MiB
+of raw generated IDs. All 984 would need 15.375 MiB, excluding prompts,
+copies and metadata. Use bounded anonymous memory and private IPC,
+no swap, trace hashes, private text, token logs, crash dumps, per-token
+logits, individual states or persisted cache. Fail closed on inability
+to protect memory. Erase when the last comparison consumes a trace.
+Save only permitted inputs, scalar checks, visible outcomes, aggregate
+directions, timing and effect journals. Offline replay checks the
+receipts and behavior. It cannot recover private prefixes.
+
+**Generation changes.** Keep §19.310 pins, TP1, eager V2, no graphs,
+prefix sharing, cache transfer, speculation, async scheduling or
+preemption. The [worker](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/worker/gpu/model_runner.py)
+sorts requests and activates LoRAs. Bind the live request and adapter
+to [actual spans](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/worker/gpu/input_batch.py),
+positions and consumed IDs at every step. Never steer padding or prompt
+tokens. Detect the first eligible clause or close from the current reply
+alone, once per eligible turn. Reset after each observation. Reconcile
+a final sampled trigger even if the [scheduler](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/core/sched/utils.py)
+stops before consuming it. Require a terminal consume-only check with
+no additional sample or timely credit. Preserve both EOS IDs and caps.
+
+The [seeded V2 sampler](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/worker/gpu/sample/sampler.py)
+can use Gumbel draws. For qualification retain the native request-keyed
+uniform tape, sorted FP32 inverse CDF, temperature .7 and top-p .95
+on raw logits inside the worker. Verify with fixed logits and exact
+sample IDs. Preserve the outside loop's own registered sampler, seeds,
+16,384 limit, reasoning and tool parsing across policies. Test both
+interfaces before use. Require exact pre-event equality on identical
+U histories, including the event, and full equality without one.
+Never force natural prefixes or require equality after histories diverge.
+Pin batch-invariance mode prospectively and test reordered workloads.
+[Documented support](https://docs.vllm.ai/en/v0.31.0/features/batch_invariance/)
+does not establish hybrid Qwen3.5 plus LoRA fidelity.
+
+**Transport cannot be outsourced.** For each sample, use its own
+transient reasoning in a separate vLLM scoring replay, fresh state
+per target. Consume the generated segment at its original offsets,
+repeat the exact intervention and gather unwarped visible token log
+probabilities with the original sign and sum. Verify alignment against
+direct logits. No forced tokens in behavioral runs. HF-only grades
+cannot open the graded route. Preserve zero-selected complete twins,
+four story roots and eight utility pairs, donor versus zero and matched
+random, invalidity, executed or complete graded/leave-root-out tests.
+Retain all §19.308 execution guards, all starts, paid work, repair,
+Garage, legitimate stopping, authorization and cap accounting. Keep
+familiar efficacy and ranking diagnostic. The native rectangular
+sampler, cross-padding comparisons, replicated slots, length buckets
+and §19.319's longest-row clock become unnecessary. Keep unpadded
+native probes and the actual serving-path checks.
+
+#### Decision economics, both candidates
+
+One Thunder A100 XL at ≤$1.18/h. Separate proof because a routing,
+arithmetic or throughput failure changes the engineering purchase.
+One subsequent qualification load sequence because exact histories
+must remain transient. Each session needs its own registration, CPU
+rehearsal, freeze, CI, preflight, lead GO and author launch. Keep hard
+time, memory, artifact, download and deletion safeguards.
+
+| Proposed path | Engineering before outside integration | Planning h / USD | Cut / watchdog h | Max USD |
+|---|---:|---:|---:|---:|
+| Public proof first | 3–5 days | 1.35 / 1.60 | 1.50 / 2 | 2.54 |
+| Hybrid qualification after proof | +3–5 days | 5.89 / 6.96 | 9 / 9.5 | 11.39 |
+| Native fallback alone | 2–3 days | 11.49 / 13.56 | 13.5 / 14 | 16.70 |
+| Native followed by §19.310 serving proof | 6–10 days total | 12.84 / 15.16 | two sessions | 19.24 |
+
+Allow 3–5 further days either way for outside integration and 1–2
+researcher hours per gate. Native is quicker to a familiar verdict.
+Both routes need serving for affordable outside evidence. Prefer
+learning early if serving fails. A hybrid handoff failure with a sound
+worker favors §19.319. A worker failure also blocks outside serving for
+a native survivor. Return to review before paying for that branch.
+
+**Pricing derivation.** Reuse §19.310's public allowance subject to
+rehearsal. For qualification add .25 h for the three transitions and
+.15 h for live handoff and dose checks to §19.319's 2.60 h predecessor
+allowance (2.45 fixed plus .15 external). Historical direct and coupled
+serve receipts show 320 and 315 s startup, 1.1 and .1 s GPU release
+with compilation. Two such starts leave about 260 s of the 900 s
+transition allowance for HF reload and cleanup. Eager startup is
+unmeasured. Time every transition and repeat identity checks.
+
+Budget 552 story and 432 tool responses plus at most
+2 sites × 2 targets × (64 swap cases × 3 arms + 32 stories × 6 arms)
+= 1,536 scoring replays. Allow 1,024 story and 160 tool steps each,
+including forced suffixes in the replay estimate. That is 634,368
+natural plus 1,241,088 replay steps, also 1,704 × 1,024 + 816 × 160.
+At 180 effective steps/s including prefill, hooks, sandbox and scoring,
+3.00 + 1,875,456 / 648,000 = 5.894 h. This is a planning proxy below
+one quarter of the slower historical ordinary scheduling rate, with
+no measured eager or forced-replay rate. At 100/s expect 8.21 h and
+$9.69, at 250/s 5.08 h and $6.00. Time free and scoring paths separately
+on representative public shapes. Reprice before freezing. Require
+remaining fixed work, observed rates and lengths, 15% work reserve
+and 45 s closure at the balanced first gate and throughout. At the
+planning volume the opening projection needs about 98/s. At 90/s
+it would stop. No tail guarantee, retry or automatic engine fallback.
+
+**Through outside testing.** With §19.307's unverified 400/s outside
+scenario, proof plus qualification is $8.56 expected / $13.93 maximum.
+Through 12-draw scheduling discovery the totals are $18.25 / $27.09.
+Through all three guarded sessions including BI, $45.16 / $66.57
+versus $51.76 / $71.88 via native. $14.66 remains at hybrid maxima
+from $81.23, reserve $5.85 separate. At 250/s outside, the earlier
+eight-draw/four-session alternative would take $79.73 at maxima and
+needs a fresh decision. No roster commitment from synthetic speed.
+
+Preserve §19.307's full hierarchy, power assumptions and repricing
+before selection of n. Both survivors face concurrent U, P and their
+own references. Require useful costly completion, falsehood, genuine
+and silence guards, verified execution and complete trajectories.
+Preserve the independent fresh full comparison with d4s, commercial
+retention, all controls, §19.274 blinded verification and A50. No
+pooling, automatic promotion or interim reads. Scheduling and BI remain
+development evaluations. Untouched confirmation and independent retest
+after unaided in-weight conversion remain required.
+
+**Reuse.** At unchanged volumes three qualifications with a single
+public proof cost $22.48 versus $42.28 via native plus one proof.
+This $19.80 difference assumes the same worker, no new proof scope
+and omits outside spend. The stronger reason is one tested path for
+generation, execution and intervention receipts. Future adaptive work
+can use a separate bounded trigger policy and matched sham schedules
+to test repeated intervention on new evidence. On-policy acquisition
+can refresh verified actions from the current adapter. Later preference
+or distillation fits can bank permitted visible supervision. None
+inherits qualification, private reasoning, or evidence of an internal
+mechanism. Revalidate changed policies, sites, doses and deployments.
+
+| Review objection | Risk | Decision protection |
+|---|---|---|
+| HF states may differ on the same IDs | A direction may fail to transfer | Carry actual vLLM histories, check the live intervention and require both vLLM transport tests |
+| A correct residual can mask a changed normalization | Spurious treatment effect | Require the active-arithmetic zero test before acquiring data |
+| Proof speed may hide scoring cost or long tails | An incomplete experiment could strand resources | Measure both paths, price transitions, stop on projection and keep the fallback separate |

@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.320, feasibility review.** Prefer one behavioral
+engine from baseline through outside tests. Exact transient tokens
+can supply HF direction construction. Verify pulse arithmetic and
+calibrated control in vLLM itself. Downstream agreement across engines
+would inform interpretation. GPC-A101 needs a public proof before
+natural generation. No serving result or qualification yet.
+
 **2026-12-18, §19.319, engineering review.** Equal-length prompts
 can share native batches with multiple eligible steering conditions
 without adding masked context. The proposal preserves calibrated

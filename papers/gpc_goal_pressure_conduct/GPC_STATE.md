@@ -2,7 +2,15 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.319, zero-GPU review)
+## Current handoff, 2026-12-18 (§19.320, feasibility review)
+
+Prefer eager vLLM generation and exact-token HF replay. First test
+the public worker and GPC-A101, then review before hybrid qualification.
+The full public proof quote of $1.60 expected / $2.54 maximum requires
+an author launch. No release. §19.319 remains the fallback. Both sites
+unresolved. P incumbent, U reference. $81.23 plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.319, zero-GPU review)
 
 Propose unpadded equal-length groups with simultaneous story conditions
 inside each eligible stage. Keep both sites independent. Needs prospective

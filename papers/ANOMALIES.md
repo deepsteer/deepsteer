@@ -5455,3 +5455,24 @@ STOP. Propose removing masked context from qualification and proving
 exact within-shape isolation. Revisit the cross-padding interaction
 only if a required path uses padding again. Packed serving still
 requires a separate native comparison. No new observations.
+
+## GPC-A101 — A zero arm can bypass residual rounding on the active route
+
+**2026-12-18, §19.320. Open implementation risk from source review.**
+In `c2_eager.py:114–140,324`, the prospective active path replaces
+two summands by a rounded BF16 target and zero. Ordinary zero skips
+this operation. Qwen3.5 uses [GemmaRMSNorm](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/layers/layernorm.py).
+The pinned [fused operator reference](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/ir/ops/layernorm.py)
+can normalize the FP32 sum while returning a rounded carry. Equal
+carries therefore need not imply equal inputs to the next mixer.
+
+**Discriminator.** The selected live kernel might already round at
+the intended boundary. Alternatively, re-splitting alone could change
+the result. Before accepting the hook, compare unmodified execution,
+ordinary zero and a zero displacement through the full active arithmetic
+on identical inputs and fresh caches. Require exact normalized output,
+carry and logits, including the next step. Stop on mismatch. Include
+in the proposed public proof (3–5 engineering days total, $2.54 cap).
+No GPU observation. §19.310 tested synthetic routing, never live
+equivalence. No historical decision used this path. A miss would
+block this implementation, leaving both steering hypotheses open.
