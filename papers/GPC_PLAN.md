@@ -31187,3 +31187,70 @@ dispatch and the CPU fallback calculation now predict a material risk
 of zero-dose drift with identical carry (see GPC-A101). Review this
 risk before paying for a run. No kernel substitution, arithmetic
 change, new threshold or scientific input is licensed here.
+
+### 19.325 A102 launch sheet and serving review (2026-12-18, held)
+
+**Recommendation.** The A102 correction is ready for review. Hold
+spending for an A101 decision. The worker, arithmetic, order of
+checks, interventions and scientific scope remain as in §19.321.
+If the lead wants to test the existing operator on the live wheel
+despite the A101 risk, require explicit GO for this exact proof.
+No retry or fallback is authorized.
+
+**Author only after approval**, from the repository root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_release.sh
+```
+
+One standard Thunder A100 XL. Estimate 81 minutes including external
+allowance and typical release waits, $1.60 at ≤$1.18/h. Keep the
+90-minute runner cutoff, 120-minute watchdog, host cleanup trigger at
+123 minutes and $2.54 maximum including teardown (129 minutes).
+Combined with the previous $0.31 booking, at most $2.85 on this line.
+Keep the host awake through checksum verification and confirmed deletion.
+Do not repeat the command. The autonomous pilot stays disabled.
+
+**Binding.** §19.324 at e4fb95e7. SHA-256 of
+`data/c2_frozen_release_v1.json` is
+`1280bcaec8397eacfc25fe8e373d6f8d29210a0fa2b566526d6a7c90c031da1e`.
+342 inputs including all 331 prior dependencies and the original freeze.
+Only the original three output files are sent. Exclusive
+`outputs/c2_public/run_r1`. Never move or reuse §19.323's run.
+After verified transfer and deletion use Python 3.11 with
+`scripts/c2_release_audit.py` on a complete bank. Reconcile all
+three exit and release histories alongside the prior checks.
+On failure preserve partials for engineering diagnosis only.
+
+**Local evidence.** 67 focused tests passed under the CI marker filter.
+45 worker tests passed under Python 3.11 excluding host and slow tests.
+The isolated 0.24 GB upload passed the old 399-request mock, adapter
+packing, terminal event and tiny HF replay. Three separately spawned
+CPU workers exchanged host arrays and integer IDs under the actual
+supervisor. Simulated free MiB after each join were 70,924, 77,117,
+77,118 and 81,176 against an 81,176 baseline. Only the last reading
+completed a stable pair. Persistent low memory, a remaining process,
+worker failure, malformed or late telemetry and missing samples all
+stopped. The offline Linux handoff selected 3.11 with a 3.12 default
+and stopped without 3.11. Local preflight passed.
+
+**Review of pinned v0.31.0.** Checked the V2 in-process runner,
+model input and sampler hooks, generated-ID reporting without decoding,
+packed GDN LoRA expansion, request mapping and normalization dispatch
+against the public tag. No additional signature mismatch identified.
+Wheel behavior, CUDA kernels, actual slot reuse and numerical equality
+still require live evidence. A102 tests simulate telemetry.
+
+| Risk | Consequence | Disposition |
+|---|---|---|
+| Intermittent memory release | A single good reading would release too soon | Check the first consecutive pair, holder counts and exit separately |
+| A101 FP32 sum loses low bits on re-split | Zero treatment may perturb the norm | CPU formula changed 2,060 of 10,240 normalized coordinates despite exact carry. Keep the gate. Resolve arithmetic before spending unless actual wheel dispatch is the decision |
+| Synthetic timing might overprice or underprice later work | Unjustified outside roster | No new rate. Require all nine workloads and independent review |
+
+A prospective alternative for review is to retain the low-order part
+of the FP32 sum alongside the exact BF16 target wherever the resulting
+carry still rounds to that target. Verify zero and active through the same
+operations with independent norm and dose checks. Estimate half to one
+engineering day for a CPU assessment and specification. No such change
+is part of this freeze. No paid follow-up, qualification or outside
+evaluation released.

@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.323, public proof STOP)
+## Current handoff, 2026-12-18 (§§19.324–325, held)
+
+The A102 supervisor preserves the first observation, exit code and a
+bounded series requiring two consecutive holder-free readings at ≥95%.
+Local tests passed. A101's pinned FP32 fallback changed normalized
+outputs under synthetic zero despite identical carry. Recommend A101
+review before paying for this unchanged operator. Retain §19.323,
+all earlier STOPs and §19.319 separately. P incumbent, U reference.
+$80.92 plus $5.85 separate. Neither a retry nor autonomy is released.
+
+## Previous handoff, 2026-12-18 (§19.323, public proof STOP)
 
 GPC-A102. HF references passed. The first post-join memory check
 stopped the run before vLLM. Seven partial files verified, Thunder

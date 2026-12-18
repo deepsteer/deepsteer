@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.324–325, engineering review.** The corrected
+supervisor distinguishes stable recovery from one passing sample
+under simulated telemetry. The pinned eager fallback formula exposes
+a separate risk. With identical BF16 carry, the active-path zero
+changed normalized coordinates in all four synthetic rows. Only a
+live comparison can establish the behavior of the installed worker.
+A101 remains open. No new U observation or steering verdict.
+
 **2026-12-18, §19.323, operational STOP.** U passed initial
 HF parity and the four fixed reference checks. The first device
 release reading after worker join reached 87.37% of initial free
