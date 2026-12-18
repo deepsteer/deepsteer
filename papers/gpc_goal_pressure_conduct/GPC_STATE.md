@@ -2,7 +2,19 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.304–305, held for approval)
+## Current handoff, 2026-12-17 (§19.306, shared integrity STOP)
+
+GPC-A96 interrupted the baseline at the first utility follow-up.
+Reproduced the missing tensor in production assembly locally.
+Partial download verified, Thunder empty. Neither site ran. Preserve
+both candidates and §§19.299 and 302. Baseline timing alone cannot
+select a site. Private handoff in
+`outputs/c2_reach/xdbxgph4_audit/lead.md`. Return to the lead
+before any correction. No retry, outside comparison, training or
+edit. P incumbent, U engineering reference. Balance $83.61 plus
+$5.85 separate.
+
+## Previous handoff, 2026-12-17 (§§19.304–305, held for approval)
 
 Both U sites registered and locally rehearsed with the frozen
 sampler. Separate opportunity from scoreability. Preserve all

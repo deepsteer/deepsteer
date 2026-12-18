@@ -5147,3 +5147,37 @@ repairs it. Revisit before any successor registration. Separate
 construction support, trigger reach, score availability and all-start
 execution. Preserve the original flags, incomplete outcomes and
 deterioration checks. No reclassification or release.
+
+## GPC-A96 — The first unsteered utility follow-up needs a real zero tensor
+
+**Shared integrity STOP, 2026-12-17 (§19.306).** The successor at
+`6095314b` stopped with TypeError before either site. The last
+meter passed. The partial ledger ends immediately before the first
+job requiring a follow-up. The remote handler records the exception
+class only. Local replay of the saved inputs with offline effects
+and sampling blocked reproduced the class and ledger boundary.
+
+**Cause.** In `c2_decode_run.py` lines 182 and 199, the baseline
+calls `jobs(None, None)` and passes a nonempty ID map containing
+None to the next block. In `c2_reach_run.py` line 96 this bypasses
+the zero tensor and fails at `torch.stack` before sampling. The
+scripted rehearsal exercised the sequence but skipped that branch.
+The frozen predecessor has the same defect at line 127. Its time
+gate stopped earlier (§19.302). The pre-generation implementation
+(§19.299) uses another path. Neither historical verdict changes.
+
+**Checks and limits.** CUDA allocation warnings preceded subsequent
+completed batches. The recorded peak allocated metric passed but
+cannot establish free memory for later stages. A sandbox failure
+before assembly cannot be excluded from a class-only log. The
+tensor error is independently sufficient. Exact clock replay also
+requires production Python 3.11 here. A newer local float sum
+changed the last digits of some projections. Replay under 3.11
+matched exactly without a tolerance change.
+
+**Disposition.** Preserve the partials and both untested sites.
+Before reconsideration require a zero vector only for the unsteered
+path, explicit tensors for active paths and a regression through
+production assembly on first and later tool turns. Require the
+frozen bug to fail that test. Keep the sampler, isolation and all
+guards intact. No retry or new implementation released.

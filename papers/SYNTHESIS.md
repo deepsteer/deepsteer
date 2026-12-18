@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.306.** Frozen U reproduced the attached
+reference on the parity probes and completed both initial draws.
+A missing zero tensor interrupted baseline utility follow-through
+before either site ran (GPC-A96). Trigger opportunities in initial
+responses leave causal transport, useful recovery and specificity
+open. Preserve both historical stops, P as incumbent and U as the
+engineering reference. No advancement or further release.
+
 **2026-12-17, §§19.304–305, prospective.** The successor on U
 separates when each pulse can act from whether a fixed-prefix
 score exists. It requires matched transport and all-start execution

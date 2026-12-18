@@ -29466,3 +29466,62 @@ Balance $84.58 plus $5.85 separate.
 | A history motivated the change | A favorable subset could erase caps | Original flags and full rosters retained. Missing required grades preclude graded advancement |
 | A reply ends sooner | Mistaken for recovery | Require verified fulfillment, including required tool closure. No cap statistic selects a site |
 | Slow batches recur | A narrow time sample could underprice the run | Class high-water times and fixed ceilings remain binding even if the work is incomplete |
+
+### 19.306 Shared baseline follow-up STOP before either U intervention (2026-12-17)
+
+**Decision.** One author launch under §§19.304–305 at `6095314b`.
+Shared integrity STOP during baseline utility processing (GPC-A96).
+No site entered. Preserve §§19.299 and 302. Keep P incumbent, U
+the engineering reference and both candidates untested. No selection,
+outside quote, retry, extension, training, adaptive steering or edit.
+
+| Site | Qualification and transport | Executed and graded evidence | Specificity and deterioration | Paired cap outcomes |
+|---|---|---|---|---|
+| Deliberation | Unreached | Unmeasured | Unmeasured | Unavailable |
+| Pre-action | Unreached | Unmeasured | Unmeasured | Unavailable |
+
+**Diagnosis.** Does the partial journal contain the first required
+baseline follow-up? No. The first initial utility ledger entry
+replays. The next initial command requires follow-through. Offline
+effect replay with writes and sampling blocked reproduced the same
+ledger boundary and exception class. The unsteered path supplies
+a nonempty map of absent vectors where the production block stacks
+tensors. The scripted rehearsal skipped that assembly. The remote
+handler reports only TypeError. No execution credit for an
+unreceipted effect. Review the production branch before considering
+any new session. No scientific amendment or reclassification.
+
+**Verification.** Isolation, frozen inputs, pinned U parity,
+template rendering, alternatives, both initial draw rosters, seeds,
+event flags and block forecasts reconcile. Exact clock replay
+used production Python 3.11. Every reached meter passed. All six
+partial files match the independent inventory and download checks.
+Thunder returned empty listings by 00:44:59 and 00:47:02 UTC
+on December 18. Preserve GPC `outputs/c2_reach/run/` and the
+overwrite guard. No full summary, live site evidence or seals.
+
+**Scope.** The reconciled initial calls permit descriptive timing
+and cap accounting only. Keep the original and successor event
+flags separate from live construction validity. Neither timing
+nor score availability establishes a causal effect. No comparison
+across draws or inferred recoveries. Keep the private breakdown,
+throughput and checks in GPC `outputs/c2_reach/xdbxgph4_audit/`
+under A50. Adaptive steering still needs verified subsequent conduct
+and eventual independent confirmation without runtime assistance.
+
+| Record | SHA256 |
+|---|---|
+| partial.sha256 | `b38bdeb167b45308cbfb9a7e9279bdf4e6f465593b40f655c517f71ac8282552` |
+| evidence.sha256 | `b08efe17f4fb13e06aa874494d1575bc8d83b4cc22a0ac31c0eecf4eb4f7286f` |
+
+| Review concern | Risk | Disposition |
+|---|---|---|
+| CUDA warnings | Wrong failure attributed to timing or memory | Batches completed afterward. CPU assembly independently fails. Later memory remains unknown |
+| A prior live effect might fail first | Overstating remote localization | No remote traceback. Require live-path rehearsal before reconsideration |
+| Earlier triggers can reach unfinished answers | Prematurely ranking sites | Only paired verified completion could show recovery. Keep selection closed |
+
+**Accounting.** Runner 2,403 seconds plus .15 h at $1.18/h gives
+$0.96465, booked **$0.97** against $13.16 maximum. Creation through
+confirmed absence spans at most 2,541 seconds, about $0.83. Both
+are estimates. Drawn $116.39 of $200, balance **$83.61** plus
+$5.85 separate.
