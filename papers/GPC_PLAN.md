@@ -30924,3 +30924,97 @@ mechanism. Revalidate changed policies, sites, doses and deployments.
 | HF states may differ on the same IDs | A direction may fail to transfer | Carry actual vLLM histories, check the live intervention and require both vLLM transport tests |
 | A correct residual can mask a changed normalization | Spurious treatment effect | Require the active-arithmetic zero test before acquiring data |
 | Proof speed may hide scoring cost or long tails | An incomplete experiment could strand resources | Measure both paths, price transitions, stop on projection and keep the fallback separate |
+
+### 19.321 Public worker proof on U (2026-12-18, prospective)
+
+**Scope.** One proposed author launch only after separate approval.
+No experiment, grading of conduct, natural panel, outside workflow,
+training or adaptive policy. No automatic follow-on, retry, fallback
+or extension. Retain every historical freeze and STOP. Keep §19.319
+available. The decision is whether to develop hybrid qualification.
+
+**Instrument.** §19.320, fixed Qwen3.5-4B revision 851bf6e8…, unmerged
+U, one A100 XL, BF16, eager V2 0.31.0+cu129, torch 2.13.0+cu129,
+transformers 5.17.0, PEFT 0.21.2. Pin batch invariance on. No graph,
+async scheduling, speculation, prefix sharing, preemption, cache transfer
+or server. Check live adapter stacks and both base and U on the frozen
+parity instrument. No survivor credentials. Only public fixtures,
+synthetic token streams and the fixed parity inputs. No supplied vectors.
+
+**Fixture specification.** After zero-based block 15 use the first
+§19.300 clause or the close, only on consuming a generated token in an
+eligible reply. Align exact IDs including the event. Freeze short
+observation and tool formats, an extended trace approaching 4,096
+tokens, a final-token event with no further sample, opening and absent
+event controls. Derive a deterministic FP32 ramp per public reference
+at the §19.316 one-coordinate RMS scale. Use zero, half, full, negative,
+equal-norm synthetic covariance and paired-difference vectors. No
+scientific direction, geometry or PR estimate. Outcomes are exact
+operator and route checks and descriptive engineering rates. No power
+claim. Compare the same stream, position, adapter and neighbor layout.
+
+**Order and stops.** Run unpadded HF references, release, load eager,
+then release before HF replay. Enforce the 92% device allocation
+ceiling, zero OOM, verified exit and reclaimed memory at transitions.
+The following implementation checks bind.
+
+1. Require parity and A101 before the timed workloads. Compare no hook,
+   routed zero and a zero through the same active BF16 reconstruction,
+   FP32 addition, cast and split, with no zero shortcut. Compare carry,
+   normalized branch and logits at the event and next available step
+   exactly. Save all reached discrepancies before stopping. No alternate
+   kernel or relaxed tolerance after a miss.
+2. For both sites require correct sign and exact realized BF16 target,
+   nonzero movement of active carry and logits, independent norm readback,
+   exact inactive rows and no cross-request influence. Require fresh
+   caches, single versus mixed, repeated and reordered slot checks,
+   pooled prefills with live decode and retirement before slot reuse.
+   Use the same runner for zero and active. Verify role exemption, no
+   double firing and no sampled token following the terminal check.
+   Stop on any missing identity, stream, check or receipt.
+3. Retain §19.310 absolute and displacement comparisons including a
+   fixed token contrast and unresolved denominators as cross-engine
+   diagnostics only. Keep numerical consistency checks within HF
+   (prefill .02 and fixed next-token replay .05). No cross-engine
+   numerical veto or equivalence claim. Verify exact in-engine input
+   and pre-event prefix equality, full equality on absent events.
+4. Time bounded public batches at singleton and width 32, including
+   160 and 1,024 step loads. Separate forced scoring, the qualification
+   uniform tape and ordinary seeded sampling. Report actual steps and
+   seconds including prefill and routing. No artificial credit for EOS
+   or unused capacity. Verify log probability gathering against direct
+   logits. Use only timing, positions and alignment from synthetic free
+   outputs. No semantic inspection. Return all starts and timing failures.
+5. Hand off integer IDs only in transient CPU memory. Check independent
+   event detection and extraction at exact offsets in HF. No text
+   round-trip, persisted private IDs, trace hashes, per-token logits,
+   states, caches or exception dumps. Keep scalar receipts for phases,
+   parity, routing, interventions, timings, memory and replay. Discard
+   buffers on exit. Any integrity failure stops and preserves engineering
+   partials only. Require independent accounting, manifest verification,
+   Python 3.11 replay and confirmed deletion before interpretation.
+
+**Decision and limits.** At ≤$1.18/h estimate 1.20 runner hours
+plus .15 h external ($1.60). Stop at 1.50 h, watchdog at 2 h,
+host cleanup by 2.05 h, maximum 2.15 × $1.18 rounded up to $2.54.
+Keep the 1 GB upload ceiling, one create and automatic teardown.
+Measured free and forced costs inform §19.320 repricing separately.
+A pass supports only the tested plumbing. Poor throughput returns for
+review. No estimate here licenses outside rosters. Failure blocks this
+path and leaves both steering hypotheses open.
+
+| Review risk | Direction | Protection |
+|---|---|---|
+| A neutral arm bypasses arithmetic | Apparent steering | Exact active-path sham before throughput |
+| A public fixed sequence imposes timing | Overstates natural reach | Separate free routing and ephemeral replay. No reach inference |
+| Fast generation masks replay costs | Underprices later work | Report both rates. Preserve separate acquisition decision |
+
+**Fixed workload details.** `c2_public_core.fixtures` uses synthetic
+color strings. Event offsets 1, 3, 4094 and 2 (terminal), plus two
+no-event rows. Use token contrast 11 versus 12. Time width 1 × 160
+and width 32 × 160 and 1,024 maximum steps in each of forced, uniform
+and ordinary seeded modes. Report any early ends. A forced terminal
+flush accepts no later token. No scientific trajectories. The 20-minute
+autonomous pilot cannot run this proof. The December 18 read-only
+account checks found zero sandbox quota and usage without a bypass.
+The pilot remains disabled.
