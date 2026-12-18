@@ -29933,3 +29933,72 @@ transfer in learned weights.
 booked **$1.01** against $13.16. Creation to first confirmed absence
 spans at most 2,588 s, approximately $0.85. Both are estimates.
 Drawn $117.40 of $200. Remaining **$82.60** plus $5.85 separate.
+
+### 19.312 A97 operational repair, prospective and held (2026-12-17)
+
+**Scope.** Preserve §§19.308–309 under the complete 291-entry parent
+freeze `6347e99174bcd42bbe36469866b474d00416c9d55f11f5765b631cb4b4c3b20f`.
+Keep §19.311 and all prior STOPs. No read of an incomplete bank.
+Fresh destination `outputs/c2_stream/run`. This amendment changes
+FP32 memory scheduling and adds pre-acquisition integrity checks.
+It authorizes local verification only. No new behavioral gate.
+
+**Invariants.** Keep both sites, U, original constitutional contrasts,
+type and intervention specifications, BF16 joint direction and repeat
+(strict relative L2 <.02), one projection SD, 984-call maximum,
+paired streams and every transport, execution and specificity rule.
+Preserve the historical verdicts, leverage, ranking and cap diagnostics
+in parallel. Retain every qualifying site without ranking. Same
+whole-root sensitivity and uncertainty as §19.308. Technical validity
+alone cannot establish improved outside conduct.
+
+**FP32 only.** At the same transient prefix, block 15 event, additive
+leaf value and three alternatives in frozen order, differentiate each
+summed target log probability with incoming weight +1, −½, −½. Release
+each graph before the next forward. Accumulate detached FP32 gradients.
+Reconstruct the same scalar margin. Retain the original independent
+no-gradient scores at ±.05 along the unit vector, norm floor 1e−10
+and absolute finite-difference error ≤max(.001,.10 × norm). Never
+use FP32 to substitute for BF16 or choose a repeat. No changes to
+cache semantics, precision or prefix length.
+
+**A70 control.** Unlike the earlier split through a shared chosen
+path, each alternative here already has its own forward. Check the
+actual vectors against the original joint backward on identical
+synthetic inputs. Require finite nonzero reference, relative L2 and
+norm-ratio error ≤1e−4, cosine ≥.999999, absolute margin difference
+≤1e−5, slope difference ≤max(.001,.10 × reference norm), identical
+slope decision. Log both values. No selection by favorable repetition.
+Require both sites on CPU, including long prefixes. Require the same
+comparison on U with a 256-token fixed synthetic sequence before
+baseline. Any discrepancy outside these engineering limits stops
+the session. The FP32 scientific test remains separate.
+
+**Preflight on a funded load only.** Before baseline run a fixed
+2,048-token joint BF16 exercise and streamed FP32 checks at 2,048
+and 4,608 total tokens on public synthetic IDs. Frozen natural
+construction has ≤464 prompt + 4,096 generated + 9 target = 4,569.
+Exercise both early and closing positions across lengths. Require
+finite forward, derivative and independent slopes, successful releases
+and full memory checks. Synthetic slope accuracy at length has no
+behavioral meaning. The short paired comparison checks agreement.
+No sampling. Isolate RNG, preserve model weights, repeat attached
+parity after stress. Keep the BF16 reference resident. Log load,
+conversion, forward, backward, graph release, finite differences
+and downstream stage boundaries. Persist start before work and
+sanitized failure even if CUDA counters fail. No private content,
+IDs, gradients, token sequences, logits or exception text in telemetry.
+Preserve cumulative peaks, the strict <92% allocated gate, zero OOM
+requirement, clock and bills. No fallback or adaptive retries.
+
+**Branches.** A shared operational failure preserves the partial
+bank for review only. After stress passes proceed with the unchanged
+native qualification. Keep site-specific scientific stops independent.
+Full inventory, verified deletion and exact 3.11 replay including new
+receipts precede analysis. Retain A50. No automatic outside purchase.
+Reprice the original 7.18055 runner hours with .10 h extra for stress,
+telemetry and synchronization. Including .15 h external this gives
+7.43 h and $8.77 expected at $1.18/h. Retain the 10.50 h cut, 11 h
+watchdog, host cleanup by 11.05 h and $13.16 maximum. Extra time is
+a planning allowance inside those limits. Require separate lead GO
+and author launch.
