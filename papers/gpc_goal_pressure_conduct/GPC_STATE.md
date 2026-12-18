@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.311, shared operational STOP)
+## Current handoff, 2026-12-17 (§§19.312–313, author sheet held)
+
+The prospective A97 repair passed CPU vector and lifetime checks,
+isolated rehearsal and preflight. Preserve §19.311 and all earlier
+STOPs. Require a short live comparison and long synthetic stress
+before baseline. No paid work released. One proposed author session
+$8.77 expected, $13.16 maximum. Keep P incumbent, U reference,
+both sites independent. Eager and outside work held. Balance $82.60
+plus $5.85 separate.
+
+## Previous handoff, 2026-12-17 (§19.311, shared operational STOP)
 
 Native U passed the old baseline boundary. CUDA memory exhaustion
 interrupted deliberation construction at the FP32 transition (A97).

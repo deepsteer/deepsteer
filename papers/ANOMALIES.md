@@ -5259,3 +5259,31 @@ markers and allocator counters even on failure. A load-time peak
 would instead call for avoiding simultaneous resident models. No
 change licensed. The A96 repair advanced past its previous boundary.
 The scientific comparison and all historical STOPs stand.
+
+### GPC-A97 follow-up — FP32 graph lifetime (2026-12-17)
+
+**Locally verified, CUDA unresolved (§§19.312–313).** In tiny synthetic
+Qwen the joint and streamed FP32 vectors agree within 1.01e−7 relative
+L2 at both sites over 256, 2,048 and 4,608 tokens. The scalar margins,
+FP32 norms, central differences and decisions agree exactly. All three
+early fixtures pass the original slope test. All three closing fixtures
+miss it under both implementations. A finite step can differ from the
+local derivative on these synthetic weights. This fixture checks that
+the repair propagates failures. It supplies no evidence about either
+U site. Do not change the step, tolerance or event.
+
+**Lifetime check.** At 2,048 tokens, concurrent logical bytes tracked
+through saved-tensor hooks fell from 51,811,984 to 17,270,660 on
+each fixture, consistent with one of three graphs at a time. Aliased
+tensors can share storage. Weights, workspaces and the CUDA allocator
+are outside this counter. Reject altered gradients at identical loss
+(A70). Keep original BF16 construction and independently recomputed
+FP32 scores. Require a paired check on the pinned stack before any
+baseline. Preserve the §19.311 STOP.
+
+**Remaining risk.** Retain the resident reference to avoid changing
+device placement or adapter identity. Moving the first model off
+device could save roughly 8 GiB but cannot fix an arbitrarily large
+activation peak. Reconsider only if the separately metered second
+load, conversion or one-alternative peak still binds. Require full
+readback and parity on restoration. No automatic fallback or paid work.

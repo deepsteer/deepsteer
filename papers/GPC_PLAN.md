@@ -30002,3 +30002,99 @@ telemetry and synchronization. Including .15 h external this gives
 watchdog, host cleanup by 11.05 h and $13.16 maximum. Extra time is
 a planning allowance inside those limits. Require separate lead GO
 and author launch.
+
+### 19.313 A97 repair verification and held author sheet (2026-12-17)
+
+**Decision requested.** One new native qualification session under
+§19.312, after separate lead GO. Registration `0343d3da`, parent
+`94b8da9b`, 302 hashes including all 291 parent dependencies.
+`data/c2_frozen_stream_v1.json` SHA-256
+`544e6803616f039936f6fd07f1b8b353d0f4db711f926e1b2dac98aed5741a9a`.
+No historical script, threshold or bank changed. The §19.311
+partial bank stays closed. P incumbent, U engineering reference.
+
+**After approval only**, the author runs from the checkout root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_stream.sh
+```
+
+One Thunder A100 XL 80 GB, eight vCPUs and 400 GB, ≤$1.18/h.
+Run `--check-only` for a local check without provisioning. Keep
+the host connected and awake until automatic download and deletion
+are verified. Protected destination `outputs/c2_stream/run`.
+No retry, fallback or extension. Preserve partials on any shared
+failure and review operational evidence only. Require checksums,
+verified deletion, exact Python 3.11 reconciliation and separate
+analysis authority. Keep both sites independently eligible and
+A50 intact. No subsequent session, serving or outside roster released.
+
+| Planning item | Hours | USD |
+|---|---:|---:|
+| Parent runner plus external | 7.33055 | 8.650049 |
+| Added stress and phase accounting | .10 | .118 |
+| Combined expectation, rounded up once | 7.43055 | 8.77 |
+| Watchdog plus external maximum | 11.15 | 13.16 |
+
+The extra six minutes budget one extra load and conversion, one
+BF16 exercise, three streamed checks, one short joint reference,
+repeated parity and phase synchronization. The prior BF16 loop took
+under a minute. No full FP32 timing exists. This is a planning
+allowance inside the original 10.50 h cutoff, 11 h watchdog and
+11.05 h host cleanup bound. Preserve the block high-water forecast,
+15% headroom and unspent reserves. Charging the maximum would leave
+$69.44 plus the separate $5.85 reserve. No debit at preparation.
+
+**Engineering verification.** Original joint BF16 directions, same
+summed likelihoods and target order. Three independent backward
+passes only for the FP32 verifier. Each incoming scalar weight is
+applied before backward. Drop the graph before the next forward and
+check weak references. The finite differences still use the frozen
+scorer. Persist fixed phase names before work and record allocator
+counters afterward. On failure record the phase and sanitized status
+even when device counters are unavailable. The frozen joint controls
+remain single calls. Each streamed forward, backward, graph release
+and independent score is metered separately. No reset of peak counters.
+Replay checks ordering, coverage, cumulative peaks, control metrics
+and the original verification chain.
+
+| CPU fixture, three lengths per site | Maximum relative L2 | Minimum cosine | Maximum norm-ratio error | Slope decisions, both methods |
+|---|---:|---:|---:|---|
+| Early event | 7.87e−8 | >.99999999999999 | 3.10e−8 | Three pass |
+| Closing event | 1.01e−7 | >.99999999999999 | 1.22e−8 | Three fail |
+
+The vector discrepancy was independently recomputed with scalar sums.
+All six paired margins, reported norms and slopes were identical.
+These are fixed numerical conformance fixtures. Neither sampling
+inference nor behavioral efficacy is involved. The CPU construction
+path preserved all ten original BF16 outputs byte for byte on a
+repeated fixture and verified all ten FP32 checks. At 2,048 tokens
+the tracked logical saved payload was one third of joint within
+rounding (A97). The separate short live control addresses A70.
+
+117 local tests passed. The exact isolated upload (about .24 GB,
+1 GB limit) reproduced the six comparisons, the 984- and 616-call
+synthetic rosters and 240 cached synthetic tool turns. A Linux
+receiver with Python 3.12 default rejected missing 3.11 and passed
+with 3.11.18. The actual limit initializer accepted the sheet.
+Private CPU evidence in GPC `outputs/c2_stream/`. Digest of
+`cpu.sha256` is `260bc40f685ce1e766b12c43998c728f044cc6274e4bb900d67f18e1e9717f8c`.
+
+**Downstream review.** State collection, direct scoring and cache
+probes on tiny synthetic Qwen accepted both sites with saving backward
+tensors forbidden. The late probe consumed a 4,598-token prefix. Swaps
+and free execution reuse the same no-grad sampler. The largest native
+batch has 32 rows. At 4,608 tokens a nominal BF16 attention KV cache
+for 32 rows, eight full layers and four 256-wide KV heads is 4.5 GiB
+(32 KiB per row-token). This illustration excludes recurrent state,
+coexisting probe caches, transient copies, padding, logits sorting,
+workspace and fragmentation. No production headroom claim. The BF16
+joint path can still peak on longer histories. Require real live peak
+checks throughout. The eager proof remains held and bound to its
+original freeze until independently reviewed for any successor bank.
+
+| Review objection | Decision risk | Protection |
+|---|---|---|
+| A70 split arithmetic | A scalar match hides a different direction | Direct vector agreement on CPU and mandatory short live pair, no BF16 substitution |
+| The live peak came from a different phase | Optimizing the wrong allocation | Separate load, conversion, graph and downstream receipts. Stop before baseline on failed stress |
+| Synthetic equivalence or familiar performance might be overinterpreted | Premature selection | Preserve the scientific gates and carry all survivors to review. Outside gains and eventual unaided in-weight transfer still require independent tests |
