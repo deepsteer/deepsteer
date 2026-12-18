@@ -29824,3 +29824,57 @@ the site directories and the old winner are diagnostic. Use the new
 seal-bound top-level receipts and verified survivor list. Keep all
 survivors for separate review. No serving run, outside roster, adaptive
 policy, training or edit is released.
+
+### 19.310 Eager equivalence proof, local development only (2026-12-17)
+
+HF remains the reference for directions, gradients, pulses and qualification.
+The new modules have no launch path and no role in §19.309. Use public
+forced inputs only. No partial-bank inspection, private token recording,
+outside workflow integration, adaptive policy or experimental release.
+
+**Interface.** `c2_eager.Probe.pinned` checks the pinned eager V2 worker,
+unquantized BF16 Qwen snapshot, frozen U files, Wave B base/attached
+parity, sealed site doses and matched controls. Bind `Case.public` to
+worker request IDs using the original template, role rule and independent
+native event offsets. Supply live parity rows in the frozen reference
+order. Disable async scheduling, speculation, shared prefixes and cache
+transfer. Scope `Probe.forward(input_batch)` around the single raw
+[model call](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/worker/gpu/model_runner.py#L1989-L2008)
+after LoRA activation. Compare every consumed position and token, worker
+slot and adapter. Use the real packed spans even in mixed prefill and
+decode. Abort on replay, cancellation, preemption, missed pulses or
+incomplete coverage. A final sampled event still needs a consumed step
+to validate its effect. Retire each complete replay before slot reuse.
+Keep event detection separate from application for future policies.
+
+**Comparison.** For each controlled event replay HF and eager zero and
+active on fresh caches. Use the signed FP32 dose after the BF16 sum at
+block 15. Split back into target plus zero on selected rows only. Observe
+both outputs of the next norm. Align residuals by packed position and raw
+next logits by request. Use `c2_eager_compare.native_step` and `compare`
+per row. Check §19.307's .02 residual and .05 logit limits and .05 relative
+intervention-delta error, including a fixed informative log-odds contrast.
+Return delta norm ratios and cosines. An unresolved reference cannot
+establish fidelity. Preserve exact within-engine zero identity and untreated
+rows. Use both signs, half dose, factual and matched random controls.
+These are engineering checks for a proposed proof. Live probes, token
+contrasts and any session gates still require prospective registration.
+
+**Evidence and limits.** Fifteen CPU tests cover synthetic V2 batches,
+including reordered slots, mixed spans, terminal events, wrong adapters,
+missing hooks, cancellation of BF16 summands and silent intervention loss.
+A separate tiny Qwen CPU test exercises native cached pulses and readback.
+The parity self-check rejected base presented as U. Local checks leave
+three risks open. Eager kernels can change numerical effects. A worker
+can have different live weights or cache state despite correct metadata.
+Proof instrumentation synchronizes the device and cannot price serving.
+Require actual readback and parity, singleton versus mixed fresh-cache and
+slot-reuse checks, no-hook versus zero, matched pre-event histories, sampled
+transport and safety, then measured end-to-end throughput before pricing
+outside rosters. Defer worker integration pending surviving candidates.
+
+Retain §19.307's provisional separate proof allowance ($1.60 expected,
+$2.54 maximum, held). Carry both survivors through review without familiar
+ranking. Scheduling discovery precedes an independent guarded comparison
+with BI retention. Both workflows are development evaluations. Require
+untouched confirmation and eventual unaided in-weight transfer.

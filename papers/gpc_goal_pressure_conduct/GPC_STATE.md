@@ -2,7 +2,7 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.308–309, native launch held)
+## Current handoff, 2026-12-17 (§§19.308–310, native launch held)
 
 The two-site HF qualification is registered and locally rehearsed.
 Only technical validity, calibrated transport and all-start execution
@@ -10,6 +10,9 @@ safety govern each site. Retain every survivor for serving validation
 review. Familiar efficacy and ranking are diagnostic. Historical
 STOPs and the closed partial bank stand. Separate lead GO and author
 launch required, $8.66 expected, $13.16 maximum. No paid work.
+The eager proof has local fixtures only. No live equivalence claim.
+Await native viability before worker integration. Reprice discovery on
+measured serving throughput. No outside roster frozen.
 P incumbent, U reference. $83.61 plus separate $5.85 reserve.
 
 ## Previous handoff, 2026-12-17 (§19.307, review only)
