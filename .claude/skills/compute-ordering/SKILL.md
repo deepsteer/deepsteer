@@ -25,8 +25,62 @@ riders sharing loads or infrastructure. Never add work to fill time. Stop for a
 human decision when an earlier result could change whether later work is warranted.
 Preserve separate registrations, checkpoints, artifact banks, integrity checks and
 failure handling. Quote included work, expected duration, watchdog and maximum cost.
-Verify unattended execution, download and teardown. Only the author launches.
-Batching grants no additional authorization.
+Verify unattended execution, download and teardown. The author launches all
+experiments, retries and top-ups. Batching grants no additional authorization.
+
+## GPC Thunder engineering pilot (2026-12-18, held for review)
+
+This is the sole prospective exception to author launch. Keep it inactive
+until the author reviews the implementation and the controls below are verified.
+The current `tnr` launcher is ineligible. A shell trap, a process timeout
+and a post-create estimate cannot independently bound billing after host loss.
+
+- **Scope.** Autonomous engineering checks only, using public or synthetic
+  inputs. Eligible work covers fixtures, CUDA compatibility, memory, numerical
+  reproducibility, adapter parity, intervention implementation, cache isolation
+  and throughput. No experimental acquisition, behavioral evaluation, training,
+  scientific retries, extensions or splitting longer work into pilot sessions.
+  All existing scientific releases and holds stand.
+- **Before create.** Rehearse the exact payload and failure paths locally.
+  Bind a unique attempt to the commit, code, stack, input and command digests,
+  expected checks, stop rules and saved receipts. Keep CI and integrity gates.
+  A failed check requires a documented correction, new identity linked to the
+  failure and renewed rehearsal. No automatic retries, fallback or reuse.
+- **Budget.** One Thunder A100 XL, one active allocation at a time. Lock the
+  shared pilot ledger and verify a fresh, complete empty provider inventory.
+  Serialize creates across launchers, including author sessions. Before the
+  single create request, durably reserve the all-in upper quote against both
+  **$1.25/session** and **$5 cumulative** inside GPC funds. Include open
+  reservations, failures, minimums, rounding,
+  setup, transfer, shutdown, expiry grace and fees. No separate reserve or top-up.
+  Reject missing, stale or ambiguous state, price or capacity. One authoritative
+  append-only ledger across checkouts starts at $0 spent, $0 pending, $5 left.
+  Never initialize a missing ledger during launch.
+- **Two independent limits.** Enforce at most **1,200 seconds total active
+  testing** with a remote process-group deadline. Require an independent
+  provider-enforced lifetime or equivalent fail-safe at creation covering
+  host/network loss. Price its full billable lifetime plus any uncovered
+  overhead before create. Independently recompute cost from provider rates.
+  Check rate, resources, immutable ID, expiry and time left for teardown
+  before testing. A host watchdog starts before create and requests
+  deletion early enough to include teardown. No keep-alive or renewal.
+- **Close every attempt.** On success, failure or interruption terminate only
+  the owned resource. Never wait past cleanup for artifacts. Verify terminal
+  state by immutable ID and a separate successful inventory. Errors are never
+  absence. Record timing, checksums, termination evidence, charge, cumulative
+  total and remaining balances. Reconcile to provider records before releasing
+  reservations. On uncertain creation, deletion or spend, **suspend autonomous
+  launches immediately**, retain the liability, notify the author and resolve
+  before resuming. Never retry an ambiguous create.
+
+**Enforcement review, 2026-12-18.** [Thunder pricing](https://www.thundercompute.com/pricing)
+distinguishes persistent instances from [expiring sandboxes](https://www.thundercompute.com/docs/sandboxes/sandbox).
+Only the latter document a provider deadline surviving a client crash, starting
+at readiness. No approved backend yet. Verify account access, pre-create upper
+pricing, billable startup and grace, hardware, expiry and deletion semantics
+before enabling a path. Rehearse host loss, stale inventory, concurrent claims,
+lost create replies, hung tests/downloads, deletion errors and exhausted funds
+with mocks. Existing author launchers and scientific freezes stay unchanged.
 
 ## The ordering algorithm
 

@@ -261,14 +261,15 @@ context. This recreates it mechanically, every time.
 
 ## Hard gates
 
-**GPU sessions (author, 2026-12-13).** Even with spend GO, Codex prepares, registers,
-checks locally and hands over the command. Only the author launches or retries, including
-top-ups. For steering, apply the ~8 h batching rule in `compute-ordering`.
+**GPU sessions (2026-12-18).** Even with spend GO, prepare, register, check locally
+and hand off launches, retries and top-ups to the author. Follow `compute-ordering`
+for ~8 h steering batches and the sole exception, the GPC Thunder engineering
+pilot (held for review).
 
-**Pod-boundary (no GPU session without):** power table (MDE at candidate n from *measured*
-variance — power is computed, not guessed); both branches and their decision implications
-preregistered; an explicit bail condition (screen → gate → proceed/bank); per-unit artifact
-save list; dependency check (data the session needs exists and is committed).
+**Pod boundary.** Require a power table (MDE by n from measured variance)
+or explicit pass/fail checks for the engineering pilot alone. Preregister
+both branches, their decisions, a bail condition and per-unit artifact list.
+Verify dependencies exist and are committed.
 For filtered training uploads, rehearse the exact filtered tree in isolation through
 the actual loader and synthetic training path. Block imports and file access from the
 original checkout. Repeat after changes to filters, inputs or executable code (GPC-A83).
