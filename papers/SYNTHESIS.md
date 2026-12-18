@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.315, local instrumentation.** Tiny Qwen
+preserved the frozen probe outputs across both sites, formats
+and precisions. Synthetic faults localized to individual checks.
+Padding also changed untreated BF16 outputs. The cause of A98
+and both U qualifications remain open. A live operational failure
+would stop for review. Success would permit the unchanged test
+only within an approved session.
+
 **2026-12-17, §19.314, operational STOP.** Streaming carried U
 through the previous FP32 memory boundary. The first live story
 probe stopped before a technical decision (GPC-A98). Preserve

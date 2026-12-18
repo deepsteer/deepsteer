@@ -5359,3 +5359,21 @@ from this BF16 exercise. No inference about natural data, the probe
 exception or prior verdicts follows. Keep the first fixed checks.
 Revisit if repeatability affects a future registered decision.
 No search for a favorable repeat or independent diagnostic session.
+
+**GPC-A98 prospective follow-up, 2026-12-17 (§19.315).** Localized
+the prospective probe failures on CPU. The historical assertion
+remains unknown. On fixed tiny random Qwen, all four same-shape
+untreated repeats were exact in each of eight runs. In BF16, adding
+three left pads changed untreated logits by .63–1.15% relative L2
+and treated logits by .59–.91%. A change in the input shape can
+therefore matter without an intervention. These are deterministic
+fixture checks, not estimates on U. Neither this difference nor A99
+identifies the failing A100 operation. Check identically shaped
+untreated repeats and the absolute scale of each residual on the
+next approved load. Keep exact isolation and every old threshold.
+
+The first rehearsal's 32-dimensional model could not supply 52
+singular values for 52 story rows. The fixture now uses width 64
+for the roster including the 64 tool rows. Width 2,560 satisfies
+the assumption on U. No production geometry, input or decision
+changed. The live check remains open. No affected historical verdict.

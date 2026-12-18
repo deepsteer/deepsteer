@@ -30153,3 +30153,127 @@ by 06:44:04 and 06:44:25 UTC December 18.
 booked **$1.03** against $13.16. Creation to first confirmed absence
 ≤2,713 s gives about $0.89. Both are estimates. Drawn $118.43 of $200.
 Remaining **$81.57** plus $5.85 separate.
+
+### 19.315 A98 localization and proposed early production check (2026-12-17)
+
+**Decision requested.** Prepare a single author session with a short
+operational check on the same U load before baseline. This is a proposal,
+not a freeze or a release. Keep §§19.299, 302, 306, 311 and 314 intact.
+A98 cannot be diagnosed retrospectively from the phase and exception
+class. The partial banks stayed closed. A99 remains a distinct warning.
+
+**Local repair.** The prospective call site inside each existing
+`probe_story` and `probe_tool` phase is
+`c2_probe_a98.story_or_tool(run, site, key, rows, v["full"])`.
+Use the same first usable trace, opening, layer, dose, hook functions,
+greedy replay token and legacy output. Keep the frozen launchers and
+model implementations unchanged. The new journal accompanies each
+probe inside the site seal. Reconcile it against the legacy summary
+with `verify` and retain the independent native replay. A production
+successor must wire both calls and bind their hashes before release.
+
+Begin markers precede selection, individual forwards, control paths,
+comparisons and exclusive write. Flush and sync each marker. Only
+fixed names, statuses, failure codes and scalars persist. No prompt,
+token, prefix hash, vector, logits or exception text. Record the
+absolute L2 discrepancy, unfloored reference norm, original relative
+L2 with denominator floor 1e-12 and exact equality separately. Record
+all operands' comparisons in each compound check before enforcement.
+Retain exact zero logits, unchanged mixed hidden state and logits,
+nonzero active influence and exact cached zero. Preserve ≤.02 on all
+six prefill comparisons and ≤.05 on next-step and event replay. The
+BF16 derivative repeat remains strictly <.02 on construction.
+
+**Diagnostic interpretation.** First ask which operation or predicate
+failed. Compare identical fresh untreated repeats for cached and
+uncached prefill, mixed control and cached step. Contrast untreated
+padding, cache mode, one-token decode and event replay with the
+corresponding active discrepancy. For delta errors inspect the
+absolute untreated scale beside the intervention reference norm.
+A small denominator can amplify drift. An untreated repeat failure
+weakens attribution to the hook. A repeat match cannot rule out
+intermittent variation. No subtraction, normalization change, tolerance
+credit, favorable repeat or exemption from exact isolation. Nonfinite
+or incomplete evidence stops for integrity.
+
+**Verification.** A checkout-denied 0.24 GB filtered copy on CPU,
+Python 3.11.14, Torch 2.13.0, Transformers 5.17.0, PEFT 0.21.2.
+All 302 parent hashes matched. The eight original and instrumented
+probe receipts agreed exactly on tiny random HF Qwen with the pinned
+vocabulary and 32-layer ordering. Crossed FP32 and BF16, story and
+tool, deliberation and pre-action. Prefix lengths 466 / 4,555 and
+427 / 4,516. Matched inactive rows stayed identical across a cached
+pulse and its following step. See GPC-A98 for the untreated padding
+comparison. CPU reference kernels and small widths cannot establish
+production parity.
+
+The separate synthetic sampler run executed 984 native calls through
+all batch sizes, 84 mixed pulses, actual state extraction, donor and
+matched random swaps, every dose arm, direct scores, repeated tools
+and stopping. Independent turn counts agreed at 936 + 24 + 24.
+It used compressed IDs, forced synthetic choices, a simulated tool
+ledger and simulated CUDA accounting. Invoked downstream methods
+regardless of synthetic transport results for code coverage only.
+The parent 984/616 replays, 240 tool calls and A97 gradient checks
+also ran. All 155 local tests passed including 38 new regressions
+with faults in all 15 comparisons, one-ULP isolation leaks, altered
+forward tensors, lost pulses, terminal events and damaged receipts.
+Private local evidence in GPC `outputs/c2_a98/isol1`, manifest
+`local.sha256` digest
+`5e8c6fb6680f7ca05e9b9ee70f3812e1b5d60f1f1095824f5384444a35b24a97`.
+
+**Proposed production order.** After pinned stack, sandbox, attached U
+parity and §19.312 stress, before the final parity check and baseline,
+exercise both events in each format. Freeze the first story and tool
+prompts, artificial content, punctuation and close, early and near-cap
+lengths, detector offsets and a label-free test dose before purchase.
+Use the same synthetic construction as the offline profiles, a signed
+linear ramp normalized to one coordinate RMS of the local pre-add
+residual. Use only deterministic inputs, fresh caches and no subject
+samples. Check mixed cached routing through the next token with the
+same inactive row, including left padding. Verify every original
+probe check on each fixture, both journals and summaries, unchanged
+parameter versions, RNG and parity. Keep phase and allocator receipts.
+The test dose never enters scientific construction or outcome analysis.
+
+A shared integrity failure stops the session immediately and leaves
+the reached receipts for operational review. No fallback or repeated
+attempt. If the registered engineering checks all pass, proceed on the
+same load, without a discretionary decision, **only if the lead has
+approved the entire session**. Require the real four probes again
+where reached, using the actual constructed directions and generated
+events. Preserve all site stops, 248 common plus 368 calls per site,
+all-start accounting, §19.308 decision rules, sensitivity, positive
+controls and historical diagnostics. No new efficacy gate or power
+claim. Require checksums, teardown and exact Python 3.11 reconciliation.
+Retain all qualifying sites for separate review toward costly outside
+testing. P remains incumbent, U reference. Deployment still requires
+independently verified unaided transfer.
+
+**Quote, planning only.** At ≤$1.18/h on one Thunder A100 XL, eight
+vCPUs and 400 GB, allow .05 h for four early probes, checks, additional
+control forwards in the natural probes and durable logging. This is
+a budget of 180 s, or 22.5 s per probe across eight calls. The 1.497 s
+interrupted probe gives no complete throughput estimate. Reuse the
+existing block forecast, allocator ceiling, 15% headroom, automatic
+download, teardown and .15 h external allowance. Budget about half
+a day for integration, filtered rehearsal and freeze after approval.
+
+| Option | Expected billed h | Cut / watchdog h | Expected / maximum USD |
+|---|---:|---:|---:|
+| One session including validation | 7.48055 | 10.50 / 11 | 8.83 / 13.16 |
+| Separate validation only | .80 | 1 / 1.50 | .95 / 1.95 |
+
+Combined time is 7.18055 + .10 stress + .05 checks + .15 external.
+The extra three minutes cost $0.059. Standalone validation budgets
+.50 setup + .10 stress + .05 checks + .15 external. Its maximum
+includes 1.65 billed hours. Splitting adds a second setup, stress and
+author handoff on success, with no scientific choice between phases.
+The combined maximum is 11.15 × $1.18 rounded up. Host cleanup remains
+at 11.05 h. No new debit. $81.57 available plus $5.85 separate.
+
+| Review objection | Decision protection |
+|---|---|
+| A synthetic pass might miss a weak natural effect or different GPU kernels | Recheck actual event, dose and precision on U. CPU agreement licenses no behavioral inference |
+| Extra measurements could conceal a failed route | Fresh untreated caches, fixed first comparisons and unaltered thresholds. Reject inconsistent receipts |
+| A synthetic failure could veto a useful candidate | It stops shared operations for review only. Neither candidate receives a scientific verdict |

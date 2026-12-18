@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.314, shared operational STOP)
+## Current handoff, 2026-12-17 (§19.315, A98 CPU repair)
+
+Prospective probe journal, exact comparisons, injected faults and
+full synthetic native roster checked. Historical cause unresolved.
+Keep all partial banks closed and A99 independent. Recommend early
+validation of both sites on one U load before baseline. Integration,
+registration, freeze and author launch held. $8.83 expected, $13.16
+maximum if combined. No spend. P incumbent, U reference, $81.57
+plus $5.85 separate.
+
+## Previous handoff, 2026-12-17 (§19.314, shared operational STOP)
 
 The streamed verifier cleared the A97 boundary. Deliberation stopped
 inside the first story probe with ValueError (A98). Pre-action
