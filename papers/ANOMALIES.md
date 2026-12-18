@@ -5523,3 +5523,13 @@ the frozen active-path zero. All four carries matched exactly.
 This makes a failed live comparison plausible. Neither the installed
 wheel's dispatch nor U's normalized output was observed. Keep the
 original A101 gate and historical decisions. No retrospective change.
+
+**GPC-A101 follow-up, 2026-12-18, §§19.326–327.** Retaining the FP32
+remainder restored the exact zero-dose sum and every normalized
+coordinate on the same CPU fixture. Where active doses change the
+rounding interval, the new split clips to its nearest allowed BF16
+remainder. An independent integer reference agreed at the boundaries
+of every finite BF16 target in both directions. This resolves the
+synthetic discrepancy. A101 remains open on the installed worker.
+Keep exact zero comparisons through the next available step and
+the §19.323 STOP. No prior scientific verdict used the new split.

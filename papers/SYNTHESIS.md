@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.326–327, local engineering check.** A split
+residual can preserve the exact zero-dose FP32 sum and still realize
+the requested BF16 carry on active doses in the CPU fixtures. The
+old zero changed 2,060 of 10,240 normalized coordinates, the new
+zero changed none. The live worker must still establish normalization,
+logit equality and request isolation. No behavioral evidence added.
+
 **2026-12-18, §§19.324–325, engineering review.** The corrected
 supervisor distinguishes stable recovery from one passing sample
 under simulated telemetry. The pinned eager fallback formula exposes

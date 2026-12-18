@@ -31306,3 +31306,68 @@ proof. A pass licenses review only. Retain §19.319 as a separate option.
 one A100 XL, $1.18/h limit, $2.54 maximum, 90-minute cutoff and
 120-minute watchdog. No autonomous pilot. Do not launch the held
 `run_r1` or reuse a bank.
+
+### 19.327 Residual correction launch sheet (2026-12-18, held)
+
+**Decision requested.** One author launch of the public engineering
+proof after approval. Keep the previous command held. Use only
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_residual.sh
+```
+
+**Binding.** §19.326 at `98fea019`. SHA-256 of
+`data/c2_frozen_residual_v1.json` is
+`a58fbaaa06bca8069b112385e4bb59b3ec8d3f0857f91ce05b973558272b4a49`.
+355 files, including the 342 rechecked dependencies, the previous
+freeze and 12 new implementation and test files. Exclusive
+`outputs/c2_public/run_r2`. Replaying both prior engineering receipt
+checks reproduced the original records byte for byte.
+
+**Independent CPU checks.** The reference enumerates exact adjacent
+gaps in units of 2⁻¹³³ and searches an ordered integer table. The
+operator uses exponent and parity bits. Two signs × 255 finite
+exponents × 128 fractions gave 65,280 targets, including signed zeros.
+Both directions and four inputs per direction gave 522,240 agreements.
+The reference counted 64,766 accepted and 64,768 excluded representable
+ties. The remaining 1,026 directions have gaps of one minimum unit.
+All 261,120 zero-dose coordinates across four cancellation and scale
+cases restored the original FP32 sums and BF16 carries.
+
+At width 2,560, the old zero changed 2,060 normalized coordinates
+(511 + 536 + 521 + 492) despite exact carry. The new zero changed
+0/10,240. Full, half, reverse, random and fact doses clipped 868,
+898, 877, 879 and 859 coordinates respectively, preserving 34,019
+of 38,400 remainders unchanged. Every clipped remainder retained
+the target and the next value toward the original would lose it.
+These are deterministic fixture counts. No efficacy inference.
+
+**Rehearsal.** 85 focused tests passed under the CI marker filter,
+64 under the Python 3.11 worker filter. The 0.24 GB staged tree
+ran with access to the original checkout denied. It passed packed
+callbacks with FP32 normalization, 399 mock starts, 134 replay rows,
+three sets of 38,048 mock steps, 496 adapter slices, a late event,
+tiny HF replay and all three CPU worker handoffs. Simulated telemetry
+required four samples per worker. The offline Linux receiver selected
+3.11 with a 3.12 default and stopped with 3.11 absent. The no-launch
+preflight passed.
+
+**Review.** Carry equality can conceal normalization error. Require
+both normalized references, exact sham comparisons and aligned logits
+on the installed worker. A correct carry could also hide unnecessary
+clipping. Check packed readback and reject a discarded compatible
+remainder or any closer admissible value. Mock callbacks cannot
+demonstrate real CUDA dispatch, memory reclamation or speed. Retain
+A102, all nine live workloads, isolation and independent accounting
+before using a rate. All scientific gates and prior STOPs stand.
+
+**Budget and exit.** One standard A100 XL at ≤$1.18/h. Allow 81 minutes
+including external overhead ($1.60 planning estimate, no measured
+serving rate). Retain the 90-minute runner cutoff, 120-minute watchdog,
+123-minute host trigger and $2.54 maximum including six further
+minutes for teardown. With the prior $0.31 booking the line maximum
+is $2.85. Keep the host awake until download, checksums and deletion
+are verified. Reconcile a complete bank with Python 3.11 and
+`scripts/c2_residual_audit.py`. Preserve partials for engineering
+diagnosis only. A pass returns for review. No retry, extension,
+autonomous launch, scientific acquisition or follow-on released.

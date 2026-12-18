@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.324–325, held)
+## Current handoff, 2026-12-18 (§§19.326–327, held)
+
+The A101 correction passed exhaustive CPU boundary checks and the
+isolated public rehearsal. Request review of one author launch into
+`run_r2` with A102 stable release. Keep `run_r1` held and preserve
+§19.323. Actual wheel equality and throughput are open. No paid
+work or autonomy released. P incumbent, U reference. $80.92 plus
+$5.85 separate. Retain §19.319 as the fallback.
+
+## Previous handoff, 2026-12-18 (§§19.324–325, held)
 
 The A102 supervisor preserves the first observation, exit code and a
 bounded series requiring two consecutive holder-free readings at ≥95%.
