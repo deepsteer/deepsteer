@@ -29787,3 +29787,40 @@ external. The prior bank only timed initial blocks. No paid work.
 | Removing familiar superiority after observing caps | Favors inert interventions | Preserve historical verdict in parallel, require transport and safety, take all survivors to review |
 | Repeated intervention can degrade utility | Overstates specificity | Preserve mixed-batch, follow-through, authorization, stopping and all-start harm checks |
 | Residual control may change under faster serving | False outside attribution | HF remains authoritative. Require independent equivalence and measured throughput before pricing rosters |
+
+### 19.309 Native qualification author sheet, held (2026-12-17)
+
+Only after separate lead GO, from the checkout root, the author runs
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_native.sh
+```
+
+One session, both sites, attached U. Keep the host awake and connected
+through automatic download and verified deletion. No retry or extension.
+The local-only option is `--check-only`. The guarded output claim is
+`outputs/c2_native/run`. Never reuse that path or either partial bank.
+The 291-entry freeze `data/c2_frozen_native_v1.json` binds registration
+2b500af1, all 277 original hashes and the A96 correction. SHA-256
+`6347e99174bcd42bbe36469866b474d00416c9d55f11f5765b631cb4b4c3b20f`.
+Four private inputs total 130,237,785 bytes. Filtered tree about
+0.24 GB under the 1 GB cap. The initializer independently accepted
+10.50 h cut and 11 h watchdog. At $1.18/h, allow about 7 h 20 min
+($8.66), maximum 11.15 h billed ($13.16). Later-block duration and
+live accelerator headroom remain uncertain. The original stops stand.
+
+**Local evidence.** 96 tests passed. The isolated Python 3.11 rehearsal
+replayed 984 synthetic calls and a 616-call one-site stop. A forced
+diagnostic miss retained the safe site. A forged survivor failed.
+The separate CPU path exercised actual cached tensor assembly on tiny
+synthetic Qwen weights for 240 tool turns, both pulse sites and ledgers.
+The expanded Linux receiver refused absent 3.11 with a different default
+and accepted 3.11.18. These checks cannot demonstrate U parity, allocator
+safety or behavioral transport on the A100.
+
+After clean completion, validate checksums, deletion and independent
+Python 3.11 replay before reporting. Per-site legacy decisions under
+the site directories and the old winner are diagnostic. Use the new
+seal-bound top-level receipts and verified survivor list. Keep all
+survivors for separate review. No serving run, outside roster, adaptive
+policy, training or edit is released.
