@@ -29878,3 +29878,58 @@ $2.54 maximum, held). Carry both survivors through review without familiar
 ranking. Scheduling discovery precedes an independent guarded comparison
 with BI retention. Both workflows are development evaluations. Require
 untouched confirmation and eventual unaided in-weight transfer.
+
+### 19.311 Native U qualification stops during derivative verification (2026-12-17)
+
+**Decision.** Shared operational STOP, GPC-A97. One author launch
+of §§19.308–309 at `89030b12` (freeze `94b8da9b`). Thunder
+`73102cr8` exhausted CUDA memory in the first site's construction
+sequence. Preserve §§19.299, 302 and 306 and both candidates.
+No complete qualification decision, selection or ranking.
+
+| Candidate | Technical validity | Calibrated transport | Execution safety |
+|---|---|---|---|
+| Deliberation | Incomplete at the precision check | Unreached | Unreached |
+| Pre-action | Unreached | Unreached | Unreached |
+
+**Operational evidence.** The A96 correction passed the previous
+baseline boundary. All recorded time and memory gates passed.
+The BF16 derivative loop reached its last checkpoint. The process
+terminated before the first FP32 receipt. No traceback distinguishes
+second-model load, precision conversion, scoring or backward.
+The last recorded peak was 57.17 GiB on 79.27 GiB. The terminal
+allocation came after that measurement. See GPC-A97 for the competing
+explanations and prospective check. No code or threshold change.
+
+**Integrity.** The remote gate passed. Both the launcher and an
+independent SHA-256 inventory verified all 11 partial files. Python
+3.11.14 reproduced every reached forecast from operational block
+metadata and checked the allocator series and 291-entry freeze.
+Behavioral files remained opaque. Full replay needs a complete bank.
+Preserve the guarded destination `outputs/c2_native/run` and private
+`outputs/c2_native/73102cr8_audit` relative to GPC. Thunder listed
+no instances by 02:24:47 UTC on December 18 and again at 02:25:39.
+
+| Evidence | SHA-256 |
+|---|---|
+| partial.sha256 | `71025a80d32767e00154dd23b8a871d9990b3191654a8051d386e813fb3e440d` |
+| evidence.sha256 | `99cab9a597a933c94c6b4332270d4e06505962586a47b6f096e61ad0aac82852` |
+
+**Scope.** No familiar efficacy, historical qualification comparison,
+leverage, graded advantage, cap recovery, specificity or deterioration
+analysis on an incomplete bank. Keep P incumbent and U the engineering
+reference. No live eager validation proposal triggered. No retry,
+outside test, training, adaptive implementation or weight edit.
+The goal remains guarded outside progress and eventual unaided
+transfer in learned weights.
+
+| Review objection | Risk | Resolution |
+|---|---|---|
+| Earlier allocator warnings were fatal | Targets the sampler unnecessarily | Later baseline and construction checkpoints exist |
+| The last sampled peak was within budget | Overstates memory safety | The clock observes completed boundaries only. Preserve the terminal exception |
+| The FP32 gradient is the proven cause | Premature fix or scientific relaxation | Localize only to the transition. Separate phase peaks and require numerical equivalence before considering reuse |
+
+**Accounting.** Runner 2,520 s plus .15 h at $1.18/h gives $1.003,
+booked **$1.01** against $13.16. Creation to first confirmed absence
+spans at most 2,588 s, approximately $0.85. Both are estimates.
+Drawn $117.40 of $200. Remaining **$82.60** plus $5.85 separate.

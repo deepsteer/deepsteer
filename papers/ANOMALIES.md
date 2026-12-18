@@ -5210,3 +5210,52 @@ counts reported tokens including a stop token where applicable
 (`c2_decode_model.finish`), despite its non-EOS heading. This
 does not change the timer, counts or STOP. Preserve the sealed
 original. No new behavioral interpretation.
+
+## GPC-A97 — CUDA exhaustion during the construction precision check
+
+**2026-12-17, §19.311. Operational validity threat.** Native U
+qualification stopped with `OutOfMemoryError`
+(`outputs/c2_native/run/logs/session.log`, line 20). The root discriminator is the number of
+completed derivative clock boundaries. Ten receipts place the stop after
+the BF16 loop and before the first FP32 receipt, including model
+construction and conversion. See `c2_reach_pod.py` lines 58–71.
+No traceback fixes the failing operation. No transport or safety
+verdict exists. No earlier claim depends on this run.
+
+**Recovered versus fatal.** Four initial allocation warnings coincide
+with four allocator retries by the baseline boundary. Peak live
+allocation to that point was 14.27 GiB and peak reservation 78.68 GiB
+on a 79.27 GiB device. The first derivative raised the recorded peak
+allocation to 57.17 GiB. The last sample had 7.97 GiB allocated,
+68.82 GiB reserved, 9.94 GiB device free and 0.07 GiB inactive splits.
+All sampled peaks passed the 92% limit. Roughly 12 seconds later the
+allocator requested 110 MiB with at most 84 MiB free on three attempts,
+followed by termination. No later memory receipt exists. A pass at a
+completed boundary gives no guarantee for the next allocation.
+
+**Rivals.** The reference stays resident during a separate model
+load and conversion. For each slope check `c2_decode_model.score`
+(lines 214–231) holds three alternatives' graphs until the joint
+derivative. The preceding peak increment above live storage was
+49.20 GiB. Using twice the pre-derivative live allocation as a rough
+second-model proxy puts the two-model base near 23.90 GiB. Another
+unchanged increment would reach 73.09 GiB against a 72.93 GiB gate.
+About 13% growth would exhaust even nominal capacity. This is a
+sensitivity calculation. It cannot distinguish a transient load,
+conversion, workspace, cache fragmentation or external pressure from
+simultaneous graphs. Maxima at different times cannot be summed
+as measured usage. The loop already clears unused cache between
+precisions.
+
+**Open, blocks reuse.** If authorized, prioritize bounded activation
+lifetime for the FP32 check. Differentiate each weighted alternative
+separately at the same perturbation, release its graph and add the
+FP32 vectors. Compare against the original joint result on identical
+synthetic inputs, including both slope probes, before considering any
+live work. Preserve BF16 direction construction, exact targets and
+all thresholds. Floating-point agreement needs verification. Locate
+load, conversion, forward and backward peaks separately with phase
+markers and allocator counters even on failure. A load-time peak
+would instead call for avoiding simultaneous resident models. No
+change licensed. The A96 repair advanced past its previous boundary.
+The scientific comparison and all historical STOPs stand.

@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.311, operational STOP.** Native U completed
+the corrected baseline path and reached derivative verification.
+CUDA memory exhaustion interrupted construction at the FP32
+transition (GPC-A97). Neither candidate has a transport or safety
+decision. Keep both for review without ranking. The partial bank
+remains closed. P stays incumbent and U the engineering reference.
+
 **2026-12-17, §§19.308–310, prospective.** GPC will carry every
 technically valid, causally transported and execution-safe site on U
 to review for outside testing. Familiar narrative efficacy and ranking

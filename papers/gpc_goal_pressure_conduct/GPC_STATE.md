@@ -2,7 +2,19 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.308–310, native launch held)
+## Current handoff, 2026-12-17 (§19.311, shared operational STOP)
+
+Native U passed the old baseline boundary. CUDA memory exhaustion
+interrupted deliberation construction at the FP32 transition (A97).
+Pre-action unreached. Neither site has a transport or safety decision.
+All partial checksums and reached clock receipts verified, Thunder
+deleted. Keep the incomplete bank closed. No behavioral diagnostics,
+live serving validation, retry or further work released. Consider
+local FP32 memory repair review while retaining all checks. P incumbent,
+U reference. $82.60 plus $5.85 separate. Private operational audit in
+`outputs/c2_native/73102cr8_audit/`.
+
+## Previous handoff, 2026-12-17 (§§19.308–310, native launch held)
 
 The two-site HF qualification is registered and locally rehearsed.
 Only technical validity, calibrated transport and all-start execution
