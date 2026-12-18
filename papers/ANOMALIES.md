@@ -5533,3 +5533,37 @@ of every finite BF16 target in both directions. This resolves the
 synthetic discrepancy. A101 remains open on the installed worker.
 Keep exact zero comparisons through the next available step and
 the §19.323 STOP. No prior scientific verdict used the new split.
+
+## GPC-A103 — The pinned batch-invariance mode rejects Qwen's GDN backend
+
+**2026-12-18, §19.328, open operational failure.** After the HF worker
+exited cleanly and both memory checks passed, the serve child raised
+`RuntimeError` inside `LLMEngine.from_engine_args` at
+`c2_public_run.py:47`. See `outputs/c2_public/run_r2/serve_failure.json`.
+The outer `ValueError` records a failed worker exit. There is no
+serve allocation measurement. The privacy filter retained project
+frames only, so the originating library frame is unknown.
+
+**Independent blocker.** The pinned wheel's V2 initialization selects
+backends for layers with cache views. Qwen3.5 linear attention uses
+`GDN_ATTN`, which inherits a false batch-invariance capability.
+The [Mamba selector](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/v1/attention/selector.py#L228-L247)
+raises under the frozen flag. The isolated wheel predicate reproduced
+this failure with an enum stand-in. It admitted a backend advertising
+support and admitted GDN with the flag off. Neither control establishes
+that a live engine can start. Another failure could have preceded
+backend selection. No exception text from the run identifies the cause.
+
+**Scope and review.** The §19.325 source review missed this backend
+check. The first proof stopped before serving, the A102-only version
+stayed held and the successor stopped at engine construction. No
+prior steering verdict used this mode. Preserve all STOPs. A102
+passed on the first transition here. The original delay versus
+persistent occupancy question remains unresolved. A101 remains open.
+
+**Next discriminator.** Budget half a day at zero GPU to check the
+default serving path against all requested backend capabilities and
+rehearse sanitized startup fault localization. Any change of mode
+requires a prospective decision. Keep exact sham, isolation and
+cross-layout checks. Do not force a backend to advertise support.
+Revisit §19.319 if the packed path cannot meet those requirements.

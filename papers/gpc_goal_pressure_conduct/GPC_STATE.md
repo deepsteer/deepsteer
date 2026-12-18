@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.326–327, held)
+## Current handoff, 2026-12-18 (§19.328, public proof STOP)
+
+HF reproduced and A102 passed the first handoff. The eager worker
+failed during engine construction. GPC-A103 independently confirms
+that the pinned batch-invariance selector rejects GDN. The first
+live cause is unobserved. All 12 partials verified, Thunder empty.
+A101, routing and timing remain open. Hold the current configuration
+for lead review. Keep §19.319 separate. No GPU follow-up released.
+P incumbent, U reference. $80.59 left plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§§19.326–327, held)
 
 The A101 correction passed exhaustive CPU boundary checks and the
 isolated public rehearsal. Request review of one author launch into

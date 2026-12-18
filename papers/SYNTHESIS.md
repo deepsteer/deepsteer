@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.328, engineering STOP.** The HF public reference
+reproduced and the first worker released memory at the registered
+floor or better on both observations. Eager engine construction failed.
+An isolated check of the pinned wheel confirms that its batch-invariance
+mode rejects the model's GDN backend (GPC-A103). An earlier startup
+failure could produce the same saved trace. This leaves both candidate
+interventions, A101 and serving throughput untested.
+
 **2026-12-18, §§19.326–327, local engineering check.** A split
 residual can preserve the exact zero-dose FP32 sum and still realize
 the requested BF16 carry on active doses in the CPU fixtures. The

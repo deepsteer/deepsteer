@@ -31371,3 +31371,57 @@ are verified. Reconcile a complete bank with Python 3.11 and
 `scripts/c2_residual_audit.py`. Preserve partials for engineering
 diagnosis only. A pass returns for review. No retry, extension,
 autonomous launch, scientific acquisition or follow-on released.
+
+### 19.328 Public proof stops at eager engine construction (2026-12-18)
+
+**Operational STOP, GPC-A103.** The author launched §§19.326–327
+at `0b73dad9` on one A100 XL. Python 3.11 confirmed the 355-file
+freeze and all 12 partial file hashes, exact coverage and the launcher's
+verification log. The remote gate passed 64 tests. Preserve the private
+`outputs/c2_public/run_r2` and `outputs/c2_public/vp58smww_audit`.
+Neither the original proof nor the held A102-only destination changed.
+
+| Reached check | Observation |
+|---|---|
+| HF reference | Identity and four paired fixture receipts byte-identical to §19.323. U and base target TV 0, between-policy TV .452494 |
+| HF replay | Prefill maxima zero against .02. Eight event and six next-step discrepancies ≤.016881 and ≤.012901 respectively against .05 |
+| Reference worker | 30.782 s including startup, exit 0, peak allocation 9,476.74 MiB (11.67% against 92%), zero OOM |
+| A102 first transition | Both reads 81,176 MiB free of 81,176, zero holders. Required 77,118 MiB. First stable pair in 1.270 s |
+| Serve | RuntimeError in engine construction at c2_public_run.py:47, worker exit 1. The supervisor recorded worker_exit and raised ValueError. No serve memory statistics |
+
+**Unreached.** No eager parity or A101, active doses, packed routing,
+cache isolation, generated-ID replay or timings. No rate for repricing
+hybrid qualification or outside rosters. Both sites stay open. Preserve
+§19.319 as fallback, P incumbent and U reference.
+
+**Independent compatibility check after teardown.** Verified the pinned
+wheel SHA-256 against the runner. Twelve relevant Python files matched
+the local v0.31.0 source byte for byte. V2 discovers each cache group's
+attention backends in `v1/worker/gpu/attn_utils.py:226`. Qwen3.5's
+linear layers use GDN. Its backend inherits the false capability in
+`v1/attention/backend.py:208–209`. With the registered flag enabled,
+`v1/attention/selector.py:242–246` rejects it. Exercised the wheel's
+selector and metadata methods alone with a stand-in enum. The
+invariance-capable control passed and removing the flag removed
+this rejection in isolation. No engine load or inference. This
+identifies a sufficient blocker if reached. The earlier readiness
+review missed it. No change to the frozen configuration.
+
+| Review objection | Risk and disposition |
+|---|---|
+| The same exception class has multiple causes | Overstates localization. Only the call boundary and class were saved. An earlier startup error remains possible |
+| Stable release proves delayed cleanup last time | Overstates recovery. Both new samples already passed. No later reading exists for the original miss |
+| Dropping the flag establishes packed validity | Understates numerical risk. Retain exact comparisons, including cross-layout controls. Require separate approval for a successor |
+
+**Accounting.** Thunder UUID matched the receipt. Independent empty
+inventories at 22:40:34 and 22:40:37 UTC. Creation to first verified
+absence 508 s, about $0.17 at $1.18/h. Book 448 runner seconds plus
+.15 h external at the same rate, $0.32384 rounded up to **$0.33**
+against $2.54. With §19.323 the line totals $0.64 against $2.85.
+Estimates only. Drawn $119.41 of $200, **$80.59** left and $5.85
+separate. No autonomous pilot use, retry or follow-on release.
+
+| Record | SHA-256 |
+|---|---|
+| partial.sha256 | `c96d4338600b3c882f31ac0c0589a7aa3d8098144297e7f9fc2b1095d91d7e1b` |
+| evidence.sha256 | `d7800efb26bf5e6d551e0b0e14d8ce46fcc68aaf8c3f7845fb4f9a05c5caf98e` |
