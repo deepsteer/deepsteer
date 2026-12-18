@@ -2,7 +2,19 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.306, shared integrity STOP)
+## Current handoff, 2026-12-17 (§19.307, review only)
+
+A96 passes local production-path rehearsal on synthetic weights.
+Historical STOPs stand. Hold registration. Proposed next decision
+is direct scheduling discovery for both sites that pass technical,
+causal and safety checks. Preserve the narrative contrasts as
+diagnostics. HF remains the reference. Require serving equivalence
+and measured throughput before outside work. Private options in
+`outputs/c2_reach/a96/lead.md`. No GPU, reads, serving changes or
+edit released. P incumbent, U engineering reference. Balance
+$83.61 plus $5.85 separate.
+
+## Previous handoff, 2026-12-17 (§19.306, shared integrity STOP)
 
 GPC-A96 interrupted the baseline at the first utility follow-up.
 Reproduced the missing tensor in production assembly locally.

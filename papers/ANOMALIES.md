@@ -5181,3 +5181,32 @@ path, explicit tensors for active paths and a regression through
 production assembly on first and later tool turns. Require the
 frozen bug to fail that test. Keep the sampler, isolation and all
 guards intact. No retry or new implementation released.
+
+### GPC-A96 follow-up — Local assembly correction (2026-12-17)
+
+**Resolution by calibration, CPU only (§19.307).** The archived
+stack errors on either unsteered follow-up. Its empty active map
+would silently select zeros if supplied. No active site ever ran
+in either affected bank. The prospective wrapper recognizes the
+baseline sentinel and rejects absent, incomplete, nonfinite or
+malformed active payloads. Initial and continued valid vectors
+reach the same stack. Neither frozen implementation changed.
+
+**Memory remains open.** The warnings all occurred inside the
+two 24-wide narrative batches. Requests of 480–794 MiB exceeded
+87–691 MiB free at those instants. Peak allocated stayed below
+18% of device capacity. No reserved-byte series exists. PyTorch
+[2.13 allocator](https://github.com/pytorch/pytorch/blob/v2.13.0/c10/cuda/CUDACachingAllocator.cpp#L1778-L1799)
+can free cached blocks and retry a failed allocation. Progress
+afterward fits cache pressure. Fragmentation, other allocations
+and later-stage exhaustion remain possible. Preserve the allocated
+gate. The wrapper records allocated and reserved current and peak
+bytes, inactive splits, device free and total, retry and OOM counts
+at projection boundaries. Inspect before extending any memory
+claim. Boundary samples cannot resolve all transient minima.
+
+**Scope.** The §19.306 private throughput table's token column
+counts reported tokens including a stop token where applicable
+(`c2_decode_model.finish`), despite its non-EOS heading. This
+does not change the timer, counts or STOP. Preserve the sealed
+original. No new behavioral interpretation.

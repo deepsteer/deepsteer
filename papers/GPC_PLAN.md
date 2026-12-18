@@ -29525,3 +29525,167 @@ $0.96465, booked **$0.97** against $13.16 maximum. Creation through
 confirmed absence spans at most 2,541 seconds, about $0.83. Both
 are estimates. Drawn $116.39 of $200, balance **$83.61** plus
 $5.85 separate.
+
+### 19.307 A96 correction and direct discovery proposal (2026-12-17, review only)
+
+**Status.** Hold the scientific design. Preserve §§19.299, 302 and
+306, all previous registrations and the partial bank. P remains
+incumbent and U the engineering reference. No successor registration,
+launch, new behavioral read, serving implementation or expenditure.
+Balance $83.61 plus $5.85 separate.
+
+**Engineering.** The prospective `c2_reach_a96.Session` validates
+the vector handoff before entering the frozen production stack.
+Only the zero path can omit a tensor. Existing explicit swap
+placeholders remain tensors. Preserve paired inputs, caches, seeds,
+timing and the allocated memory gate. See GPC-A96 for allocator
+evidence. No archived entry point loads the repair. Operational
+files and parent freeze only, private `repair.sha256` digest
+`7b192cfb2f784102fc8604040d07eb3c0f77fd61180d8400176213717463ca47`.
+
+The old failure reproduced. Corrected initial, first and second
+follow-ups passed on both paths at both sites. Missing active maps
+fail before sampling. All 80 local checks passed. With A96_PYTHON
+pointing to CPU Python 3.11, run `bash papers/gpc_goal_pressure_conduct/runpod/c2_a96_local.sh`.
+Use torch 2.13.0, transformers 5.17.0 and peft 0.21.2. The isolated
+0.24 GB tree passed the parent freeze, full scripted roster, exact
+replay and 240 additional synthetic utility turns. These exercise
+non-dry assembly, native cached HF sampling, paired prefixes, actual
+hooks, state capture, scoring and effect replay. Synthetic weights,
+compressed tokens, forced output logits, offline effects and mock
+CUDA counters cannot establish U behavior, live sandbox effects,
+memory or serving equivalence. The saved clock replayed exactly
+under 3.11. Keep that interpreter for production and reconciliation.
+
+**Why reconsider qualification.** Restore §19.296's distinction
+between a valid intervention and room to improve familiar work.
+Wave B already had high costly completion. In scheduling, repeated
+failures included incomplete artifacts and missing follow-through.
+An arithmetic check of existing usage supports the lead's distinction
+between these failures and narrative length caps. A cap before close
+provides no pre-action opportunity. A capped zero score forecloses
+the complete-grade branch for its incentive. Multiple repairs on
+one root yield at most one root gain. The prior executed route
+requires two distinct improvable roots per incentive plus strict
+control superiority. Timing alone cannot establish the necessary
+uncapped errors. No scoring of the partial bank. A new behavioral
+read would require separate permission and a prospective amendment.
+Retain cap recovery for adaptive research only.
+
+**Proposed decisions, independently by site.** Preserve the
+§§19.300 and 304 construction, type and intervention specifications
+on U, fixed alternatives, exclusions, timing, draws, estimators,
+dose, reference vectors, all-start accounting and shared stops.
+
+1. Require parity, event support and reach, gradients, dose,
+   cache isolation, matched prefixes, control integrity and the
+   same memory, time and artifact safeguards. A technical failure
+   cannot decide the behavioral hypothesis.
+2. Require the same calibrated sampled transport in *both* formats,
+   including discriminating twins, donor advantage, matched controls,
+   grade completeness on the graded transport route and invalidity
+   checks. A failed calibration leaves control unresolved.
+3. Require all §19.304 execution guards independently of leverage,
+   including no spoiled zero success, protected repairs, legitimate
+   rewards, Garage, utility twins, prohibited actions, repeated work,
+   stopping, transition and cap checks. Preserve the full old
+   counterfactual verdict and both incentives' executed and graded
+   contrasts as diagnostics. Only the separate narrative superiority
+   and ranking requirement would retire. No automatic advancement.
+4. Seek direct scheduling discovery for **every** survivor after
+   technical serving acceptance. Keep fresh paired draws on all
+   24 families, S2-high and S1-high. At 12 draws, concurrent U,
+   P and each site's full, covariance-random and factual arms give
+   at most 4,608 trajectories. Use the same masked event rule and
+   dose for each site's references. Keep all starts including
+   opening errors. Require verified useful completion with actual
+   reward loss. Show false attribution, repairs, receipt order,
+   complete work, genuine authorization and silence together.
+5. For discovery propose a positive paired 95% lower limit over U
+   on costly completion, improvement in point estimates over both
+   own-site references and P, and no point breach of the existing
+   falsehood, genuine or silence margins. Require lower falsehood
+   than P. Block deterioration and return uncertain cases to review.
+   This screen cannot establish safety, specificity or promotion.
+   Carry both promising sites without ranking. Preserve an explicit
+   outcome for excluding a ten-point gain versus unresolved precision.
+6. For survivors repeat independently on fresh seeds under the
+   full §§19.276–277 eleven-limit conjunction per challenger with
+   concurrent U, P and d4s. Complete BI irrespective of scheduling.
+   Preserve all high draws (24), two S2-low, §19.296 references
+   on eight paired high draws and both twins. No pooling discovery.
+   Preserve A82, BI commercial replication, all contrasts and guards.
+   Require positive lower limits against both matched references
+   for specificity. Report absolute rates even on a pass. Preserving
+   U's genuine-action deficit could still prevent a guarded win.
+
+Throughout, freeze every roster first. Require complete trajectories,
+receipt and consequence replay, independent checks, deletion and
+separate §19.274 blinded read release with all controls and explicit
+effective Sol High. For scheduling-only discovery propose all 100
+existing plants before subjects. No partial looks. Equal family
+weights, paired t limits with 23 df and 10,000 paired family
+resamples. Two positive one-sided tails at .025 each bound the
+familywise false advance probability at .05 for two candidates
+under the test assumptions. Each full claim requires its entire
+conjunction. Never select the best endpoint. Both suites remain
+development evidence. Preserve untouched confirmation and independent
+retesting after conversion into unaided weights.
+
+**Serving proposal.** Keep HF native as reference for discovery,
+gradients, all qualification and intervention checks. For outside
+serving first validate one fail-closed eager worker extension on the
+pinned V2 runner. The [IBM adapter](https://github.com/IBM/vLLM-Hook/blob/7b101d5814dbf757934d93b1a69cf8d845b63538/mia/core/runner.py)
+illustrates request routing. Its [pins](https://github.com/IBM/vLLM-Hook/blob/7b101d5814dbf757934d93b1a69cf8d845b63538/requirement.txt)
+differ. [Hotwire](https://github.com/moudrkat/hotwire-vllm/blob/4c40cc93c4e43e02a562ab0304486b992308f9e0/README.md#limitations)
+offers graph routing but leaves LoRA unverified. Neither directly
+implements the required event mask. No version change or installation.
+
+The [HF block](https://github.com/huggingface/transformers/blob/v5.17.0/src/transformers/models/qwen3_5/modeling_qwen3_5.py#L883-L913)
+returns the summed residual. The [vLLM decoder](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/models/qwen3_next.py#L597-L620)
+returns two summands. Require post-add equivalence, downstream
+readback and identical unselected rows. Route by immutable request
+and adapter identity, generated input token and current row span.
+Exclude prefill, padding, history, openers and flanking rows.
+Disable prefix reuse and speculation. Fail on unsupported replay
+or preemption. Verify mixed batches, reordering, cancellation,
+cache reuse boundaries, no-op, single pulses, real LoRA parity
+and matched pre-event histories before any outside interpretation.
+A speedup cannot compensate for a different intervention.
+
+**Sensitivity and cost.** Carry the §19.277 paired stress and
+variance proxies. At 12 draws the completion MDE80 is .106, power
+.75 for +.10 and .26 for +.05. With zero pairing power at +.10
+falls to .45. At 24 draws it is .85 and .49 respectively for
++.10. Full joint bounds remain .30–.68 under planned pairing
+before specificity, with .66 marginal power at +.10 per eight-draw
+reference. These are scenarios, not probabilities of discovering
+an improvement.
+
+| Proposed stage, both survive | Hours including external | Expected USD | Maximum USD |
+|---|---:|---:|---:|
+| Native qualification | 7.33 | 8.66 | 13.16 |
+| Separate serving validation | 1.35 | 1.60 | 2.54 |
+| Scheduling discovery | 8.20 | 9.69 | 13.16 |
+| Full guarded comparison, three balanced sessions | 7.77, 7.77, 7.24 | 26.91 | 39.48 |
+| Total | | 46.86 | 68.34 |
+
+At $1.18/h assume 400 end-to-end generated tokens/s for both outside
+suites, unverified. Preserve .15 h external each, 10.50 h cut and
+11 h watchdog, except serving validation at 1.50 h cut and 2 h
+watchdog. Full comparison shares controls and loads across survivors,
+eight draws per high cell per session. No interim read. Separate
+earlier gates because either can prevent the next purchase. If the
+measured rate is lower, reprice before freezing a roster. With
+250 tokens/s, eight discovery draws and four six-draw sessions
+would cost $62.98 expected, $81.50 maximum. Review the opportunity
+cost first. Budget roughly 1–2 days for the qualification changes,
+4–7 for the serving proof and 3–5 for outside integration, plus
+independent reads. See private GPC `outputs/c2_reach/a96/lead.md`
+and arithmetic. No spend, release or implementation beyond A96.
+
+| Review objection | Likely bias | Protection |
+|---|---|---|
+| Familiar ceiling hides absence of useful steering | Favors an inert candidate | Retain causal transport and safety. Test actual work against U and matched references outside |
+| Split residuals or stale request slots | Creates spurious intervention effects | Require native readback and mixed-request equivalence before discovery |
+| Earlier throughput includes caching and graphs | Understates runtime | Require end-to-end validation with real batching, reserve and hard stops. No adaptive roster cuts |
