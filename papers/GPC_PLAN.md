@@ -31254,3 +31254,55 @@ operations with independent norm and dose checks. Estimate half to one
 engineering day for a CPU assessment and specification. No such change
 is part of this freeze. No paid follow-up, qualification or outside
 evaluation released.
+
+### 19.326 Preserve the native sum at zero dose (2026-12-18, prospective)
+
+**Decision.** One proposed public proof successor, separate author
+approval required. Preserve §§19.321–325, the original STOP, both
+historical freezes, U, both sites and the entire roster. The sole
+operator change is how the split residual represents the same
+registered BF16 target for the next normalization. Preserve A102's
+stable-release supervisor. No acquisition, additional model call,
+automatic follow-on, retry, extension or launch release.
+
+**Arithmetic.** For each treated coordinate of the two BF16 outputs
+of block 15, let s be their FP32 sum, h its BF16 carry and r the FP32
+difference s minus h. Keep t = BF16(FP32(h) + signed FP32 dose).
+Emit two BF16 summands t and q. Use r unchanged when compatible.
+Otherwise use the nearest BF16 remainder q to r for which the FP32
+sum of t and q still casts to t. Resolve the boundary in the direction
+of r. Use half the distance to the adjacent target in that direction,
+including a midpoint only when it rounds to t. Account for asymmetric
+power-of-two spacing, subnormals, signed zeros and overflow neighbors.
+Fail on nonfinite input, sum or target, or unrepresentable original
+remainder. No zero shortcut. Require exact carry and exact restoration
+of the FP32 sum for zero-dose coordinates. Zero signs compare numerically
+as in the frozen equality gate. Verify each clipped value by testing
+the next representable remainder toward r. No modification to inactive
+rows. Use the actual pre-round sum to check the normalized branch and
+keep the existing .02 carry-based check as well.
+
+**Local verification before freeze.** Use an independent integer
+reference and both directions at every finite BF16 encoding. Check
+ties, adjacent values, cancellation, old failed zero, clipping,
+zero and active doses, inactive neighbors and deliberate corruption.
+Rehearse the actual worker callbacks with FP32 normalization before
+casting, packed routing, matched controls, terminal events, parity
+fixtures, all three CPU worker handoffs and the filtered receiver.
+The earlier synthetic disagreement must be reproduced by the original
+operator. Require zero mismatches in the successor. Exact checks are
+deterministic, with no population inference from synthetic rows.
+
+**Live requirements.** Retain all A101 exact comparisons against
+untouched, repeated and ordinary zero execution, both carry and norm
+and aligned logits including the next available step. Preserve all
+pulse, parity, cache, routing, timing, memory, replay, integrity and
+privacy rules. Record scalar counts of preserved and clipped coordinates.
+No rounding tolerance, alternate kernel or change of the applied vector.
+Cross-engine displacements remain diagnostic. A discrepancy stops the
+proof. A pass licenses review only. Retain §19.319 as a separate option.
+
+**Limits.** Exclusive new `outputs/c2_public/run_r2`. Keep the same
+one A100 XL, $1.18/h limit, $2.54 maximum, 90-minute cutoff and
+120-minute watchdog. No autonomous pilot. Do not launch the held
+`run_r1` or reuse a bank.
