@@ -5476,3 +5476,10 @@ in the proposed public proof (3–5 engineering days total, $2.54 cap).
 No GPU observation. §19.310 tested synthetic routing, never live
 equivalence. No historical decision used this path. A miss would
 block this implementation, leaving both steering hypotheses open.
+
+**2026-12-18, §§19.321–322.** The prospective proof includes the
+active-path zero and a separate no-hook logit check. Injecting a
+split-dependent normalized output in the CPU fixture stopped the
+proof with an exact carry and an unequal norm. A bypass of the
+re-split also stopped. These tests establish fault detection only.
+The selected CUDA kernel on U remains untested. Keep A101 open.

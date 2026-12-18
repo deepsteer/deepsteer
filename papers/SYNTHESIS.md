@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.321–322, engineering gate.** The public
+worker proof now tests whether an ostensibly neutral intervention
+changes the normalized branch even when the carry is identical.
+A synthetic fault demonstrated that the check can detect this
+difference. Live U, GPU timing and outside efficacy remain untested
+on this path. No release.
+
 **2026-12-18, §19.320, feasibility review.** Prefer one behavioral
 engine from baseline through outside tests. Exact transient tokens
 can supply HF direction construction. Verify pulse arithmetic and

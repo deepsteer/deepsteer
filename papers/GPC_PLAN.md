@@ -31018,3 +31018,83 @@ flush accepts no later token. No scientific trajectories. The 20-minute
 autonomous pilot cannot run this proof. The December 18 read-only
 account checks found zero sandbox quota and usage without a bypass.
 The pilot remains disabled.
+
+### 19.322 Public proof launch sheet (2026-12-18, held for approval)
+
+**Decision.** Test the implementation in §19.321 (0ebade17) on a
+standard Thunder instance. Only a complete, reconciled pass supports
+review of hybrid qualification. Stop on any failed check. Retain
+partial engineering receipts and return for review. No alternative
+kernel, site selection, fallback run, scientific data or spending
+release. Both steering candidates remain open. §19.319 remains the
+separate native fallback.
+
+**Author command after GO**, from the repository root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_public.sh
+```
+
+One A100 XL, eight vCPUs, 400 GB, one create. Keep the host awake
+and connected through checksum verification and confirmed deletion.
+The launcher refuses an existing destination. It rejects a missing
+or excessive quote and requests teardown on exit even if download
+fails. Check the UUID independently if cleanup cannot be verified.
+Do not retry. No other session is included.
+
+| Budget at ≤$1.18/h | Time | Cost rounded up |
+|---|---:|---:|
+| Runner estimate plus external allowance | 72 + 9 min | $1.60 |
+| Runner cutoff and watchdog | 90 and 120 min | |
+| Host cleanup trigger plus final allowance | 123 + 6 min | $2.54 maximum |
+
+The planning cap is 129 × 118 / 60 = 253.7 cents. Runner speed
+remains unmeasured. A host or provider failure can defeat host-based
+deletion. Standard instances lack a verified independent lifetime at
+create. The exception in compute-ordering stays disabled. This proof
+also exceeds both pilot session limits. Read-only account checks
+found zero sandbox capacity and no active instances. A sandbox grant
+would still require checking billable setup, expiry and reconciliation.
+No pilot reservation or debit. $81.23 available, $5.85 separate.
+
+**Binding.** `data/c2_frozen_public_v1.json` SHA-256
+`3740eba30065c5625a35254e030fd18df401ea9ceb8f787553189aeed37710ba`.
+331 hashes. Only three output files enter the receiver, the unmerged
+U weights, config and Wave B parity reference (130,007,286 bytes).
+The full filtered upload measured 0.24 GB against 1 GB. Remote
+preflight checks the hashes again before execution.
+
+**Checks before review.** The offline isolated upload passed the
+actual callback code using a synthetic packed runner, production
+width and pinned tokenizer. Checked 496 U tensors in CPU-packed
+form, the 4,094 offset, final-token flush and tiny BF16 HF replay.
+The complete mock accounting used 399 requests (128 parity, 76
+controls, 195 timed), 134 transient replay rows (four controls, two
+sets of 65) and at most 38,048 steps per mode (160 + 32 × 1,184).
+No throughput inference. Python 3.11 passed the 27 worker tests.
+The focused CI-filtered suite passed 42 tests including watchdog,
+partial download, pricing and cleanup faults. Offline Linux handoff
+with default Python 3.12 passed the actual remote preflight with
+3.11 present and stopped as required with it absent. The author
+launcher passed `--check-only` and the shared limits initializer.
+
+**Review of remaining risks.**
+
+* Equal BF16 carry can conceal a changed normalized branch. The
+  synthetic fault stopped with the distinction preserved. The live
+  kernel and actual packed adapter mapping remain open.
+* A correct callback on CPU cannot establish real request isolation.
+  Require exact bystander, order, cache retirement and parity checks
+  on the worker. Differences across engines inform interpretation.
+* Capacity alone cannot price an outside roster. Time each sampling
+  path with routing and prefill, count actual steps excluding EOS
+  and internal flushes, and measure HF replay and residency transitions.
+  Reprice only after review. No further work bundled.
+
+**Return.** Retain the bank under `outputs/c2_public/run`. After
+verified deletion and successful transfer, use Python 3.11 on
+`papers/gpc_goal_pressure_conduct/scripts/c2_public_audit.py` for
+independent manifest and scalar reconciliation. Review A101, live
+identity, routing, delivery of the exact perturbation, diagnostic
+displacements, handoff, time and headroom separately. No token text,
+IDs or hidden states from the transient handoff are banked.

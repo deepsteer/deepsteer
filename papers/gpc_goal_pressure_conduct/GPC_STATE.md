@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.320, feasibility review)
+## Current handoff, 2026-12-18 (§§19.321–322, public proof held)
+
+The public worker proof is frozen and rehearsed locally. Await a
+separate GO and author launch on standard Thunder ($1.60 expected,
+$2.54 maximum). No autonomous pilot activation. Live A101, adapter
+identity, request isolation and throughput remain open. A pass
+returns for hybrid review. Preserve §19.319 as the fallback, both
+sites, all historical STOPs and the closed partials. No acquisition
+or outside release. P incumbent, U reference. $81.23 plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.320, feasibility review)
 
 Prefer eager vLLM generation and exact-token HF replay. First test
 the public worker and GPC-A101, then review before hybrid qualification.
