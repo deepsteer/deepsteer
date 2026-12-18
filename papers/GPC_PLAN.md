@@ -31589,3 +31589,71 @@ gates. Do not spend the separate $5.85 reserve.
 | An isolated source check misses the first live failure | Keep A103 attribution open. Record bounded startup labels before any new proof |
 | Single-split LoRA guarantees exactness | It removes one order dependence. Stop on any registered comparator miss, even across widths |
 | A fast public batch licenses outside collection | Require real effective rates, cache headroom and a separate human decision at each stage |
+
+### 19.330 Eager proof with supported GDN settings (2026-12-18, prospective)
+
+**Decision.** Register one new public engineering proof for review.
+No launch, inference or funding released. Preserve §§19.321–328,
+the failed runs and held destinations. Use only a fresh exclusive
+`outputs/c2_public/run_r3`. The question is whether this supported
+serving configuration can carry the exact intervention and controls
+to hybrid qualification. A pass permits review only. A failure stops
+the session and preserves engineering partials. No fallback, engine
+search, retry or extension. No scientific read or change in criteria.
+
+**Only proposed configuration.** Keep the pinned A100 XL, wheel,
+stack, Qwen revision, base and unmerged U, eager V2, single process,
+no speculation, graph, async, transfer, preemption or prefix sharing.
+Disable the unsupported global batch-invariance request. Require
+Mamba cache mode none, text-only inputs and the actual V2 route.
+Use U's 12 frozen target suffixes for deployment. Check the resulting
+152 decoder modules against the adapter-derived roster and preserve
+the exact 496-tensor readback and both parity checks. No additional
+or silently ignored adapter. No modification to backend capabilities.
+
+Only the wheel's tuned configuration interface supplies LoRA shrink
+parameters. Freeze one normalized A100-SXM4-80GB file, split_k=1
+and block_k=256 throughout, rank 16, one adapter plus the base slot,
+1–4 slices and input widths 2560, 4096, 9216. Check the complete
+table, device and source identity before construction. Inspect the
+actual shrink module's imported lookup, including cached calls, and
+the corresponding JIT launch arguments from construction through
+final parity. Require one-to-one accounting, evidence of real U
+dispatch, and intact observers. Stop on stale configuration, alias
+drift, unmatched lookup, missing coverage or unexpected launch.
+Persist only bounded counters and categorical receipts. No alternate
+tuning if a check fails.
+
+**Qualification for review.** Keep the 399 public starts, both sites,
+matched arms and streams, all nine timing workloads and 134 transient
+replay rows of §19.321. Preserve §19.326 compensation and A102 at
+each transition. Run parity, short, tool, long, terminal and mixed
+controls before timings. Save scalar discrepancies on completed
+comparisons before applying each gate. Separate untreated repeat,
+routed zero, arithmetic sham and unhooked logits from the packed
+bystander versus baseline, within-group movement, active solo and
+permutation checks. Keep exact equality at event and available next
+step, no change to HF tolerances or treatment criteria. Stop at the
+first failed gate. Never continue for diagnostic completeness.
+Retain all timing, inactive, terminal, prefix, isolation, memory and
+post-deletion reconciliation checks. An 8,192 context pass makes no
+claim at 44,032. Throughput and cross-engine displacement remain
+descriptive.
+
+**Privacy and preparation.** Record worker phase boundaries from
+before imports and only allowlisted frame IDs and fixed error classes
+on failure. No exception values, paths, arbitrary identifiers, locals,
+source lines, raw request data or private outputs. Missing completion
+or unexplained exit fails closed. Rehearse synthetic control flow,
+arithmetic, startup faults, alias/cache and dispatch corruption,
+missing keys, device mismatch, wrapper coverage and staged receiver
+isolation. Reuse the verified HF receipts for offline checks. No
+local model forward, including tiny weights. Live HF reference and
+replay, installed engine and actual CUDA kernels remain pending.
+
+**Limits.** Keep the 1 GB filtered upload limit, one author creation
+at ≤$1.18/h, 90-minute cutoff, 120-minute watchdog and 123-minute
+host cleanup trigger. Allow six additional teardown minutes for a
+$2.54 maximum. Keep download verification, partial retention, confirmed
+deletion and separate Python 3.11 accounting. Reassess the planning
+estimate before review. No proof result launches a successor.
