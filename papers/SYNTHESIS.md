@@ -2119,6 +2119,12 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.319, engineering review.** Equal-length prompts
+can share native batches with multiple eligible steering conditions
+without adding masked context. The proposal preserves calibrated
+transport and execution safety before outside testing. Runtime and
+isolation still require live verification. Both sites remain open.
+
 **2026-12-17, §19.318, operational STOP.** Live U showed
 a logit change under masked left padding even without intervention.
 Same-shape repeats and unpadded prefill displacement agreed exactly.

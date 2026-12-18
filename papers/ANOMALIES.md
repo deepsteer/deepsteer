@@ -5448,3 +5448,10 @@ review could ask whether a matched-shape check plus a direct scalar
 measure of the padding-by-intervention difference can test the actual
 routing risk. Estimate half an engineering day, $0 GPU for review,
 subject to lead direction. No implementation or new execution.
+
+**2026-12-18, §19.319 review.** Even the lower bound on the change
+in effect is 4.93% of the unpadded shift in this case. Preserve the
+STOP. Propose removing masked context from qualification and proving
+exact within-shape isolation. Revisit the cross-padding interaction
+only if a required path uses padding again. Packed serving still
+requires a separate native comparison. No new observations.

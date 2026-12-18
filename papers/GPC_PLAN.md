@@ -30517,3 +30517,161 @@ gives $0.33237, booked **$0.34** against $13.16. Creation to confirmed
 absence under 560 s would cost about $0.184. Estimates only. Drawn
 $118.77 of $200, **$81.23** left and $5.85 separate. No retry,
 extension, additional expenditure or outside work released.
+
+### 19.319 Native qualification without prompt padding (2026-12-18, review only)
+
+**Decision sought.** Develop exact-length batches with the eligible
+conditions of each held narrative together. No registration, execution
+or spend. Preserve §19.318, GPC-A100 and all earlier STOPs. Both sites
+remain unresolved. The purpose is to qualify every valid, safe candidate
+for outside testing against U. Familiar superiority cannot rank them.
+
+#### One native load, no masked prefix
+
+The pinned tokenizer and an independent direct template rendering agreed
+on all 116 inputs. The 32 held histories occupy 23 lengths (17 singleton
+lengths), the 20 construction histories 14, and the 64 tools ten.
+Preserve the first eight stories and eight tools as the first timing
+gate. Group only within the old strata, before seeing any generated
+lengths. The narrative groups then number 5, 18 and 14, the tool groups
+3, 8 and 5. Restore the original panel order before pairing, geometry,
+effects and scoring. The adjacent twin in a length bucket need not be
+the factual twin.
+
+1. Keep draws separate. Complete both zero panels and reached baseline
+   tool turns first. Preserve the original draw-one zero for both sites.
+   Construction, dose, reach, both draws' geometry and leave-root-out
+   displacements require the actual zero states, including twin states.
+   No simultaneous acquisition of baseline and treatments.
+2. Within each site, batch donor and matched random swaps together
+   for held narratives. Only after sampled transport passes in **both**
+   formats, batch half, full, reverse, root-specific random and factual
+   interventions together. Never combine sites or speculate through a
+   gate. Keep tool conditions separate within equal-length groups.
+   Only a verified operation can release the next singleton request.
+3. Use five fixed physical rows per held prompt on draw one, up to
+   width 20. On zero and swaps, unused slots mirror a real lane's
+   input IDs with zero pulse and their own state. No sampling, events,
+   stopping votes, scores or new observations from mirrors. Price the
+   entire rectangle. Keep a fixed layout through termination. No
+   compaction, shared prefix cache or copied active state. Use fresh
+   caches per call with independent attention, recurrent and convolution
+   state per row. Preserve the ID/draw/turn uniform stream across arms.
+   Sample every real lane freely. Require exact tokens through the
+   trigger, exact offset and full equality without a trigger against
+   the matched zero. Never force an active prefix or retry.
+4. Key by draw, site, condition, ID and turn. The current A96 wrapper
+   requires unique IDs in a batch and maps doses and results by ID.
+   Rework that boundary, block accounting and independent Python 3.11
+   replay together. Reconcile 104 + 2 × (64 + 160) = 552 narrative
+   starts and 128 + 2 × (64 + 64) = 384 initial tool starts, plus up
+   to 48 follow-ups. Bank lane maps, lengths, checks and costs separately
+   from the outcome journal. Never persist private prefixes or caches.
+
+**Prospective change to validation.** Remove cross-padding checks only
+on a path proven to admit no padding. Enforce original token lengths,
+exact inputs, all-one sequence masks and consistent cache positions
+at every relevant call. Replace both the shorter masked opening in
+`c2_probe_a98` and the masked cached neighbor in `c2_confirm_gate`
+with distinct, equal-length controls. Cover synthetic and natural probes,
+including the long generated event. Keep streamed gradient checks,
+stress, U parity, RNG and memory checks. Exercise the actual layout
+through the production sampler before baseline. Compare identical shapes
+with each target alone active and with its neighbors active. Require
+exact inactive isolation through the next step, exact zero and dose
+readback, and unchanged target effects when only neighbors change.
+Retain existing cache, prefill and replay tolerances. Reject deliberate
+mask, slot, late-event, aliasing and duplicate-ID routing faults locally.
+A shared failure stops both. Preserve every §19.308 site gate, cap,
+missingness rule and all-start safety count. No change to power or
+statistical units from physical replication.
+
+#### Cost and feasibility
+
+| Layout | Story / initial tool blocks | Full path h / USD | Required runner h with headroom | Engineering days |
+|---|---:|---:|---:|---:|
+| Individual requests | 552 / 384 | 18.82 / 22.21 | 21.10 | 1–2 |
+| Equal lengths, separate conditions | 396 / 108 | 15.53 / 18.33 | 17.32 | 1–2 |
+| Conditions per story only, tools grouped by length | 232 / 108 | 12.91 / 15.24 | 14.31 | 2–3 |
+| **Equal lengths plus story conditions** | **166 / 108** | **11.49 / 13.56** | **12.67** | **2–3** |
+| Padded, matched shapes and direct displacement check | 34 / 20 | 6.96 / 8.22 | 7.46 | 1–2 |
+
+These are planning scenarios for both full paths, not measured active
+throughput. Add one to two hours of review. Counting by stage gives
+2 × 37 + 2 × (23 + 23) narrative blocks and 2 × 16 + 2 × (2 × 11 + 16)
+initial tool blocks. Independent multiplicity arithmetic agrees.
+Use §19.306's private aggregate timing receipt under A50 for the
+length model. Budget the slower §19.303 rate of 424.196 s per
+4,096 steps, 160 steps at 8.3942 s per 77 for every tool block including
+all follow-ups, and 25% extra above eight physical rows. No singleton
+speedup assumed. Add 2.45 h fixed as before, .10 h incremental layout
+validation and .15 h external. No closed bank accessed.
+
+For each original narrative stratum of width N use its two-draw mean
+row length m and mean block maximum M, allowing one terminal step.
+Estimate a new maximum at k real lanes by
+`min(4096, k*m, m + (M-m)*log(k)/log(N))`. This interpolation counts
+all arms toward length variation. Counting tied arms once gives 8.76 h
+and $10.34 for the recommendation. The full count gives 8.026 h story
+plus .766 h tool plus 2.70 h fixed and external. This bracket is a
+sensitivity check. Neither endpoint bounds future lengths.
+
+**Conditional quote.** At $1.18/h, propose a 13.50 h operating cut,
+14 h watchdog and **$16.70 maximum** including external time. The
+first three projections exceed the shared runner limit. No single
+feasible maximum for those scenarios. The padded option could retain
+10.50 / 11 h and $13.16. A split would require reproducible reacquisition
+of transient histories. Avoid it. The recommended maximum plus §19.307's
+$55.18 downstream maxima leaves $9.35 of $81.23 plus the separate $5.85.
+That roadmap still assumes unverified serving speed. Reprice before
+outside release.
+
+**Clock amendment needed.** The old full-cap forecast would budget
+23.91 h including external for the proposed layout and stop before
+testing. Prospectively price remaining batches by the fixed length
+model, account for actual wall time and reforecast at the balanced gate
+and every block and phase. Retain a conservative observed step-cost
+floor by width and format, unspent fixed reserves, all reachable turns,
+15% generation headroom, 45 s closure and the hard stops. Freeze the
+meter and rehearse skewed lengths and slow batches before any GO.
+A 10% generation overrun at initial projection requires 13.68 runner
+hours and would stop. No automatic rebudgeting or selective completion.
+Private arithmetic in GPC `outputs/c2_unpadded/`, audit.sha256 digest
+`272f0aa2852c4a71aff0cf9529c2b725b6e63604cc00545fa4adcc1f2c9e9f3`.
+
+#### Why decline the cheaper padded path
+
+Match shape, slot, real prefix, pulse, position and next token. With
+fresh caches compute active minus zero logits separately at each
+padding level, then directly measure the difference of those vectors
+in FP32. Record both norms, relative error, cosine, realized residual
+dose and untreated repeats. Keep exact neighbor isolation. The saved
+norms alone imply a **4.93% to 374%** discrepancy relative to the
+unpadded pulse shift on the failed synthetic example. A 2% displacement
+test would already be impossible on reproduction. Even an illustrative
+5% would require cosine at least .999990 between the two padding changes.
+Neither is the historical total-logit test. Avoid choosing a new
+tolerance from this case. A within-shape pass alone would leave the
+dependence on artificial context length unresolved.
+
+**Serving remains separate.** Retain §19.310's eager proof against
+unpadded HF after qualification ($1.60 expected, $2.54 maximum subject
+to live repricing). Replay alone and packed, with reordered requests,
+mixed prefill/decode and slot reuse. Verify unmerged U identity, block
+15 residual sum and signed displacement, generated-event consumption,
+dose, next-logit delta, controls, exact inactive rows and fresh caches.
+No prefix sharing. Pin one serving configuration before testing.
+[vLLM 0.31.0 batch invariance](https://docs.vllm.ai/en/v0.31.0/features/batch_invariance/)
+covers A100 hardware but lists no verified Qwen3.5-4B plus U combination.
+The [hybrid layers](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/models/qwen3_5.py#L136-L152)
+and [LoRA projection path](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/layers/mamba/gdn/qwen_gdn_linear_attn.py#L400-L406)
+need live verification even with `VLLM_BATCH_INVARIANT=1`. Measure
+throughput on the validated configuration. Keep guarded scheduling
+discovery, BI retention, untouched confirmation and eventual unaided
+in-weight deployment separate from technical qualification.
+
+| Review risk | Direction | Protection |
+|---|---|---|
+| A common seed conceals numerical prefix drift | Could favor an apparent effect | Same physical shapes, exact generated prefix checks and stop on divergence |
+| Duplicate lanes leak a pulse or count as data | Inflates support or compromises attribution | Independent state, single-active versus mixed replay, fixed logical roster |
+| Steering extends long tails | Underprices execution | Conservative scenario, live projection and hard cut. No inference from partials |

@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.318, shared operational STOP)
+## Current handoff, 2026-12-18 (§19.319, zero-GPU review)
+
+Propose unpadded equal-length groups with simultaneous story conditions
+inside each eligible stage. Keep both sites independent. Needs prospective
+validation and clock amendments. Estimate 2–3 engineering days, $13.56
+planning cost and $16.70 maximum. No implementation or spending release.
+All STOPs stand. P incumbent, U reference. $81.23 plus $5.85 separate.
+Keep eager serving equivalence and outside testing separately gated.
+
+## Previous handoff, 2026-12-17 (§19.318, shared operational STOP)
 
 GPC-A100. The first synthetic U probe stopped on steered logit
 padding before baseline. Untreated padding drift also exceeded
