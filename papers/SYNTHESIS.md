@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.318, operational STOP.** Live U showed
+a logit change under masked left padding even without intervention.
+Same-shape repeats and unpadded prefill displacement agreed exactly.
+The steered padding comparison exceeded its 2% ceiling (GPC-A100).
+The change in treatment effect across shapes remains unidentified.
+Neither candidate reached behavioral testing. Keep both unresolved
+and preserve every prior decision.
+
 **2026-12-17, §§19.316–317, combined validation held.**
 The local 2,560-wide construction reproduced both directions and
 the requested synthetic scale. All four compressed BF16 cases

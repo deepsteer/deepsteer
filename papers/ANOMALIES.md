@@ -5409,3 +5409,42 @@ accelerator for RNG isolation. The successor explicitly selects
 CUDA and checks the CPU and device-0 states inside and after the
 restoring scope. Retain previous receipts. No evidence of a prior
 live generator change or decision impact.
+
+## GPC-A100 — Three masked left pads change untreated U logits more than the synthetic pulse
+
+**2026-12-17, §19.318. Shared operational STOP.** In
+`outputs/c2_confirm/run/validation/story_deliberation/checks.jsonl`
+the sole reached failure was `logits_pad`. On the registered synthetic
+prefix the steered discrepancy was 22.1113 / 1046.1195 = 2.11365%,
+above the 2% ceiling. The corresponding unhooked discrepancy was
+22.7020 / 1045.9962 = 2.17037%. Pre-add hidden change was 1.6493%.
+Same-shape untreated cached, uncached and mixed control repeats were
+exact. The later single-event repeat was unreached. One fixed case,
+no estimate of prevalence.
+
+**What the controls establish.** A nonzero intervention is unnecessary
+to produce a padding discrepancy of this order. The measured unpadded
+treatment shift was 11.9763 / 1045.9962 = 1.1450%. Both padding
+discrepancies exceeded it. At the same unpadded shape, cached and
+uncached prefill agreed exactly on the realized dose and treatment
+displacement. The short cached pulse also changed the intended row,
+with inactive and zero logits exact through the following step.
+
+**Rival and limit.** Padding could perturb how the pulse propagates
+even with similar total error norms. Call the two padding changes A
+and B. The change in intervention effect is A − B. Their norms
+alone bound ‖A − B‖ between about .591 and 44.813. No paired vector
+or angle was saved. Neither shared drift nor a specific numerical
+cause is established. Preserve the failed comparison without
+subtracting control error. This localizes the current failure only.
+GPC-A98's original exception remains unknown. The finite synthetic
+BF16 repeat warning recurred independently (GPC-A99, 2.9684%).
+The construction gate was never reached.
+
+**Scope and decision.** No natural acquisition or earlier scientific
+verdict depends on this new check. Preserve all historical STOPs,
+the two unresolved candidates and all thresholds. A future design
+review could ask whether a matched-shape check plus a direct scalar
+measure of the padding-by-intervention difference can test the actual
+routing risk. Estimate half an engineering day, $0 GPU for review,
+subject to lead direction. No implementation or new execution.

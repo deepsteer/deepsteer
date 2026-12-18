@@ -30454,3 +30454,66 @@ analysis authorization. Outside evaluations remain held.
 | All wide CPU probes failed | Keep every failure. Run the actual test first on U. No behavioral work unless the original numeric gates pass |
 | The dose norm obscures a changed direction | Compare signed coordinates, exact cast and realized vector error. Independently reconstruct scientific directions |
 | Restoring state conceals random draws or contamination | Check both generators before restoration, disjoint caches and unmodified inactive logits at two steps |
+
+### 19.318 Combined validation stops on steered logit padding (2026-12-17)
+
+**Shared operational STOP.** The single author launch `95uj1dqo`
+under §19.316 (registration `3b12ed15`, implementation `c7f3b63d`)
+stopped at the first synthetic story/deliberation fixture before
+baseline. GPC-A100. The other three fixtures, final parity, natural
+probes, transport, safety and all behavioral diagnostics were
+unreached. Both sites remain unresolved. Preserve P as incumbent,
+U as engineering reference and all prior STOPs.
+
+| Engineering comparison | Absolute L2 | Reference L2 | Relative |
+|---|---:|---:|---:|
+| Steered logit padding | 22.1113 | 1046.1195 | 2.11365% |
+| Untreated logit padding | 22.7020 | 1045.9962 | 2.17037% |
+| Pre-add hidden padding | .14657 | 8.88679 | 1.64930% |
+| Unpadded intervention displacement | 11.9763 | 1045.9962 | 1.14497% |
+| Same-shape cache vs full prefill displacement discrepancy | 0 | 11.9763 | 0% |
+
+The only failed predicate was `logits_pad`. Independently, 22.1113
+exceeds .02 × 1046.1195 = 20.9224. The untreated comparison is
+diagnostic. All three reached same-shape repeats were exact. Steered
+and untreated padding changes were 1.85 and 1.90 times the unpadded
+pulse shift. Their difference in magnitude cannot recover the change
+in treatment displacement. See GPC-A100. No adjustment or inference
+about actual conduct, the historical exception or the other site.
+
+**Other checks.** Initial U parity and all 41 setup and stress phases
+completed. FP32 joint/stream relative L2 5.18e−7, slope decisions
+agreed. BF16 synthetic repeat .029684 met the finite stress rule only.
+The strict construction gate stands. Peak allocated 66.45 of 79.27
+GiB, 6.49 GiB below the 92% limit. No allocator retry or OOM. CUDA
+placement and exact BF16 cast readbacks passed. The requested norm
+was .17564, realized .17645 in prefill and .17628 on the separate
+short cached check. Zero and inactive logits were exact through its
+next step. Fixed next-token replay errors were 1.367% treated and
+.986% untreated. The later long cached event check was unreached.
+RNG restoration succeeded on failure. The inner before-restoration
+checks and final parameter checks did not run.
+
+**Reconciliation.** Launcher verification and a separate Python
+3.11.14 inventory agreed on all 14 partial files. Replayed reached
+operational phases and comparisons only. No full-session replay or
+behavioral read. Empty Thunder listings confirmed deletion by
+07:42:33 and again at 07:42:41 UTC December 18. Preserve
+`outputs/c2_confirm/run` and private `outputs/c2_confirm/95uj1dqo_audit`.
+
+| Record | SHA-256 |
+|---|---|
+| partial.sha256 | `58fa46ce6d26881821be7a15c8922c700324561008716b513b059d81ef0f8a2e` |
+| evidence.sha256 | `a3ad98c8251d8bf20defe375b1cf8dd43762708b1b6a7f253dc886cfef3116c1` |
+
+| Review objection | Disposition |
+|---|---|
+| Untreated drift excuses the miss | The frozen rule is absolute on the treated comparison. Preserve the STOP |
+| Similar errors imply invariant steering | The direction of the errors is unknown. Exact same-shape displacement agreement does not settle padding |
+| This explains the earlier live failure | The earlier receipt lacked check identity. No retrospective classification |
+
+**Accounting.** 474 runner seconds plus .15 h external at $1.18/h
+gives $0.33237, booked **$0.34** against $13.16. Creation to confirmed
+absence under 560 s would cost about $0.184. Estimates only. Drawn
+$118.77 of $200, **$81.23** left and $5.85 separate. No retry,
+extension, additional expenditure or outside work released.

@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.316–317, awaiting final GO)
+## Current handoff, 2026-12-17 (§19.318, shared operational STOP)
+
+GPC-A100. The first synthetic U probe stopped on steered logit
+padding before baseline. Untreated padding drift also exceeded
+the scale of the unpadded pulse. No verdict on either candidate.
+All partial checksums and reached engineering receipts verified,
+Thunder deleted. Preserve the earlier STOPs. No retry or further
+work released. P incumbent, U reference. $81.23 plus $5.85
+separate. See `outputs/c2_confirm/95uj1dqo_audit/lead.md`.
+
+## Previous handoff, 2026-12-17 (§§19.316–317, awaiting final GO)
 
 Combined native validation and qualification frozen. Full-width CPU
 direction checks passed. All four compressed BF16 padding checks failed
