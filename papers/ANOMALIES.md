@@ -5590,3 +5590,10 @@ readback passed. Check the full actual inventory, base and attached
 parity and every tensor. Reject extra wrappers and missing or wrong
 slices. Include this before pulses within §19.329's proposed public
 budget. No standalone acquisition.
+
+**GPC-A103/A104 follow-up, §§19.330–331, 2026-12-18.** The successor
+checks the supported engine configuration and exact U wrapper roster.
+Offline fixtures rejected stale tuning, wrong dispatch, an extra
+wrapper and a corrupted tensor. The original initiating failure and
+the live inventory remain unresolved. No historical decision changes.
+Revisit at the first live construction and parity checks if approved.

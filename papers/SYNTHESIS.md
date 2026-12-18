@@ -2119,6 +2119,12 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.330–331, engineering preparation.** The pinned
+Python shrink path delivered the specified reduction and tile to a
+mock launch across the tested shapes and cache hits. The successor
+keeps the exact behavioral infrastructure checks. Live CUDA execution,
+cross-layout equality and outside transfer remain untested by this work.
+
 **2026-12-18, §19.329, serving review.** The pinned release exposes
 separate controls for which layers receive LoRA and how partial
 products are summed. Offline checks identified a way to retain all

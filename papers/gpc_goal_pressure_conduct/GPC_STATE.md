@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.329, review only)
+## Current handoff, 2026-12-18 (§§19.330–331, public proof held)
+
+The supported eager proof is frozen for independent review. The
+offline wheel and mock rehearsals passed. Actual startup, U readback,
+A101, layout equivalence and serving rates remain open. Author launch
+only after a separate decision. Estimate 87 min / $1.72, maximum $2.54.
+Preserve §19.319 as fallback, P incumbent and U reference. No spend.
+$80.59 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.329, review only)
 
 Review one supported eager configuration with U target filtering,
 single-reduction LoRA, and all exact cross-layout checks retained.

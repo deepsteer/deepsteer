@@ -31657,3 +31657,89 @@ host cleanup trigger. Allow six additional teardown minutes for a
 $2.54 maximum. Keep download verification, partial retention, confirmed
 deletion and separate Python 3.11 accounting. Reassess the planning
 estimate before review. No proof result launches a successor.
+
+### 19.331 Supported eager public proof launch sheet (2026-12-18, held)
+
+**Decision requested.** Independent review of the §19.330 implementation
+registered at `b9c2ec7b`. If separately approved, the author alone runs
+the following command once from the repository root.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_gdn.sh
+```
+
+**Binding.** `data/c2_frozen_gdn_v1.json` SHA-256
+`5704ec79d25c3b1e8737c796004a242b06c02fce43467c6830a433542fb5b0d1`.
+Rehashed 370 files independently, including all 355 inherited hashes
+unchanged. The 0.24 GB upload includes three U artifacts totaling
+130,007,286 bytes. Exclusive `outputs/c2_public/run_r3` remains absent.
+Preserve §19.323 and §19.328 and leave the held r1 path untouched.
+
+**What changes.** Use the pinned wheel's supported eager configuration.
+Check V2 support, graph and cache settings, Triton GDN prefill and
+the effective decode choice before and after serving. Keep the 12 U
+target suffixes. Reject any mismatch in the 152 packed wrappers or
+496 tensors. The dispatch observer checks the cold device-specific
+table, both lookup bindings and every actual shrink launch argument
+for the tile and reduction, including cache hits. It forwards the
+original grid and arguments to the original JIT object. Require 152
+shrink launches per attached forward, none for base, and matching
+aggregate counts. No fallback. All exact layout checks remain binding.
+Save scalar comparisons as each group completes and stop on the first
+miss. A failed bystander test retains same-group movement. It gives
+no evidence about an unreached singleton or permutation.
+
+**Local verification.** No inference. The isolated filtered tree could
+not read the checkout. Its separate, hash-verified wheel fixture ran
+the Python loader, cached selector and shrink body, with inert tensors
+and a stand-in for the Triton launch. All 12 row counts × 4 slices ×
+3 widths reached the intended arguments twice. Device aliases, missing
+keys, stale default cache, altered lookup or launch, changed alias and
+missing dispatch failed their controls. Packed CPU readback used U.
+An extra convolution wrapper and corrupted A value were rejected.
+The §19.328 HF audit reproduced byte for byte from existing receipts.
+
+The mock ran both markers through offset 4,094, all 399 starts, nine
+timing cells and 134 transient rows. Three CPU process boundaries
+exercised first-miss then stable memory recovery with simulated readings.
+The arithmetic oracle checked 522,240 cases. Startup tests covered
+pre-model import and constructor faults, 12 wheel and six project
+frame labels, opaque errors and a killed worker. Only fixed labels
+survive. Missing phase completion stops the next residency. The focused
+CI selection passed 115 tests, the Python 3.11 worker selection 87.
+The offline Linux handoff stopped with 3.11 absent and passed the real
+frozen preflight with 3.11 present alongside default 3.12. Lint, shell
+syntax and the no-provision launcher preflight passed.
+
+**Price and sensitivity.** One standard A100 XL at ≤$1.18/h. Plan 78
+runner minutes plus nine external, **87 minutes / $1.72**. This adds
+six minutes of contingency for single-split execution and observation
+to §19.329. There is no measured eager GPU rate. The four long passes
+alone take 4 × 4,097 forward steps. The nine timing cells allow
+3 × (160 + 160 + 1,024) steps plus free stop sentinels, at most
+3 × 38,048 generated tokens excluding stops. With shorter controls
+and parity, budget roughly 20,600 attached steps for full draws.
+For 25 minutes of setup, HF and other fixed work, this needs 6.48
+batched steps/s to finish in 78 minutes or 5.29/s to meet the cutoff.
+At 35 fixed minutes those rise to 7.99/s and 6.25/s. The mock
+observer added 0.064 s per 50,000 calls, roughly four seconds over
+3.13 million calls on this host. GPU kernel cost and replay time
+remain uncertain. Do not shorten the roster to fit.
+
+Retain the 90-minute cutoff, 120-minute watchdog, 123-minute host
+cleanup trigger and six more teardown minutes. 129 × $1.18 / 60 =
+$2.537, **$2.54 maximum**. With $0.64 previously booked, this line
+could reach $3.18. No expenditure here. $80.59 available plus $5.85
+separate. Allow 1–2 researcher hours for review. No retry or extension.
+
+**Exit.** Keep the host awake through checksum-verified download and
+confirmed deletion. Require separate Python 3.11 reconstruction via
+`scripts/c2_gdn_audit.py` before accepting a complete bank. Preserve
+any partial for operational diagnosis only. No autonomous launch.
+Pass or fail returns to the lead. No qualification or outside release.
+
+| Challenge | Remaining risk and decision |
+|---|---|
+| Python dispatch passes with a fake kernel | Installed imports, real wrappers and CUDA execution can still stop before controls. Require observed calls and live parity |
+| Removing the flag resolves all shape effects | Dense GEMMs, attention and GDN can still vary. Retain exact sham, inactive, bystander, order, solo and downstream checks. A miss blocks this path |
+| A fast 8,192-token worker justifies outside rosters | Context capacity at 44,032, end-to-end rates and steering efficacy remain open. Require separate pricing and release |
