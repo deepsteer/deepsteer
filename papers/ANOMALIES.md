@@ -5567,3 +5567,26 @@ rehearse sanitized startup fault localization. Any change of mode
 requires a prospective decision. Keep exact sham, isolation and
 cross-layout checks. Do not force a backend to advertise support.
 Revisit §19.319 if the packed path cannot meet those requirements.
+
+## GPC-A104 — Default LoRA wrapping can stop U readback on an untrained convolution
+
+**2026-12-18, §19.329, open prospective compatibility risk.** The
+§19.328 wheel declares each GDN `conv1d` as a column-parallel linear
+layer. With the default unrestricted target list, the wheel's module
+and replacement predicates accept all 24 such layers on type stand-ins.
+U has no corresponding A or B tensors. The §19.321 CPU fixture built
+the wrapper roster from U itself and missed them. Adding those empty
+wrappers produced a `mapping` stop in `c2_public_v2.readback`.
+
+**Scope.** This check runs after engine construction, which §19.328
+never completed. Neither that failure nor a scientific verdict is
+explained or revised. The real wrapper inventory remains unobserved.
+If an earlier filter skips those layers, the issue would stay latent.
+
+**Discriminator.** In a prospective proof restrict deployment to the
+12 adapter target suffixes. The wheel's filter with packed aliases
+kept 152 intended modules in the fixture and the original 496-tensor
+readback passed. Check the full actual inventory, base and attached
+parity and every tensor. Reject extra wrappers and missing or wrong
+slices. Include this before pulses within §19.329's proposed public
+budget. No standalone acquisition.

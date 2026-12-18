@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.328, public proof STOP)
+## Current handoff, 2026-12-18 (§19.329, review only)
+
+Review one supported eager configuration with U target filtering,
+single-reduction LoRA, and all exact cross-layout checks retained.
+GPC-A103 blocks the old mode. A104 affects proposed wrapper readback.
+Private CPU checks in `outputs/c2_public/a103_review`. No live rate
+or exactness claim. Keep §19.319 as fallback. No successor registration,
+launch or spend. P incumbent, U reference. $80.59 plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.328, public proof STOP)
 
 HF reproduced and A102 passed the first handoff. The eager worker
 failed during engine construction. GPC-A103 independently confirms

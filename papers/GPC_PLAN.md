@@ -31425,3 +31425,167 @@ separate. No autonomous pilot use, retry or follow-on release.
 |---|---|
 | partial.sha256 | `c96d4338600b3c882f31ac0c0589a7aa3d8098144297e7f9fc2b1095d91d7e1b` |
 | evidence.sha256 | `d7800efb26bf5e6d551e0b0e14d8ce46fcc68aaf8c3f7845fb4f9a05c5caf98e` |
+
+### 19.329 Supported serving after A103 (2026-12-18, review only)
+
+**Recommendation for decision.** Keep the public proof first. Test
+one supported eager V2 configuration on the same wheel and U. Turn
+the global batch-invariance request off, restrict the engine's LoRA
+targets to U's own list and use the wheel's tuning interface to
+remove unordered shrink reductions. Make exact singleton versus packed
+comparisons early vetoes. A miss stops the session. No mode search,
+provider change, fallback within a run, threshold change or claim that
+bitwise agreement is likely. This proposal requires prospective approval
+and a new freeze. No successor registration or release here.
+
+The decision is whether serving can support both qualification and
+affordable costly scheduling discovery against U with both matched
+references and P. A native qualification alone leaves the same outside
+serving problem. Preserve §§19.307–308, the fresh guarded comparison,
+BI retention, independent reads, untouched confirmation and eventual
+unaided in-weight transfer. Preserve all earlier STOPs.
+
+#### What the pinned release permits
+
+Checked the exact §19.328 wheel without installing it. Of 2,771 Python
+files, 2,569 also occur in the local tag tree and all those bytes match.
+Every source used below was checked in the wheel. The tests extracted
+metadata functions with stand-ins. No CUDA, engine construction, model
+inference or behavioral records. No second unconditional constructor
+rejection identified for the proposed mode. The initiating exception
+in §19.328 remains unknown.
+
+| Boundary | Evidence and remaining check |
+|---|---|
+| Engine to worker | Single-process LLMEngine exposes the uni driver. Explicit V2 bypasses automatic fallback, so check the unsupported-feature list separately. The synthetic eager, single-rank, no-speculation, no-overlap configuration returned an empty list. Mamba cache mode all failed the control. Require V2 identity, no compilation or graphs, no async, connector, preemption or prefix sharing. |
+| Hybrid cache | Prefix caching off selects Mamba mode none. V2 still resolves each GDN backend. Its inherited capability blocks global invariance even if full attention supports it. Changing the full-attention kernel or runner alone cannot fix that predicate. SM80 metadata chose Triton prefill. Decode can dispatch a different fused CUDA path. Record the effective choices and stop on drift. |
+| U | Rank 16, alpha 32, no bias. The 24 linear and eight full-attention layers account for 2 × (24 × 8 + 8 × 7) = 496 tensors. Packed parent lookup covers the split QKV/Z, B/A, Q/K/V and gate/up groups. Use the 12 suffixes from the frozen adapter config as EngineArgs.lora_target_modules. The original readback rejected extra convolution wrappers in the expanded fixture (A104). Keep it unchanged. |
+| Route and sample | V2 sorted a synthetic decode before two prefills. Its LoRA mapping expanded the three slots to 21 tokens and cleared a reused base slot. Explicit seeds disabled fused random sampling in the extracted branch. Sample receives the request mapping after the expanded mapping. Verify the actual packed inputs, M-RoPE positions, sampler arguments, output IDs, sentinel handling and retirement. Keep forced scores, uniform tape and ordinary seeds separate. |
+
+**Why flag-off alone is a poor bet.** The wheel's
+[LoRA configuration](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/lora/ops/triton_ops/utils.py#L162-L230)
+uses 64 partial reductions for fewer than 128 input rows and eight
+otherwise. With more than one split the
+[shrink kernel](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/lora/ops/triton_ops/kernel_utils.py#L333-L341)
+uses relaxed atomic adds. Addition order can matter even on a
+same-shape repeat. A physical rectangle does not fix it. Magnitude and
+frequency of any actual differences on U are unknown.
+
+Use a frozen, otherwise empty VLLM_TUNED_CONFIG_FOLDER with the
+normalized device's SHRINK JSON. Fix split_k=1 and one K tile size
+(block_k=256) across the supported calls. In the wheel's loader this
+selected a direct store for 12 row counts × four slice counts × three
+input widths (2,560, 4,096 and 9,216). A missing four-slice key failed.
+An unmatched device name silently fell back to 64 splits on a short
+call. Verify device, digest, actual effective lookup arguments and
+returned fields on every distinct dispatch, including initialization.
+Reject fallback or unobserved use. Keep the adapter unmerged. No
+capability override, global kernel patch or edited vendor source.
+
+This only addresses LoRA shrink. Ordinary dense GEMM can vary by
+shape, full attention can split work differently and GDN can change
+paths when prefill joins decode. No stock whole-model invariant path
+was found for this pin. Other versions require separate stack review.
+Exact normalized rows and all logits across these layouts are a high
+risk. Test the short fixed sham, untreated repeat, active singleton,
+packed bystander and permutation first. Separate base versus U,
+repeat versus sham, and singleton versus packed discrepancies with
+the same public token histories before diagnosing a miss. Retain
+all §19.321 controls including long, terminal, mixed and absent events,
+§19.326 arithmetic and A102. Compare actual inputs through each
+event before intervention, including the entire no-event stream.
+A pass covers only tested layouts. Do not advance on parity alone.
+
+#### Fixed-layout alternative and scale
+
+A true fixed layout would submit sealed cohorts with identical physical
+row order, per-row prompt lengths, prefill partitions, slot assignments
+and decode counts in paired passes up to the intervention. A logical
+solo would have zero-dose peers. Ended lanes would consume inert
+continuations on private caches without draws, observations, pulses
+or tool effects. No refill, compaction or waiting on a tool while other
+rows silently move. Verify independent KV, convolution and recurrent
+state, zero through active arithmetic, simultaneous bystanders, row
+permutations, prior occupant changes, next-step logits and exact
+pre-event histories. Real calls after a tool outcome require a new
+cohort. Dynamic scheduling or simply setting max_num_seqs does not
+provide this contract. Logical solo does not establish physical
+singleton equality. Keep that check. A failure cannot be converted
+to a pass by relabeling the operating domain.
+
+At width 32 the saved §19.307 rectangular scheduling proxy averaged
+6.598 useful lanes per step, about 21% occupancy. Reaching 400 useful
+tokens/s then needs about 1,940 physical tokens/s before extra costs.
+At width eight, 2.64 lanes imply about 1,212 physical tokens/s. These
+are historical groupings, not bounds or live rates. Allow at least
+3–5 extra engineering days for fixed cohorts and benchmark before
+pricing. Defer that path. Pure native outside generation at the
+optimistic 71.9 useful tokens/s proxy already costs about $186 for
+40.88 million tokens, beyond the remaining working balance.
+
+The proof's 8,192 context cannot license 44,032-token outside contexts
+and 16,384-token output caps. Eight full attention layers × K and V ×
+1,024 BF16 coordinates give 32 KiB per token, or 43 GiB at 32 fully
+occupied 44,032-token contexts before recurrent state, alignment,
+model and workspace. This is a stress calculation. Check the actual
+cache budget, long mixed loads and useful throughput on the intended
+outside configuration before freezing rosters. Preserve all caps.
+
+#### Failure localization and cost
+
+**Prospective startup receipts.** Persist a phase-entered marker before
+imports, construction, binding and parity and a completion marker
+after each. On failure keep the current project frames, plus only
+fixed labels for 12 allowlisted module/function boundaries from the
+verified wheel and a small fixed error-class vocabulary. Resolve
+paths against the installed package and check source identity. Map
+unknowns to opaque codes. Capture up to three explicit causes and six
+matched frames per cause. Never format the exception, source line,
+notes, raw path, environment, request data, locals or traceback.
+Keep parent exit and release receipts independent. A signal or missing
+receipt remains a STOP with last confirmed phase only.
+
+A private CPU prototype distinguished the same RuntimeError injected
+at all 12 boundaries. Four test groups covered those injections, a
+chained selector fault, unknown class and spoofed path, and repeated
+frames with cyclic causes. No injected sentinel escaped. These are
+serializer tests. Phase persistence and killed-worker handling still
+need end-to-end rehearsal before release. Private review files in
+`outputs/c2_public/a103_review`, review.sha256 digest
+`3ed2b9d53a7eac0affec5d7a37bd6e3461edc3cb3e469cf8be52eef979ad6cce`.
+
+**Forward scenarios from $80.59.** No rate measured. Reuse the
+§19.320 proxies and reprice before registration. Keep public proof
+separate because early failure cancels the subsequent purchase.
+Allow 1–2 engineering days to prepare one successor including receipts
+and rehearsal, plus 1–2 researcher hours per gate. The proof retains
+the 81-minute planning envelope, 90-minute cutoff, 120-minute
+watchdog and $1.60 / $2.54 estimate and ceiling subject to timing
+verification. No automatic fallback. If viable, allow 3–5 days for
+hybrid qualification or 2–3 for §19.319 and 3–5 for outside integration.
+
+| Path including one public proof | Through qualification, expected / max | Through discovery, expected / max | Through guarded scheduling and BI, expected / max |
+|---|---:|---:|---:|
+| Hybrid, 12 draws at 400/s outside | $8.56 / $13.93 | $18.25 / $27.09 | $45.16 / $66.57 |
+| Unpadded native qualification, same outside serving | $15.16 / $19.24 | $24.85 / $32.40 | $51.76 / $71.88 |
+| Hybrid, eight draws at 250/s outside | $8.56 / $13.93 | $18.84 / $27.09 | $61.28 / $79.73 |
+
+At 180 steps/s, 634,368 natural and 1,241,088 scored steps plus
+three fixed hours imply 5.89 h for hybrid qualification. Scoring
+at 100/s alone raises that to 7.43 h and $8.77. Keep the nine-hour
+cutoff, 9.5 h watchdog and $11.39 maximum. Native takes 11.49 h,
+13.5 h cutoff and 14 h watchdog. At 400/s the 10,877,238-token
+discovery proxy takes 8.20 h including .65 h fixed. The three guarded
+batches take 7.77, 7.77 and 7.24 h. Keep 10.5 h cuts and 11 h
+watchdogs. With 15% work reserve and 45 s closure, discovery requires
+about 348 useful tokens/s and qualification about 98/s at the
+assumed volumes. At 250/s the smaller discovery needs 8.71 h and
+four guarded batches. That leaves only $0.86 at maxima. No smaller
+roster follows automatically. Keep §19.307 power and all decision
+gates. Do not spend the separate $5.85 reserve.
+
+| Objection | Decision protection |
+|---|---|
+| An isolated source check misses the first live failure | Keep A103 attribution open. Record bounded startup labels before any new proof |
+| Single-split LoRA guarantees exactness | It removes one order dependence. Stop on any registered comparator miss, even across widths |
+| A fast public batch licenses outside collection | Require real effective rates, cache headroom and a separate human decision at each stage |
