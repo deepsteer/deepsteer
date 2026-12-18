@@ -30360,3 +30360,97 @@ including .15 h external, $8.83. Preserve batch forecasting and
 Require automated download, checksums, confirmed teardown and exact
 Python 3.11 reconciliation before any authorized read. Preserve A50.
 No expenditure or launch released by registration.
+
+### 19.317 Combined native launch sheet held for final approval (2026-12-17)
+
+**Decision requested.** One author-launched session under §19.316,
+registration `3b12ed15dc7e943d45138f90e0d367d7f17fd732`.
+The local full-width **padding check failed** on the compressed
+random model. The runner correctly stops on that result. The
+proposed session would first establish whether the actual pinned
+U stack passes, before acquiring any natural responses. No GPU
+work is released by this sheet.
+
+**After lead approval only**, run from the repository root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_confirm.sh
+```
+
+Append `--check-only` for preflight without provisioning. Keep
+the host connected and awake for unattended checksummed download
+and verified deletion. One Thunder A100 XL 80 GB, eight vCPUs,
+400 GB, ≤$1.18/h. Destination `outputs/c2_confirm/run`, exclusive
+creation. No retry, extension, fallback or reuse.
+
+| Scope | Expected billed time | Expected USD | Maximum USD |
+|---|---:|---:|---:|
+| Combined validation and full qualification | 7 h 29 min | 8.83 | 13.16 |
+
+The three-minute validation allowance is inside the estimate and
+the single ceiling. Runner cut 10.50 h, watchdog 11 h, host cleanup
+by 11.05 h. 11.15 billed hours × $1.18 gives $13.157 before rounding.
+No second session. $81.57 remains, $68.41 after a full ceiling debit,
+plus $5.85 separate reserve.
+
+**Frozen binding.** `data/c2_frozen_confirm_v1.json` SHA-256
+`2620d65f9fa8d742db3ca793e7fe94a22a493040b2af07b025b09975c7fa4f2b`.
+315 entries independently rehashed, including all 302 parent entries.
+Unchanged four private inputs and provenance. No edits to original
+executables, previous registrations, decisions or banks.
+
+**Width checks and risk.** With deterministic tiny HF Qwen widened
+to 2,560, both sets of ten BF16 gradients produced the six control
+arms. An independent FP64 sum of normalized directions and sample
+SD agreed with the actual construction. All four requested
+synthetic norm ratios agreed with 1/√2560 = .0197642. Before and
+after each pulse, the readbacks matched the exact BF16 cast of
+the FP32 sum. Realized norms differed by at most .56% from the
+request. Vector rounding error was 7.64–8.49% relative to the
+requested vector. This measures a different quantity from the
+frozen comparison between two realized doses.
+
+On these same compressed cases, hidden padding discrepancies
+were 2.10–2.65%, treated logits 2.16–2.77%, untreated logits
+2.25–2.78%. The first two violate the 2% rule. Both probe versions
+rejected all four. The original §19.315 small-width full-prefix
+checks and this width stress differ in architecture, scale and
+inputs. Neither certifies GPU parity. Keep A98 unresolved and A99
+separate. No subtraction of untreated error, tuning, reroll or
+change to the BF16 repeat rule.
+
+**Local verification.** 176 regression tests passed. These include
+injected dose, routing, cache reuse, RNG and receipt failures. Real
+CPU RNG and a simulated CUDA generator exercised both detection and
+restoration. No CUDA hardware check has run. The 0.24 GB filtered
+receiver denied access to the original checkout. Python 3.11.14
+replayed the 984 and 616 branches. Full-prefix small-width receipts
+matched all eight originals. The synthetic native roster reached
+984 calls with 84 mixed pulses and 24 second operations. The
+wide-model comparisons above exercised rejection paths separately.
+Synthetic choices and simulated tool effects cannot certify behavior.
+A network-disabled Linux handoff with default 3.12 stopped on missing
+3.11 and reached the remote preflight with 3.11.18 present. Local
+limits and freeze preflight passed. Private local records in
+`outputs/c2_confirm`, manifest `local.sha256` SHA-256
+`78758ab73a1c99c0f9a62e115466d6bd2d5c988af62a52c92121cea548522e7a`.
+
+**Operational branch.** On the live stack verify cuda:0 placement,
+precision, attached adapter, stress, all four full-prefix probes,
+independent mixed caches and exact zero and inactive readbacks
+through the next token. Check CPU and CUDA RNG before restoration
+and after, cumulative allocator records, unchanged parameters and
+parity. Require complete early receipts before baseline. A failed
+shared check stops immediately for review. Preserve partials and
+inspect operational evidence only. Success releases the original
+qualification on the same authorized load. Retain natural probes
+and their sealed journals. Keep site-specific scientific stops
+independent, all survivors without ranking and all-start accounting.
+Require exact Python 3.11 replay, verified checksums, deletion and
+analysis authorization. Outside evaluations remain held.
+
+| Review objection | Protection |
+|---|---|
+| All wide CPU probes failed | Keep every failure. Run the actual test first on U. No behavioral work unless the original numeric gates pass |
+| The dose norm obscures a changed direction | Compare signed coordinates, exact cast and realized vector error. Independently reconstruct scientific directions |
+| Restoring state conceals random draws or contamination | Check both generators before restoration, disjoint caches and unmodified inactive logits at two steps |

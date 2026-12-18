@@ -5377,3 +5377,35 @@ singular values for 52 story rows. The fixture now uses width 64
 for the roster including the 64 tool rows. Width 2,560 satisfies
 the assumption on U. No production geometry, input or decision
 changed. The live check remains open. No affected historical verdict.
+
+**GPC-A98, §19.316 local width check (2026-12-17).** The first
+2,560-wide CPU BF16 random-weight rehearsal on compressed inputs
+stopped on deliberation/story padding. Hidden relative L2 .021004
+(.480703 / 22.886288), active logits .021650 (.373030 / 17.230270),
+untreated .022546 (.388220 / 17.219353). Identical repeats matched.
+The first two exceed the unchanged ≤.02 bar. Same-shape cache and
+logit-delta discrepancies were zero. Preserve `outputs/c2_confirm/w1`.
+This local stress fixture has small heads, an 18-layer synthetic stack
+and 32 prompt IDs. It exercises the production width, not U fidelity.
+No prior verdict changes. Check the original probe on the identical
+fixture and distinguish handling of expected negative controls from
+authorization to continue on the actual U model. A live failure of
+either assertion still stops the entire session. No adjustments.
+
+**Cross-check, §19.317.** On all four fixed width-2,560 CPU cases
+the original probe stopped on cache transport. The instrumented
+version stopped on hidden and logit padding. The two compressed
+pre-action inputs share the same suffix. These checks are dependent.
+All active and zero readbacks were consistent with exact casts,
+and same-shape untreated repeats agreed. An unhooked change with
+three extra pads is sufficient to produce discrepancies of this
+order on a random model. It cannot identify the cause on U or justify
+discounting a failed comparison. Keep the historical shared STOP.
+The offline harness compares rejections independently per fixture.
+There is no catch-and-continue branch on the production path.
+
+The simulated device test also caught Torch inferring the host
+accelerator for RNG isolation. The successor explicitly selects
+CUDA and checks the CPU and device-0 states inside and after the
+restoring scope. Retain previous receipts. No evidence of a prior
+live generator change or decision impact.

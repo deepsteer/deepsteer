@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§19.315, A98 CPU repair)
+## Current handoff, 2026-12-17 (§§19.316–317, awaiting final GO)
+
+Combined native validation and qualification frozen. Full-width CPU
+direction checks passed. All four compressed BF16 padding checks failed
+in both probe versions. See §19.317 before releasing. Keep exact gates
+on the live U load. Any shared failure stops before further work.
+Only the author launches. $8.83 expected, $13.16 maximum, no spend.
+All historical partials remain closed. P incumbent, U reference.
+Outside work held. $81.57 plus $5.85 separate reserve.
+
+## Previous handoff, 2026-12-17 (§19.315, A98 CPU repair)
 
 Prospective probe journal, exact comparisons, injected faults and
 full synthetic native roster checked. Historical cause unresolved.
