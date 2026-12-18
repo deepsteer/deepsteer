@@ -31146,3 +31146,44 @@ quoted rate. Book 387 runner seconds plus .15 h external at $1.18/h,
 $0.30385 rounded up to **$0.31** against $2.54. Estimates only.
 Drawn $119.08 of $200, **$80.92** left and $5.85 separate.
 The autonomous pilot remains disabled and untouched.
+
+### 19.324 Stable release before loading a second engine (2026-12-18, prospective)
+
+**Scope.** A102 operational correction only. Preserve §19.323, its
+partial bank and all §§19.321–322 requirements except the timing of
+the memory-release observation. Use a new exclusive destination
+`outputs/c2_public/run_r1`. One standard Thunder author launch would
+require separate approval. No retry, extension or automatic continuation
+to qualification. The $2.54 planning maximum and all outer clocks stand.
+
+**Release protocol.** On each of the three transitions including
+final cleanup, retain the positive baseline free MiB, join the worker
+and persist its actual exit code separately. Require exit zero,
+receipt of the payload, peak device allocation below 92% and zero
+OOMs. Take the first free-memory observation without a settling sleep.
+Keep it even if it fails. Require two consecutive complete observations
+at least one second apart, each at **≥95%** of that phase's pre-load
+free memory with no reported compute PID on the one GPU. Reset the
+streak on occupancy or a low reading. Never average away a miss.
+Take no more than 30 samples within 30 monotonic seconds of join,
+with each query bounded by three seconds and the remaining deadline.
+Do not accept a late sample. Fail closed on unavailable or invalid
+telemetry, unsuccessful exit, missing payload, timeout or instability.
+Journal scalar samples, elapsed times, holder counts and stop reason
+as reached. Preserve the existing final memory check and independently
+reconcile the release history. No second load after a stop.
+
+**Verification and decision.** Rehearse immediate and delayed recovery,
+threshold boundaries, interrupted streaks, persistent occupancy,
+failed exit, lost payload, missing/malformed telemetry, hanging and
+late queries and a damaged release history. Preserve the isolated
+upload and Linux interpreter handoff. All waiting is inside the
+existing 90-minute cutoff. Even 90 extra seconds across three stages
+costs $0.0295 at $1.18/h before the cutoff. Passing this check permits
+only the next registered phase in the same approved session.
+
+**Serving review.** Preserve the A101 exact comparison. Pinned eager
+dispatch and the CPU fallback calculation now predict a material risk
+of zero-dose drift with identical carry (see GPC-A101). Review this
+risk before paying for a run. No kernel substitution, arithmetic
+change, new threshold or scientific input is licensed here.

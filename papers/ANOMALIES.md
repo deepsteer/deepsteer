@@ -5509,3 +5509,17 @@ memory after join. Require stable return at the same floor or stop.
 Existing `gpc4_pod.py` checks also allow time for release. Estimate
 half a day for a prospective local correction and fault rehearsal,
 zero GPU. No implementation, retry or threshold change released.
+
+**GPC-A101 follow-up, 2026-12-18, §19.324.** The pinned
+[GemmaRMSNorm](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/model_executor/layers/layernorm.py#L159-L175)
+passes FP32 weight with BF16 input. In [CUDA eager priority order](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/platforms/cuda.py#L730-L752)
+the [C implementation](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/kernels/vllm_c.py#L47-L60)
+requires matching dtypes. The [native fallback](https://github.com/vllm-project/vllm/blob/v0.31.0/vllm/ir/ops/layernorm.py#L43-L63)
+normalizes the FP32 sum and returns its BF16 cast as carry.
+A CPU check of that formula with four synthetic width-2,560 rows
+(seed 321, two normal BF16 inputs, unit weight, epsilon 1e-6)
+found 511, 536, 521 and 492 changed normalized coordinates after
+the frozen active-path zero. All four carries matched exactly.
+This makes a failed live comparison plausible. Neither the installed
+wheel's dispatch nor U's normalized output was observed. Keep the
+original A101 gate and historical decisions. No retrospective change.
