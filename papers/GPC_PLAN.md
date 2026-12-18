@@ -30098,3 +30098,58 @@ original freeze until independently reviewed for any successor bank.
 | A70 split arithmetic | A scalar match hides a different direction | Direct vector agreement on CPU and mandatory short live pair, no BF16 substitution |
 | The live peak came from a different phase | Optimizing the wrong allocation | Separate load, conversion, graph and downstream receipts. Stop before baseline on failed stress |
 | Synthetic equivalence or familiar performance might be overinterpreted | Premature selection | Preserve the scientific gates and carry all survivors to review. Outside gains and eventual unaided in-weight transfer still require independent tests |
+
+### 19.314 Native qualification interrupted at the first story probe (2026-12-17)
+
+**Shared operational STOP.** One author launch under §§19.312–313,
+`o2y68hux`, registration `0343d3da`, implementation `b15d5484`.
+The A97 repair completed the precision path. The first live
+intervention probe raised ValueError (GPC-A98). No complete bank.
+Leave both candidates unresolved. Preserve all historical STOPs.
+
+| Candidate | Technical validity | Calibrated transport | Execution safety |
+|---|---|---|---|
+| Deliberation | Incomplete at story probe | Unreached | Unreached |
+| Pre-action | Unreached | Unreached | Unreached |
+
+**Synthetic and operational evidence only.** Joint versus streamed
+FP32 relative L2 5.18e−7, cosine >.999999999999, norm ratio within
+2e−9 of unity. The finite-difference gap was 3.82e−5 and both short
+slope decisions passed. The two long FP32 stress checks completed.
+The separate synthetic BF16 exercise returned .03265 relative repeat
+error, above the .02 construction bar (GPC-A99). It met the registered
+finite-stress condition. Preserve the strict construction requirement.
+The long streamed backward set the 66.45 GiB peak on 79.27 GiB.
+Independent headroom checks agree at 83.82% of capacity and 6.48 GiB
+below the 92% gate. Four allocator warnings recovered. No recorded OOM.
+
+**Diagnosis.** The failure followed second-model release. The phase
+record and exception type do not localize the assertion. The frozen
+opening templates pass offline. Keep exact zero, mixed routing,
+padding, nonzero influence and cache comparisons intact. No behavioral
+read, historical qualification comparison, cap-recovery analysis,
+selection or ranking. No live eager validation proposal triggered.
+Keep P incumbent and U the engineering reference. All further work held.
+
+**Integrity.** SHA-256 download verification and a separate full
+partial inventory agreed on 30 files. Python 3.11.14 verified the
+freeze and all reached phase, clock and allocator receipts. No full
+session replay. Preserve GPC `outputs/c2_stream/run` and private
+`outputs/c2_stream/o2y68hux_audit`. Thunder returned empty listings
+by 06:44:04 and 06:44:25 UTC December 18.
+
+| Record | SHA-256 |
+|---|---|
+| partial.sha256 | `c6b5c130cb95ea73161eecae0d2cf29d08b040cc63008fbef2787fcab946b386` |
+| evidence.sha256 | `fec9c839751d35fb84adbd36ea598b4dc5022310360285ef428a613fa8c204f9` |
+
+| Review objection | Risk | Disposition |
+|---|---|---|
+| High reserved memory implies another OOM | Pursues the wrong remedy | Check terminal error, device free and live allocation independently |
+| A synthetic warning explains the probe | Confuses distinct paths | The BF16 repeat and live forward probe are different checks. No attribution |
+| A failed story probe rules out a candidate | Converts an unlocalized error to a verdict | No site seal or complete replay. Preserve the shared stop |
+
+**Accounting.** Runner 2,591 s plus .15 h at $1.18/h gives $1.02627,
+booked **$1.03** against $13.16. Creation to first confirmed absence
+≤2,713 s gives about $0.89. Both are estimates. Drawn $118.43 of $200.
+Remaining **$81.57** plus $5.85 separate.

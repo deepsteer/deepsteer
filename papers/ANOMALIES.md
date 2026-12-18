@@ -5287,3 +5287,75 @@ device could save roughly 8 GiB but cannot fix an arbitrarily large
 activation peak. Reconsider only if the separately metered second
 load, conversion or one-alternative peak still binds. Require full
 readback and parity on restoration. No automatic fallback or paid work.
+
+### GPC-A97 follow-up — Live memory path cleared (2026-12-17)
+
+**§19.314, operational evidence only.** The author-launched stream
+session completed the 256-token FP32 comparison, both long synthetic
+checks and the first site's load, conversion and model release. Peak
+allocated reached 66.45 GiB on 79.27 GiB at the first 4,608-token
+backward (`phases.jsonl` seq 61), leaving 6.48 GiB to the registered
+limit. Four allocation warnings during baseline recovered. Peak
+reservation reached 78.71 GiB. OOM count stayed zero through the
+next failure. Preserve §19.311. This run establishes feasibility
+through that boundary. It cannot isolate the cause of the prior
+OOM or certify all downstream batch peaks.
+
+## GPC-A98 — A failed live intervention probe lacks a check identifier
+
+**2026-12-17, §19.314. Open validity threat.** GPC
+`outputs/c2_stream/run/phases.jsonl` seq 336–337 records
+`probe_story` begin then failed after 1.497 s. Session log line 17
+records ValueError. No probe receipt, traceback or check identifier.
+The exception propagated to the shared stop. Neither site's technical
+validity, causal transport or execution safety can be certified.
+No earlier scientific claim depends on this probe.
+
+**Diagnosis.** Did the error precede second-model release? No.
+The failed phase still had 70.00 GiB device free and about 9.78 h
+until cutoff. Offline rendering of every frozen story opening passed
+the original template and length checks with ≥144 tokens of slack
+even before continuation. No generated content needed. An upstream
+template or price failure is poorly supported.
+
+**Rivals.** `c2_stream_pod.py` lines 114–123 wrap the whole probe
+and save. `c2_qual_model.py` lines 205–258 test exact zero identity,
+mixed routing, padding, nonzero influence, relative prefill and
+cache replay. `c2_decode_model.py` lines 251–276 then test actual
+cached injection. These paths include hook guards and model calls.
+A different numerical effect under padding or incremental decoding
+can fail even when absolute logits are close. A routing or zero
+failure would threaten isolation. An internal exception can also
+raise ValueError. The exclusive-create writer opens before encoding,
+so the absent file weighs against a serialization error. The receipt
+cannot identify a specific assertion or justify a threshold change.
+
+**Decision.** Hold both candidates. Before further paid work, consider
+only a local operational amendment. Preserve the checks and order.
+Write a fixed nonsemantic check identifier before each operation,
+record bounded error scalars before enforcing the gate and allowlist
+failure codes. No tokens, exception text, prefix hashes or activations.
+Inject each failure on synthetic fixtures to verify localization and
+unchanged decisions. Estimate half an engineering day, $0 GPU.
+A shared harness failure must remain distinguishable from evidence
+specific to one site. No retrospective classification or retry.
+
+## GPC-A99 — Finite synthetic BF16 repeat exceeds the construction bar
+
+**2026-12-17, §19.314. Open numerical warning.** On the fixed
+2,048-token synthetic load check, `stress.json` BF16 repeat relative
+L2 was .03265246, with the underlying repeat flag false. §19.312
+requires a finite BF16 stress exercise. Its strict <.02 construction
+requirement remains binding separately. The synthetic comparison
+of streamed and joint FP32 passed. No gate has been changed or
+retrospectively added.
+
+**Rivals and scope.** Identical joint BF16 paths can vary across
+evaluations (A70). A small reference norm can amplify a relative
+difference. The synthetic norm was .00614239, implying an absolute
+difference near .000201. No vector series distinguishes kernel
+variation from other instability here. The FP32 split is absent
+from this BF16 exercise. No inference about natural data, the probe
+exception or prior verdicts follows. Keep the first fixed checks.
+Revisit if repeatability affects a future registered decision.
+No search for a favorable repeat or independent diagnostic session.

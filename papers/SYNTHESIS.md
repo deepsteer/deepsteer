@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-17, §19.314, operational STOP.** Streaming carried U
+through the previous FP32 memory boundary. The first live story
+probe stopped before a technical decision (GPC-A98). Preserve
+the separate synthetic BF16 repeat warning (GPC-A99). Transport
+and execution safety remain open for both sites. No behavioral
+interpretation or outside advancement.
+
 **2026-12-17, §§19.312–313, local verification.** Streaming the
 FP32 verifier preserved both passing and failing slope decisions
 on tiny synthetic Qwen while reducing simultaneously retained

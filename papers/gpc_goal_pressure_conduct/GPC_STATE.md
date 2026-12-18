@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-17 (§§19.312–313, author sheet held)
+## Current handoff, 2026-12-17 (§19.314, shared operational STOP)
+
+The streamed verifier cleared the A97 boundary. Deliberation stopped
+inside the first story probe with ValueError (A98). Pre-action
+unreached. The individual check is unknown. Retain A99 separately.
+The partials are verified and closed. Thunder deletion confirmed.
+No ranking, eager validation, retry or further work released. P
+incumbent, U reference. $81.57 plus separate $5.85 reserve. See
+`outputs/c2_stream/o2y68hux_audit/lead.md` for operational evidence.
+
+## Previous handoff, 2026-12-17 (§§19.312–313, author sheet held)
 
 The prospective A97 repair passed CPU vector and lifetime checks,
 isolated rehearsal and preflight. Preserve §19.311 and all earlier
