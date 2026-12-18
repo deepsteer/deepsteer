@@ -30277,3 +30277,86 @@ at 11.05 h. No new debit. $81.57 available plus $5.85 separate.
 | A synthetic pass might miss a weak natural effect or different GPU kernels | Recheck actual event, dose and precision on U. CPU agreement licenses no behavioral inference |
 | Extra measurements could conceal a failed route | Fresh untreated caches, fixed first comparisons and unaltered thresholds. Reject inconsistent receipts |
 | A synthetic failure could veto a useful candidate | It stops shared operations for review only. Neither candidate receives a scientific verdict |
+
+### 19.316 Combined native validation and qualification (2026-12-17, prospective)
+
+**Scope.** One author session after a separate GO. Integrate §19.315
+under the immutable §19.313 manifest (302 entries, SHA-256
+`544e6803616f039936f6fd07f1b8b353d0f4db711f926e1b2dac98aed5741a9a`).
+Keep all STOPs including §19.314 and all partial banks closed. The
+purpose is to reach a valid test of both reversible candidates toward
+costly outside improvement over U and ultimately P. No outside
+evaluation, adaptation, training, editing, serving or extra inference
+study. Independent unaided in-weight transfer remains necessary.
+
+**Before baseline.** Retain pinned Python 3.11, sandbox and isolation
+checks, U readback, parity, §19.312 stress including slope and A70
+agreement, its synthetic BF16 finiteness rule and all allocator gates.
+Between stress and final parity run four fixed engineering cells,
+story then tool, deliberation then pre-action in each. First panel
+row per format, original rendered observation and opening. Append
+`"test." + " test"*4088 + "</think>\n\nSTOP"` (two newline
+characters), use the actual detector, require offsets 1 and 4090,
+and prefix lengths 466/4555 and 427/4516 respectively. No generation,
+selection, label, natural trace reuse or scientific credit. Each cell
+uses its own layer-15 residual at its own event, on the original
+frozen U, and the original cache, mixed, zero, pad, influence and
+replay checks instrumented under §19.315.
+
+**Magnitude.** For width d, normalize the signed FP32 linear ramp from
+−.3 to +.3 to unit L2, then multiply by ‖h‖₂/√d using the pre-add
+event residual. Thus the *vector norm* is one residual coordinate
+RMS. Its coordinate RMS is ‖h‖₂/d. Relative perturbation norms are
+17.68% at 32, 12.5% at 64 and 1.9764% at 2,560. At equal residual
+RMS the requested norm stays constant. Do not repeat the 32-vector
+or multiply each coordinate by that RMS. Independently check the
+ramp, shape, orientation and norm (relative numerical tolerance
+1e−5), CPU to device equality and positive, finite realized shift.
+Read back the intervention against the exact model-dtype cast of
+the FP32 sum. Log requested and realized norms separately, with
+absolute and relative differences. No adaptive dose or threshold
+change. Scientific directions remain the ten original verified
+contrasts per site, mean unit gradient times one projection SD,
+with frozen fact, covariance, polarity and dose controls.
+
+**Isolation.** Require production width 2,560, BF16 residuals, FP32
+additions, parameters and live tensors on cuda:0. As in §19.315
+exercise a short two-row cached step using the last twelve pre-event
+IDs, the second row left padded by two, event ID versus 11, and the
+same IDs once more on the following step. Separate untreated, active
+and zero caches. Check active influence, exact inactive and zero
+logits through the following step and actual block-16 input. Keep
+prefixes transient. Check hook removal, parameter versions and frozen
+gradients. Compare Torch CPU and device-0 generator states before and
+after validation, isolate with restoration on failure, repeat parity.
+Bank fixed operation markers, scalar receipts and cumulative memory
+checks, no token arrays, private text, RNG state or exception content.
+Verify complete receipts before baseline and in the exact offline
+replay. Local small models may use compressed fixtures. Require both
+full-width CPU checks and the real device checks on a funded load.
+
+**Decisions.** Any engineering failure stops the shared session for
+operational review, preserving reached evidence. No candidate verdict
+from a failed fixture. On success proceed immediately on the same load
+only within the authorized session. Repeat the actual probe on each
+first usable natural row per format and site where reached. Bind and
+verify every journal against its original summary. All §§19.308–309,
+312–313 scientific rules, intervention specs, ladder, power and
+artifact lists remain in force. BF16 construction repeat <.02, all six
+prefill discrepancies ≤.02, decode and cached event ≤.05, exact
+isolation. No changes to causal transport, reach or execution safety.
+Retain each survivor independently. Familiar efficacy, graded tiers,
+cap recovery and historical ranking stay diagnostic. No scientific
+gates on untreated diagnostic magnitudes. No efficacy inference from
+fixtures. Same 8/16/32-root loss sensitivities .57/.81/.97 at .10,
+10,000 paired root resamples. No additional starts or sites.
+
+**Limits.** Protected `outputs/c2_confirm/run`. 248 common and 368
+per site, at most 984 calls. One A100 XL at ≤$1.18/h, eight vCPUs,
+400 GB, 1 GB upload ceiling. §19.315 combined estimate 7.48055 h
+including .15 h external, $8.83. Preserve batch forecasting and
+15% headroom, <92% peak allocation, 10.50 h cut, 11 h watchdog,
+11.05 h host cleanup, $13.16 maximum. No retry, fallback or extension.
+Require automated download, checksums, confirmed teardown and exact
+Python 3.11 reconciliation before any authorized read. Preserve A50.
+No expenditure or launch released by registration.
