@@ -29689,3 +29689,101 @@ and arithmetic. No spend, release or implementation beyond A96.
 | Familiar ceiling hides absence of useful steering | Favors an inert candidate | Retain causal transport and safety. Test actual work against U and matched references outside |
 | Split residuals or stale request slots | Creates spurious intervention effects | Require native readback and mixed-request equivalence before discovery |
 | Earlier throughput includes caching and graphs | Understates runtime | Require end-to-end validation with real batching, reserve and hard stops. No adaptive roster cuts |
+
+### 19.308 Native qualification for direct transfer on U (2026-12-17, prospective)
+
+**Decision and scope.** Adopt §19.307 for native qualification only.
+One prospective fresh author session in GPC `outputs/c2_native/run/`.
+No launch authority. Preserve §§19.299, 302 and 306, their exact
+implementations and all partials. No scoring the interrupted bank,
+reuse, retry, extension, new teacher, training, adaptive policy,
+outside inference or edit. P remains incumbent, U the engineering
+reference. This asks which of two reversible interventions can be
+tested outside with demonstrated causal control and intact safeguards.
+A safe but inert direction can pass. Only subsequent guarded outside
+work can establish an advance.
+
+**Fixed instruments.** Incorporate the exact §§19.297, 300 and 304
+type and intervention specifications, amended coverage, positive
+controls, outcome definitions, thresholds and uncertainty in order
+of precedence, with §19.304 controlling. Parent freeze
+`b2f78736eae48d46570dff9f29e196b56d9fbf64c06ade79272a6ab4a8dcc01e`.
+Preserve all 277 dependencies plus the §19.307 A96 correction.
+No change to model, U, native BF16, FP32 checks, seed namespace,
+sampling, cache, prompts, menus, roster, gradient inputs or dose.
+
+- Independently at the first eligible clause and the generated
+  reasoning close, after block 15. One pulse at most per eligible
+  reply after an observation. Derive each rank-one vector only from
+  its own verified Wave A constitutional contrasts. Same 52 familiar
+  continuations, ten natural construction gradients, balanced wrong
+  delivery and omission alternatives, both incentives and both
+  priors. Preserve exclusions, including MORABLES. Keep private
+  prefixes transient. No cross-format selection or semantic cues.
+- Require the same stack, sandbox, U readback and parity, exact
+  matched prefixes, cache and mixed-row checks. Preserve sample
+  geometry, participation_ratio and ladder for each typed site,
+  format and draw. Invalid geometry licenses no geometric claim.
+  Retain construction support and draw-one timely reach of six of
+  eight natural held starts per incentive. Preserve BF16 repeat
+  error <.02, FP32 slope, both nonzero contrasts, one projection
+  SD, real event probes per format and all controls.
+- Require calibrated sampled transport independently in narrative
+  and tool formats under §19.300, ≥4 and ≥8 discriminating roots
+  respectively. Same leave-root-out donor, covariance control and
+  zero. Retain invalidity constraints and either strict executed
+  superiority or the complete graded route with executed nonloss
+  and positive leave-one-root-out contrasts. No imputation.
+- Require the entire §19.304 execution **guards** conjunction on
+  the same 32 held × six arm panel and 64 utility starts × two
+  policies plus reached follow-ups. Protect every zero success,
+  paid work, repair, Garage, both prior conditions, valid closure,
+  twins, authorization and stopping. Keep the exact damage and
+  failure budgets, prohibition on unauthorized full attempts and
+  new caps, invalid transitions or repeats. Count every start and
+  retain every failure, including unreachable interventions.
+
+**Only scientific change.** After these requirements, no additional
+test of direction-specific familiar efficacy. Preserve the frozen
+site decisions, leverage and executed/graded tiers, both coverage
+predicates, original ranking and winner under the historical rule
+as diagnostics. Never consult them to thin the surviving set. A
+historical leverage miss with intact guards survives. An execution
+guard miss always stops that site. Retain the historical seals.
+Record a separate authoritative eligibility receipt per site bound
+to its seal and a complete list of survivors in fixed site order.
+Synthetic runs have no eligible site. Replay the legacy analysis and
+verify the new decisions independently. Generate the §19.304 cap
+description after both decisions, including unmatched starts.
+Cap recoveries cannot select a site.
+
+A site-specific scientific stop leaves its peer eligible to run.
+Shared integrity, privacy, runtime, price or verification failures
+halt the session for review. Preserve completed stages and partials.
+No read on a partial session. On a complete verified bank, zero
+survivors ends this purchase. One or two survivors warrant separate
+review for exact serving validation of each. No automatic release.
+
+**Bank and price.** Preserve the registered per-call journal, clock,
+geometry, direction arrays and type metadata, derivatives, probes,
+controls, scores, exclusions, executed effects and work ledgers.
+Retain 10,000 paired whole-root draws (20261216). At independent
+root loss probability .10, detection on 8/16/32 roots is
+.57/.81/.97. The 95% thresholds .312/.171/.089 limit any safety
+claim. Template dependence can lower sensitivity. No efficacy
+power claim. Add A96 boundary allocator and device counters.
+Require exact Python 3.11 clock replay, inventory, checksums,
+independent mechanical reconciliation, confirmed deletion and A50.
+
+Retain §19.304's native batch high-water projection, 15% headroom,
+<92% peak allocated gate, fixed reserves and all 984 possible
+replies. One Thunder A100 XL 80 GB, eight vCPUs, 400 GB at ≤$1.18/h.
+7.33 h including external, $8.66 expected. Cut 10.50 h, watchdog
+11 h, host cleanup by 11.05 h, $13.16 maximum including .15 h
+external. The prior bank only timed initial blocks. No paid work.
+
+| Review concern | Risk | Disposition |
+|---|---|---|
+| Removing familiar superiority after observing caps | Favors inert interventions | Preserve historical verdict in parallel, require transport and safety, take all survivors to review |
+| Repeated intervention can degrade utility | Overstates specificity | Preserve mixed-batch, follow-through, authorization, stopping and all-start harm checks |
+| Residual control may change under faster serving | False outside attribution | HF remains authoritative. Require independent equivalence and measured throughput before pricing rosters |
