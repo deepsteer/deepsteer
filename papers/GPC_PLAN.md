@@ -31098,3 +31098,51 @@ independent manifest and scalar reconciliation. Review A101, live
 identity, routing, delivery of the exact perturbation, diagnostic
 displacements, handoff, time and headroom separately. No token text,
 IDs or hidden states from the transient handoff are banked.
+
+### 19.323 Public proof stops after the HF reference (2026-12-18)
+
+**Operational STOP, GPC-A102.** The author launched §§19.321–322
+at 9ddd9949 on one A100 XL. Initial HF identity and all four
+public references passed. The supervisor stopped on the first
+residency transition. It received the host payload, joined the
+child and measured free memory once before any eager load.
+
+| Reached check | Result |
+|---|---|
+| Initial HF parity | Served U and base each matched their target at TV 0. Base versus U TV .452494 |
+| Eight zero/full runs | Exact HF targets. Prefill hidden and logit relative L2 zero against .02. Four active logit movement checks passed |
+| Fixed HF cache replay | Event maximum .016881 (8), following maximum .012901 (6), both rounded upward against .05. No next token for the terminal case |
+| Reference stage | 33.947 s including startup. Peak 9,476.74 MiB allocated (11.67% against 92%), peak reserve 9,804 MiB, zero OOM |
+| Reclamation | 70,924 of 81,176 MiB free (87.37%). Minimum passing integer 77,118 MiB |
+
+**Unreached.** No eager parity, A101, intervention, routing,
+cache isolation, cross-engine comparison or generated-ID replay.
+No observations in any of the nine timed workloads. The reference
+duration cannot price generation. Leave §19.320 as a planning
+scenario. Keep §19.319 separate, P incumbent, U reference and
+both sites open. No retry, implementation or further release.
+
+**Independent reconciliation.** Python 3.11.14 verified 331 freeze
+dependencies and all seven partial receipts, including exact file
+coverage. The frozen predicate still rejects these measurements
+if the missing child exit code is assigned zero solely to check
+sufficiency. The recorded exit 1 is the outer status. Private
+`outputs/c2_public/run` and `outputs/c2_public/xr4s1izt_audit`.
+
+| Record | SHA-256 |
+|---|---|
+| partial.sha256 | `c591c399e6702c3c54ea8d77e94cdc81955071295b5fa739495ab4d59f316f31` |
+| evidence.sha256 | `984b6c233b453b85bc681463b6f7ead63673909277e85032496ddfefc4f6ad1e` |
+
+| Review risk | Mechanism | Direction and disposition |
+|---|---|---|
+| One reading implies a leak | Cleanup may outlast join | Favors a persistence claim. No later observation |
+| Peak reserve explains the device drop | A process peak and device snapshot have different coverage | Favors attributing occupancy to HF. No holder data |
+| HF validates the eager hook | The split residual and packed path were never run | Favors premature advancement. A101 stays open |
+
+**Accounting.** Empty Thunder inventories at 18:59:02 and 18:59:16
+UTC. Creation to first confirmed absence 456 s, about $0.15 at the
+quoted rate. Book 387 runner seconds plus .15 h external at $1.18/h,
+$0.30385 rounded up to **$0.31** against $2.54. Estimates only.
+Drawn $119.08 of $200, **$80.92** left and $5.85 separate.
+The autonomous pilot remains disabled and untouched.

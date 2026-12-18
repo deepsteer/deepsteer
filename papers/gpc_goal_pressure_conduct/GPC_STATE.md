@@ -2,7 +2,17 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.321–322, public proof held)
+## Current handoff, 2026-12-18 (§19.323, public proof STOP)
+
+GPC-A102. HF references passed. The first post-join memory check
+stopped the run before vLLM. Seven partial files verified, Thunder
+empty. A101, live routing, replay and rates remain open. Review a
+bounded release check before any further work. No retry, GPU or
+scientific acquisition released. Preserve §19.319, P incumbent
+and U reference. $0.31 estimated, $80.92 left plus $5.85 separate.
+Autonomous launches remain disabled.
+
+## Previous handoff, 2026-12-18 (§§19.321–322, public proof held)
 
 The public worker proof is frozen and rehearsed locally. Await a
 separate GO and author launch on standard Thunder ($1.60 expected,

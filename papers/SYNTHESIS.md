@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.323, operational STOP.** U passed initial
+HF parity and the four fixed reference checks. The first device
+release reading after worker join reached 87.37% of initial free
+memory against 95% (GPC-A102). Release delay and persistent occupancy
+remain possible. No eager worker ran. Keep A101 open, both steering
+sites untested on this path and outside efficacy unresolved.
+
 **2026-12-18, §§19.321–322, engineering gate.** The public
 worker proof now tests whether an ostensibly neutral intervention
 changes the normalized branch even when the carry is identical.

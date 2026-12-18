@@ -5483,3 +5483,29 @@ split-dependent normalized output in the CPU fixture stopped the
 proof with an exact carry and an unequal norm. A bypass of the
 re-split also stopped. These tests establish fault detection only.
 The selected CUDA kernel on U remains untested. Keep A101 open.
+
+## GPC-A102 — The first device-release sample stops the public proof
+
+**2026-12-18, §19.323, open operational failure.** At
+`c2_public_pod.py:120–132` the supervisor joined the HF reference
+worker, observed free memory once and stopped. The first sample
+returned 87.37% of starting free memory against the frozen 95%
+requirement. See `outputs/c2_public/run/reference.json`. Peak
+allocation was 11.67% against 92% and the worker recorded no OOM.
+The 10,252 MiB drop exceeds peak allocator reservation by 448 MiB.
+That comparison cannot identify a holder. Worker exit status was
+checked in the combined predicate but omitted from the receipt.
+
+**Rivals and scope.** A short release delay and sustained occupancy
+both fit. A nonzero worker exit could independently have stopped
+the run. The memory reading suffices even assuming a clean exit.
+This is the first use of this transition. No earlier result depends
+on it. A101 remains untested on U in vLLM. No scientific decision
+changes.
+
+**Discriminator for review only.** Preserve the first observation,
+record exit separately and bound checks of device holders and
+memory after join. Require stable return at the same floor or stop.
+Existing `gpc4_pod.py` checks also allow time for release. Estimate
+half a day for a prospective local correction and fault rehearsal,
+zero GPU. No implementation, retry or threshold change released.
