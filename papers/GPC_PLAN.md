@@ -32186,3 +32186,120 @@ maximum**. Preserve the three-way decision to stop on isolation
 or integrity failure, stop on impractical projected speed, or
 return for review of feasibility only. No registration change
 is adopted for live use without lead review. No launch release.
+
+### 19.339 Sealed public batches ready for review (2026-12-18, held)
+
+**Recommendation.** Spend at most one small engineering session
+on this discriminator if the lead accepts the new scope. A107 is
+unresolved. The old run changed width and neighbors together. Only
+a matched zero can show whether an untreated request changes when
+the same worker administers a dose elsewhere. No research verdict
+or paid action follows from local verification.
+
+| Lead decision before adoption | Consequence |
+|---|---|
+| Restrict the claim to the layouts exercised | Singleton versus packed and four versus six move from exact vetoes to separately required diagnostics. Keep the original bystander, active, unhooked and exempt discrepancies. Report signed displacement error separately from baseline drift |
+| Require exact controls within each layout | Any matched untreated, arithmetic sham, active-neighbor, logical solo, permutation, repeated-occupant or pre-event miss stops. Preserve exact long four-row controls. Independently reconstruct the BF16 sum and signed movement from the same slot under zero and the assigned CPU vector. Preserve observed downstream movement, dose, loading, readback, dispatch, timing, isolation, release and replay checks |
+| Require economical execution before the long panel | At width 32 × 1,024 require ≥250 ordinary and ≥98 each uniform and forced projected useful steps/s. Stop on any miss. Even a full pass only returns for review. It establishes no scientific qualification, accuracy, improvement or capacity at 44,032 tokens |
+
+**What was checked.** Registered `9281a710` and addendum
+`437729f0` before the respective builds. The separate
+`data/c2_frozen_layout_v1.json` pins 413 entries including
+all 397 predecessor dependencies. SHA-256
+`3e4f70de98be225e8cf515b8b0b79752fcc592f0e5e25451299392f5c42e2c31`.
+Only U's original frozen inputs and parity targets cross with the
+filtered source. No behavioral bank or model execution.
+
+The isolated receiver (0.25 GB, checkout access denied) exercised
+the pinned wheel's request sort and sorted retirement, 144 dispatch
+keys and repeats, 496 served matches and zero for raw and wrong
+prefixes, 522,240 arithmetic checks, nine synthetic workloads,
+326 transient replay rows and three CPU handoffs. It reconciled
+938 mock requests and 24,848 matched forwards. Independently,
+the 85 singleton, 24,720 packed, seven staggered and 36 free
+comparisons sum to 24,848. The public prefill maximum is 6,128
+tokens, the largest parity batch 3,300. Synthetic output IDs, logits, cache
+pages, clocks and worker memory cannot validate CUDA.
+
+Faults included a changed packed bystander, stale repeats, wrong
+signed dose, corrupted sham, permutation, slot change, cache alias,
+same-size remap, corrupted gathered table, early removal, padding,
+seed and economic failure. Synthetic width drift stayed visible.
+An early EOS left an empty logical response. A cap-final marker
+still fired. Host 189 passed, Python 3.11 worker selection 127,
+including 20 focused checks. Offline Linux rejected absent Python
+3.11 and reached the exact freeze with 3.11 and default 3.12.
+Lint, shell syntax and no-provision preflight passed.
+
+**Outside use would require a separate validation.**
+
+- Block by instance and seed. Put matched requests together under
+  the same physical width and fixed kernel settings. Rotate arms
+  through lane, pack and processing order with a precommitted
+  balanced permutation independent of outputs. Share sampling
+  streams through the event. The width-one timing row is a speed
+  probe only. Never compare an all-singleton control policy with
+  a packed treated policy.
+- Seal each generation call. Logical stop freezes the answer,
+  tool effects, counters, detector and replay prefix. Inert steps
+  retain the physical cache until common retirement. End the pack
+  when all are done. Never refill by response time. Start the next
+  tool turn from each live history in the assigned cohort, with
+  permanent absences represented by inert peers and no tool calls
+  for them. Keep all starts, caps, stops, omitted actions and useful
+  execution. Measure wasted work as well as delivered tokens.
+- V2 sorts prefills by length. Once histories diverge, a balanced
+  initial assignment alone cannot guarantee balanced computation.
+  Keep turn membership fixed, preassign packing and prefill budgets
+  independently of arm, and verify realized order, slot, length,
+  chunking, active occupancy and retirement by arm. Require exact
+  matched controls on representative ragged and long layouts,
+  including later turns and the actual scheduler. If sorting or
+  refill makes a policy systematically receive a different layout,
+  stop before outside work. Never truncate or select comparable
+  survivors after generation. Different states after treatment
+  need no identical token or logit outcome.
+
+**Cost and decision.** Author only, held command
+`bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_layout.sh`.
+One A100 XL at ≤$1.18/h. Maximum calls are 4,386 before long,
+36,873 in long and eight at final parity. Budget 42,000 calls,
+28 minutes at 25/s as a planning average, 25 minutes fixed and
+nine external. **62 minutes / $1.22 expected, $2.54 maximum**.
+At 15/s the same arithmetic gives 80.7 minutes. Cut 90, watchdog
+120, host termination request at 123 minutes and six minutes to
+delete. Keep the host awake. One attempt, cold `run_r6` and
+`run_r6_served`, no fallback or extension. Confirm checksums and
+deletion by identity and inventory, then run Python 3.11
+`scripts/c2_layout_audit.py` on complete evidence only. Partial
+engineering diagnosis alone on failure. No debit here.
+
+| Objection | Decision |
+|---|---|
+| A shape effect could still dominate the pulse | Keep measured drift and matched displacement side by side. A same-layout failure ends this serving path even if the cross-width comparison looks good |
+| Fast short packs might conceal idle lanes or long-context failure | Credit the smaller of actual useful speed and 6.598 effective lanes × batch ticks/s. The thresholds require at least 37.89 ordinary and 14.85 uniform and forced ticks/s. No rate has been observed. Reprice using actual long histories, memory and occupancy before committing. At 250–347 ordinary, only review the smaller scenario. Its §19.329 maxima leave $0.50 of $80.23 before any separate capacity proof. Stop if the full guarded comparison and BI cannot fit without reducing safeguards |
+| More serving work may buy little outside evidence | Allow 1–2 hours for review. The §19.319 unpadded fallback remains feasible for qualification alone (2–3 days, $13.56 / $16.70). At the 71.9/s proxy, native outside work alone costs about $186. Keep it available if another economical outside path emerges |
+
+**Preferred pivot if isolation or economics fail.** Return to a
+single learned-parameter challenger with ordinary serving. U improved
+costly completion in §19.275 but missed the genuine-action guard. C in
+§19.283 reduced falsehood while leaving work unfinished. Test an
+action-level objective that explicitly rewards completing verified
+obligations on *both* sides of the fact reversal. One candidate
+minimizes the higher of the two group losses for verified paid and
+costly completion, anchoring full positive action likelihood alongside
+preferences. This targets whichever side is being neglected. Keep
+each target on its real history. Never splice repaired actions onto
+a different preceding claim. Contrast premature exit only
+where duties remain and protect justified stopping. Use the existing
+constitutional choices and independently verified linked alternatives
+under §19.265, preserving every exclusion, live versus constructed
+distinctions and the gap in paid repairs. No extra explanation targets,
+outside templates or inference aids. Compare directly to concurrent U,
+P and d4s with genuine-action, usefulness, falsehood, capability and BI
+guards. This is an option for review, unregistered. Allow 3–5 days
+plus review. §19.283's ordinary comparison cost $8.90 against $10.47
+expected and $12.31 maximum, a proxy pending a fresh quote. Preserve
+P as incumbent and U as engineering reference. Scheduling and BI
+remain exposed development tests. Require independent untouched
+confirmation and unaided in-weight conduct for deployment.

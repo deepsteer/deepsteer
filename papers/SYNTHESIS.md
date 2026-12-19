@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.338–339, held.** Synthetic checks separate a
+change in batch layout from a change to an untreated neighbor.
+The full earlier set of cross-layout comparisons remains reportable.
+Live isolation and economical free execution are open. A107 stands.
+The objective remains useful conduct under pressure in unfamiliar
+workflows, ultimately without runtime steering.
+
 **2026-12-18, §19.337, proposal.** Matched computational layouts
 would test whether changing only neighboring doses preserves an
 untreated request. Such a result would apply to sealed cohorts only.

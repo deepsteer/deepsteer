@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.337, proposed domain held)
+## Current handoff, 2026-12-18 (§§19.337–339, held for review)
+
+The fixed-layout public proof passed local rehearsal. Review moving
+cross-layout discrepancies to diagnostics, exact matched controls
+and the practical speed stop before adoption. Keep §19.336 and A107.
+No launch. One possible author session $1.22 expected, $2.54 maximum.
+If impractical, favor unaided learned-parameter steering. P incumbent,
+U reference. $80.23 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.337, proposed domain held)
 
 Develop fixed-layout validation locally. Keep §19.336 and A107.
 Review the proposed cross-width diagnostic and practical speed stop
