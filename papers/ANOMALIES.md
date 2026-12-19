@@ -5625,3 +5625,9 @@ verdicts. The first §19.328 exception remains unresolved.
 full parser and packed-name coverage, path-bound routing and live
 parity with actual tensor readback. A parser match alone would leave
 loading and execution open. Zero-GPU correction first, no purchase.
+
+**§19.333, local follow-up.** The renamed U matched all 496 parser
+and manager targets in the pinned-wheel fixture, the raw and wrong
+namespaces none. Reversed packed order failed. The path-bound worker
+uses the original HF adapter for both independent readbacks. Keep
+GPC-A105 open for live loading and parity. The old launcher stays held.

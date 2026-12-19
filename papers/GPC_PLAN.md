@@ -31789,3 +31789,78 @@ No retries, fallback or follow-on. Allow a few engineering hours.
 The remaining risk is an installed loader or backend difference.
 Live U versus base parity and packed readback remain indispensable
 even if every local mapping test passes.
+
+### 19.333 Verified served-copy proof sheet (2026-12-18, held)
+
+**Review only.** §19.332 was committed and pushed at `9bdc045b`
+before implementation. Keep §19.331 held. If separately approved,
+the author runs once from the repository root.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_prefix.sh
+```
+
+**Freeze.** `data/c2_frozen_prefix_v1.json` SHA-256
+`13d674bbb34b3e8e9773b40dc7a348a0116e2b10c7dbb402585450c2099d20d6`.
+Independent rehash matched 384 inputs including 370 unchanged parent
+hashes. Filtered tree 0.25 GB under 1 GB. The only output inputs
+remain the three U files totaling 130,007,286 bytes. Use an exclusive
+`outputs/c2_public/run_r4` and a cold remote sibling `run_r4_served`
+for the verified transient copy. Reject any existing path, including
+a dangling link. Keep the original files and all prior runs untouched.
+
+**Operational checks.** HF uses the original adapter. Only the eager
+worker calls the existing pilot_pod_lib.rename_adapter on U. Compare
+config bytes, key bijection, dtype, shape and tensor bytes before
+engine use and after final parity. Verify live Qwen class, worker
+manager, full names, ordered packed aliases and the installed parser.
+Bind each LoRARequest to the canonical verified directory, name and
+slot. Recheck directory and file identity at each forward. Only the
+copy leaves disk at orderly exit. A crash leaves any transient weights
+outside the bank for instance teardown. No weight download. The raw
+U remains the independent target for both original parity and readback
+checks. Preserve all §19.330 dispatch, exact layout and early stops.
+
+**What passed locally.** Rehearsed in the isolated filtered receiver
+with the original checkout denied. The verified wheel supplied
+WeightsMapper, the two actual Qwen mapping declarations, rename-only
+projection, LoRA parser, packed registration and non-pooling lookup
+methods. A separate roster expanded 32 MLPs, eight full-attention
+and 24 GDN layers. Trainer keys matched 0/496. A deliberately wrong
+served prefix matched 0/496. The verified copy matched 496/496,
+two tensors for each of 248 projections in 152 parents, 88 packed.
+Reversing packed order failed. Cold rename and initial verification
+took 0.38 s on this host. No GPU throughput inference follows.
+
+The mock constructor requested only the served copy. Both binding
+checks passed. Synthetic controls rejected config drift, changed
+tensor bits including signed zero, shape and dtype shifts, dropped
+keys, aliases, wrong names or IDs, path replacement, stale paths
+and a base row carrying U. Compared the router syntax tree after
+accounting for the new binding and identity check. Engine settings,
+intervention arithmetic and the per-forward dispatch check match
+the parent. The rehearsal retained 144 dispatch shapes and cached
+repeats, 522,240 arithmetic checks, 399 mock starts, 134 rows, all
+nine workload cells and three CPU handoffs with simulated delayed
+recovery. The existing §19.328 HF audit reproduced byte for byte.
+No model inference. Host filter 142 passed, Python 3.11 worker filter
+107 passed. Linux handoff refused missing 3.11 and passed with 3.11
+alongside default 3.12. Shell syntax, lint and no-provision preflight
+passed.
+
+| Review question | Disposition |
+|---|---|
+| Could suffix-only readback prove the loader works? | No. Verify full parsed paths and manager aliases independently. Live loading, both parity checks and actual readback remain mandatory |
+| Did the raw path explain §19.328? | No U request was constructed. Preserve that STOP and A103 uncertainty. Standard outside runs used the existing rename |
+| Does successful mapping establish intervention fidelity? | A101, isolation, exact cross-layout equality, real CUDA dispatch and timing remain open. No outside inference from the 8,192 context |
+
+**Budget and decision.** Retain one standard A100 XL at ≤$1.18/h,
+78 runner plus nine external minutes ($1.72 rounded up), 90-minute
+cutoff, 120-minute watchdog, 123-minute cleanup trigger and six
+minutes for deletion (129 × $1.18 / 60 = $2.537, maximum $2.54).
+The small CPU copy cost fits the existing contingency. No debit.
+Keep the host awake through verified download and deletion. Require
+separate Python 3.11 `scripts/c2_prefix_audit.py` reconciliation of
+complete evidence. An incomplete bank permits engineering diagnosis
+only. Both branches return for review. No launch, retry, extension,
+qualification or further spending released.

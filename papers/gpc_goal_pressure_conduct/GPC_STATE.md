@@ -2,7 +2,15 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.332, prefix correction registered)
+## Current handoff, 2026-12-18 (§19.333, public successor held)
+
+Keep §19.331 held. The §19.332 successor preserved U and passed
+the pinned name-resolution and path-bound mock checks. Review
+`launch_c2_prefix.sh` separately. Live loading, exact controls and
+rates remain untested. No GPU release. $1.72 expected, $2.54 maximum.
+P incumbent, U reference. $80.59 remains with $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.332, prefix correction registered)
 
 Hold §19.331. GPC-A105 affects the proposed public loader. Standard
 outside serving used renamed copies. Verify the successor locally
