@@ -32030,3 +32030,123 @@ retry, extension, qualification or follow-on release.
 |---|---|
 | partial.sha256 | `c99cfdbaf7c53ec7c0fc7133830cb64729746e614018cd5dda42c1e3e406f81f` |
 | evidence.sha256 | `42066f1fe1738d6d52ab45b411344062dab5ca64f3b281047b9f343a7a96f78e` |
+
+### 19.337 Fixed-layout public validation (2026-12-18, prospective proposal)
+
+**Decision for the lead, before adoption.** Preserve §19.336 and
+GPC-A107 as a failure. Register a separate, held operating domain.
+Only singleton versus packed equality would cease to veto this
+successor. Retain those absolute, reference and relative differences,
+including full-minus-zero displacement, separately. Replace each
+cross-width veto by exact same-layout comparisons, including a
+single active lane surrounded by zero-dose peers. Retain exact slot
+permutation, untouched and untreated controls. No epsilon, best run,
+shape search or post-hoc exemption. Add a practical speed stop before
+the expensive long control. Neither change is approved for live use.
+The public engineering decision is whether continued work on serving
+is warranted. The research decision remains guarded costly completion
+over P and U with BI retention and eventual independent unaided gains.
+
+**Intervention specification.** Inherit §§19.321–335, frozen public
+streams, pinned eager engine, U, 8,192 context, block 15 output,
+first generated reasoning clause or closing marker on consumption,
+unchanged compensated BF16 operator and independent next-layer readback.
+These are full-residual synthetic pulses, no learned direction,
+ablation, PR estimate or behavioral power claim. Use the same HF
+ramp at one-coordinate RMS, half, reverse, equal-norm random and
+paired-difference controls, routed zero and arithmetic zero. Require
+each nonzero dose to move carry, normalization and logits on identical
+inputs. Reconstruct the BF16 target on CPU from the matched untreated
+row and assigned vector. Require exact observed carry, sum and signed
+displacement. Check full versus zero outcomes at the event and next
+step across independently cleared runs. Terminal events get no next
+sample. Preserve transient IDs, HF reference, diagnostic cross-engine
+flags, A102, A106 privacy, exact prefix and adapter checks, dispatch
+monitor, mandatory live parity at both ends and independent accounting.
+No text, raw IDs, states, positions tied to a request or logit arrays
+on disk. Save only counts, discrepancies, durations and fixed labels.
+
+**Layout contract.** Seal a batch before execution. No prefix sharing,
+preemption or refill. Use fixed-width descending lane keys so the
+pinned V2 sorted release and stack allocator return the same physical
+request slots after retirement. Require identical actual lane order,
+slots, spans, prefill partitions, computed lengths, scheduled widths
+and physical padding on every paired forward. Match positions and
+input tokens to each request. Verify separate live cache blocks for
+all groups and stable ownership while allocated. No equality of
+allocator addresses across retired cohorts required. Any mismatch,
+aliased cache, stale history or missing evidence stops. Slot permutation
+changes dose assignment, never the prompt sequence or packing.
+
+**Ordered roster, one author session proposed.**
+
+1. Initial HF and eager checks as before. Short, tool and terminal
+   each get six singleton runs (plain, zero, sham, repeat, unhooked
+   and full) and seven six-lane packs. Also run short at width 32.
+   Each pack series uses routed all-zero, all-sham, unhooked, mixed,
+   one full at the same slot with zero peers, reversed assignments
+   and a final all-zero repeat after active occupants. Tile the six
+   original arms, filling any remainder with zero. Require exact
+   slot-matched untreated outputs including every zero beside active
+   neighbors, exact unhooked logits and exact per-arm equivariance
+   under reversal. Compare active pre-add inputs exactly to matched
+   zero. Require logical solo full to reproduce mixed full. Save
+   each completed comparison before its gate. Compare singleton
+   zero and full with their packed counterparts descriptively only.
+2. Two matched staggered three-lane groups. Start tool one call
+   before opening and absent. Extend only the exempt fixed suffixes
+   with the public non-marker word to finish together. Compare
+   exempt rows under zero and full requests exactly, require zero
+   events there and verify concurrent prefill/decode and slot reuse.
+3. At width 32 exercise each free sampler for eight draws maximum,
+   16 identical-prompt pairs, caps cycling 1, 2, 4, 8 by pair,
+   independent per-pair seeds. Repeat all-zero layout with alternating
+   full/zero and then swapped neighbors. Require identical untreated
+   tokens and logits through logical retirement, and identical active
+   prefixes through the consumed event, including pre-event logits.
+   A missing event requires complete equality. Retain all starts and
+   early endings. These probes test routing and unequal-length handling.
+   They need no natural event yield. Fixed packets test actual pulses.
+4. Retain all nine §19.321 workload cells including direct forced
+   score verification. Alternate the active side by pair and prompt.
+   Preserve exact paired histories up to treatment. Report logical
+   non-stop tokens, physical decode work including inert continuations,
+   early ends, elapsed time with prefill and guards, useful rate and
+   occupancy separately. Before long work require width-32 × 1,024
+   ordinary at ≥250 projected useful steps/s and both uniform and
+   forced at ≥98/s. Use the lesser of actual useful rate and
+   6.598 times measured batch steps/s excluding the flush, the
+   historical §19.329 occupancy scenario. A miss is an economic
+   STOP under this plan. No scientific conclusion or extrapolation
+   to long contexts. At 250–347/s even a pass supports review of
+   the smaller discovery scenario only.
+5. Only on passing the above, run all seven width-six packs at the
+   original long event (offset 4,094). No long singleton in either
+   design. Then final parity, release and exact-token HF replay.
+   Total 128 parity + 18 singleton + 392 fixed packed + 6 staggered
+   + 192 free probes + 195 workload requests = 931. Replay four
+   fixed, 192 short free and 130 timed free rows = 326. No extension
+   after a stop. Reconcile starts, retirements, dispatch, pulses,
+   clipping, cache/layout evidence, exposure and all reached controls.
+
+**Free execution.** Feed only the natural prefix through the last
+real token, including cap-final events. On EOS or logical cap freeze
+the response, marker state, counts and tape. Keep an ended lane's
+own cache and feed only a fixed inert non-marker until common flush.
+Vectorized sampler results for inactive lanes are discarded. They
+cannot advance a live lane's seed, produce a tool action or enter
+replay. Test all lanes through eight ticks in the short probe.
+Timed packs can finish when all lanes end. No hidden replacement,
+truncation or conditioning on length. No generation outside public
+fixtures. This proof does not license asynchronous batching.
+
+**Price and scope.** One standard author-launched A100 XL ≤$1.18/h,
+90-minute cut, 120-minute watchdog, host trigger at 123 plus six
+minutes for deletion, $2.54 maximum. Budget 25 fixed runner minutes,
+34,000 forward calls at a planning 25/s plus nine external minutes,
+57 minutes rounded up ($1.13). The last run reached controls in
+under ten minutes. No measured decode rate. The public screen
+can stop before 28,679 long calls. An operational failure or failed
+isolation stops at once, retains private engineering evidence only
+and blocks this route. A pass licenses review only. No paid work,
+automatic retry, altered historical requirement or outside release.

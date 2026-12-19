@@ -2,7 +2,14 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.336, public proof STOP)
+## Current handoff, 2026-12-18 (§19.337, proposed domain held)
+
+Develop fixed-layout validation locally. Keep §19.336 and A107.
+Review the proposed cross-width diagnostic and practical speed stop
+before adoption. No inference or launch. P incumbent, U reference.
+$80.23 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.336, public proof STOP)
 
 GPC-A107. Eager U passed initial parity, 496-tensor readback and
 the short singleton sham. Packed zero differed from singleton
