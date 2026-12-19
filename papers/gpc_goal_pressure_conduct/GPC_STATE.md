@@ -2,7 +2,23 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.340, economic STOP)
+## Current handoff, 2026-12-18 (§§19.341–343, author launch held)
+
+G uses bounded feedback from costly and legitimately rewarded
+completions to continue U. Four-policy outside test prepared.
+See §19.342 for the verified launch sheet and live checks.
+$11.10 expected, $12.31 maximum proposed. No authorization to
+launch or read. Balance unchanged at $79.76 plus $5.85 separate.
+P remains incumbent and U the engineering reference. Keep §19.340.
+
+If G misses, prioritize a different learning signal. First check
+beneficial-behavior RL with independently verified consequences,
+then CATCH on the same constitutional bank. Both are roadmap only.
+Defer reversible serving. Retain adaptive constitutional steering,
+activation steering and possible weight editing. Require genuinely
+untouched confirmation and useful unaided execution in the weights.
+
+## Previous handoff, 2026-12-18 (§19.340, economic STOP)
 
 Matched controls passed through timing. All three registered
 rates missed. Partial engineering bank verified, Thunder deleted.

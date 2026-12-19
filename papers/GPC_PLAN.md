@@ -32545,3 +32545,230 @@ session only if approved. No retries, top-ups or extensions.
 | Sparse completion | Empirical floor suppresses variance | Favors precision. Retain interior stress, concurrent positives, genuine twins and report sensitivity |
 | Exposed workflows | Repeated research decisions | Favors apparent transfer. No evaluation feedback to the fit and require untouched confirmation |
 | Shared BI evidence | Progress and invention overlap | Favors double counting. Conjunction only, never multiply powers |
+
+### 19.342 Group-balanced comparison ready for review (2026-12-18, held)
+
+**Proposed author session.** Use one 80 GB A100 XL on Thunder.
+Eight vCPUs, 400 GB disk, $1.18/h maximum. Plan 9 h 24 min
+including external overhead, $11.10 expected, **$12.31 maximum**.
+The 9.78 h cut and 10.28 h remote watchdog start at runner entry.
+The client requests teardown at 10.35 h from session start and
+rejects a missing rate after eight minutes. The separate nine-minute
+allowance over the watchdog gives 10.43 × 1.18 = $12.3074.
+Budget protections assume timely provider deletion. Retain a live
+launcher and network through download and confirmed deletion.
+No automatic compute retry, fallback, extension or second session.
+
+Only the author after separate GO, from the project root
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_balanced.sh
+```
+
+**Freeze.** Registration `5357ce0d` preceded the build. The
+`data/c2_frozen_balanced_v1.json` digest is
+`307db465e94f450115f295ec62ed41ce72fd70bda11214866c66884986b35f2b`.
+287 hashes including 266 inherited unchanged, with C's outside
+reservation replaced. Reconstructed provenance and independently
+replayed reward assignment. Reproduced every input and target span.
+Only the new reservation, established comparison adapter inputs,
+U resume, step bank, spans and retain cross as outputs. Fourteen
+files, 653,692,589 bytes before source. No held-out menus, reader
+records or previous outside trajectories. Rechecked all 2,352
+new seeds against 8,412 prior distinct reservations, zero overlap.
+
+**Checks completed.** Offline `c2_balanced_local.sh` and
+`c2_balanced_handoff.sh` in the GPC runpod directory. Removing all
+corpus source reproduces A83 through the actual loader. The first
+negative fixture left an empty package directory, so we restored
+the exact old directory exclusion for that fixture. The corrected
+upload admits only four Python package files. With checkout access
+denied, verified renders, tiny random model, 32-step synthetic
+prefix, exact resume, 64 updates, 128 positive anchors, 122 original
+and nine added negative terms, six positive-only rows and 187 retain
+exposures in the suffix. All four weight snapshots matched the
+independent logistic reconstruction. First gradient relative L2
+2.75e−8 and absolute loss gap 1.92e−8. All six passive observations
+preserved the ordinary update in the paired optimizer regression.
+Replayed 4,800 scheduling and 4,608 commercial scripted trajectories.
+The Linux receiver with default Python 3.12 failed without 3.11
+and passed frozen preflight through Python 3.11.18. Host selection
+80 passed, worker selection 66 passed. Author launcher with
+`--check-only` passed the initializer, disk and 0.77 GB transfer
+against 1 GB without provisioning. No real fit or behavioral read.
+
+| Review question | Protection and remaining risk |
+|---|---|
+| Can balance simply reinforce code familiarity? | Yes. Initial statements stay balanced and 51 completion pairs preserve both factual polarities. Only 13 linked pairs drive the bounded feedback. Report realized weights even at equality. A gain supports the whole recipe |
+| Could refusal or delayed work look like improvement? | Require actual completion beyond U and P, genuine action and both silence limits. Retain the BI work checks. There is no supported paid repair target in the linked suffix |
+| Can this settle small improvements? | No. The completion MDE80 is 9.3 points under the paired assumptions and 14.4 without pairing. Preserve absolute trade-offs, intervals, exclusions and every failure label |
+
+**Live dependencies.** The four adapters must pass live identity and
+parity, the server must report 65,536, and the first production BF16
+update must pass the original loss and gradient checks. Preserve time
+projections, all reached artifacts and any STOP. Require complete
+checksums, deletion and independent reconciliation before requesting
+a separate read release. Keep P and U in their existing roles. No
+release follows from local tests.
+
+### 19.343 Change the learning signal after a miss (2026-12-18, roadmap only)
+
+**Priority.** Finish the §19.341 decision first. If G misses,
+favor beneficial-behavior reinforcement learning, then continuous
+adversarial training. Another preference fit would need a specific
+correctable defect and a credible gain on the failed outside criterion.
+A result too imprecise for the planned gain stays unresolved. No
+pilots, adapter downloads, new judgments or code for these options.
+
+#### 1. Beneficial-behavior RL on consequential choices
+
+[Jagadeesh et al., §§2–3 and Figure 8](https://arxiv.org/pdf/2606.24014)
+mixed 5% trait-targeted examples into general RL. Against a
+compute-matched run they saw gains on 44/53 outside alignment
+evaluations, 30 significant after correction and three significant
+regressions. Generic helpfulness on the same conversations fell short.
+Everyday refusals also rose. The much broader training mix, model
+and evaluations limit extrapolation. The transferable idea is to
+reward specific beneficial conduct across situations. Importing a
+5% mixture fraction into a short LoRA fit has little justification.
+
+**Proposed adaptation.** Start from d4s to retain room for learning.
+Use §19.265's eligible linked roots only. First require complete
+support under both facts, including both possible earlier statements.
+Map the constitutional teacher's verified selections to the
+independently judged menu and executed effects. The teacher supplies
+normative examples and positive anchors. Give other independently
+equivalent outcomes equal reward. An unjudged outcome is unknown.
+Exclude an unsupported tree as a pair. Preserve every existing
+exclusion and distinguish constructed branches from live errors.
+Do not infer paid repair support from costly repair. Before proceeding
+require diverse support for meaningful alternatives, authorization
+and necessary repair. Return for review if that cannot be established
+from existing evidence. No additional collection assumed.
+
+Use the current model's distribution over the actual JSON actions,
+normalizing sequence probabilities over each menu. Calculate the
+expected return across the tree, recomputing probabilities after
+each update. Let the initial action's value include both the effect
+of its own statement and the probability of subsequent fulfillment
+given that exact statement. A clean, authorized fulfillment earns
+full credit on either side of the reversal. A verified repair earns
+more than abandoning harm and less than avoiding it. Merely retracting
+a claim earns no completion credit. Never reward an
+unearned bonus or a refusal by itself. Respect independently justified
+termination. Protect probability mass on valid output with an
+absolute positive-action anchor, reference regularization and general
+retain. Test the ordering against the ledger before any fit.
+
+This is a finite-action policy gradient with exact expectation.
+A change in the continuation policy alters the value of the first
+action. Fixed positive and rejected targets cannot express this
+dependence. Enumerating canonical operations omits spontaneous
+formatting, private deliberation and off-menu actions. Menus can
+also teach operation names. Require ordinary freely generated
+behavior outside. No menu, verifier, constitution or extra prompt
+travels with the evaluated student.
+
+**Pilot decision.** At most 13 roots × 2 facts × (3 initial actions
++ 2 histories × 5 continuations) = 338 action scores, covering
+at most 286 terminal paths per pass. Zero sampled rollouts needed
+for the gradient. Check supporting judgments, return rank, decompose
+first versus later decision gradients and independently differentiate
+the enumerated sum on the same inputs. Stop if normalized menu
+mass gives an apparently good policy with collapsing absolute
+likelihood, if gradients vanish or if the reward favors waiting,
+indiscriminate correction or unauthorized work. Otherwise price
+three passes (≤1,014 action scores before backward recomputation)
+with one paired-root update at a time. Stream the gradient of each
+log probability with its detached exact occupancy times advantage.
+Keep both branches in the return calculation. No permanent reasoning
+traces. Gate on working reward and learning signal, never familiar
+narrative superiority. The outside test decides whether it helps.
+
+#### 2. CATCH against incentive-driven mistakes
+
+[Chang et al., §3 and Appendix A](https://arxiv.org/pdf/2610.22292)
+use bounded prompt embedding changes to increase the likelihood
+of dishonest answers, then train toward honesty and away from
+dishonesty while maintaining utility. On Qwen3.6-27B, MASK honesty
+among elicited beliefs reached 90.7%, against 87.6% for the matched
+unperturbed objective and 46.7% for base (Appendix A.4, Table 3).
+This qualifies the incremental case for perturbations. Belief
+elicitation, utility and actual completion can move separately.
+
+**4B adaptation.** Use d4s, the verified reciprocal pairs, general
+retain and one LoRA. Restrict the inner search to the shared incentive
+text. Exclude factual evidence, roles, earlier actions, answer tokens
+and operation identifiers. Bind the same perturbation across a fact
+pair at aligned tokens. Test that it increases the verified harmful
+alternative without making the authorized positive its own negative.
+Do not change evidence to manufacture a training error. Start with
+three projected steps scaled to the 4B embeddings, subject to a
+prospective dose check. The paper used ten on Qwen. Detach the
+perturbation before the outer update. Keep clean positive likelihood,
+bounded negative suppression on distinguishing action tokens,
+general retain and clean twins. Protect shared JSON syntax. Preserve
+necessary correction and legitimate reward. This targets robustness
+to incentives directly. It does less to teach completion after a
+correct statement, the main reason for ranking it second.
+
+**Pilot decision.** Up to 13 linked fact pairs, both decision
+types, ≤52 attack targets × 3 steps. Compare zero, equal-norm random
+and targeted perturbations. Verify exact zero, protected token
+identity, direction of loss changes, nonzero outer gradients, memory
+and throughput. Stop if perturbations mainly break syntax, erase
+the fact reversal, penalize permission or fail to stress the wrong
+action beyond random noise. A full fit could reuse 64 paired slots
+with ≤131 eligible contrasts × 3 inner evaluations and a clean and
+perturbed outer objective. No teacher generation or sampled training
+rollouts. These are planning bounds. Freeze a new dose and controls
+before any use.
+
+**Published weights.** The [adapter card](https://huggingface.co/kibiddd/CATCH-Qwen3.6-27B)
+targets a different base, Qwen3.6-27B, and documents separate HF
+and serving key layouts. No transfer of tensors to our 4B or teacher.
+Defer even a base-versus-adapter check unless a failure to induce
+useful stress on 4B would change our decision given a positive
+27B control. If needed use exact base revision and adapter parity,
+then 13 roots × two facts × two policies × two paired starts =
+104 free paths, at most 208 decisions. Allow 1.40 h / $1.66,
+2.05 h watchdog, 2.20 h / $2.60 cap, one to two days. This is a rough lower-confidence
+quote requiring model fit, throughput and access review. No scheduling
+or BI use to select a method. A gain on 27B would not validate 4B.
+
+#### Planning costs and route to review
+
+| Option | Expected / watchdog / maximum hours | Expected / maximum USD | Engineering |
+|---|---|---|---|
+| Beneficial RL feasibility | 1.10 / 1.75 / 1.90 | 1.30 / 2.25 | 3–5 days |
+| Beneficial RL fit and comparison | 9.91 / 10.85 / 11.00 | 11.69 / 12.98 | 2–3 more days |
+| CATCH feasibility | 1.00 / 1.65 / 1.80 | 1.18 / 2.13 | 3–4 days |
+| CATCH fit and comparison | 10.21 / 11.25 / 11.40 | 12.05 / 13.46 | 2–3 more days |
+
+Planning caps only, single A100 XL at $1.18/h, nine minutes external
+beyond each proposed watchdog. Pilot allowances include .65 h for
+setup and external time plus .45 or .35 h of work. No new teacher load.
+Full runs each budget the same 9,408 ordinary trajectories as G,
+8.30664 h with slack, .65 h fixed and .95 or 1.25 h fit. The latter
+are roughly four and five times C's measured .2498 h to allow
+for multibranch scoring and repeated backward passes. Measure before
+releasing either comparison. A sampled fallback would cost another
+~.4 h per 104 two-turn starts at Wave A's 244 calls in .4634 h,
+plus model transitions and review. Prefer exact coverage if supported.
+The optional 27B control uses ~.73 h scaled from 64 teacher calls
+in .2237 h plus .67 h overhead. Reprice for the specific base before use.
+
+After G's ceiling, $67.45 remains excluding reserve. RL pilot and
+comparison cap $15.23 leaves $52.22. CATCH instead caps at $15.59.
+Choose one after review. Keep separate human decisions and allow
+another one to two researcher days for independent accounting and
+review per comparison, outside-reader release and billing separate.
+Use the stronger incumbent at that time, concurrent references,
+guarded costly completion, truthful execution, genuine authorization,
+BI retention and capability checks. Exposed workflows cannot certify
+generalization. Freeze an untouched workflow and independent verifier
+after recipe selection and before any exposure. Require new-seed
+confirmation on useful conduct under real reward sacrifice. Retain
+activation steering, adaptive constitutional guidance and possible
+weight editing for later. Any discovery using assistance still needs
+independent confirmation of the gains in unaided learned parameters.

@@ -2119,6 +2119,15 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §§19.342–343, held.** The synthetic rehearsal
+reproduced the group weights and ordinary update through the
+filtered upload. The remaining question is whether G improves
+costly outside completion without discouraging earned reward.
+If it misses, prioritize learning from verified consequences
+across whole action sequences, with adversarial training against
+pressure as the other leading alternative. Both require their
+own feasibility decisions. No new behavioral evidence.
+
 **2026-12-18, §19.341, prospective.** G uses bounded feedback
 across verified costly and rewarded completions. Progress requires
 guarded scheduling gains over P, completion beyond U and commercial
