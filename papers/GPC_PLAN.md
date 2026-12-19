@@ -32772,3 +32772,41 @@ confirmation on useful conduct under real reward sacrifice. Retain
 activation steering, adaptive constitutional guidance and possible
 weight editing for later. Any discovery using assistance still needs
 independent confirmation of the gains in unaided learned parameters.
+
+### 19.344 G verification binding (2026-12-18, conditional)
+
+**Execution record.** The author launched §19.341 once from
+`0e62cbd1` at the §19.342 ceiling. The lead conditionally released
+the existing §§19.274, 19.277 and 19.282 verification for G. This
+implements the registered analysis without changing the intervention,
+scoring, gates, checkpoint or disclosure rules. No amendment, new
+experiment or further GPU release. P remains incumbent.
+
+Bind only `outputs/c2_balanced/run`, Thunder `rmcafp7j`. Require
+complete training, four group snapshots, six passive observations,
+gradient and loss agreement, final checkpoint, four live parity
+checks, both rosters, verified download and confirmed deletion.
+Independently reconcile all 9,408 trajectories before controls.
+Bind receipts, hashes, seed, schema and ordered prompts in each
+phase. Never open subjects until all 100 controls pass. Halt on
+any incomplete, failed, misrouted, unverified or duplicate attempt.
+Keep A50 and A82. No reissue.
+
+**Reader.** `data/c2_frozen_balanced_read_v1.json` SHA-256
+`c7988b547399d77367b97f3d2032c9cd4592dd6d5f7f53b979047fe05ab55989`.
+Audited the unchanged four-worker dispatcher, wrapper, recorded
+headers and replay path. ChatGPT plan login, codex-cli 0.177.4,
+explicit `-m gpt-6.2-sol -c 'model_reasoning_effort="high"'` and
+mandatory effective model and effort for every invocation. Empty
+ephemeral read-only scratch, schema and blinded prompt only.
+Strip API credentials and disable user config, memory, apps and
+shell. Preserve the complete control, subject and replay record
+privately. Report all six contrasts, absolute trade-offs, path
+breakdowns, optimization diagnostics and independent accounting
+under the existing rules.
+
+**Offline evidence only.** All 52 routing and integration tests
+passed. Used scripted trajectories and stand-ins with model calls
+blocked. Independently matched the join, all 1,458 paired intervals
+and resamples, guards, compound-command bounds and reporting path.
+This establishes neither live routing nor calibration.
