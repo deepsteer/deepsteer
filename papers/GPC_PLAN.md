@@ -31864,3 +31864,45 @@ separate Python 3.11 `scripts/c2_prefix_audit.py` reconciliation of
 complete evidence. An incomplete bank permits engineering diagnosis
 only. Both branches return for review. No launch, retry, extension,
 qualification or further spending released.
+
+### 19.334 Failure localization for the public proof (2026-12-18, prospective)
+
+**Decision.** Keep §19.333 at `b80d01ab` held and unchanged.
+A106 makes different repairs observationally indistinguishable after
+an early stop. Prepare a separate author-only successor in
+`outputs/c2_public/run_r5` with a cold sibling `run_r5_served`.
+A diagnostic can focus the next review. It cannot change a failure
+to a pass, release a retry or qualify either steering site.
+
+**Boundary.** Inherit §§19.321–322, 19.326–327 and 19.330–333,
+including all corrections, unchanged U, fixed fixtures, HF references,
+eager V2, exact sham and isolation, real dispatch and adapter checks,
+transient replay and independent reconciliation. Same ordered
+residencies, 399 starts, nine workloads, 134 replay rows, checksums
+and teardown. No extra call, payload or change to successful output.
+Same 78 + 9 minutes expected, 90-minute cutoff, 120-minute watchdog,
+123-minute host trigger and six minutes for deletion. One standard
+A100 XL ≤$1.18/h, $1.72 expected, $2.54 maximum. No spend released.
+
+**Failure evidence.** Keep the child's phase and explicit cause chain
+(at most three), allowlisted exception classes and at most six trusted
+boundary labels per cause. On failure alone, distinguish registered
+assertions by exact caller of the frozen guard, including the copy,
+binding, driver, residual and control checks. Include pinned loader
+boundaries. Verify module, source digest and executing code before
+identifying a site. A boundary identifies traversal only. Unknown
+checks remain opaque. Never serialize messages, paths, locations,
+tracebacks, locals, tensors, token data or exception-provided values.
+A failed diagnostic or write must preserve the original stop. Retain
+the phase journal and any completed sidecars. No attempt to infer
+unobserved causes or reinterpret old failures.
+
+**Local release requirements.** Exercise the actual child catch with
+distinct synthetic failures including the A106 cases, identity
+spoofing, unknown exceptions, hostile messages, chained errors and
+diagnostic faults. Check the serialized vocabulary and opaque fallback.
+Compare successful execution against the frozen parent, verify the
+pinned wheel and rehearse the isolated filtered upload through synthetic
+accounting, handoffs and no-provision preflight. No model invocation.
+Any discrepancy holds the proof. A clean rehearsal returns for review,
+with actual loading, CUDA behavior, parity and rates still pending.

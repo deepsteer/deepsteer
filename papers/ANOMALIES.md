@@ -5631,3 +5631,24 @@ and manager targets in the pinned-wheel fixture, the raw and wrong
 namespaces none. Reversed packed order failed. The path-bound worker
 uses the original HF adapter for both independent readbacks. Keep
 GPC-A105 open for live loading and parity. The old launcher stays held.
+
+## GPC-A106 — The public failure receipt merges distinct checks
+
+**2026-12-18, §19.334, confirmed before launch.** The lead flagged
+missing failure identifiers. The shared receipt serves the unlaunched
+GDN and prefix proofs only. Neither contributed a verdict. The
+§19.328 startup failure used an earlier reporter and its original
+cause remains unknown. Keep GPC-A98 and all operational STOPs intact.
+
+Independent offline injections through the frozen prefix child catch
+gave the same value-class receipt with no frame labels for three
+binding-phase faults and again within controls for four faults.
+Those controls broke a packed span, a target carry, the dose shape
+and finiteness. The phase log locates the stage. Existing comparison
+files can narrow a completed panel but cannot distinguish faults
+before the next comparison is saved. This affects repair selection
+after a stop. It changes no success requirement.
+
+**Decision.** Separate known checks with a finite, source-bound
+failure vocabulary. Test the real catch, including opaque and
+unwritable cases, before considering the successor for launch.

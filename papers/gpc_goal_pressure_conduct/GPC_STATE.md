@@ -2,7 +2,14 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.333, public successor held)
+## Current handoff, 2026-12-18 (§19.334, failure diagnostics registered)
+
+Keep §19.333 held. Verify a separate failure-only correction for
+GPC-A106 before returning for review. No model calls, GPU release
+or change to successful execution. P incumbent, U reference.
+$80.59 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.333, public successor held)
 
 Keep §19.331 held. The §19.332 successor preserved U and passed
 the pinned name-resolution and path-bound mock checks. Review
