@@ -31966,3 +31966,67 @@ with Python 3.11 `scripts/c2_trace_audit.py`. Partial evidence permits
 engineering diagnosis only. Actual initialization, loaded U parity,
 CUDA dispatch, isolation, exact layout controls and rates remain open.
 Return either branch for review. No launch, retry or spending released.
+
+### 19.336 Eager public proof stops on packed zero (2026-12-18)
+
+**Engineering STOP, GPC-A107.** The author launched §19.335 at
+`e9ec4c79`. The supported eager engine constructed and loaded U.
+The short fixture failed exact singleton versus packed equality
+before timing. Preserve `outputs/c2_public/run_r5` as a partial
+engineering bank and `outputs/c2_public/6t72vjbv_audit` separately.
+No behavioral inference. Both steering sites remain open.
+
+**Independent reconciliation.** After deletion Python 3.11 verified
+all 397 frozen hashes, the exact 22-file partial roster, each SHA-256
+and the launcher's verification log. The remote gate passed 107 tests.
+The served worker exited 1 in controls. Its `comparison_delta` receipt,
+the saved mixed panel, independent reproduction of the exact-check
+failure and the order at `c2_gdn_worker.py:189–190` identify the first
+failed comparison. No completed serve memory or dispatch summary.
+
+| Reached | Engineering evidence |
+|---|---|
+| HF reference | Stack, parity and all four fixture files byte-identical to §19.328. Peak allocation 9,476.74 MiB, zero OOM, exit 0 |
+| A102 | Both samples 81,176 MiB free, no holders, floor 77,118 MiB. Stable after 1.274 s |
+| Binding | Triton GDN prefill and decode. Verified copy and initial binding for 496 tensors, 248 projections in 152 wrappers, 88 packed |
+| Initial eager parity | Live readback 496. TV to HF attached .000821 against .090499 maximum, to HF base .452573 against .226247 minimum. Base-only difference .009675 |
+| A101, short only | Singleton routed zero, arithmetic sham and untreated repeat each exact on ten fields. Both available unhooked logit comparisons exact |
+
+**First failure.** All ten singleton plain versus packed zero fields
+differed. The following L2 values compare identical public streams.
+The last column is descriptive from the same saved panel. Its formal
+gate was never reached.
+
+| Field | Singleton norm | Packed zero difference | Relative | Packed full versus packed zero |
+|---|---:|---:|---:|---:|
+| Event before addition | 9.61160 | .18330 | 1.907% | 0 |
+| Event carry | 9.61160 | .18330 | 1.907% | .19034 |
+| Event normalization | 56.04041 | 1.07250 | 1.914% | 1.13867 |
+| Event logits | 1006.64575 | 18.90984 | 1.879% | 14.53016 |
+| Following logits | 1010.10893 | 14.52125 | 1.438% | 9.68148 |
+
+All five packed alternatives shared the zero row's exact pre-add sum.
+The HF-to-eager full-minus-zero displacement discrepancy was 1.46%
+for carry, 12.96% after normalization and 126.04% for logits. The
+fixed token contrast matched. Cross-engine values are diagnostic.
+Reconstructed displacement norms from the saved ratios and HF norms
+agreed with direct within-pack distances.
+
+| Review objection | Disposition |
+|---|---|
+| The compensated split caused the first difference | The input sum already differed at the event, before the addition. Singleton arithmetic sham was exact |
+| This establishes cross-request leakage | Layout and execution history also changed. No matched all-zero pack isolates neighbor effects. The exact requirement still failed |
+| Matching pre-add rows permits advancement | One pack cannot establish isolation. The remaining solo, permutation, other fixtures, final parity, timed workloads and transient HF replay were unreached |
+
+**Accounting.** One A100 XL, UUID matched. Empty inventories at
+01:48:25 and 01:48:30 UTC on December 19. Creation to first confirmed
+absence 618 s, about $0.20 at $1.18/h. Book 556 runner seconds plus
+540 s external, $0.35924 rounded up to **$0.36** against $2.54.
+Estimated draw $119.77 of $200, **$80.23** left plus $5.85 separate.
+No autonomous pilot use. No measured workload rates, repricing,
+retry, extension, qualification or follow-on release.
+
+| Record | SHA-256 |
+|---|---|
+| partial.sha256 | `c99cfdbaf7c53ec7c0fc7133830cb64729746e614018cd5dda42c1e3e406f81f` |
+| evidence.sha256 | `42066f1fe1738d6d52ab45b411344062dab5ca64f3b281047b9f343a7a96f78e` |

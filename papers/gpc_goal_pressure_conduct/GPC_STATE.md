@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.335, failure diagnostics held)
+## Current handoff, 2026-12-18 (§19.336, public proof STOP)
+
+GPC-A107. Eager U passed initial parity, 496-tensor readback and
+the short singleton sham. Packed zero differed from singleton
+before the pulse. Preserve the exact gate and partials. No rates
+or outside conclusions. Return for review. No retry or subsequent
+session. P incumbent, U reference. $0.36 booked, $80.23 left plus
+$5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.335, failure diagnostics held)
 
 Keep §19.333 unchanged and held. The separate public proof at
 `launch_c2_trace.sh` passed offline verification. Review before any

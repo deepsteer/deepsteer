@@ -5660,3 +5660,29 @@ the affected loader label. Forged identities, hostile exceptions and
 classifier or write failures retained the stop. Close the local
 ambiguity for covered guards only. A boundary label alone identifies
 no cause. No earlier failure was reclassified.
+
+## GPC-A107 — The short untreated row changes before the mixed pulse
+
+**2026-12-18, §19.336, control failure.** In `run_r5`,
+`early_short_mixed.json:3–8` records pre-add L2 0.183299 against
+9.611603 (1.9071%) for singleton plain versus packed zero. The
+singleton repeat, routed zero and active-path zero were exact.
+`c2_prefix_route.py:147–148` measures this sum before the split.
+`c2_gdn_worker.py:183–190` saves the panel before the exact gate.
+The registered STOP affects this eager public proof only. No earlier
+behavioral comparison used this intervention path.
+
+**Competing readings.** Batch-dependent arithmetic or a different
+execution history could change the shared input. Every packed arm
+matched packed zero before the pulse. The current addition cannot
+explain an earlier discrepancy. The design did not hold packing
+fixed while removing the neighboring interventions. An additional
+downstream isolation fault therefore remains possible.
+
+**Open, blocking this route.** Only revisit if the lead chooses
+to pursue fixed-layout serving. The discriminator would compare a
+repeated all-zero pack to the same layout with only neighboring
+doses changed, preserving histories and slots. Residual drift there
+would threaten isolation even within a layout. No such observation
+exists here. No retry or new design authorized. Keep §19.319 available
+and both steering hypotheses open. See GPC_PLAN, GPC_STATE and SYNTHESIS.

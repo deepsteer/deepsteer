@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.336, engineering STOP.** The eager worker loaded U,
+passed initial parity and preserved the short singleton zero pulse
+exactly. The untreated packed row already differed from the singleton
+at the intervention input (GPC-A107). The exact control failed.
+Batch-dependent computation and execution history remain possible
+contributors. This proof establishes neither isolation nor behavioral
+efficacy. Earlier outside comparisons retain their scope.
+
 **2026-12-18, §19.335, local verification.** The successor separated
 the reproduced worker failures with fixed, source-verified labels.
 The successful synthetic schedule stayed unchanged. This supports
