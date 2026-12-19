@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.340, engineering STOP.** Matched layouts
+preserved untreated rows and delivered the intended pulses on
+the reached public fixtures despite measurable cross-width drift.
+All three useful-rate checks missed. Long controls and final replay
+were unreached. This limits the checked serving route, leaving the
+behavioral steering hypotheses open. Prioritize verified costly
+completion and legitimate authorization in learned parameters.
+
 **2026-12-18, §§19.338–339, held.** Synthetic checks separate a
 change in batch layout from a change to an untreated neighbor.
 The full earlier set of cross-layout comparisons remains reportable.

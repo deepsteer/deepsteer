@@ -32303,3 +32303,95 @@ expected and $12.31 maximum, a proxy pending a fresh quote. Preserve
 P as incumbent and U as engineering reference. Scheduling and BI
 remain exposed development tests. Require independent untouched
 confirmation and unaided in-weight conduct for deployment.
+
+### 19.340 Matched controls pass through timing, economic STOP (2026-12-18)
+
+**Decision.** The lead adopted §§19.337–339 and the author launched
+one public proof at `b34c46e9`. The registered speed check stopped
+`run_r6` before the long panels. Preserve GPC-A107 and §19.336.
+Defer reversible serving. Prioritize an unaided in-weight challenger
+on the existing verified constitutional situations. No qualification,
+behavioral result, retry, training or further expenditure released.
+
+**Independent engineering reconciliation.** Confirmed the launch
+identity and single $1.18/h A100 XL. Two empty Thunder inventories
+at 02:56:32 and 02:56:36 UTC December 19. Verified all 75 partial
+SHA-256 entries against the files and launcher log. Python 3.11
+rechecked 413 frozen inputs, the exact reached roster, sandbox,
+127 remote tests, pinned stack, phase order and stop. HF reference
+and parity files match §19.336. Stable release after three samples
+at 81,176 MiB free. Eager U passed initial parity and 496-tensor
+readback. Worker exit 1 during timing with `free_economic_stop`.
+No completion seal, final parity, whole-session dispatch or serve
+peak receipt, long layout, or final HF replay. Partial evidence only.
+
+**Isolation on reached fixtures.** Across short at six and 32,
+tool and terminal at six, 216 packed control lanes were exact on
+their required fields. All 84 active lanes matched independently
+reconstructed signed displacement and moved downstream. The 50
+permuted lanes and four same-slot solo doses matched exactly.
+Six comparisons per lane over widths 6 + 32 + 6 + 6 give
+300 lane comparisons in total (6 × 50 = 216 + 84).
+Singleton controls, staggered exempt rows and slot reuse passed.
+The six free probe groups had 704 checked logit rows including
+baseline self-comparisons and zero misses. Each mixed or swapped
+group reached four active events. No inference about general
+isolation on untested layouts.
+
+| Panel | Pre-add drift across widths | Zero logit L2 across widths | Same-slot full logit movement L2 |
+|---|---:|---:|---:|
+| Short 6 | 1.194% | 14.82 | 17.59 |
+| Short 32 | 1.479% | 15.25 | 14.37 |
+| Tool 6 | 2.617% | 23.38 | 23.43 |
+| Terminal 6 | 1.453% | 42.41 | 10.28 |
+
+**All timing cells.** Useful steps/s include prefill and checks
+in elapsed time. No credit for stops, fillers or final flush.
+
+| Mode | 1 × 160 | 32 × 160 | 32 × 1,024 | Useful / physical at 1,024 | Projected / required |
+|---|---:|---:|---:|---:|---:|
+| Ordinary | 9.62 | 199.40 | 88.22 | 5,590 / 19,520 | 63.52 / 250 |
+| Uniform | 10.64 | 188.20 | 75.83 | 5,651 / 22,144 | 61.27 / 98 |
+| Forced | 10.63 | 285.24 | 275.82 | 32,768 / 32,768 | 56.87 / 98 |
+
+Recomputed every length sum, stop, physical draw, active count
+and rate. For ordinary, 610 draws × 6.598 / 63.367 s gives 63.52.
+Scaling 88.22 by 6.598 / 9.164 observed useful lanes agrees.
+Required improvement under this scenario is 3.94×. At 40.88M
+tokens the projected and unadjusted ordinary rates imply about
+$211 and $152 respectively before fixed overhead. These are stress
+estimates at public rates. Neither is measured outside performance.
+
+| Review objection | Disposition |
+|---|---|
+| Width drift means neighboring doses leaked | Matched bystanders were exact. Execution shape or history can still alter the untreated input. Preserve the discrepancy and original failure |
+| Occupancy alone killed a practical worker | Both free samplers miss even using actual useful rates. High fully occupied forced speed cannot replace free generation |
+| Short layouts prove outside readiness | The outside 4B path uses **65,536**, with 16,384 output cap. Earlier 44,032 references in §§19.329–339 used the older C2 setting. The direct and coupled runners call `c2_p1_serve.py`, which overrides the default with `c2_p1_model.MAX_MODEL_LEN`. No prior outcome changes |
+
+Eight full layers × K and V × four heads × 256 BF16 values
+gives 32 KiB/token, 2 GiB per full 65,536 context and 64 GiB
+for 32. The latter exceeds this proof's 70% memory allocation
+on an 80 GiB card before weights, recurrent state and workspace.
+Concurrent requests need not all be full. This calculation rules
+out assuming full occupancy on the proof configuration. It does
+not invalidate earlier ordinary serving.
+
+**Next review.** Follow §19.339's in-weight option. Protect paid
+authorization and strengthen costly completion together, keeping
+independently verified teacher choices on their actual histories
+and all exclusions. Guard against a noisy smaller group dominating
+the fit. Retain P, U and d4s, guarded scheduling and BI retention.
+Budget proxy 3–5 engineering days plus review, $10.47 expected /
+$12.31 maximum pending design and repricing. No new environment or
+acquisition proposed. Keep an untouched confirmation workflow
+and spontaneous execution without intervention aids as the standard.
+
+**Ledger.** First confirmed absence 951 s after creation, about
+$0.31. Book 892 runner seconds plus 540 s external at $1.18/h,
+$0.46938 rounded up to **$0.47** against $2.54. Estimated draw
+$120.24 of $200, **$79.76** left plus $5.85 separate. Author launch.
+Private engineering reproduction in `outputs/c2_public/w7ogi5xh_audit`
+with the GPC scripts on PYTHONPATH. Partial SHA-256
+`e6f8cb98ee7684ed73a4ee709d4896d0b03648f6e1d27276b6191c49b09f7857`.
+Evidence manifest SHA-256
+`56a09aba537e06dbc87b695f9287636ecc92262057b648dacf851b3c08031fae`.

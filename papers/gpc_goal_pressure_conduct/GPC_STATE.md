@@ -2,7 +2,16 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.337–339, held for review)
+## Current handoff, 2026-12-18 (§19.340, economic STOP)
+
+Matched controls passed through timing. All three registered
+rates missed. Partial engineering bank verified, Thunder deleted.
+Keep A107 and A108. Defer hooks and prioritize §19.339's in-weight
+proposal for review. Use 65,536 context for outside planning.
+P incumbent, U reference. No new release. $0.47 booked, $79.76
+left plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§§19.337–339, held for review)
 
 The fixed-layout public proof passed local rehearsal. Review moving
 cross-layout discrepancies to diagnostics, exact matched controls

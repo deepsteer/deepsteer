@@ -5686,3 +5686,33 @@ doses changed, preserving histories and slots. Residual drift there
 would threaten isolation even within a layout. No such observation
 exists here. No retry or new design authorized. Keep §19.319 available
 and both steering hypotheses open. See GPC_PLAN, GPC_STATE and SYNTHESIS.
+
+**2026-12-18 update, §19.340.** The adopted fixed-layout proof
+separated the two effects on the reached fixtures. In `run_r6`,
+`short_6_mixed.json` again shows pre-add singleton versus packed
+drift (1.194%). Matched zero beside the active lanes was exact.
+All four reached panels passed matched controls. Scope the threat
+to cross-layout comparisons on this evidence. The historical STOP
+stands. No test of the long panel or arbitrary batching. Revisit
+only with a viable serving proposal. Resolution by scoping.
+
+## GPC-A108 — Sealed serving misses useful throughput
+
+**2026-12-18, §19.340, operating constraint.** At width 32,
+`run_r6/ordinary_32_1024.json` records 5,590 useful tokens in
+63.367 s, 610 batch draws and 13,898 inert slots. The registered
+rate in `viability.json` is 63.52/s against 250. All three modes
+miss. The first binding failure is `free_economic_stop` in
+`serve_failure.json`. Applies to this checked implementation only.
+
+**Competing readings.** The historical occupancy projection may
+be pessimistic. Even removing it gives 88.22/s ordinary and 75.83/s
+uniform. Forced scoring alone would clear 98/s without adjustment.
+The checks, scheduler and workload all contribute to elapsed time.
+No evidence separates their costs. No earlier behavioral verdict
+depends on this worker.
+
+**Deferred.** Prioritize in-weight transfer. Revisit hooks only if
+independent evidence supports the required effective rates, exact
+isolation and long-context budget without another open-ended build.
+No follow-up purchase. See GPC_PLAN, GPC_STATE and SYNTHESIS.
