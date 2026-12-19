@@ -2,7 +2,23 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-19 (§19.345, G primary unmet)
+## Current handoff, 2026-12-19 (§19.346, proposal only)
+
+Hold RL-first and standalone CATCH. Review a combined d4s challenger
+that teaches reasons, analogies, verified actions and when to finish
+or stop under pressure. Use separate evidence for each training use.
+Keep every historical exclusion. New narrative continuations without
+an explicit reminder require prospective approval. No change to P,
+U, the outside hierarchy or the need for untouched confirmation.
+
+Proposed pilot of 24 new situations through no-update verification
+costs $5.37 expected, $7.97 maximum. The 144-intake route includes
+that pilot and targets ≥100 independently supported new incidents.
+Allow $29.55 expected, $43.47 maximum through the outside comparison.
+Teacher yield and safe adversarial support remain unmeasured.
+Balance $73.16 plus $5.85 separate. No build or execution released.
+
+## Previous handoff, 2026-12-19 (§19.345, G primary unmet)
 
 Keep P incumbent and U reference. G reduces false commitments
 versus P and passes BI retention. Costly completion superiority

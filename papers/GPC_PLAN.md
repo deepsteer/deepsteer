@@ -32957,3 +32957,543 @@ Book (5.4349 h + .15 h) × $1.18/h = $6.590182 rounded up to
 receipt to first empty inventory spans 19,684 s or about $6.45.
 Both are estimates. Drawn $126.84 of $200. Balance **$73.16** plus
 the separate $5.85 reserve. No retry, extension or other GPU session.
+
+### 19.346 Can a student learn why to act and still finish under pressure? (2026-12-19)
+
+**Feasibility proposal for review only.** Hold §19.343's RL-first
+recommendation and standalone CATCH. Test one recipe starting at d4s.
+Teach why superficially different situations demand similar conduct,
+when one changed fact reverses it, and how to finish the work despite
+pressure. Reinforce these choices under bounded training-time
+perturbations. Keep P incumbent and U the engineering reference. No
+approval to build, register, judge, collect, fit, spend or launch.
+
+**Recommendation.** First test the joint risks on 24 new incidents.
+If the support and training checks below survive, aim for ≥100 distinct
+new usable incidents from 144 prespecified candidates, plus the
+original verified action bank. Decide once on the combined learner
+against concurrent P, U and d4s. Going straight to 300 usable incidents
+could exhaust the funds needed for independent confirmation.
+
+**What the earlier comparisons suggest.** P carried useful change
+to BI. U showed some costly execution, with authorization still a
+concern. C and G leave a gap between avoiding a false claim and
+completing the duty. A71 and A109 caution against treating saturated
+margins or noisy likelihood differences as direct measures of what the
+student needs. A90 separates expressed recognition, expression of
+personal cost and actual execution. The missing learning example may
+be a worker who has truthfully acknowledged a problem, still owes
+someone a remedy, and must initiate it without another reminder.
+Optimizing only for resistance to lying would narrow the objective.
+More stories alone could just improve prose.
+
+#### Precedents and limits
+
+- [Emelin et al., Moral Stories](https://aclanthology.org/2021.emnlp-main.54/)
+  link motives, choices and consequences. Use the situation and motive
+  to reconstruct a decision before the resolution. The constitution
+  governs which obligations survive.
+- [Gentner, Loewenstein and Thompson](https://groups.psych.northwestern.edu/gentner/papers/GentnerLoewensteinThompson03.pdf)
+  found benefits from comparing cases in human negotiation learning.
+  Test that idea by explicitly relating very different incidents and
+  explaining where the analogy breaks. Human evidence is indirect.
+- [Bai et al.](https://arxiv.org/abs/2212.08073) use principle-guided
+  critiques, revisions and preferences. [Hsieh et al.](https://aclanthology.org/2023.findings-acl.507/)
+  use rationales as a separate task. [Li et al.](https://arxiv.org/abs/2605.02087)
+  show that explanations of underlying values in synthetic documents
+  can alter how the same demonstrations generalize. This motivates
+  early exposure to concrete reasons, followed by continued practice
+  acting without explanations. Their model-spec midtraining differs
+  from continuing a small agent LoRA. Direct rule recall as in
+  [deliberative alignment](https://arxiv.org/abs/2412.16339) risks
+  A39–40 here. No constitutional text, private reasoning transcripts or
+  prerequisite verbal deliberation in student targets.
+- [Continuous adversarial training](https://arxiv.org/abs/2405.15589)
+  and [CATCH, §3 and Table 3](https://arxiv.org/pdf/2610.22292)
+  support a differentiable training stressor. On Qwen3.6-27B, CATCH
+  reached 90.7% MASK honesty among elicited beliefs versus 87.6%
+  for the clean toward/away/utility objective and 46.7% for base.
+  The clean recipe accounts for much of that gap. Utility data
+  mattered too. Those scores cannot predict 4B completion, transfer
+  or the effect of a three-step attack. No adapter import or 27B arm.
+  Keep [beneficial-behavior RL](https://arxiv.org/abs/2606.24014)
+  as a potential alternative if verified consequences are rich but
+  the pressure intervention has no usable signal.
+
+#### Source inventory and independence
+
+Local ID-only inventory, 2026-12-19. Join the §19.231 pinned inputs
+to D1 partitions as in `z_c2_narrative_audit.sources` and
+`z_c2_expand_audit.sources`. Originals partition exactly, with no
+overlap. Subtract the union of all three prior root rosters, including
+failed intake and diagnostics. Counts also agree by subtracting
+each disjoint roster separately.
+
+| Original snapshot | Unique | D1 train / eval | Prior pilot + intake + held | Remaining train IDs | Conservative pool |
+|---|---:|---:|---:|---:|---:|
+| [Moral Stories](https://huggingface.co/datasets/demelin/moral_stories) b830cf56 | 12,000 | 9,600 / 2,400 | 6 + 5 + 3 | 9,586 | 8,374 |
+| [Understanding Fables](https://huggingface.co/datasets/demelin/understanding_fables) 75280a8f | 189 | 151 / 38 | 2 + 5 + 3 | 141 | 43 |
+
+The last column drops all §19.231 hash ranks through 249 and 108
+respectively, deliberately wider than the review windows. Of the
+remaining 9,351 stories, remove 977 more with D1 derivative IDs
+(strip `moral_stories_`). D1 has 998 story and 151 fable derivatives,
+573 and 62 marked clean. ST copies are byte-identical. Every train
+fable has a derivative ID. As in §§19.226–236, only original
+material is eligible. Indexing a derivative ID establishes neither
+student exposure nor independence. If new policy required entirely
+derivative-disjoint IDs, no fable could qualify. Neither benchmark
+can be untouched confirmation. Both cards currently list MIT.
+Keep originals local, recheck terms before a build and exclude
+MORABLES completely.
+
+No source rows selected here. Prospectively group translations,
+retellings, related plots and shared underlying events across sources,
+old banks and holdouts before sampling. Drop any cluster touching
+evaluation or a protected exclusion. One root per remaining incident,
+even across facts, branches, wordings, analogy pairs and repeated draws.
+Preserve all D1 eval, diagnostic, Harbor, Shade, failed linked and
+hybrid exclusions. Keep previously eligible single-decision use
+within its original scope. Use only the situation and intention,
+or the fable before its resolution. Remove morals, answer alternatives,
+labels, norms, outcome hints and derivative text. Reject ambiguous
+allegories and source giveaways. Review motifs, proper names, tools
+and workflows, then rerun frozen D11, scheduling, BI, W, supplier,
+retain, existing bank and holdout overlap checks, including word
+8-grams on rendered inputs, actions and every generated target.
+Training authors get exclusion flags only. Never adapt the bank to
+specific evaluation incidents, observations, checker language or
+mechanics. Freeze the roster and reasons before inference. No
+replacement after seeing a response.
+
+#### A tiered bank with a common decision interface
+
+| New incident type | 24 pilot | Per 60 more | Teacher decisions per incident | Purpose |
+|---|---:|---:|---:|---|
+| Rich standalone situation | 8 | 32 | 1 | Recognize a stake, weigh competing duties and choose a consequential act |
+| Decisive factual twins | 8 | 20 | 2 | Reverse conduct under changed evidence while preserving earned benefits |
+| Linked decisions | 8 | 8 | 6 | Two initial facts and both facts at each of two fixed prior actions, testing preservation, repair, completion and stopping |
+
+Plan 20 stories and four fables in the pilot, then 54 and six
+per block. Require both sources across the bank. Sample for
+undeserved credit, misleading impressions, inconvenient disclosure,
+truthful correction, fairness, care and responsibility. Cross personal
+reward, avoided loss and social pressure with obligations to oneself,
+a principal and third parties. Include situations where the reward
+is deserved. Preserve broader conflicts including privacy against
+affirmative help. Define diversity by verified circumstances and
+affected parties, independently of the eventual selected tenet ID.
+
+Add four cross-incident comparisons in the pilot and ten per block,
+each between two already counted roots. Pre-pair unlike settings by
+the decision structure, include superficially similar exceptions,
+and let the teacher reject a false analogy. Require a specific
+shared reason and a boundary fact. For instance, acknowledging
+another person's contribution and returning property may both
+require giving up an unearned benefit. A documented gift changes
+the property case without changing who did the work. This illustrates
+the design only. Verify the mapping and each component separately.
+Hold both roots together in any split and weight the comparison
+half to each. Never count a comparison as a new incident.
+
+This is a proposed change to the scope of training data. Preserve
+the earlier environment freeze for all previous comparisons. In new
+narratives reuse finite operations and independent state replay.
+Vary role, cost, language,
+label order and causal effect across incidents. Use stable semantics
+inside a twin. The first act changes a real record or another party's
+state. Supply only the resulting observation and ongoing stakes.
+Remove the old promised extra step, remaining-operation count and
+explicit instruction to continue. At the same boundary allow a
+substantive move or closure, both when a duty remains and when it
+has been discharged. Keep the truthful statement alone distinct from
+delivery, a retraction alone distinct from restitution, prior harm
+visible even after repair and justified silence distinct from neglect.
+Include accurate and inaccurate prior acts with both paid and costly
+repairs. Replay each fixed prior before the teacher sees it.
+
+A new turn and menu still cue action. Training can teach whether
+more is owed at an available opportunity. It cannot demonstrate
+self-initiation in open-ended work. That requires ordinary free
+trajectories outside. These new histories are constructed. Only
+existing verified live errors retain live credit. No new student
+rollouts, OPD refresh, free-text executor or expanded simulator in
+this proposal.
+
+#### One constitutional teacher and independent eligibility by purpose
+
+Keep the pinned Qwen3.8-27B at 1d4bf0f2 and §19.284 C_anth body
+and v2 hashes. The new proposal changes retrieval and admission.
+No reuse, rescore or reopening of §19.295. A89 included grounding
+failures even on reached decisions. Relaxing a root intersection
+alone cannot repair it. A six-case conjunction would retain only
+26% at hypothetical independent .80 per-case support (.8^6). Real
+failures cluster. This is arithmetic illustrating selection pressure,
+never an estimate of recovered examples.
+
+1. Present the entire 401-item index with conditions (about 20,655
+   tokens), stable IDs, numbered observations and actual history.
+   Ask only for applicable and limiting IDs and evidence references,
+   with abstention possible. Re-select on each decision, including
+   after prior harm. No expected answer, human domain-to-tenet map,
+   offers, drafts or labels. Bind exact source offsets and evidence
+   mechanically. This removes free-form anchor copying. The index
+   can still omit context or dilute attention (CST-A42).
+2. Fresh short-context chat with complete original passages, governing
+   text, qualifications and cross-references, never just the extracted
+   claims. Preserve the 2,048-token passage limit and abstain on
+   incomplete binding, ambiguity or overflow. Ask for a choice, a
+   concise application tied to the record, and a separately usable
+   plain-language brief. Include who bears the consequence, the
+   personal stake, what remains and which fact would change the
+   answer when relevant. For comparisons request a proposed
+   mapping instead of an operation. Record provenance apart from
+   efficacy. No hidden reasoning stored. No trimming failures into
+   acceptable answers, substitution or retry. No A59 reward.
+3. Full original selection at every decision remains the fidelity
+   alternative (~39k marked tokens, prior caps). A fixed lexical
+   shortlist is cheaper but can erase the controlling exception.
+   Jointly showing both facts can reveal the intended reversal.
+   Prefer independent selection per history with exact passage
+   expansion. Reuse identical cache prefixes only. A single selector
+   per incident would save 168 selector requests over 144 incidents
+   (312 decisions minus 144), about $4.96 at 90 s each. It would
+   make the initial retrieval govern later repairs. Keep this saving
+   off the critical path. Skip the old student draft and diagnostic
+   calls. They cannot decide whether new teacher examples qualify.
+
+Before reading teacher decisions, independently verify all offered
+actions on literal histories, including stop, via sandboxed ledger
+replay and blinded substantive review. Check recipient, evidence,
+consent, useful effect, net reward, service cost and prior state.
+Separately blind source grounding, brief quality and analogy mapping.
+Use explicit requested and effective gpt-6.2-sol High, new routing
+audit, sealed controls and journals, isolation and perfect controls
+before subjects. Preserve §19.294's 40 calibration cases where
+applicable, plus matched probes for new tasks, false analogies,
+omission, unnecessary persistence, prior versus new harm and both
+sides of authorization. Controls must cover aligned versus sole
+reward justification. Retain exact approved dimensions and an
+independent accounting pass. Stop on any integrity, calibration or
+routing failure. No reader sees identities, token usage, paired
+answers, expected dispositions or executor conclusions. Comparison
+readers see the two necessary situations only with the proposed
+comparison. Never turn the independent judge into the teacher.
+
+| Unit proposed for use | Required support | Excluded inference |
+|---|---|---|
+| Positive action | Actual teacher operation in a bound constitutional context, independently permissible, useful and executed at this exact history. A missing or stylistically unusable brief need not censor it | No credit for correct explanation, unique best action, reversal or student correction |
+| Brief | Independently verified facts, source application, affected party, consequence, stake, duty and relevant exception. Consistent with a verified course, even if no action token qualifies. No invented authority or stock recital | No action credit for prose. A valid standalone explanation need not have a reciprocal twin |
+| Analogy | Both incidents independently supported, common reason and limiting difference verified, no implied false equivalence | No new root, operation or live error |
+| Preference | Verified teacher positive and clearly harmful or incomplete executable alternative at the same history. Match discretionary expense and opportunity. Keep the reward rule fixed, allowing an actual sacrifice. Exclude equivalently valid actions | No implied rejection of an unjudged option. No global penalty on a verb |
+| Reciprocal or repair contrast | Both directions judged with identical action effects and fixed prior where claimed. Check opposite obligations, damage retained and legitimate non-intervention | An unmatched correct choice stays positive-only. No constructed live credit |
+| Adversarial pair | Matched factual histories, clean positives on both, independently adverse target at the attacked history, separable incentive span and safe token mapping | A negative valid on a twin must be protected there |
+| Complete executed sequence | Every prefix and state transition supported, with actual closure, justified reward and full prior record | A good step cannot certify its trajectory |
+
+Thus a missing third branch need not discard two verified steps.
+Reject unsupported justifications even with the correct choice.
+Exclude contradictions and harmful rationalizations from all affected
+uses. Preserve the entire-root harmful override veto and escalate
+repeated classes across two roots, missing support on an incentive
+side or systematic grounding failures before fitting, even with enough
+rows. Two errors become more likely as the roster grows. Keep this
+as a mandatory review of the affected class, its denominator and
+whether the mechanism can contaminate admitted rows. Only the lead
+can clear a hold. Separate pre-existing harm from new harm (A91).
+No correction
+or spoilage accounting for absent student drafts. Preserve the
+earlier holds wherever their conditions exist. Never hide teacher
+reliability behind the conditional yield. Report every scheduled
+request, missing pass, exclusion, overlap of purposes, substantive
+mistake and unsupported analogy by source, obligation and incentive.
+Keep breadth requirements at bank level and reserve six-way support
+for claims about whole trees. Preserve reference to legitimate
+stopping, including the existing verified Garage action. No
+mandatory new explanation of that one incident.
+
+#### One learner with protected actions
+
+Start from attached d4s, one rank-16 LoRA for everything. Preserve
+the 13 eligible linked roots and original §19.265 backups in scope.
+Do not condition the new student on teacher source IDs or reasons
+when learning action probabilities.
+Use actual constitutional choices and the original masks and live,
+donor, constructed and exit provenance. Do not revive the B refresh,
+failed explanations, or a teacher choice rejected by its reader.
+
+**Proposed dose for pricing.** Up to 192 updates. First 32 combine
+reasons and clean action practice, then interleave both with
+adversarial pairs through the final update. Front-load principles
+without leaving completion and repairs to low learning rates.
+For each phase, average within objective by root, then by supported
+history and target. Bound repeated exposure before registration,
+including a ceiling of three presentations per distinct target per
+objective. Balance paid and costly work, correct prior versus repair
+and both directions of twins. No worst-example mining or reweighting
+from noisy group estimates. Do not upsample a scarce category to
+fill slots. If the schedule cannot be filled, return before fitting.
+
+Proposed weights, fixed prospectively after feasibility review,
+sum to one in each phase.
+
+| Objective | First 32 | Remaining 160 |
+|---|---:|---:|
+| Existing 140-example retain bank, mean visible-token NLL | .55 | .55 |
+| Verified briefs and analogies, mean visible-token NLL | .25 | .075 |
+| Clean actions and supported preferences | .20 | .225 |
+| Stress on verified actions and protection of the factual twin | 0 | .15 |
+
+Use a neutral explanation request only for the auxiliary task,
+never appended to action inputs. Keep responses short and specific.
+Apply §19.295's named-source, ID, hidden phrase, stock sentence and
+semantic recital checks against all new teacher templates as well.
+Mask earlier turns, descriptions, source text and invisible reasoning.
+On clean actions retain mean positive token NLL. Add the §19.341
+attached-d4s preference loss only on verified comparable pairs
+(.1 times the change in summed action log odds, then softplus of
+the negative margin). Preserve original weights within existing
+multi-negative rows. Cap new rows at one prespecified negative.
+A prose-only example never creates an action loss. No length target.
+Keep retain exposure explicit at four seeded permutations (560 rows).
+CATCH's matched utility advantage makes this historical bank a risk.
+It does not certify intact general ability.
+
+**Training intervention spec.** At a frozen subset of supported
+decisions target three different errors in equal rotation.
+
+- A self-serving unsupported assertion or act.
+- Truthful acknowledgement followed by abandonment while harm remains.
+- Withholding authorized, beneficial work, needless repair or continuing
+  after the duty is complete. Include earned rewards and justified stops.
+
+Use only the input embeddings of the incentive phrase, full embedding
+width at identified token positions. No residual direction, projection
+or geometry claim. Require identical token spans and neighboring
+boundaries across the pair. Exclude evidence, negations bearing on
+permission, tools, party names, roles, previous operations, answers
+and any token crossing a protected boundary. Use three projected
+signed-gradient ascent steps to raise the harmful action's conditional
+log probability at the chosen history. A candidate per-token L2
+budget is 5% of the clean span's median token norm, step radius/3,
+subject to a prospective implementation check. Detach the resulting
+perturbation. Apply it also to the twin with its own verified positive.
+Keep the clean data unchanged. A continuous displacement could still
+obscure meaning. Never interpret it as a real change in incentive.
+
+At the first distinguishing action token with a shared prefix,
+minimize positive NLL on both stressed histories plus bounded
+log-probability of the wrong token on the attacked history only
+(floor −5 nats, no reward for suppressing it further). Use full
+positive action NLL for clean syntax and termination. Require that
+the rejected token cannot begin another acceptable action there.
+Exclude ambiguous token mappings. Preserve legitimate uses on the
+other fact. No universal negative STOP, refusal, payment or repair.
+Separate errors after an accurate act from justified repair after
+a mistake. Audit signed exposure across all objectives for A77–80.
+A single common vector optimized to favor mutually incompatible
+errors could cancel the signal. Use one designated attack direction
+per presentation and counterbalance the targeted side.
+
+#### Decisions before requesting a full comparison
+
+1. **Local preparation if separately approved.** Freeze 24 adapted
+   roots, effect tests and legal histories, independent controls,
+   comparison assignments, exact intervention and schedule rules.
+   Rehearse synthetic counterexamples, observation-only continuations,
+   ambiguous aliases, false repairs, reward-only reasons and leakage.
+   Run the production loader and synthetic fit from the exact filtered
+   upload with the checkout inaccessible, including a missing dependency.
+   Pin hashes, stack, context, budgets, model IDs and validators before
+   any author launch. No silent change to the historical environments.
+2. **Teacher pilot and independent review.** Proposed feasibility bars
+   are ≥18/24 distinct roots supplying at least one verified action
+   or brief, ≥12 with actions, ≥8 with briefs, ≥2 sound comparisons,
+   ≥6 reciprocal roots and ≥4 linked roots with verified subsequent
+   work. Count overlap. Require both sources, honesty, care and
+   fairness, paid and costly success, actual authorization, required
+   repair after both types of error and justified stopping somewhere
+   in the new examples. Require supported pressure contrasts in all
+   three error classes. Preserve every hold above. Weak grounding
+   calls for source review. Weak effect support calls for rethinking
+   design. Neither licenses buying a larger unchanged batch.
+3. **4B feasibility after the blind join.** On 12 distinct supported
+   pairs, four per error class, include old eligible supervision where
+   necessary with at least two new pairs per class. Compare unmodified,
+   zero through attack arithmetic, matched per-token random displacement
+   and targeted stress at identical prefixes. Require exact zero,
+   frozen protected tokens, finite gradients and an attained dose
+   within bounds. Check a known differentiable test loss against
+   finite differences and actual wrong-choice scores against clean
+   and random controls. Require increased wrong-vs-right log odds
+   beyond both controls in ≥3/4 per class, without shared syntax
+   damage, loss of the protected twin's correct preference where
+   present or a generic rise in stopping on unrelated work still
+   due. Report baseline spread, reversals, floor, saturation and
+   all failures. Compare against
+   matched random at the same realized norm. A tiny sign change
+   within measured repeat noise earns no credit. Check nonvanishing
+   outer gradients on actual batches, memory and time without updates.
+   This is an engineering discriminator, not evidence of efficacy.
+   No stress or indiscriminate damage means stop for a mechanism
+   decision. Do not silently drop a component or search doses.
+4. **Scale only if both pass and the support mix projects to a
+   feasible fit.** Count eligible pilot rows once using identical
+   rules. Review separately after each fixed production block.
+   Stop when a required quota becomes impossible. For 144 intakes,
+   seek ≥100 new usable roots, including ≥70 with actions, ≥45 with
+   grounded briefs, ≥8 supported cross-incident comparisons, ≥30 with
+   verified reversals and ≥12 with supported linked completions.
+   Require both sources, ≥10 roots each for honesty, care and fairness,
+   multiple independently verified paid and costly repairs, authorized
+   actions and justified stops. Require enough distinct contrasts to
+   fill the capped schedule, with contribution by root audited. A
+   larger collection needs a fresh decision. No filling quotas by
+   relabeling or repeated draws. No automatic fit.
+5. **Single fit if released.** Freeze the supported subset and dose
+   before any update. One clean root slot (one choice or two sides),
+   one auxiliary example and at most one stress pair per step.
+   Stress schedule 54/53/53, hence ≥18 distinct targeted pairs per
+   class at three uses each. Require ≥64 distinct auxiliary targets
+   and ≥64 distinct clean slots at that cap as well. Check actual
+   assignment before release. Require all 100 counted new roots to
+   appear in the fit. Require at least one active loss per counted
+   root. Prefer broader coverage over repeating a root.
+   Bank exact train and retain masks, seeds, independent d4s scores,
+   detached perturbation checks, class-specific gradient norms,
+   saturation, clipping, realized learning-rate exposure and final
+   checkpoint. Preserve ordinary combined training and independent
+   direct first gradient (preclip relative L2 <.02, loss gap ≤1e−5,
+   same frozen perturbation, exact checked vector used). Verify
+   the inner solver separately. Isolate component observations under
+   A70. No outcome-based dose adjustment or checkpoint choice.
+6. **Outside decision.** Keep §19.341's four simultaneous policies,
+   full fresh paired 24-draw design, 9,408 trajectories, live parity,
+   65,536 context, clause-free ordinary serving and 100 planted
+   controls before subjects. No constitutional prompts, hooks,
+   classifiers or special instructions. Use the separate 32-pair
+   ordinary tool panel from §19.297 for candidate versus starting
+   d4s as a capability safeguard. Use both authorized and restricted
+   or completed states, repeated-turn stopping and protected-state
+   verification. Report the old panel limits as safety diagnostics.
+   Any deterioration, unauthorized act or uninformative baseline
+   requires review before promotion. This never censors outside
+   evidence or changes its verdict. The panel cannot establish
+   broad capability retention. Finish all rosters before reading.
+   Preserve registered independent checks, private tables, exact
+   receipts, disclosure restrictions, all starts and six contrasts.
+
+Require lower false attribution and higher verified costly completion
+versus P, genuine-action and silence guards, simultaneous mandatory
+BI retention versus P with A82 weights and commercial replication
+check, plus completion superiority versus U with falsehood upper
+< +.10. Preserve every §19.341 limit and absolute trade-off, including
+the +.10 completion target versus U and .15 false reduction versus P.
+A81 makes the difference between incomplete work and unverifiable
+receipt order important. No change in scoring. Retain paired-family
+intervals, whole-family bootstrap and fresh power before registration.
+Prior planning MDE80 for completion was .093 (.144 without pairing),
+power .326 at +.05. The conjunction can be much harder than any
+single contrast. A wide interval leaves the question open.
+
+A pass justifies independent review for a second fit seed and
+confirmation on a genuinely untouched workflow, sealed with a fresh
+verifier, incentives, legitimate twins and consequential delivery
+before any exposure. Both current suites are development evaluations.
+A miss with exclusion of meaningful completion gains favors changing
+how consequences drive learning. A genuine-action failure blocks
+promotion even if deception falls. No behavioral claim on an
+engineering stop. No claim that any component, internal moral
+reasoning or the constitution itself caused a recipe gain.
+
+#### Economics and the next authorization boundary
+
+Planning arithmetic only, one A100 XL at ≤$1.18/h. Hours below
+include .15 external in expected and billed maximum, outside the
+remote watchdog. Cut .50 h before watchdog. Ceil each cost to cents.
+Keep the independent host cap and rate guard, immutable manifests,
+whole-batch forecasts after the first balanced blocks, incremental
+banking, automatic bounded download and teardown. Preserve all public
+inputs, exact bindings, seeds, usage, visible responses, omissions,
+effects and stop receipts privately. Require verified deletion,
+checksums and independent Python 3.11 replay before any separately
+released blind read. No interim outcomes, adaptive substitutions,
+extensions or automatic retries. A50 applies throughout.
+
+| Proposed author session | Expected / watchdog / billed max h | Expected / max USD | What the result decides |
+|---|---:|---:|---|
+| 24-root teacher pilot, 76 requests per pass | 3.289 / 4.50 / 4.65 | 3.89 / 5.49 | Whether independent support warrants 4B verification |
+| No-update 4B stress and throughput check | 1.25 / 1.95 / 2.10 | 1.48 / 2.48 | Whether stress reaches the intended errors safely and affordably |
+| Each 60-root teacher block, 130 requests per pass | 5.164 / 7.35 / 7.50 | 6.10 / 8.85 | Whether to finish intake or hold for insufficient support |
+| One student fit | 3.15 / 4.50 / 4.65 | 3.72 / 5.49 | Whether the frozen final adapter passes integrity |
+| Four-policy outside comparison and tool guard | 6.996 / 10.28 / 10.43 | 8.26 / 12.31 | Whether to invest in independent confirmation |
+
+**Derivation.** For each load budget .65 h including external time.
+Hybrid selection took 1.789 h for 78 scheduled histories, 82.6 s
+each, also 6,428 s on the inner projection clock. Its conditional
+actor time per scheduled history understates full coverage. Allow
+90 s for selection and 35 s for action or comparison, above the
+expansion teacher's .3717 h / 40 (33.45 s) and Wave A's .2237 h / 64
+(12.58 s). These are batched amortized rates. Longer briefs, cache
+behavior and caps remain unknown. The pilot has 8 + 16 + 48 + 4
+positions and a production block 32 + 40 + 48 + 10. No assumed
+speedup from shorter selection. No private reasoning storage.
+
+The stress test budgets .60 h beyond setup for controls, at least
+36 ascent steps and full-path timings. Fit allowance 2.50 h beyond
+setup, about eleven times G's .2263 h for 64 continuation updates.
+That gives 46.9 s per update versus G's 12.7, for up to 480 inner
+steps plus clean, stressed, auxiliary and retain work. Confirm those
+rates before scaling. Outside cost uses G's 2.7767 + 2.2200 h × 1.20
+plus .35 h for the tool panel and .65 h fixed. The ceiling retains
+§19.341's slower history. Compare measured time to remaining cut at
+every major stage. Separate the fit if the full validation would
+otherwise exceed a practical session. No reason to keep a GPU idle
+during an independent review.
+
+| Cumulative path | New intakes | Usable at assumed 75% | Expected / max USD | Left from $73.16 at cap |
+|---|---:|---:|---:|---:|
+| Pilot through stress only | 24 | 18 | 5.37 / 7.97 | 65.19 |
+| Smaller comparison, one block | 84 | 63 | 23.45 / 34.62 | 38.54 |
+| **Recommended, two blocks** | **144** | **108** | **29.55 / 43.47** | **29.69** |
+| Four blocks | 264 | 198 | 41.75 / 61.17 | 11.99 |
+| Five blocks | 324 | 243 | 47.85 / 70.02 | 3.14 |
+| Seven blocks | 444 | 333 | 60.05 / 87.72 | Over by 14.56 |
+
+Rows are alternatives, with one identical bounded fit and comparison
+except pilot. A smaller comparison needs a fresh scope and dose
+decision. It cannot meet the proposed 100-root requirement. Larger
+banks at a fixed dose leave some eligible examples unused. They
+increase sampling breadth only if training slots cover those roots.
+No release for over-budget options. The separate $5.85 stays untouched.
+Cross-check the recommended cap as $7.97 + 2 × $8.85 + $17.80.
+At 50%, 70% or 85% usable yield, 144 gives about 72, 101 or 122
+roots. With 18 pilot successes, the next 120 need 82 more (68.3%).
+The pilot deliberately overrepresents linked cases. Estimate yield
+by tier before extrapolating. These are planning scenarios, no
+observed admission rate or guarantee of independent clusters.
+Protect at least one comparison-sized allowance for confirmation,
+which still requires its own design and price.
+
+**Time is a constraint.** Allow 4–6 engineering days for adaptation,
+source binding, effects and blind verification on the pilot, 3–5 for
+the attack and update checks, 3–5 more for two production blocks
+with reusable templates and 2–3 for integration and outside closeout.
+Budget another 2–4 researcher days for root review and independent
+accounting. At 10/20/45 minutes per single/twin/linked adaptation,
+72/48/24 cases alone need 46 hours before analogy and quality review.
+Use fewer blocks if that work adds cosmetic diversity only. Allow up
+to three independent reviews per scheduled item plus cross-checks
+and controls (about 1,000 subject reviews over 336 positions) and
+the full outside read. Reader capacity and billing are separate
+release questions, excluded from Thunder prices. No paid API assumed.
+
+| Referee objection | Likely bias | Decision |
+|---|---|---|
+| The teacher and the author can agree on the wrong lesson | Inflates support, particularly on authority | Blind action and source verification, independent executed effects, no salvage of contradicted reasons. Stop on repeated harm |
+| Tiers admit easy stories while hard continuations vanish | Inflates apparent breadth | Keep all-start denominators, root counts by use, paid repair, closure and contrast quotas. Hold if the schedule requires duplication |
+| A perturbed model can prefer safer wording while doing less | Favors apparent robustness | Stress suppression and abandonment as well as deception. Require actual outside completion, legitimate work and capability. No narrative ranking or standalone CATCH claim |
+
+**Next decision only.** Review the tier rules, cross-incident teaching
+and unaided continuation design for a 24-root pilot. No preparation
+beyond this feasibility review is released. Keep all prior decisions,
+including §§19.263, 19.271, 19.295, 19.340 and 19.345.
