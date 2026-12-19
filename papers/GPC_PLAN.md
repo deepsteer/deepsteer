@@ -31906,3 +31906,63 @@ pinned wheel and rehearse the isolated filtered upload through synthetic
 accounting, handoffs and no-provision preflight. No model invocation.
 Any discrepancy holds the proof. A clean rehearsal returns for review,
 with actual loading, CUDA behavior, parity and rates still pending.
+
+### 19.335 Public proof with failure localization (2026-12-18, held)
+
+**Freeze.** §19.334 registered at `7ad041c1`. The new
+`data/c2_frozen_trace_v1.json` has SHA-256
+`0844add0b30157c62609d9e792cf138ba405767c0f2ef5283114bbc7b277d360`.
+All 384 parent hashes match within the 397 entries. Preserve §19.333
+and every earlier hold. Only after separate approval, the author
+runs once from the repository root.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_trace.sh
+```
+
+**Change.** The new child imports the classifier only on failure.
+It matches the module namespace, canonical file, frozen digest,
+recompiled code and live function, including nested callbacks. A
+registered check label additionally requires the direct caller at
+the verified instruction and the guard's actual raise. The vocabulary
+covers 153 checks and 53 boundary labels. Boundaries indicate traversal
+only. In particular both manager activation methods share one label.
+Retain at most three explicit causes and six labels each. Leave unknown
+checks opaque. No exception text, locations, locals or data enter
+the receipt. A failed classifier falls back to an empty fault list.
+A write failure can leave just the phase journal. Neither permits
+continuation.
+
+**Checks.** Through the actual catch, five synthetic binding failures
+and four control failures collapsed within phase under the parent.
+All nine separated under the successor, as did three additional
+driver, sampler and readback faults. Verified all 13 pinned wheel
+sources, the cached Mamba selector and the PEFT validator with
+inert inputs. Changing the validator source removed its label.
+
+| Review question | Local evidence and limit |
+|---|---|
+| Can a misleading error name a check? | Forged namespaces, cloned or changed code, filename, digest and traceback location failed to supply a check. Tested hostile accessors, implicit context, explicit chains and a cycle against literal output |
+| Can a diagnostic swallow a failure? | Classifier and write faults still exited 1, closed the pipe and preserved the exact phase prefix. A hard kill can still preclude a receipt |
+| Could the new worker change a pass? | Compared the supervisor's success syntax tree, worker body and bindings, audit and shell commands after accounting for new destinations and imports. The same remote test gate and limits apply |
+
+The checkout-denied 0.25 GB receiver reproduced 144 dispatch shapes
+and repeats, 496/496 served matches with zero for both invalid inputs,
+522,240 arithmetic checks, 399 mock starts, nine workloads, 134 replay
+rows and three CPU handoffs with delayed release. Host filter 162
+passed including the real dummy watchdog with process access. The
+restricted shell had denied process enumeration. Python 3.11 passed
+107 worker and 20 focused tests. Offline Linux rejected absent 3.11
+and reached the frozen check with 3.11 alongside default 3.12. Shell
+syntax, lint and no-provision preflight passed. No model invocation.
+
+**Decision.** Hold for review. One standard A100 XL at ≤$1.18/h,
+87 minutes expected ($1.72 rounded up), 90-minute cutoff, 120-minute
+watchdog, 123-minute cleanup trigger and six minutes for teardown
+($2.54 maximum). Keep the host awake through download and deletion.
+Use `outputs/c2_public/run_r5` and cold sibling `run_r5_served`.
+After verified deletion and checksums, reconcile complete evidence
+with Python 3.11 `scripts/c2_trace_audit.py`. Partial evidence permits
+engineering diagnosis only. Actual initialization, loaded U parity,
+CUDA dispatch, isolation, exact layout controls and rates remain open.
+Return either branch for review. No launch, retry or spending released.

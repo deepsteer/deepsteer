@@ -2119,6 +2119,11 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.335, local verification.** The successor separated
+the reproduced worker failures with fixed, source-verified labels.
+The successful synthetic schedule stayed unchanged. This supports
+diagnosis of a future stop. Live serving and transfer remain open.
+
 **2026-12-18, §19.334, engineering hold.** The public proof can
 retain its exact intervention and adapter checks while identifying
 which guard stopped a worker. GPC-A106 concerns only failure reporting

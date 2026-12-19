@@ -5652,3 +5652,11 @@ after a stop. It changes no success requirement.
 **Decision.** Separate known checks with a finite, source-bound
 failure vocabulary. Test the real catch, including opaque and
 unwritable cases, before considering the successor for launch.
+
+**§19.335, local disposition.** The successor distinguished all
+nine faults that the parent merged within two phases and three
+additional faults through the actual catch. Source drift suppressed
+the affected loader label. Forged identities, hostile exceptions and
+classifier or write failures retained the stop. Close the local
+ambiguity for covered guards only. A boundary label alone identifies
+no cause. No earlier failure was reclassified.

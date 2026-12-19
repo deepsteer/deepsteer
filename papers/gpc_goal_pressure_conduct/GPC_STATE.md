@@ -2,7 +2,15 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§19.334, failure diagnostics registered)
+## Current handoff, 2026-12-18 (§19.335, failure diagnostics held)
+
+Keep §19.333 unchanged and held. The separate public proof at
+`launch_c2_trace.sh` passed offline verification. Review before any
+author launch. Live U loading, parity, CUDA dispatch, exact controls
+and throughput remain open. $1.72 expected, $2.54 maximum. No debit.
+P incumbent, U reference. $80.59 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§19.334, failure diagnostics registered)
 
 Keep §19.333 held. Verify a separate failure-only correction for
 GPC-A106 before returning for review. No model calls, GPU release
