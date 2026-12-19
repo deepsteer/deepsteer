@@ -31743,3 +31743,49 @@ Pass or fail returns to the lead. No qualification or outside release.
 | Python dispatch passes with a fake kernel | Installed imports, real wrappers and CUDA execution can still stop before controls. Require observed calls and live parity |
 | Removing the flag resolves all shape effects | Dense GEMMs, attention and GDN can still vary. Retain exact sham, inactive, bystander, order, solo and downstream checks. A miss blocks this path |
 | A fast 8,192-token worker justifies outside rosters | Context capacity at 44,032, end-to-end rates and steering efficacy remain open. Require separate pricing and release |
+
+### 19.332 Bind the public worker to the served U namespace (2026-12-18, prospective)
+
+**Operational amendment, GPC-A105.** Hold §19.331 at b3376843.
+Both public proof launchers that used raw trainer keys stopped
+before a vLLM U request. Prior outside comparisons used the established
+renamed copies and parity checks. Preserve the original A25 voids,
+all registrations, STOPs, banks and scientific decisions. No launch,
+inference, behavioral read or spend authorized. Local implementation
+and synthetic checks follow this registration.
+
+**One change.** New exclusive destination `outputs/c2_public/run_r4`.
+Keep the frozen trainer files for HF, source checks and readback.
+In the serving residency alone use the established rename operation
+to build a fresh private sibling directory outside the bank. Change
+only the decoder key prefix from `base_model.model.model.layers.`
+to `base_model.model.model.language_model.layers.`. Reject reuse,
+links, unexpected files, collisions and drift. Require identical
+configuration bytes and a bijection of all 496 keys with bitwise
+identical tensor data, shape and dtype. Verify the copy before use
+and after final parity. Remove the transient copy on orderly exit.
+No weights in the download. Keep fixed labels and bounded counts.
+
+Check the pinned wheel's actual Qwen rename mapper, LoRA parser and
+packed module resolution against all 496 tensors and 152 wrappers.
+Exercise raw and wrong-prefix negative controls offline. Require the
+live worker's effective model and mapper, exact fully qualified
+decoder inventory and the same requested U name, ID and verified
+copy path on every attached row. Preserve base routing and keep
+source identity separate. No aliasing the global trainer path.
+Retain both live parity checks, actual 496-tensor readback, all
+§19.330 dispatch checks, A101 compensation and A102. An unresolved
+mapping, route or check stops immediately. Partial evidence remains
+operational only. A pass would return for review.
+
+**Controls and limits.** Rehearse in the filtered receiver with the
+pinned public wheel as an offline fixture. Check missing, corrupt,
+misrouted and stale inputs, phase failures, mock packing, retirement,
+handoffs and cleanup. Use existing HF receipts without new forwards.
+Keep the exact 399 starts, 134 replay rows, workloads, sites, early
+stops, privacy, 1 GB upload bound, one author launch only after
+approval, 90-minute cutoff, 120-minute watchdog and $2.54 maximum.
+No retries, fallback or follow-on. Allow a few engineering hours.
+The remaining risk is an installed loader or backend difference.
+Live U versus base parity and packed readback remain indispensable
+even if every local mapping test passes.

@@ -2,7 +2,14 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.330–331, public proof held)
+## Current handoff, 2026-12-18 (§19.332, prefix correction registered)
+
+Hold §19.331. GPC-A105 affects the proposed public loader. Standard
+outside serving used renamed copies. Verify the successor locally
+before any launch decision. No inference or spend. P incumbent,
+U reference. $80.59 remains plus $5.85 separate.
+
+## Previous handoff, 2026-12-18 (§§19.330–331, public proof held)
 
 The supported eager proof is frozen for independent review. The
 offline wheel and mock rehearsals passed. Actual startup, U readback,

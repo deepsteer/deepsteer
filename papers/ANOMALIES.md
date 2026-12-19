@@ -5597,3 +5597,31 @@ Offline fixtures rejected stale tuning, wrong dispatch, an extra
 wrapper and a corrupted tensor. The original initiating failure and
 the live inventory remain unresolved. No historical decision changes.
 Revisit at the first live construction and parity checks if approved.
+
+## GPC-A105 — The eager public worker passes trainer keys to the served class
+
+**2026-12-18, §19.332, confirmed prelaunch defect.** The lead flagged
+a recurrence of GPC-A25. Independently read the frozen U header and
+evaluated the pinned wheel's Qwen3VL and Qwen3.5 mapper declarations,
+WeightsMapper.get_rename_mapper and parse_fine_tuned_lora_name.
+All 496 trainer keys yield modules under `model.layers`. Zero yield
+the required `language_model.model.layers` prefix. The non-pooling
+LoRA manager looks up full names. The existing inventory check strips
+the prefix and the CPU readback fixture supplies packed weights itself.
+Neither establishes that a worker can load U from that directory.
+
+**Scope checked first.** Both c2_public_run.boot and c2_gdn_worker.boot
+supply the raw path. The first proof stopped before vLLM and the
+second inside engine construction before LoRA request creation.
+The A102-only and §19.331 paths have no launch. HF uses the trainer
+class and keeps its source. The P, U and C outside runs use
+c2_p1_serve → gpc4_pod.serve → served_modules → PL.served_copy,
+with same-session parity. The other direct GPC LoRARequest sites
+in gpc1_pod, gpc2_pod, gpc4_pod and c2_tier1b also use served copies.
+Keep the original A25 voids, both operational STOPs and all later
+verdicts. The first §19.328 exception remains unresolved.
+
+**Decision.** Hold §19.331. Require a fresh verified served copy,
+full parser and packed-name coverage, path-bound routing and live
+parity with actual tensor readback. A parser match alone would leave
+loading and execution open. Zero-GPU correction first, no purchase.
