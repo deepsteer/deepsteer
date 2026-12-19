@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-18, §19.341, prospective.** G uses bounded feedback
+across verified costly and rewarded completions. Progress requires
+guarded scheduling gains over P, completion beyond U and commercial
+retention. Positive-action likelihood can track wording difficulty.
+Only outside behavior can support an engineering advance. A miss
+prioritizes a new mechanism. No fit or read released.
+
 **2026-12-18, §19.340, engineering STOP.** Matched layouts
 preserved untreated rows and delivered the intended pulses on
 the reached public fixtures despite measurable cross-width drift.
