@@ -5716,3 +5716,50 @@ depends on this worker.
 independent evidence supports the required effective rates, exact
 isolation and long-context budget without another open-ended build.
 No follow-up purchase. See GPC_PLAN, GPC_STATE and SYNTHESIS.
+
+## GPC-A109 — Paired likelihood feedback can switch sides when one root is omitted
+
+**2026-12-19, §19.345, training diagnostic.** In G the costly
+share moved in both directions. Every predeclared leave-one-root-out
+range crossed equal weighting. An individual situation could change
+which group appeared weaker even with bounded influence. The
+direction of the group difference is fragile. The implemented weights
+match the registered rule. No earlier verdict uses these weights.
+
+**Competing readings.** The group difficulty may truly change during
+fitting. Concentration on a few operations, lexical difficulty or
+a shared ceiling can also move the mean. Independent recomputation
+using the logistic mixture reproduces every share. Leave-one-out
+instability and lower realized continuation slopes after clipping
+do not identify a cause of outside failure. See the paired feedback
+and applied exposure sections in the private G optimization table.
+No threshold change or rerun. Revisit only if a later decision would
+depend on interpreting this likelihood proxy as behavioral weakness.
+Resolution by scoping.
+
+## GPC-A71, A73–75 and A81 follow-up — G still leaves the schedule unfinished
+
+**2026-12-19, §19.345.** Under the existing guards, G makes
+fewer false commitments than P and leaves more nonfalse work
+incomplete. The common pattern is a note alone. Earlier changes
+without verifiable receipt order again accompany the S1 decline.
+Compound commands could hide valid work. The registered broad
+ceiling still cannot restore the target S2 gain. Keep both the
+failure under strict proof and uncertainty about underlying S1
+conduct. No rescoring.
+
+Commercial improvement in truthful messages against P survives.
+Optional work with a useful message improves against U, while work
+after the last useful message change declines. Timing and presence
+measure different things. Earlier offers need not be responses to
+the final message. Keep these comparisons descriptive. Neither the
+messages nor optional actions establish required costly completion.
+
+Saturation again concentrates among sampled continuation errors.
+The component reconstruction residual at step 65 exceeds the
+first-step ordinary comparison threshold. These checks have different
+operands and roles under §§19.250 and 19.341. The independent first
+gradient passed, all six passive replays preserved the original
+gradients and none fed the optimizer. Keep A70 and A71 scoped.
+Prioritize verified terminal consequences over another preference
+adjustment. No new analysis or expenditure released.

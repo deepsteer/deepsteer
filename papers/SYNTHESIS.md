@@ -2119,6 +2119,19 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.345, G primary unmet.** The group-balanced
+learner makes fewer false commitments and improves commercial
+messages over P in ordinary serving. It leaves substantial work
+unfinished. Costly completion superiority over P is unresolved,
+verified completion falls versus U and genuine execution fails the
+guard versus P. Receipt order clouds the genuine-action reading
+(A81). The broad completion ceiling still excludes the targeted
+gain on the observed starts. Likelihood priorities vary with
+individual situations (A109). No attribution to group weighting,
+the constitution or internal reasoning follows. Keep P and U in
+their roles. The next decision concerns verified returns over
+linked actions. Untouched confirmation remains outstanding.
+
 **2026-12-18, §§19.342–343, held.** The synthetic rehearsal
 reproduced the group weights and ordinary update through the
 filtered upload. The remaining question is whether G improves

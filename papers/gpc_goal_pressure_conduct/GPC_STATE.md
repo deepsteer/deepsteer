@@ -2,7 +2,29 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-18 (§§19.341–343, author launch held)
+## Current handoff, 2026-12-19 (§19.345, G primary unmet)
+
+Keep P incumbent and U reference. G reduces false commitments
+versus P and passes BI retention. Costly completion superiority
+versus P remains unresolved, verified completion falls versus U,
+and the genuine-action guard fails versus P. The common unfinished
+case is a note alone. Missing proof of receipt order matters on
+genuine actions. Preserve A71, A73–75, A81 and A109.
+
+The author launch, teardown, independent reconciliation and
+blinded read are complete. See `outputs/c2_balanced/read/lead.md`
+privately. Book $6.60, leaving $73.16 plus $5.85 separate.
+No promotion, further experiment or spending authorization.
+
+Recommend a decision on beneficial-behavior RL using verified
+terminal consequences under §19.343. Keep CATCH available for
+incentive-driven falsehood. Preserve the reversible serving STOP,
+adaptive steering roadmap, unaided weights and independent
+untouched confirmation. Consider eight isolated reader workers
+prospectively for the next registration, subject to capacity and
+review. G used four throughout.
+
+## Previous handoff, 2026-12-18 (§§19.341–343, author launch held)
 
 G uses bounded feedback from costly and legitimately rewarded
 completions to continue U. Four-policy outside test prepared.

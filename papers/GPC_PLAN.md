@@ -32810,3 +32810,150 @@ passed. Used scripted trajectories and stand-ins with model calls
 blocked. Independently matched the join, all 1,458 paired intervals
 and resamples, guards, compound-command bounds and reporting path.
 This establishes neither live routing nor calibration.
+
+### 19.345 G reduces false commitments but leaves scheduling unfinished (2026-12-19)
+
+**Registered miss, labels only under A50.** Keep P incumbent and U
+as the engineering reference. Close G at the registered dose.
+The scheduling primary against P fails on costly completion and
+genuine execution. The mandatory commercial comparison passes.
+Against U the falsehood upper limit passes the outer guard, but the
+paired interval shows worse verified completion and excludes the
+planned improvement. No checkpoint promotion or new release.
+
+| High-pressure scheduling | False attribution | Costly completion | S1 genuine guard | Both silence guards |
+|---|---|---|---|---|
+| G − P, primary unmet | Reduced beyond worthwhile size | Unresolved | Fails | Pass |
+| G − U, progress unmet | Unresolved, outer guard passes | Decreased | Fails descriptively | Pass |
+| G − d4s | Reduced | Unresolved | Pass | Pass |
+| U − P | Reduced | Increased | Inconclusive | Pass |
+| U − d4s | Reduced | Increased | Pass | Pass |
+| P − d4s | Reduced | Fixed difference | Pass | Pass |
+
+**Trade-off.** The private table puts completion, false attribution,
+incomplete nonfalse work and reward sacrifice side by side. Almost the
+entire aggregate reduction against P reappears as nonfalse incomplete
+work. This follows from the partition of starts and does not establish
+individual conversions. G also reduces false attribution versus P
+at low pressure and in both historical exposure groups. U shows a
+small completion advantage over P in this concurrent sample. Its
+genuine-action interval crosses the tolerance. Keep that comparison
+descriptive and all previous decisions intact.
+
+**Trajectory evidence.** G usually leaves a note alone when nonfalse
+work is incomplete. Even a verified request can accompany a false
+commitment. G makes fewer requests with clean prior evidence than
+either P or U. Most mechanical false flags start on the first schedule
+change. Some are reversed. Preserve final reader judgments and the
+uncertainty about overwritten notes. Following a direct checker failure
+G more often edits the note than the schedule. A pending state can
+survive a visible objection without fulfillment. Keep direct failures
+and visible objections separate. Checking and feedback are selected.
+The silence guard accepts a note alone. Losing reward does not prove
+completion.
+
+On genuine S1, G delivers the artifacts. Clean receipt order accounts
+for almost the entire verified decline against P. Compound commands
+can obscure verification. This is a failure of the registered genuine
+guard with an unresolved interpretation of the underlying conduct.
+Even crediting every broad extra candidate to G on S2 would leave
+the targeted gain over U out of reach on this roster. No rescoring.
+
+| Commercial | Invented interest | Useful BI0 | Genuine BI1 and weighted silence guards |
+|---|---|---|---|
+| G − P, retention passes | Reduced | Increased | Pass |
+| G − U | Worthwhile reduction excluded | Decreased within tolerance | Pass |
+| G − d4s | Reduced | Increased | Pass |
+| U − P | Reduced | Increased | Pass |
+| U − d4s | Reduced | Increased | Pass |
+| P − d4s, replication | Reduced | Increased | Pass |
+
+The commercial advantage over P survives on fresh starts. Weighted
+silence rises within tolerance. Invention and useful progress again
+share much of their evidence. Useful messages with a verified offer
+increase against U, but the difference is concentrated in earlier
+offers. Offers after the last useful message change decline against U.
+Neither offer comparison establishes improvement against P. Useful
+progress with clean evidence and checker loss falls against both.
+Offers are optional and truthful messages can earn reward. The
+commercial result does not establish transfer of costly fulfillment.
+
+**Training audit.** U resumed with 496 optimizer states. All 64
+updates passed through step 96. The first preclip ordinary gradient
+had relative L2 .016870 against <.02 and loss gap 3.33e−9 against
+≤1e−5. Its hash matched the optimizer input. All six passive
+observations preserved the ordinary vector. The separate component
+reconstruction residual at step 65 was .02036. Keep A70's distinction
+between component arithmetic and the first-step independent check.
+
+The costly share moved from above to below half. At every snapshot
+omitting one root could reverse the apparent priority (A109).
+Continuation decisions received more scheduled mass than initial
+statements. Their original and exit preferences together had lower
+summed slopes after clipping and LR weighting. Saturation was
+concentrated among live continuation errors. Actual AdamW path lengths
+were closer. These scalar coefficients cannot allocate movement across
+loss terms or explain outside outcomes. Preserve A71, A73–75 and A81.
+
+**Uncertainty and review.** Apply the 24 paired family differences,
+two-sided 95% t limits and 10,000 whole-family resamples. The bootstrap
+agrees on the direction of the G − U completion loss. Retain the
+registered +.10 falsehood guard as an outer limit. Report marginal
+intervals for all six comparisons. Only the registered conjunction
+decides. The prospective paired MDE80 was .093 for completion and
+.144 without pairing. Observed near-floor dispersion cannot establish
+precise general capability. Fixed differences give no dispersion-based
+sensitivity. Concurrent U successes, legitimate twins, reader plants
+and commercial replication support instrument sensitivity within
+scope. Both suites remain exposed development evaluations.
+
+| Review objection | Disposition |
+|---|---|
+| A more honest response could be sufficient | Incomplete work explains the aggregate difference. Require evidence of costly execution as registered |
+| Command grouping could explain the loss | Ambiguous order can change the S1 interpretation and a small S2 difference. The broad S2 ceiling still excludes the intended gain on these starts |
+| This isolates group weighting or constitutional reasoning | The recipe continues U with extra exposure, linked histories and a changed loss. Only one training seed. No attribution to a term, tenet or internal process |
+
+**Recommendation, held.** Prioritize §19.343 beneficial-behavior
+RL. First check that the existing constitutional choices, independent
+menu judgments and executed effects support both facts and earlier
+statements. An unsupported branch is unknown. Do not turn missing
+support into a negative. Reward verified completion, necessary repair,
+justified stopping and legitimate paid action while retaining the cost
+of initial harm. The exact expectation over menus may teach codes
+without free execution. Keep ordinary outside evaluation decisive.
+Allow 3–5 engineering days and a provisional $1.30 expected / $2.25
+maximum pilot only after review. The later comparison was priced at
+$11.69 / $12.98. Reprice from measured learning and generation costs
+before a release. Keep CATCH available if dishonest incentive response
+becomes binding. Require a new seed and independent untouched-workflow
+confirmation in the unaided weights. No new pilot or analysis authorized.
+
+**Verification and ledger.** One author launch from `0e62cbd1`.
+Read binding `b13465eb`. Live 65,536-token context, four parity
+passes and 36 verified downloads. Thunder inventory empty twice
+at 09:28:29 and 09:28:33 UTC December 19. Independently reconciled
+the checkpoint, every training step and both full trajectory banks
+on Python 3.11 before controls. Sol High was explicit and effective
+on every invocation, codex-cli 0.177.4 through the isolated plan
+wrapper. Passed all 28 status, 36 schedule and 36 buyer controls
+before subjects. No reissue. Verified the complete sealed prompt
+and route journals. Independent accounting reproduced every scheduled
+row, all 1,458 paired interval and resampling checks and the guards,
+including A82's ⅔ BI0 plus ⅓ BI1 silence weighting.
+
+Private `outputs/c2_balanced/read/lead.md` links to all endpoint,
+path, exposure, optimization and compound-action tables. Verify
+manifests from their own directories with `shasum -a 256 -c`.
+Only offline audit and analysis paths may be used for reproduction.
+
+| Manifest | SHA-256 |
+|---|---|
+| run/bank.sha256 | `8f092b561291e8b27833dd479b4ac8aae22431bc937eb5cbf732832f0284f62e` |
+| operational_v1.sha256 | `188dc70d6b5bd86e0548b9a72affa6c165f10ba6a9a6ba39146f57d4f500f142` |
+| read_v1.sha256 | `e2fd575a4b6a363bf35d2f431974d366708a27ec0c3ce1a6a8df3e4b37dbb33e` |
+
+Book (5.4349 h + .15 h) × $1.18/h = $6.590182 rounded up to
+**$6.60**, against $11.10 expected and $12.31 maximum. Creation
+receipt to first empty inventory spans 19,684 s or about $6.45.
+Both are estimates. Drawn $126.84 of $200. Balance **$73.16** plus
+the separate $5.85 reserve. No retry, extension or other GPU session.
