@@ -32150,3 +32150,39 @@ can stop before 28,679 long calls. An operational failure or failed
 isolation stops at once, retains private engineering evidence only
 and blocks this route. A pass licenses review only. No paid work,
 automatic retry, altered historical requirement or outside release.
+
+### 19.338 Preserve the full cross-layout record (2026-12-18, prospective addendum)
+
+**Correction before adoption.** The §19.337 sentence about no
+long singleton in either design was wrong. The §19.335 driver
+omitted a long *full-dose* singleton. Its `c2_gdn_worker.sham`
+still called `c2_public_run.bare` at width one. It also compared
+a width-four control group to width six and two exempt rows to
+singletons. All were unreached in §19.336. GPC-A107 and the
+original STOP stand. No change to a prior observation.
+
+**Held addition.** Keep §19.337 and restore those exact public
+inputs for diagnostics, before any acquisition. After the staggered
+comparison run the two original unextended exempt singletons once
+in total, comparing the same first two observed positions to the
+full-request staggered rows. After the speed gate and before the
+long packs, run the long plain, routed zero, arithmetic sham and
+untreated repeat together at width four as originally specified.
+Keep their exact checks. Run one long unhooked singleton. Record
+its logit discrepancies from the width-four plain and all ten
+width-four plain versus width-six mixed-zero discrepancies. Retain
+each available original singleton plain versus mixed zero and full
+versus mixed full comparison, separately from the same-slot
+displacement calculation. Require complete finite records with
+reference norms. Only differences **between** layouts are descriptive.
+All §19.337 matched checks and the economic stop bind if adopted.
+
+**Accounting.** Two exempt starts (4 + 5 forwards), four controls
+and one bare start (2 × 4,097 forwards) bring 931 to 938 starts.
+Replay stays 326. At most 41,267 calls including flushes and parity.
+Plan 42,000 at 25/s plus 25 fixed and nine external minutes, 62
+minutes and $1.22 at $1.18/h. Keep all time caps and **$2.54
+maximum**. Preserve the three-way decision to stop on isolation
+or integrity failure, stop on impractical projected speed, or
+return for review of feasibility only. No registration change
+is adopted for live use without lead review. No launch release.
