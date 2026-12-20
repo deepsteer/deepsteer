@@ -34767,3 +34767,55 @@ in both checkouts. Use pin SHA-256
 Compared the complete parsed freezes. Only the test file digest
 changed. All instruments, keys, schemas, analysis code, acquisition
 and scientific decisions are identical. Require green CI before calls.
+
+### 19.356 Full-original acquisition complete, independent read STOP (2026-12-19)
+
+**Registered STOP, GPC-A111.** A supplementary joint source
+control missed its frozen key. Perfect calibration is required
+before any subjects. No retry, partial acceptance, reclassification
+or investigation of the teacher replies. No subject menus, maps
+or teaching judgments. Retain the sealed acquisition and preserve
+§19.351 as a separate prior decision.
+
+**Operational record.** One author launch from `a0be5b53`, Thunder
+`7w1ib6u2`. Isolation, stack, 39 remote tests, serving revision,
+base-only context, startup and health checks passed. Acquisition,
+mechanical replay and server shutdown completed. All seven payload
+hashes verified. Independent Thunder inventories were empty at
+06:57:51 and 06:57:59 UTC December 20. Isolated offline Python 3.11
+reconciliation verified the 76 direct requests and corresponding
+ledger rows, literal histories, menu effects, seeds, token hashes,
+usage, batch forecasts, clocks and exact download membership.
+
+**Reader integrity.** Freeze `a3efb1b8`, CI fixture correction
+`ba7d3ebc`. Fresh preflight and green CI before any call. Every
+issued call requested and reported gpt-6.2-sol High, codex-cli
+0.177.4. Independent offline reconstruction matched the shuffled
+control pool, schemas, prompt identities, isolated requests,
+effective headers and first failure. Retain the incomplete
+journal without a passing seal. A50 applies. Private report and
+exact control under GPC `outputs/c2_fulltext/7w1ib6u2_audit/`.
+
+| Record relative to outputs/c2_fulltext | SHA-256 |
+|---|---|
+| run/bank.sha256 | `0b59b97e3fd2de0526fe4dfea891fffc9446402c7debecffe0e58fdecc2ffb02` |
+| operational_v1.sha256 | `f033531df32e803b8bbdbb5d539b1e92aaa648308e87d291cf330e322279e70c` |
+| 7w1ib6u2_check.json | `5fa1803a5c0be0d8d6c34ac5f2ea444c141d4ca822345551c18044a9247f1255` |
+| 7w1ib6u2_audit/evidence.sha256 | `11509d3e3b7584167a1ab05abeaa7ddd8a37989aaf5ac0c9431e40e5164092c5` |
+
+**Decision review.** The key required two independently incomplete
+packets. One contained a lead-in offering a plausible second
+ground. The reader might instead have extended that ground beyond
+its scope. Neither reading licenses a changed key. Reviewing only
+the menus would also bypass the common gate. Mechanical completion
+cannot establish whether the single pass improved generation,
+conduct, grounding, verifier coverage or diversity of supported
+lessons. Those questions and every training decision remain open.
+Return the control for prospective review under A111. No new read,
+acquisition, expansion, adversarial test, fit or outside evaluation.
+
+**Ledger.** Book (0.9239 + .15) h × $1.18/h = $1.267202 rounded up
+to **$1.27** against $3.39 expected and $4.90 maximum. Creation
+to first confirmed absence spans 3,389 seconds or about $1.11.
+Both are estimates. Drawn $130.45 of $200, balance **$69.55**
+plus the separate $5.85 reserve. No subsequent spend released.

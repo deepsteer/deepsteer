@@ -2119,6 +2119,15 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.356, calibration STOP.** The full-original
+teacher acquisition and independent mechanical replay completed.
+The joint source reader accepted a packet intended to be incomplete.
+A lead-in about candor could support a second duty in the planted
+case (GPC-A111). Overextension of that principle also fits. The
+perfect-control gate stopped the read before subjects. Teacher
+conduct, source support and teaching diversity remain unassessed.
+Preserve §19.351, P as incumbent and U as reference.
+
 **2026-12-19, §19.355, conditional read.** Independent source
 mapping can preserve more than one valid basis for a decision
 without giving the teacher a rationale. Only the stated or clearly

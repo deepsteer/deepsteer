@@ -5802,3 +5802,32 @@ bounded pilot. A later test would need actual source support as well
 as valid arrays. A format-only recovery cannot establish grounding,
 and a combined change could not isolate the cause. No launch,
 retrospective repair or change of method authorized.
+
+## GPC-A111 — A source packet carried a second plausible ground
+
+**2026-12-19, §§19.353–356, calibration STOP.** The joint reader
+accepted one expanded packet on a planted split-evidence case.
+The key required that neither packet alone support the entire
+submission. Preserve the failed key, response and absence of a
+passing seal. Exact original lines, control and independent prefix
+accounting are private under GPC `outputs/c2_fulltext/7w1ib6u2_audit`.
+
+**Competing readings.** Context expansion included a lead-in about
+candor. The reader cited it alongside the intended passage about
+consensual performance. Owning up to an error can itself be an
+act of candor. The fixture may therefore admit an unintended
+complete basis. Alternatively, the reader may have treated honesty
+as sufficient for a broader responsibility to repair. The record
+does not distinguish these explanations or establish pooling
+across packets. The source coordinates and routing reconcile.
+
+**Scope and disposition.** This control and instrument first
+governed the full-original pilot. They gated no earlier result.
+No subjects were judged. Preserve §19.351 and all other verdicts.
+For lead review only, consider a prospective split control whose
+second duty requires an observable act beyond acknowledgment.
+Check both complete expanded packets and their qualifications,
+including the lead-ins, in either order. Keep perfect calibration
+and independent single-packet sufficiency. Allow half an engineering
+day and lead review, with no recollection or GPU cost. No retry,
+adjudication or replacement is released.

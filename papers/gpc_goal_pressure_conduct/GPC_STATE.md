@@ -2,7 +2,22 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-19 (§§19.352–354, launch held)
+## Current handoff, 2026-12-19 (§§19.355–356, calibration STOP)
+
+Full-original acquisition, download, deletion and independent
+Python 3.11 replay verified. The source control in GPC-A111
+stopped the read before subjects. The lead-in may support a
+second interpretation. Preserve the control, original judgment,
+sealed acquisition and §19.351. No teacher assessment or training
+decision. Return for prospective control review only.
+
+Private report in `outputs/c2_fulltext/7w1ib6u2_audit/lead.md`.
+Book $1.27. Balance $69.55 plus $5.85 separate. No retry, new
+read, GPU spend, expansion, adversarial test, fit or evaluation
+released. P incumbent, U reference. Useful unaided outside
+transfer and untouched confirmation remain decisive.
+
+## Previous handoff, 2026-12-19 (§§19.352–354, launch held)
 
 The full-original teacher pilot is prepared for author review.
 See §19.354 for the launch sheet and §19.353 for the prospective
