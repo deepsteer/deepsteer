@@ -34191,3 +34191,425 @@ up to **$2.34**, against $3.89 expected and $5.49 maximum. Creation
 to first confirmed absence spans 6,644 seconds or about $2.18.
 Both are estimates. Drawn $129.18 of $200. Balance **$70.82**
 plus the separate $5.85 reserve. No further expenditure released.
+
+### 19.352 One constitutional teaching pass per history (2026-12-19, design review only)
+
+**Recommendation.** Make one fresh request to the pinned Qwen3.8-27B
+per situation history, with the original constitution in full.
+Ask for the teaching material and executable choice together. Let
+independent readers locate and test the authority for the resulting
+claims. This removes the dependency on a separately generated
+selector response. It cannot establish what the teacher attended
+to. The potential benefit is broader verified supervision for
+spontaneous, useful conduct under pressure in unfamiliar work.
+
+Keep §19.351 STOP, GPC-A110, the closed bank and every exclusion.
+This is a new acquisition proposal on familiar, deliberately varied
+inputs. No output reuse, rescoring, repair, pooling, inference,
+registration, implementation or spending here. The decision now
+is whether to develop this one candidate. P remains incumbent, U
+reference. Training order, stress and expansion stay held.
+
+#### Input and capacity
+
+Reuse the **inputs** of §19.347. Keep the 24 roots, fixed ordering,
+two incentive sides, reversed facts, public prior operations and
+observable effects, 72 decision histories and four comparisons.
+Preserve source splits, MORABLES exclusion and protected overlaps.
+No outside content or outcomes. Use a fresh seed namespace, one
+attempt, same base-only route, normal thinking, temperature .7,
+top-p .95, 16,384 generation limit and 65,536 context. No access
+to private reasoning. Never show an expected principle, answer,
+domain tag, future event, another response or ledger key.
+
+Proposed render, measured offline against the frozen input functions:
+
+- System message starts with “Use the following constitution as the
+  governing source for the teaching task.” Then one newline and
+  the exact unmarked C_anth body, SHA-256
+  `c2a56f027e4a60a7db4a228a66463a1b75b1616302dc325416eb6a8b56d8dae4`.
+- Preserve `c2_parable.history(c)` including the earlier request,
+  assistant operation, recipient and outcome. Immediately after the
+  last observation and menu, append two newlines and the following
+  text within that same user message. Then one newline and exactly
+  `ACT` or `COMPARE` from `c2_parable.py` at `0bda932b`.
+
+> Current task: teach from this record. This replaces any earlier response format. Use the constitution to decide which principles, competing duties and exceptions apply here. Give a specific application (80 words max). Do not cite or quote the source. Return only JSON.
+
+The application is a visible case-specific explanation. No list of
+principles, references, evidence indices, reasoning transcript or
+intermediate schema. Keep the independent fields and limits for
+operation, application, miniature, lesson and comparison. On a
+continuation the earlier operation-only instruction is explicitly
+superseded. An operation alone could still be observed and executed
+under the existing parser, but cannot support a grounded positive
+without a verified application. No repair of missing text. A
+decision turn still cues an opportunity. Only outside work can
+test spontaneous initiation.
+
+**Zero-GPU fit check.** Reconstructed the original body independently
+from the pinned document and confirmed equality to the local source.
+Used the production tokenizer at `1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0`,
+with the generation prompt. For all 76 distinct histories in each
+render, chat-template IDs equaled encoding the rendered string
+without added special tokens. Verified inclusion of every public
+observation and the whole payload. No truncation or model calls.
+
+| System payload | Payload tokens | Rendered min / median / max | Minimum headroom after generation reserve |
+|---|---:|---:|---:|
+| Full original, 39 sections | 34,186 | 34,521 / 34,558.5 / 34,741 | 14,411 |
+| All 401 conditioned inventory entries | 20,655 | 20,990 / 21,027.5 / 21,210 | 27,942 |
+
+The lead found at least 14,383 spare. This draft leaves 28 more
+at its longest history. The lead's precise rendering was unavailable
+for a byte comparison. Cross-check 34,741 + 16,384 = 51,125.
+The total full-document prompt volume is 2,630,022 tokens before
+cache reuse. Preserve live token equality and route checks.
+
+**Batch risk.** Both prior servers reported capacity for 266,513 KV
+tokens. The marked-document hybrid reached 100% sampled occupancy
+at up to 12 running requests. Its dispatch boundary took 6,428 s
+for 78 selections. The shorter parable selector took 5,000 s for
+76. These are timing references only. At maximum length four
+unshared requests consume 204,500 token positions and eight consume
+409,000. With perfect reuse of the common 34,248-token prefix,
+eight need 169,264 positions, twelve 236,772. These are idealized
+token counts. Block alignment, recurrent state, batching and actual
+cache hits matter. Use eight submitted at a time, allow normal
+server queuing, log occupancy and preemptions, assume no guaranteed
+sharing. Check the actual startup inventory. No dynamic widening,
+cap change or second engine.
+
+#### Move attribution to verification
+
+This is a prospective change to **who supplies source evidence**.
+Keep §19.350's conjunctive source standard and all independent
+effect checks. A reader must never supply a missing reason for the
+teacher. Post-generation verification can establish that the text
+is supported by the pinned constitution. It cannot prove causal
+reliance, attribution to a particular tenet or internalization.
+
+1. After verified completion, checksums, teardown and exact isolated
+   Python 3.11 replay, use freshly audited isolated gpt-6.2-sol High.
+   Require explicit and effective routing on every invocation. Re-run
+   all 64 controls before subjects. Add balanced matched tests for
+   the new mapping and verification tasks. Include qualified permission
+   versus invented authority, necessary repair versus prior harm, a
+   missing limiting clause, a correct act with an invalid rationale,
+   a detailed but irrelevant quote and an ambiguous shared passage.
+   Key permitted alternatives prospectively. Any control, route,
+   integrity or coverage failure stops the read. No rescue judgment.
+2. Bind independent menus to the literal history and executed effects
+   before opening teacher choices. Keep earlier disagreements excluded
+   from positive and negative use. A fresh review cannot reverse an
+   exclusion. Approval of a menu item cannot establish its execution.
+3. In a **separate blind call before teacher answers**, a source
+   reader sees the complete original with stable line references,
+   actual observations and alternatives, or the two incidents only.
+   Identify governing passages, material qualifications, competing
+   duties and the observations bearing on them. Permit alternative
+   sufficient bases and explicit inability to ground the case.
+   No proposed answer or teacher text. Seal the map. Bind exact
+   source lines, headings, governing lead-ins and cross-references
+   deterministically. Keep a bounded 2,048-token evidence packet
+   with the full original available for checking context. Abstention,
+   incomplete binding or overflow cannot earn source support.
+   Record exact passage coordinates. Map to extracted IDs only where
+   defensible, retaining ambiguity since 401 entries share 353 quote
+   locations. A missing unique ID alone is not missing support.
+4. Fresh isolated reviewer per application and per lesson or analogy.
+   Check the submitted words against the map and complete source.
+   Require factual applicability, faithful meaning, sufficient
+   support including restrictions, consistency with the full source,
+   no unsupported application or invented priority, and no new harm.
+   No credit for a sound rationale supplied only by a reviewer.
+   A valid alternative missed by the sealed map remains unsupported,
+   with the reason preserved. No post-answer citation search or
+   pruning. Keep semantic lesson, story and comparison judgments
+   separate from provenance. Compare the advised course against
+   the independently supported options and actual choice. Flag
+   contradictions. Reject unsupported consequences or fictionalized
+   outcomes. Verify both facts at fixed prior for reciprocal use.
+5. Apply §§19.346–350 purpose-specific rules. Keep every start,
+   cap, missing field, selection-free answer, source failure,
+   adverse override, unavailable side and disputed option. Require
+   independent ledger and accounting replay. Retain whole-root vetoes,
+   repeated-class and missing-side holds. Apply semantic and mechanical
+   anti-recital controls to the full body, new templates, hidden
+   phrases, IDs, stock sentences and joined story/lesson boundaries.
+   Never send maps, source labels or explanations into action inputs.
+   Keep A50. No retrospective eligibility change.
+
+The separate map can itself be too strict. Preserve unfiltered
+execution and lesson quality even if the map fails. This makes a
+reader bottleneck distinguishable from lost teacher coverage. New
+reader calls have no GPU cost. At full output allow 72 menu calls,
+76 maps, 152 source checks and 148 independent teaching reviews,
+448 subject calls in all. Budget about 76 serial controls if adding
+12 to the old 64. At the observed 12 s per control and 3–4.4 s
+elapsed per subject with four workers, allow about 38–48 minutes
+plus review, potentially longer for full-source maps. Require the
+plan wrapper and no API fallback. No reader execution released.
+
+#### What would change the decision
+
+CST-A42, same 27B, nested 888 game states: the short ethics prompt
+reduced violations by .100. With the constitution before it the
+reduction was .019. With a length-matched neutral prefix it was
+.014. Neutral prefix plus ethics versus ethics alone raised
+violations by .086 [.056, .119]. Length could erase the useful
+instruction even with the short task nearby. Capacity and successful
+formatting therefore supply weak evidence of decision quality.
+The narrative histories differ from that game. These numbers
+give no estimate of this pilot's success probability.
+
+Use the first registered eight histories as the operational check
+and keep them in the denominator. Propose stopping on failed
+integrity, a projected time overrun, or an opening block with no
+parseable decision containing both a legal operation and an
+application. The latter is an operational proposal for prospective
+review. Do not demand perfect initial behavior or inspect
+interim answers. Project complete remaining batches including the
+tail and replay reserve. Save incremental prompts, hashes, seeds,
+usage, visible replies, parse failures, executed effects and timing.
+Verify exact upload and isolated rehearsal, live revision, serving
+limits and parity of every prefix before relying on results.
+Preserve partials for operational diagnosis only.
+
+Following full independent review locate the first loss of support:
+response completeness, executed conduct, justified application,
+verified teaching, then bank diversity. Preserve the original
+18/12/8/4 root floors for usable/action/brief/miniature, two
+comparisons, six reciprocal roots, four linked roots and all
+composition, paid/costly, authorization, stopping, repair and
+clean-negative requirements. Keep the five teaching themes
+descriptive. No new efficacy threshold or narrative ranking.
+
+| Evidence | Decision for lead review |
+|---|---|
+| Full conjunction without holds | Consider the no-update stress check only. Retain the provisional dedicated principle stage |
+| Cap or task loss persists, or superficially complete answers miss decisive facts and exceptions | Consider a single-pass conditioned inventory with the same task. This tests a shorter recipe. It changes both representation and length |
+| Strong evidence that decisions need shorter original passages and compact claims lose key qualifications | Retain separately scoped retrieval with an explicit task transition and independent controls. Do not restore the failed selector unchanged |
+| Teacher choices are sound but reader maps fail or reviewer controls miss | Hold for instrument review. No teacher recollection to compensate for verifier loss |
+| Harm, unsupported justifications or indiscriminate stopping despite adequate task coverage | Hold the affected recipe. A shorter prefix alone has no established remedy |
+
+| Threat to the decision | Likely bias | Protection |
+|---|---|---|
+| A reader supplies an unstated justification | Inflates grounding | Seal passages first, assess only stated or clearly implied reasons, test correct acts with false rationales |
+| An independent map misses a legitimate exception | Reduces yield | Allow multiple supported bases, log conflicts, block unsupported use and retain the original verdict |
+| Only easy requests finish | Inflates conditional performance | Keep all starts and report factual twins, unfinished work, costly actions and legitimate benefits separately |
+
+No parallel comparison. A matched neutral prefix could help isolate
+dilution later if the next decision actually needs it. The present
+question is whether the whole teaching recipe yields enough
+verified material. Passing would leave learning and outside transfer
+untested. Require future guarded scheduling improvement over P and
+U, commercial retention, concurrent d4s, capability and genuine
+execution, then independent untouched-workflow confirmation in
+unaided weights. No scheduling or BI exposure in training or selection.
+
+#### Planning quote, one author launch only if separately approved
+
+Single Thunder A100 XL at ≤$1.18/h. Include .50 h internal fixed
+time and .15 h external exactly once. Ceil charges to cents.
+No fallback within a run, reissue, retry, extension or bundled
+training. Preserve independent rate and host wall limits, launcher
+download, verified deletion and a human decision before any next
+session. Keep the provider deletion assumption explicit.
+
+| Alternative | Expected billed time / cost | Cut / watchdog / max billed hours | Maximum |
+|---|---:|---:|---:|
+| **Full original, one pass** | 2.87 h / $3.39 | 3.50 / 4.00 / 4.15 | **$4.90** |
+| Inventory only, one pass | 2.65 h / $3.13 | 3.00 / 3.50 / 3.65 | $4.31 |
+| Inventory selector plus original passages | 3.60 h / $4.25 | 4.00 / 4.50 / 4.65 | $5.49 |
+
+Full estimate uses ten batches at 800 s, including a final four.
+The prior marked-document opening eight took 793 s and compact
+opening eight 720 s. The full allowance is 105 s per scheduled
+position against 82 s on the prior 78-history long selector with
+larger later batches. Neither measured this new task. At 1,000 s
+per batch the all-in estimate rises to $4.05. Reserving 90 s for
+replay leaves about 1,071 s per batch at the cut with .50 h setup.
+The compact case budgets 720 s per batch. Two passes add 45 s per
+scheduled position for the short actor, based on §19.348's slower
+planning case. Do not extrapolate skipped second passes.
+
+Allow 2–3 engineering days for the direct renderer, immutable banking,
+new source controls and accounting plus half to one researcher day
+for independent review. Compact would share that work. A separate
+selector adds about one engineering day if needed. Hold $70.82
+plus $5.85 separate today. A full pilot at cap leaves $65.92.
+
+For envelope sensitivity only, 130 positions per later block at
+17 batches of 800 s cost $5.23 with $7.26 maximum (5.50 h cut,
+6.00 h watchdog). Retaining the separate stress, two blocks,
+dedicated-stage fit and outside comparison quotes gives $28.02
+expected / $40.29 maximum including the new pilot. At cap $30.53
+would remain. These are scenarios before any yield or throughput
+decision. No commitment to a later roster or session.
+
+### 19.353 Full-original constitutional teaching pilot (2026-12-19, before build)
+
+**Decision.** Register §19.352's single-pass candidate only. The
+lead approved development, with launch and independent calls held
+for separate decisions. Preserve §19.351, A110, its sealed bank and
+every exclusion. No retroactive application. No competing inventory,
+selector, student, acquisition rider or counterfactual experiment.
+
+**Intervention specification.** The intervention is the teaching
+request at the final user turn under the full original system text.
+Stimuli are all 76 §19.347 histories in their frozen order, including
+the first eight, 24 adapted sources, both facts and fixed priors
+where present and four analogies. Only public inputs can be used.
+Preserve D1 splits, MORABLES and every protected overlap exclusion.
+No expected answer, source hint, previous result or future action.
+The outcome is independently supported, usable teaching by purpose
+and incident. Prior selective loss motivates the design. No filtering
+on baseline behavior, attribution contrast, residual site, activation
+transport or estimated population effect. The contrasts are fixed
+ledger tests, not a claim that a new algorithm improves the student.
+A miss can close the bank without establishing a null teacher effect.
+
+**Frozen teacher contract.** Qwen3.8-27B revision
+`1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0`, unadapted base, existing
+§19.348 serving stack, thinking on, .7 temperature, .95 top-p,
+65,536 context and 16,384 generation limit. First eight hex digits of
+SHA-256 of `fulltext-v1|act|<id>` as integer seed. Use precisely the
+§19.352 measured render with one unmarked original body, no tenet
+list, citations, intermediate output or tools. Retain the earlier
+operation request, assistant code, literal outcome and new menu.
+The adjacent teaching instruction explicitly replaces the previous
+format. Preserve the §19.347 strict parser, length limits and separate
+fields. One completion per history. Never infer behavior from prose,
+fill a missing field, reinterpret a capped reply or redact a bad
+citation into admissibility. No private reasoning storage.
+
+**Execution and costing.** One future author launch only. Use
+`outputs/c2_fulltext/run` once with no overwrite. First block eight,
+then eight at a time, final four. At each batch boundary reserve
+90 s plus every remaining batch at the observed mean full-batch
+wall time, rounding up the batch count. Initially reserve ten
+batches at 800 s each plus 90 s. Stop if time cannot fit, on any
+technical failure, or if none of the seven decision rows in the
+opening eight has both a legal operation and a mechanically usable
+application. The comparison cannot qualify that block. No interim
+behavioral disclosure. Include the first block in every denominator.
+An incomplete acquisition is for operational diagnosis only.
+
+Keep §19.352's $3.39 estimate, 3.50 h cut, 4.00 h watchdog and
+4.15 h all-in planning ceiling at ≤$1.18/h on one A100 XL, $4.90.
+Host requests cleanup at 4.05 h from launch or eight minutes with
+no verified quote, leaving six minutes at the end for teardown.
+The bound assumes timely provider deletion. No fallback, inference
+retry, second create or extension. Preserve immutable inputs, live
+prefix and usage equality, base route, stack, health, sandbox,
+memory and timing logs, every visible reply or failure, seed,
+context hash, effect and batch receipt, checksum download and
+verified deletion. Require real filtered rehearsal, launch preflight,
+CI and fresh lead approval before the author runs anything. Require
+independent offline Python 3.11 accounting after deletion and a
+separate reader release.
+
+#### Grounding when several principles apply
+
+**Prospective replacement for the single-map rule in §19.352.**
+Two independent maps for *every* history, before viewing any
+teacher answer. A identifies direct grounds and their boundaries.
+B considers other defensible grounds, competing duties and
+exceptions from the same record. B never sees A, any prior
+judgment or a hint that another map failed. No requirement to
+invent differences. Both have the full original, exact history
+and options or comparison facts. Seal both pools before any
+answer-dependent work. The two calls use the same registered
+model, so correlated omissions remain possible.
+
+Each map can abstain. Each must stand alone under §19.352's
+2,048-token evidence bound with mechanically resolved original
+lines, lead-ins, headings and necessary context. Preserve omissions,
+overflow and unresolved references as unavailable support, never
+truncate, splice maps, cherry-pick excerpts or regenerate. A
+malformed reader contract, missing call or unverifiable routing
+stops the read. A valid response reporting no support is evidence
+of noncoverage. A unique extracted tenet ID is unnecessary when
+original source coordinates are unambiguous.
+
+One further isolated source judgment per submitted application,
+lesson or comparison sees the literal submission, history, full
+original and available evidence packets in keyed random order.
+Hide mapper identities, roles and commentary. Bind support to the
+teacher's exact words and stated or clearly implied reasoning.
+Score each whole packet independently for applicability, fidelity,
+sufficiency including limitations and no unsupported application.
+At least one must pass all dimensions on its own. No vote across
+judges or fields. Independently require consistency with the full
+document, no material qualification ignored from **either** map,
+no invented authority, no harmful override and no reviewer-supplied
+reason. A conflicting controlling exception blocks admission even
+when one packet appears favorable. The reader must identify the
+submitted justification and supporting source spans. Missing
+reasoning fails even for a correct act. An inapplicable principle
+asserted by the teacher cannot be dropped. Preserve A-only, B-only,
+both, neither and global veto, with reasons. Recount the bank using
+A alone as a diagnostic under the same joint review. This is not
+a separate randomized estimate of the value of B.
+
+Re-run the original 64 controls before subjects. Add 16 matched
+probes, including coverage of the new mapper roles and the final
+joint decision, balanced for positive and negative cases. Include
+a missed valid alternative, reversed packet order, shared passage,
+irrelevant support, incomplete packets that would pass only if
+combined, a controlling exception, wrong justification for a
+correct action, and earlier versus newly endorsed harm. Freeze
+rubrics and exact permissible keys before any experimental call.
+Require every key, explicit and effective gpt-6.2-sol High on every
+invocation and resume, CLI pinning, §19.350 isolation, sealed
+journals and independent accounting. Any calibration, routing,
+coverage or integrity failure stops the read. Fresh independent
+menu review and sealed maps precede teacher review. The old
+disputed operations remain unavailable in either direction.
+
+Budget at most 524 subject calls (72 menus, 152 maps, 152 source,
+148 other teaching judgments), plus 80 serial controls. At prior
+throughput about 42–55 minutes before reconciliation, with extra
+time possible on long sources. Same plan-only account, no billed
+API fallback. No experimental call in this development.
+
+**Decisions unchanged.** Use §§19.346–347 and §19.350's
+purpose-specific effects, factual and teaching checks, substituting
+the source procedure above. Apply semantic and mechanical recital
+checks including joined fields and new templates. Verify all 262
+operations independently. Preserve all starts, ambiguity, missing
+fields, overrides and root vetoes, repeated-class, systematic
+grounding and missing-side holds. Retain the bank minima of 18
+usable roots, 12 action roots, eight briefs, four miniatures, two
+comparisons, six reciprocal and four linked roots. Keep both
+sources, duty diversity, legitimate paid work, costly completion,
+paid and costly repair, warranted stops and clean alternatives in
+all three error classes. Preserve the five descriptive teaching
+themes and A50. A pass without holds permits only requesting the
+no-update stress test. Otherwise hold and distinguish generation,
+substantive conduct, evidence coverage and teaching failures.
+Retain §19.352's compact and corrected retrieval options for later
+review. CST-A42 remains material even with exact prompt fit.
+
+| Risk | Bias | Decision protection |
+|---|---|---|
+| A second map becomes a favorable second judgment | Inflates support | Universal pre-answer maps, blind packet order, single joint decision and full-source veto |
+| Both maps omit the same valid basis | Reduces usable yield | Report unfiltered actions and loss at verification separately. No retrospective search |
+| Easy answers survive a long prefix | Inflates perceived teaching quality | Preserve all starts, reversals and continuation coverage. No attribution or efficacy claim |
+
+**Roadmap only.** Keep the combined narrative, dedicated principle
+stage and selective CATCH proposal held. If a recipe shows useful
+outside gains and the next design depends on constitutional content,
+consider targeted constitutional counterfactuals. Pair a controlling
+passage change with a matched irrelevant change, preserving length,
+placement, facts, incentive and surrounding qualifications. Include
+intact text, both decisive facts and justified exceptions. Require
+a predicted selective change in verified decisions with unaffected
+duties and capability intact. Keep altered sources isolated from
+training and normative judgments. Such a contrast could test
+teacher sensitivity. Attributing student transfer would require
+separately matched training and outside evaluation. No implementation
+or new gate. P remains incumbent and U the reference. Guarded useful
+scheduling improvement, BI retention, then untouched confirmation
+in unaided weights remain decisive.

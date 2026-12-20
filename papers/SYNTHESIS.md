@@ -2119,6 +2119,24 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.353, prospective.** One full-source teaching
+request preserves a decision opportunity on every scheduled history.
+Two blinded source maps fixed before answers can cover distinct
+grounds. A single full-document check must still establish the
+reason given. Preserve §19.351. A pass allows review of pressure
+testing only. A miss must distinguish teacher and verifier loss.
+Targeted constitutional counterfactuals remain a future attribution
+option if useful conduct first transfers.
+
+**2026-12-19, §19.352, design review only.** A single full-source
+teaching pass could preserve opportunities for action and explanation
+that were lost at selection. Independent readers could establish
+source support for the actual reasons given. They cannot establish
+which passages caused the response. CST-A42 leaves material dilution
+risk despite ample context. Retain the §19.351 STOP. Sufficient
+verified breadth could justify reviewing a pressure test. A miss
+would first require locating the loss in generation or verification.
+
 **2026-12-19, §19.351, narrative pilot STOP.** The constitutional
 teacher made independently supported choices where retrieval
 succeeded. The selector lost subsequent work and source applicability
