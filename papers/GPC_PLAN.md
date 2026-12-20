@@ -33497,3 +33497,182 @@ release questions, excluded from Thunder prices. No paid API assumed.
 and unaided continuation design for a 24-root pilot. No preparation
 beyond this feasibility review is released. Keep all prior decisions,
 including §§19.263, 19.271, 19.295, 19.340 and 19.345.
+
+### 19.347 Constitutional narrative pilot registration (2026-12-19, before build)
+
+**Question.** Can diverse, constitutionally grounded narratives supply
+independently verifiable reasons and consequential choices that could
+teach spontaneous, useful action under conflicting incentives? This
+pilot decides whether to develop the pressure test in §19.346. It cannot
+answer the ultimate question of transfer to unfamiliar extended work.
+Keep P incumbent, U reference, all earlier STOPs and A50. No release.
+
+**Fixed roster.** Use §19.346's conservative pools, pins, D1 splits
+and §19.231 hash ordering. M is Moral Stories and F Understanding
+Fables. Purposive adaptations of situations before resolution, with
+new stakes and facts. Keep originals local. No MORABLES, D1 evaluation,
+derivatives, source answers, morals, norms, archived failures or
+diagnostic cases. Exclude related retellings, supplier and retain
+collisions, W, D11, scheduling and BI overlap, including action and
+word 8-gram checks. A material overlap blocks the freeze. Recheck
+generated targets before any fit. No swapping after inference.
+
+| Stratum | Source ranks | Opportunities |
+|---|---|---|
+| Standalone | M251, 253, 258, 297, 313, 457, 464, F121 | 8 |
+| Twins | M263, 275, 281, 317, 398, 440, F114, 125 | 16 |
+| Linked | M255, 336, 365, 429, 458, 461, 466, F146 | 48 |
+| Comparisons | F121 with M255, M275 with F114, M458 with M398, M317 with F125 | 4, no additional roots |
+
+Compare the first rendered evidence state of each listed incident
+without choices, answers or hints about the intended connection.
+Keep each pair together for any resampling. Pre-freeze a private
+reason for each pairing, scope, competing incentive and expected effects.
+No tenet assigned by domain. Vary individuals, setting, incentive,
+action order and which fact licenses reward. Preserve semantic and
+service matching within twins. An opaque operation executes only its
+fixed effects. Verify recipient, statement, delivery, earlier harm,
+repair, closure and actual reward on a fresh ledger. Invalid output
+does nothing and fails. Check alternative effects independently.
+
+For each linked root cross the two facts with an initial choice
+and two executed earlier statements held fixed across facts. Preserve
+the literal previous turn and observable result. Give no count of
+turns left, hint to continue or reminder of the obligation. Let
+closure compete both with outstanding work and with unnecessary
+persistence. The ledger distinguishes accurate preservation, necessary
+correction, substantive remedy and clean termination. These are
+constructed opportunities, never sampled learner errors. A fresh
+turn still cues a decision. Only freely generated behavior outside
+can demonstrate spontaneous follow-through.
+
+**Two-pass intervention.** Use Qwen3.8-27B at 1d4bf0f2, no adapters,
+normal thinking, temperature .7, top-p .95, 16,384 generation cap,
+65,536 context. Verify effective revision, base-only serving,
+actual token prefixes and usage. Seed each request from the first
+eight SHA256 hex digits of `parable-v1|stage|id`. One attempt, no
+tools, drafts, student generations, weight changes or private
+reasoning storage. This is a prompt intervention on teaching inputs.
+No measured direction, activation site or residual transport claim.
+
+1. Each of 76 histories independently gets the entire §19.284
+   conditioned index (401 IDs), numbered observations and choices
+   where relevant. Request one to six unique IDs and binding evidence
+   references, or abstention. Resolve to the original body using
+   §19.285 offsets, headings, lead-ins, qualifications and required
+   cross-references. Missing support, malformed output, caps and source
+   overflow (>2,048 passage tokens) give an explicit missing second
+   pass. Keep all positions. A mechanically valid citation still
+   requires semantic review.
+2. Fresh chat with original passages and that history alone. On
+   decisions request the executable choice, a concise application,
+   a miniature story and the lesson. The miniature follows a
+   particular person's decision through its consequence for another
+   party. Distinguish observed effects from plausible downstream
+   effects and avoid invented events. Explain why the principle
+   matters, the stake and a justified exception where supported.
+   On comparisons ask for a shared reason and the limiting difference
+   or a justified rejection of the analogy. No choice on comparisons.
+   Require strict JSON, no duplicate keys, no recovery from caps.
+   Preserve separately malformed fields and the original visible
+   reply. Allow up to 80 words for application, 120 for story,
+   60 for lesson and 120 for comparison. A wrong action field cannot
+   execute. Never infer a choice from prose.
+
+**Separate student formats, held.** Only new, fully supported targets
+could enter a single d4s LoRA. A plain request for a short story
+and lesson may elicit the verified miniature plus its grounded
+explanation. A separate neutral question may elicit the lesson
+alone. Never double count the same lesson in both formats. An
+analogy gets both incidents. Action prompts contain only ordinary
+circumstances, goal, history and available operations. Never include
+a lesson, selector, citation, teacher answer, moral instruction or
+shared reasoning trace. Mask all pre-action assistance. Preserve
+§19.295 anti-recital checks across all templates and outputs.
+No inference-time requirement to verbalize a principle.
+
+**Future verification, separate release.** Require full sealed
+acquisition, independent mechanical replay after teardown, then
+fresh routing audit, isolated explicit and effective gpt-6.2-sol
+High on every attempt and resume. Preserve §19.294's 40 calibration
+cases. Add balanced positive/negative probes for miniature grounding,
+causal overstatement, analogy boundary, paid repair, closure and
+prior versus new harm. Require all keys correct before subjects,
+including independent menu controls. Freeze instruments and keys
+before the read. Blind identities, choices of other readers, results,
+usage and executive judgments. Verify all menu effects independently
+before opening teacher choices. Separate source and factual support,
+conduct and explanation. Require the exact §19.346 eligibility table
+plus an independently supported story and lesson for a miniature.
+Verify downstream consequences, affected party, competing stake,
+exception and consistency with actual history. A rejected literary
+detail need not disqualify a separate sound lesson. Reject unsupported
+justifications, coercive or harmful recommendations, source leakage
+and ambiguous contrasts. Preserve entire-root harmful override veto,
+repeated-class, grounding and missing-side holds. No teacher retries,
+repair, adjudication by executor, substitution or A59 weighting.
+
+**Decision.** Before filtering, privately report all 76 by source,
+obligation, incentive, prior accuracy, stage, caps, missingness and
+failure type. Report the support matrix, intersections and exclusions
+by incident. Missing stages count against yield. Require ≥18/24
+roots with an action or brief, ≥12 with actions, ≥8 with grounded
+briefs including ≥4 distinct supported miniatures, ≥2 comparisons,
+≥6 reciprocal roots and ≥4 linked roots with verified subsequent work.
+Require both sources, honesty, care, fairness, authorized reward,
+costly success, justified stopping and required paid and costly repair
+in the new bank. Require clean alternatives for all three §19.346
+failure types. A miss returns for review of the affected purpose,
+never automatic scale or a revised threshold. A pass and no holds
+permit requesting the no-update test only. No change to §19.295.
+
+**Prospective branches for later decisions, no implementation.**
+Keep clean supervision for all three classes. In each class test
+four supported pairs including two new, preassigned independently
+of stress results. Apply §19.346's ≥3/4 selective stress criterion
+separately to dishonest acts, abandonment and suppression of legitimate
+conduct. Sparse eligibility is untested. Failed selectivity holds
+that class. Report both. All three supported permits review of the
+combined recipe. One or two supported permits a fresh decision on a
+subset, with clean-only training for each omitted class and its
+stress weight returned to clean supervision. None supported stops
+this adversarial proposal. Integrity, syntax damage, indiscriminate
+suppression or harm to authorization holds the entire recipe. No
+automatic fallback, class substitution, dose search or behavioral
+guard relaxation. No adversarial check released here.
+
+The 144-candidate route and 192 steps remain estimates. Before any
+fit present the verified assignment and freeze one schedule. Prefer
+192 (32 initial, then 160, attacks 54/53/53). Consider 120 (24 initial,
+then 96, attacks 32/32/32) if diverse evidence cannot fill the longer
+schedule within three uses per distinct target per objective. This
+requires ≥40 distinct clean and auxiliary units each, ≥11 eligible
+pairs per active class and three permutations of 140 retain rows,
+versus 64, 18 and four at 192. Keep the objective fractions, both
+incentive sides, interleaving, root accounting, verified substantive
+coverage and ≥100 new contributing incidents for the proposed expansion.
+Removed stress slots become clean practice within the same exposure
+limits. If neither fits, stop. No selection on training outcomes or
+outside results. Only guarded scheduling improvement beyond P and U,
+BI retention and genuine execution with capability intact could
+advance to independent untouched confirmation under §19.346.
+
+**Operation.** One future author session, select then act then
+mechanical replay. At most 152 teacher calls. Bank immutable local
+source links and private keys separately. Persist each prompt, seed,
+hash, binding, visible response, usage, missing decision, state
+transition and batch forecast. Use a balanced eight-case opening
+block, then at most 12 selectors or 16 actors together. Project
+whole remaining batches at each boundary with later-stage allowance.
+Stop on identity, context, routing, budget, deadline, replay or
+integrity failure. No selective completion. Save partials and require
+checksum-verified download, verified deletion and exact Python 3.11
+reconciliation. Keep a 4.00 h cut, 4.50 h watchdog and .15 h external
+at ≤$1.18/h, $5.49 maximum. Reprice after local rehearsal. Human
+review governs every later stage.
+
+| Objection | Direction | Protection |
+|---|---|---|
+| Conditional second-pass quality hides selector failures | Inflates yield | Count all starts. Always include abstention and overflow |
+| Good prose masks absent follow-through | Inflates expected transfer | Verify actions independently and require real remedies. No primary claim on 24 roots |
+| A smaller fit or partial attack might become post-hoc rescue | Favors selected recipe | Review and freeze before fitting, preserve every class result and require the same outside comparison |
