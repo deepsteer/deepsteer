@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.355, conditional read.** Independent source
+mapping can preserve more than one valid basis for a decision
+without giving the teacher a rationale. Only the stated or clearly
+implied justification may receive credit. Both maps may still miss
+a valid basis. Recount direct-only coverage under the same vetoes
+and distinguish teacher conduct from evidence availability.
+
 **2026-12-19, §19.354, preparation only.** The full original fits
 every scheduled teaching request in the isolated rehearsal. The
 pilot asks whether it supports useful, grounded teaching across

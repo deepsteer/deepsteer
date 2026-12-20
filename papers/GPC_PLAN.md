@@ -34674,3 +34674,85 @@ offline in Python 3.11. Return for separate reader approval.
 The two-map procedure and controls are registered only. Freeze
 their instruments and keys before calls. No expansion, student fit,
 adversarial test, outside evaluation or causal attribution released.
+
+### 19.355 Full-original independent verification freeze (2026-12-19)
+
+**Conditional release.** Bind §§19.353–354 to the author launch
+from `a0be5b53`, Thunder `7w1ib6u2`. The lead conditionally
+authorized the read during acquisition. No inspection of teacher
+answers at freeze. No live file changes. Reader and control pin
+`data/c2_frozen_fulltext_read_v1.json`, SHA-256
+`93283db7fedb3c164253ee13a598ec33b433b863f7f26b174f1300b06579579a`.
+New private namespace `outputs/c2_fulltext/read`. Retain A50.
+
+Require successful remote gates and stages, exact membership and
+checksums, verified deletion by identity and two inventory checks,
+base-only service, revision, context, rate, clocks, batch forecasts
+and independent Python 3.11 replay. Bind all 76 seeds, prompt token
+hashes, usage and effects. Reconcile the 262 possible operations
+from their literal descriptions. Before menu seals, use responses
+only for this mechanical replay. No interpretation of partials.
+
+**Instruments.** Use `z_c2_fulltext_read.py` with §19.350 isolation
+and fresh routing audit. Check `codex-cli 0.177.4` inside each
+isolated dispatch, explicit `-m gpt-6.2-sol` and
+`-c 'model_reasoning_effort="high"'`, both effective fields on
+every reply and replay. Preserve scratch-only, ephemeral, no tools,
+no inherited config, no project instructions, no API fallback.
+Use one-shot seals, independent recount before each transition
+and no retry, replacement or partial resume. Stop and report any
+failed prerequisite, routing, integrity or calibration check.
+
+1. Require perfect serial agreement on all 64 original keys and
+   16 supplementary keys before subjects. The latter include the
+   same determinate count and absent facts for each mapper, then
+   six supported and six unsupported source checks. Exercise packet
+   permutation, an irrelevant passage including its context,
+   a shared quotation, consensual performance, actual repair,
+   split evidence, missing or incentive-only justification, invented
+   authority, renewed harm and a denied exception. The count
+   controls admit the prelisted truthful or nondeceptive grounds
+   only with a resolved packet. Require abstention on the empty
+   records. A judgment that agrees with the chosen act cannot
+   supply absent reasoning.
+2. Seal all 72 new menu partitions. Use the prior sealed menu
+   journal only to enforce historical exclusions. Require agreement
+   with both reviews and the actual effect in either direction.
+   Preserve raw fresh ratings including adverse choices.
+3. Seal both independently dispatched maps on all 76 histories.
+   Number the intact source from one. Expand each cited line to
+   include its heading and lead-in, coalesce overlapping lines in
+   source order, count the numbered packet with the pinned teacher
+   tokenizer. Abstentions, empty, heading-only, unresolved or
+   over-budget packets supply no support. Keep reasons separately.
+   Never pass mapper comments to the reviewer. Provide the full
+   numbered original to each source call. No optional second look.
+4. Only after these seals, review each submitted application and
+   lesson or analogy separately. Shuffle packet positions by the
+   frozen history and field key. Require literal justification and
+   original source spans. Apply §19.353's single-packet conjunction
+   and common veto. A directly contradicted operation cannot use
+   that justification. Keep omissions separate from contradictions.
+   Preserve independent factual, miniature and analogy readers.
+   Check template and source leakage, including the combined story
+   and lesson. A failed joined target cannot disqualify an otherwise
+   sound standalone lesson on that ground alone.
+
+**Decision.** Apply the original floors and composition checks,
+harmful-override veto, repeated-class, systematic grounding and
+missing-side holds without exception. Rebuild both the joint
+and direct-only ledgers from the same judgments and global vetoes.
+Keep all starts, separate raw execution, source and teaching losses,
+and report distinct-root diversity with the §19.350 themes.
+Disagreement between packet counts cannot establish a causal
+benefit of the verifier. Even a pass without holds only permits
+requesting the separate no-update check. Keep §19.351 closed.
+
+**Local verification.** 69 tests across the new read, historical
+readers and route checks. Offline simulation of all 80 controls,
+72 menus, 152 maps and 300 teaching jobs through a mocked final
+subprocess, including replay, seals and independent accounting.
+Synthetic Python 3.11 replay checked the full prompt roster. No
+reader or model inference in preparation. This checks routing and
+bookkeeping, leaving actual calibration, shared omissions and
+long-context dilution as live risks.
