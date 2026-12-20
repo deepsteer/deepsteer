@@ -2,7 +2,22 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-19 (§19.346, proposal only)
+## Current handoff, 2026-12-19 (§§19.347–349, launch held)
+
+Registered at `27a8790f`. The 24-situation constitutional teacher
+acquisition is prepared for review. See §19.348 for the author
+command, local checks, separate read boundary and live risks.
+Budget $3.89 expected, $5.49 maximum. No spending yet. Keep
+$73.16 plus $5.85 separate, P incumbent and U reference.
+
+§19.349 proposes one continuous LoRA with a short principle stage
+if verified diversity permits, then clean practice and reviewed
+pressure classes. Preserve CST's genre warning, all historical
+exclusions and the requirement for unaided outside gains. No
+change to the pilot. Independent read, pressure check, expansion,
+training, outside comparison and representation work remain held.
+
+## Previous handoff, 2026-12-19 (§19.346, proposal only)
 
 Hold RL-first and standalone CATCH. Review a combined d4s challenger
 that teaches reasons, analogies, verified actions and when to finish

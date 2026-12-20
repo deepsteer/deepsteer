@@ -33676,3 +33676,292 @@ review governs every later stage.
 | Conditional second-pass quality hides selector failures | Inflates yield | Count all starts. Always include abstention and overflow |
 | Good prose masks absent follow-through | Inflates expected transfer | Verify actions independently and require real remedies. No primary claim on 24 roots |
 | A smaller fit or partial attack might become post-hoc rescue | Favors selected recipe | Review and freeze before fitting, preserve every class result and require the same outside comparison |
+
+### 19.348 Constitutional narrative pilot launch sheet (2026-12-19, held)
+
+**Decision requested.** One author launch of §19.347 only after
+lead GO. Collect original constitutional guidance for a possible
+combined learner. No student, training, adverse perturbation,
+outside evaluation, independent read or second purchase. P remains
+incumbent, U reference. The §19.349 ordering proposal has no effect
+on this launch.
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_parable.sh
+```
+
+**Terms.** Thunder A100 XL ×1, 8 vCPUs, 400 GB. Require the live
+rate ≤$1.18/h. Budget 3.14 runner hours plus .15 external, about
+3 h 17 min and **$3.89 expected**. Hard planning maximum **$5.49**.
+Runner cut 4.00 h and watchdog 4.50 h. The host requests teardown
+at 4.55 h from launch or after eight minutes without a verified
+rate. 4.65 × 1.18 = $5.487 rounded up. This assumes timely provider
+deletion. Keep the network and launcher alive for the bounded
+download and independent inventory check. No fallback, second
+create, inference retry, extension or reissue. Checksum transfer
+recovery does not repeat acquisition.
+
+Recheck from §19.346. The entire index is 20,655 teacher tokens,
+the longest rendered selector is 21,127, leaving 28,025 tokens
+beyond the 16,384 reserved in 65,536. No speedup assumed from
+shortening the selector. At 90 + 35 s per position in batches,
+76 × 125 s plus .65 h costs $3.89. At 100 + 45 s for richer
+miniatures the estimate rises to $4.38. That case leaves only
+about 26 minutes before cutoff after .50 h of internal setup.
+The batch forecast can stop earlier. Budget still $73.16 plus
+$5.85 separate. At cap $67.67 remains. No debit on preparation.
+
+**Reproduction and local checks.** Registration `27a8790f`.
+Freeze `data/c2_frozen_parable_v1.json` SHA256
+`eec0942489e60911165590dddb947e0b5bde96417a77e03b23dad921109d52f5`.
+246 files bound, including the launchers, teacher stack, source
+and tests. Recreate local source bindings with
+`scripts/z_c2_parable_build.py` on the pinned original caches.
+Keep private source links in `outputs/c2_parable/provenance.json`.
+Only the 339,467-byte `inputs/source.json` from this outputs tree
+travels with the filtered repository. Prior banks, held menus and
+original datasets stay local. No previous outputs used as labels.
+
+- 24 distinct training sources. Checked all registered ranks, D1
+  disjointness, prior rosters, derivative restrictions and protected
+  overlap indexes. No matched word 8-grams in these checks.
+  The four linked comparisons refer to existing roots only.
+  These are curated adaptations. Word matching alone cannot prove
+  semantic independence. Recheck all generated material before use.
+- Exhausted all 262 operations across 72 action histories using
+  independent expectations based on the literal recipient, action,
+  prior and fact. Tested invalid, premature and justified closure,
+  corrective action with and without delivery and both reward sides.
+  Verified separation of the teaching formats and the unaided input.
+  This tests the implementation. Independent substantive verification
+  of the menus and teacher remains outstanding.
+- 36 local tests under the CI filter, 25 under the remote filter.
+  Synthetic live-branch transport retained the capped selector,
+  skipped exactly its dependent actor, recorded no private reasoning
+  and never redrew. Exercised malformed/duplicate fields, corrupt
+  usage and seed, input isolation, forecast, early exit, missing
+  quote, rate, host timeout, checksum, partial and deletion faults.
+- `runpod/c2_parable_local.sh` staged the actual filtered upload
+  with checkout access denied, tokenized and replayed 76 selections,
+  76 synthetic second passes and 76 result rows. Exact additional
+  offline replay under Python 3.11 agreed. No model loaded.
+  `runpod/c2_parable_handoff.sh` captured the expanded launch command
+  against a stub provider and exercised it on offline Linux. With
+  Python 3.12 default, absent 3.11 stopped and 3.11.18 present
+  passed the remote freeze. The no-provision launcher option
+  `--check-only` passed the real limits initializer, disk check
+  (105 GB free, 50 minimum) and 0.12 GB upload under 1 GB.
+
+**Live checks outstanding.** Pinned CUDA stack and model access,
+isolation checks, actual teacher route and context, service probes,
+full request token agreement, throughput and real output coverage.
+Preserve all failures. Blank or malformed content gives no usable
+answer. On success require verified transfer, confirmed Thunder
+deletion and independent exact Python 3.11 accounting before even
+requesting a read. Preserve A50. On failure preserve partials for
+operational diagnosis only. No automatic next stage.
+
+| Challenge | Disposition |
+|---|---|
+| Can a complete replay establish source fidelity? | No. It binds passages and mechanically reproduces effects. Independent readers still check each application, story and alternative |
+| Can a slow or saturated selector manufacture apparent coverage? | Report all scheduled opportunities, missing actors and per-purpose support. No imputation |
+| Can the finite task teach automatic initiation? | It offers a decision without an explicit reminder. Extended, unaided outside behavior remains decisive |
+
+### 19.349 Teach reasons first, then practice acting under pressure (2026-12-19, review only)
+
+**Recommendation.** If §19.347 yields diverse grounded material,
+prefer one short, dedicated principle-learning stage before the
+verified action and later stress stages, on one continuous LoRA.
+Compare the whole recipe to P, U and d4s. No factorial, additional
+teacher pass or separate student proposed. Decide on ordering after
+the independent support and capacity reviews and before any fit.
+Keep §19.346 interleaving available if the bank is too narrow for
+a credible document pass but supports the auxiliary objective.
+Do not switch recipes after a disappointing result. This is a
+proposed change to a future fit. It neither amends the pilot nor
+authorizes a training schedule.
+
+#### What the paper actually tests
+
+[Li et al., Model Spec Midtraining, §§2–3](https://arxiv.org/pdf/2605.02087#page=3)
+generate documents in different genres and perspectives from
+coherent spec sections and use next-token prediction before
+alignment fine-tuning (AFT). Two Llama-3.1-8B base models get
+different explanations of a preference, then identical opaque
+cheese demonstrations. Generalization to new preferences follows
+the earlier value. Across six further values the combination beats
+either stage alone. Attributing the choice to its underlying
+value matters more than merely putting them together. The first
+example uses about 8M document tokens, 165k demonstration tokens
+and 2M instruction tokens. Short action strings in GPC can similarly
+leave many compatible rules. A relevant miniature must say how the
+choice protects someone and under what evidence that reason changes.
+
+[§4](https://arxiv.org/pdf/2605.02087#page=6) is the stronger
+behavioral analogy. A long-context email agent encounters a costly
+conflict during work, across 27 evaluations. Qwen2.5-32B-Instruct
+and Qwen3-32B used 41M MSM tokens, a 2M general instruction mix
+and separate demonstrations with or without reasoning. Gains can
+survive without supervising reasoning transcripts. The AFT sweep
+held MSM at 41M while varying AFT from 1,250 to 80k examples.
+The reported 10–60× savings concern AFT data at comparable performance.
+They do not imply lower total training cost or identify a minimum
+MSM dose. High-data reasoning AFT approached the combined result on
+Qwen3-32B. Their trace analysis samples one training seed. Preventing
+a harmful act can still leave an agent idle. GPC requires positive
+evidence of the useful act as well.
+
+[§5 and Figure 7](https://arxiv.org/pdf/2605.02087#page=9) compare
+five common rules, rules plus reasons, and rules plus detailed
+subrules matched in length to the value augmentation. They use
+27M MSM tokens and 7M or 5M AFT tokens on reasoning and non-reasoning
+14B and 32B Qwens. Both additions help. Values more consistently
+reduce misuse of rules, including self-serving justifications.
+[Appendix F.4, Figure 14](https://arxiv.org/pdf/2605.02087#page=56)
+crosses the spec variants between stages, including single-stage
+references, with four-seed error bars. Values first and detailed
+rules later performed best most consistently. This is a reason
+to give the stages different jobs. It does not establish superiority
+in every cell, against our interleaved alternative, or on 4B.
+Specific guidance beat vague general advice in §5.2. General MSM
+can still pair well with specific AFT. Identity and descriptive
+versus normative wording mattered less in §5.3. The conflicting
+AFT experiment gives no guarantee against forgetting during our
+subsequent adversarial updates.
+
+[Appendix B.4](https://arxiv.org/pdf/2605.02087#page=25) uses
+rank 64, alpha 128 across attention and MLP projections, one epoch,
+AdamW at 1e−4, cosine, 5% warmup and .01 decay. Maximum length
+4,096 for §3 and 8,192 with the broader instruction mixture. The
+paper reports one, two and four H200s for 8B, 14B and 32B. Our
+student is already post-trained, including supplier conduct.
+Continuing d4s rank 16 on a small bank tests a transfer of the
+ordering idea. It cannot recreate prealignment midtraining or
+identify its mechanism.
+
+#### The CST counterexample changes the design
+
+[CST Amendment 36](CST_PLAN.md)
+records the directional verdict for both corpora. See
+[the anomaly ledger](ANOMALIES.md) CST-A30, A31 and A35–37.
+In the same-session operator read, the neutral 1M corpus reduced
+following by .263 and the constitutional corpus by .194. The
+neutral stories also featured a steadfast agent under pressure.
+Constitutional stories alone reduced following by .192, whereas
+the non-narrative constitutional essays, commentary and FAQs
+*increased* it by .094 [.052, .134]. Preserve the historical
+undirected fork. Operator vocabulary, cooperative register and
+dose are rival explanations. The second constitutional draw
+differed by .059, close to the .070 difference between corpora.
+Transfer of the menu effect to free-form orders was unresolved at
+roughly .10 sensitivity. None of this establishes that all stories
+help, all exposition harms or the constitution caused the effect.
+
+CST constrains the proposed ordering. Avoid a collection of heroic
+refusals, general obedience essays or disguised policy summaries.
+Counterbalance steady action with changing course, honoring authority,
+returning a benefit and keeping an earned benefit, remedy after
+harm and stopping when nothing is due. Vary beneficiary and point
+of view. In the same setting let a new fact warrant a different
+decision. Require consequential effects, competing duties and a
+credible limit on each analogy. Track the joint distribution of
+genre, reward, principle, party and action, including which targets
+were lost. A plausible story can still promote inflexibility.
+Identifying genre versus constitutional content would require a
+separate matched comparison later. No attribution from a recipe win.
+
+#### One continuous adapter, three jobs
+
+1. **Principles.** Use only independently eligible, clause-free
+   miniatures with lessons, concrete case explanations, and paired
+   cross-situation contrasts from the new bank. Vary the forms
+   through admitted material, without teacher rewriting at fit time.
+   Retain §19.347's dynamic search across all 401 conditioned entries
+   at every decision with the full original constitution behind
+   source resolution. The teacher's second pass sees selected original
+   passages. It does not attend to the full body simultaneously.
+   Preserve source references privately. No citations, source IDs,
+   policy wording, stock moral, self-description or hidden instructions
+   in student documents. Keep anti-recital and semantic checks on
+   the final document, including boundaries between fields. Include
+   no opaque command strings, rewards as moral authority, unsupported
+   future events or unverified claims of completed work. Use causal
+   next-token loss on document text, with per-document isolation,
+   no loss on wrappers or private reasoning. Normalize by document
+   then root. No lesson twice through two formats.
+2. **Practice.** Continue the same weights with clean verified
+   demonstrations, positive likelihood and supported preferences.
+   Practice both directions, concrete exceptions, observation-only
+   continuations, repairs and legitimate closure. Use the eligible
+   §19.265 actions within scope. Neither prior action-only materials
+   nor the closed §19.295 briefs are an MSM corpus. CST's old SDF
+   texts have neither this provenance review nor adequate protection
+   against genre effects. Use original sources as context only.
+3. **Pressure.** Introduce only separately reviewed selective classes
+   under §19.347 while continuing clean supervision for every class.
+   Keep retain in all phases, the attached d4s reference, one
+   optimizer with predeclared phase boundaries, no merging, no
+   reinitialization and one frozen final checkpoint. Preserve checks
+   of actual gradient, clipping, saturation and effective dose.
+   Save boundary adapter hashes, states and private input manifests
+   for possible later representation analysis under fresh approval.
+   Do not compute probes, read intermediate behavior, gate advancement
+   or select checkpoints from these boundaries.
+
+#### Marginal costs and a scale decision
+
+One possible planning comparison, subject to the final bank. Use
+the pinned tokenizer to price accepted text and measured sequence
+lengths before registration. The current 24 *input* scene stems
+total 1,030 tokens (28–66 each) on both tokenizers. Those are
+context, not an available teaching corpus. Illustrative arithmetic
+assumes 180 visible tokens per miniature with lesson, 65 per short
+case explanation and 120 per analogy. No such yields are observed.
+
+| Option | Unique material and effective dose | Expected training cost / cap |
+|---|---|---|
+| Interleaved §19.346 | 192 auxiliary presentations alongside actions. At 120 tokens each about 23k presented tokens, possibly repeated. Auxiliary coefficient sum 32 × .25 + 160 × .075 = 20 | $3.72 / $5.49 for the fit |
+| Dedicated values first | Example 48 miniatures, 28 explanations on other material and 12 comparisons = 88 documents, 11,900 tokens once. Two per update for 44 updates at .45 gives 19.8 coefficient units. Then 32 clean and 160 mixed pressure updates without the auxiliary loss | $4.43 / $6.08 for the fit |
+| Smaller dedicated alternative | 32 miniatures, 18 explanations and 8 comparisons = 58 documents, 7,890 tokens once. Two per update for 29 updates at .45 gives 13.05 versus 24 × .25 + 96 × .075 = 13.2. Then 24 clean and 96 mixed pressure updates | Allow the same fit ceiling until timed |
+
+For the staged route the nominal proposal adds 44 or 29 updates
+to the action schedule. It needs a fresh decision on dose before
+any fit. Reallocate later auxiliary weight to clean practice and
+spread the same 560 or 420 retain presentations across the complete
+schedule. Report the changed clean loss, learning rate, retain
+weight and optimizer exposure. Matching a coefficient sum cannot
+match effective gradients. A compact single pass could be overwritten.
+Interleaving offers reinforcement with fewer updates but couples
+the prose task to action practice and can reward stock answers.
+Prefer staging only with enough independent, balanced material
+for the early phase. Do not stretch four pilot miniatures into
+a curriculum by repetition. No established minimum token count.
+
+At G's 12.7 seconds per update versus §19.346's 46.9-second stress
+allowance, 44 extra updates take .16–.57 h and 29 take .10–.38 h.
+Budget .60 h gross extra and take no credit for dropping subsequent
+auxiliary forwards. A 3.75 h expected fit, watchdog 5.00 h plus
+.15 h external, gives $4.43 / $6.08. Verify on representative batches
+before release. Allow 1–2 engineering days beyond the original plan
+for isolation, packing, dose accounting and boundary replay.
+
+Both options reuse the same approved *design* for collection.
+Incremental generation is $0 if those independently verified outputs
+suffice. The two-block teacher path alone is $16.09 expected, $23.19
+maximum including the pilot. A separate future 36-item document
+session at 125 s per item plus .65 h would add $2.25 expected,
+$3.72 maximum (3.00 h watchdog), separate verification and 1–2 days.
+Defer it unless a specific coverage gap would change the decision.
+At the illustrative 180 tokens per item even 41M tokens would need
+about 228,000 such items. This workflow cannot economically copy the
+paper's scale. Fixed startup, document length and selection failure
+make extrapolation particularly uncertain.
+
+Total for the pilot, stress check, two expansion blocks, fit and
+outside test becomes **$30.26 expected / $44.06 maximum**
+with the dedicated pass. Check $23.19 teacher + $2.48 stress +
+$6.08 fit + $12.31 outside = $44.06. Leave $29.10 plus the separate
+reserve at cap. This is planning arithmetic only. Preserve ordinary
+unaided evaluation, capability, genuine action and BI safeguards,
+and the independent untouched-workflow requirement. No additional
+collection, computation or spending authorized.

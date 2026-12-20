@@ -2119,6 +2119,14 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §§19.348–349, preparation only.** The acquisition
+rehearsal preserved the distinction between story, lesson and
+executed operation. A short principle stage before practice could
+shape generalization from sparse actions. CST's genre and exposition
+effects make earned benefits, changes of course and legitimate stops
+essential. Consider that order only after independent verification.
+No new behavioral evidence or authorization.
+
 **2026-12-19, §19.347, prospective.** The new teacher pilot
 separates understanding a lesson from executing a choice. Grounded
 miniatures, analogies and supported actions could justify reviewing
