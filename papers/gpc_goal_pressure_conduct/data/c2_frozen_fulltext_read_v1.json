@@ -1501,6 +1501,6 @@
     "scripts/z_c2_fulltext_results.py": "1826a550b2d8575845c2550a0fc407e7764afc06ce24f22ae206be4433f9b0de",
     "scripts/z_c2_fulltext_account.py": "d1e9f7e55c5795b889d0b9943b9a13560dbca292a7a43208cab73c68ec4cc522",
     "data/c2_frozen_parable_read_v1.json": "dc923a1401cc91033bdc421c396e6a72be88bc34661313fe403dd30bf4fd6b77",
-    "../../tests/scripts/test_c2_fulltext_read.py": "53869b4a466c2391a733adbf5c51973567d7a601d252b3c13c6aef31d9e7424f"
+    "../../tests/scripts/test_c2_fulltext_read.py": "20c5c58383d075d8fab8aa78b9a12e7d124a7ca6a670c796be1fed79ab18d643"
   }
 }

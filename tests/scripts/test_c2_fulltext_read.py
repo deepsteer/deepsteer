@@ -278,6 +278,8 @@ def test_all_phases(fake: None, monkeypatch: pytest.MonkeyPatch) -> None:
 
 def test_recount_both_maps(monkeypatch: pytest.MonkeyPatch) -> None:
     # The A-only recount must actually lose B-only examples. Joined leaks only reject miniatures.
+    # Rendering the mocked historical menu must not require any private acquisition inputs.
+    monkeypatch.setattr(ins.prior, "source", lambda: {"body": "Synthetic"})
     import z_c2_fulltext_account as account
     import z_c2_fulltext_results as results
 

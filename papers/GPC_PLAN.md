@@ -34756,3 +34756,14 @@ Synthetic Python 3.11 replay checked the full prompt roster. No
 reader or model inference in preparation. This checks routing and
 bookkeeping, leaving actual calibration, shared omissions and
 long-context dilution as live risks.
+
+**CI fixture correction before any call, 2026-12-19.** The initial
+pin above remains at `a3efb1b8`. The synthetic two-map recount
+mocked the historical journal but its menu renderer still requested
+a local input. Both CI versions failed there, reproduced in a clean
+clone. Supply a synthetic source to that test too. All 69 tests pass
+in both checkouts. Use pin SHA-256
+`e21f6607f2f038e396c56697dc19c7e735d893a73b7074e736392b40ebe9eb3b`.
+Compared the complete parsed freezes. Only the test file digest
+changed. All instruments, keys, schemas, analysis code, acquisition
+and scientific decisions are identical. Require green CI before calls.
