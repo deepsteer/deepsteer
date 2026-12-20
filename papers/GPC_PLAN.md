@@ -34613,3 +34613,64 @@ separately matched training and outside evaluation. No implementation
 or new gate. P remains incumbent and U the reference. Guarded useful
 scheduling improvement, BI retention, then untouched confirmation
 in unaided weights remain decisive.
+
+### 19.354 Full-original pilot launch sheet (2026-12-19, held)
+
+**Decision requested.** Approve one author launch of the §19.353
+acquisition registered at `3a79636a`, subject to green CI on the
+frozen build. The teacher receives the entire original constitution
+and the literal history. One call per history covers the decision
+and its teaching material. No selection output or citations.
+
+After separate lead GO only, from the repository root:
+
+```bash
+bash papers/gpc_goal_pressure_conduct/runpod/launch_c2_fulltext.sh
+```
+
+Use `--check-only` for offline preflight. The freeze is
+`data/c2_frozen_fulltext_v1.json` under GPC, SHA-256
+`e8ba27b2361ddba99f81bc2b58f16cac6407fa996b397aadce9631209b486159`.
+It binds 255 paths, including the sole synchronized output input,
+182,936 bytes of unmarked original text. The old pilot bank stays
+closed. The new destination `outputs/c2_fulltext/run` must be absent.
+
+**Clock and cost.** One Thunder A100 XL, eight vCPUs, 400 GB, base,
+at most $1.18/h. Allow 2 h 52 min expected including setup and
+external time. Ten batches at 800 s plus 2,340 s give $3.39.
+At 1,000 s each allow $4.05. Cut at 3.50 h, watchdog at 4.00 h.
+Host cleanup starts by 4.05 h from launch or after eight minutes
+without a verified rate. At 14,940 s billed the estimate rounds up
+to **$4.90 maximum**, assuming timely provider deletion. This leaves
+$65.92 at cap plus $5.85 separate. No automatic retry, alternate
+teacher, further session, extension or charge to date for this build.
+
+**Checks on the frozen candidate.** Rechecked 24 source identities,
+protected overlap indexes, all 76 seeds and their separation from
+the two old passes. Recounted 72 decision histories including 32
+continuations, 262 menu operations and four comparisons. The isolated
+filtered upload (0.12 GB under 1 GB) denies checkout access. Removing
+the body blocked preflight. With the pinned tokenizer and synthetic
+replies all 76 prefixes were distinct. The longest of 2,630,022 total
+prompt tokens was 34,741, leaving 14,411 after reserving 16,384.
+Python 3.13 and 3.11 both reproduced the synthetic ledger exactly.
+The offline Linux handoff stopped without 3.11 and reached the frozen
+preflight under 3.11 with 3.12 as default.
+
+All 60 targeted tests passed, including the 39 selected by the
+remote gate. Faults exercised live-path mocks, the opening rule,
+batch forecast, privacy, partial checksums, rate, cleanup and
+watchdog. The launcher passed the shared limits initializer and
+disk check (105 GB available, 50 required). These checks cannot
+establish live prefix agreement, memory, throughput or teaching
+quality. CST-A42 and correlated source omissions remain material.
+
+**Stops and handoff.** Apply §19.353 unchanged. A failed request
+records its identity, seed and fixed phase only. Preserve completed
+siblings. No interpretation of incomplete banks. On completion
+check acquisition and batch receipts, download checksums, deletion
+and independent inventory, then reconcile every request and effect
+offline in Python 3.11. Return for separate reader approval.
+The two-map procedure and controls are registered only. Freeze
+their instruments and keys before calls. No expansion, student fit,
+adversarial test, outside evaluation or causal attribution released.

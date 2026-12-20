@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.354, preparation only.** The full original fits
+every scheduled teaching request in the isolated rehearsal. The
+pilot asks whether it supports useful, grounded teaching across
+decisions and continuations. Context fit leaves dilution and
+shared omissions by the source reviewers unresolved. Acquisition
+and independent verification remain separately held.
+
 **2026-12-19, §19.353, prospective.** One full-source teaching
 request preserves a decision opportunity on every scheduled history.
 Two blinded source maps fixed before answers can cover distinct

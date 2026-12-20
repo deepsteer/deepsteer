@@ -2,7 +2,22 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-19 (§§19.350–351, pilot STOP)
+## Current handoff, 2026-12-19 (§§19.352–354, launch held)
+
+The full-original teacher pilot is prepared for author review.
+See §19.354 for the launch sheet and §19.353 for the prospective
+two-map verification rule. Both maps must precede teacher review.
+Only a complete justification in the submitted words can qualify.
+Preserve the previous STOP, GPC-A110 and all exclusions.
+
+Estimate $3.39, maximum $4.90 subject to timely deletion. Balance
+$70.82 plus $5.85 separate. Await launch approval. Independent
+calls require a separate release after operational reconciliation.
+Keep the compact inventory and corrected retrieval as fallbacks.
+The dedicated principle stage and CATCH remain prospective. P is
+incumbent and U the reference for unaided outside transfer.
+
+## Previous handoff, 2026-12-19 (§§19.350–351, pilot STOP)
 
 Acquisition, teardown, isolated replay and independent verification
 complete. All controls passed. The teacher's reached choices survived
