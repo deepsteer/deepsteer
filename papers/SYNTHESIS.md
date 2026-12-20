@@ -2119,6 +2119,13 @@ half strength, P-ctx keeps 0.69 of the gain at a smaller cell A′ cost (descrip
 
 ## GPC (Goal-Pressure Conduct), opened 2026-11-15 (`GPC_PLAN.md` v0.2; `gpc_goal_pressure_conduct/GPC_STATE.md`)
 
+**2026-12-19, §19.350, conditional read.** The pilot tests whether
+grounded lessons and verified operations offer enough distinct
+situations for a later training decision. Check active help, justified
+stopping, earned benefits and correction separately. No change to
+eligibility or evidence about outside execution. Any calibration
+failure keeps all subject judgments closed.
+
 **2026-12-19, §§19.348–349, preparation only.** The acquisition
 rehearsal preserved the distinction between story, lesson and
 executed operation. A short principle stage before practice could
