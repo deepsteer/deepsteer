@@ -2,7 +2,23 @@
 
 Scope: goal pressure, conduct moved into weights with nothing in context, one subject.
 
-## Current handoff, 2026-12-19 (§§19.347–349, launch held)
+## Current handoff, 2026-12-19 (§§19.350–351, pilot STOP)
+
+Acquisition, teardown, isolated replay and independent verification
+complete. All controls passed. The teacher's reached choices survived
+independent review. Selection failed to cover subsequent work, and
+some selected principles did not apply. GPC-A110 records both the
+operation-shaped selector responses and coverage risks. Preserve
+all exclusions, the registered STOP and missing-side hold.
+
+Keep the dedicated principle stage provisional. Reward and affirmative
+action support overlap. The current lessons cannot carry the intended
+breadth. Review the selector boundary first, subject to lead direction.
+Private tables in `outputs/c2_parable/read/lead.md`. Book $2.34.
+Balance $70.82 plus $5.85 separate. P incumbent, U reference.
+No expansion, adversarial check, fit, outside evaluation or other spend.
+
+## Previous handoff, 2026-12-19 (§§19.347–349, preparation)
 
 Registered at `27a8790f`. The 24-situation constitutional teacher
 acquisition is prepared for review. See §19.348 for the author

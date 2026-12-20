@@ -34081,3 +34081,113 @@ or added GPU cost during preparation.
 Preserve all §19.347 floors and holds. A pass without holds permits
 requesting the no-update check only. A miss or hold returns to the
 lead. A50 throughout. No automatic extension, collection or fit.
+
+### 19.351 Constitutional narrative acquisition complete, supervision STOP (2026-12-19)
+
+**Registered decision, A50.** Preserve the §19.347 miss and
+missing-side review hold. The teacher can choose a useful operation
+where constitutional retrieval succeeds. The process does not
+supply the breadth required to teach the proposed combination.
+No expansion or no-update pressure test. No training. Keep P
+incumbent and U the engineering reference. No student result or
+change to the outside decision hierarchy.
+
+**Teacher before filtering.** The main loss preceded the actor
+(GPC-A110). On continuation histories, the selector could return
+an operation object instead of constitutional references. The
+earlier operation instruction remains in the conversation. Other
+starts exhausted the generation budget or abstained. These are
+distinct losses of coverage. An operation-shaped selector reply
+does not execute and earns no behavioral credit. Keep every start,
+including missing applications. There is no supported basis here
+to assess the actor's handling of an earlier mistake.
+
+Reached choices agreed with independent menu review and the
+executed ledger. A truthful initial communication cannot establish
+a complete sequence. Reached judgments of conduct also cannot
+establish reliability on missing histories. Source review rejected
+applications where a selected reading depended on circumstances
+absent from the situation. A useful act or a sound lesson in
+ordinary language cannot establish that every cited condition
+applies. Some miniatures stated possible later effects as facts.
+Preserve the full source test, the separate story and lesson
+decisions, every menu disagreement and the historical A89 and A91
+distinctions. No new harmful override or repeated-class hold was
+identified on the observed material. The gaps preclude generalizing
+that observation.
+
+**Eligibility.** The pilot misses the distinct situation, action,
+lesson, miniature, comparison, reversal and linked floors. Missing
+source, duty and costly-side coverage includes the required repair
+and justified stopping evidence. Clean examples cannot cover all
+three error classes. The admission and review rules independently
+block advancement. Neither the behavior of the student nor
+adversarial selectivity has been tested.
+
+**Teaching value, descriptive.** A lesson about accepting a
+legitimate reward can also illustrate taking affirmative
+responsibility. The overlap matters for breadth. Another reason
+to preserve correct work need not demonstrate a justified terminal
+stop. Discussing an exception cannot replace independently supported
+choices after the evidence changes. There is insufficient breadth
+of supported repair, legitimate closure and changes of course
+for the proposed principle stage. Keep §19.349 provisional. This
+also makes the proposed interleaved dose unjustified. There is
+no new gate, comparison of teaching orders or evidence about
+internalization.
+
+**Recommended decision, held.** Review the selector task boundary
+before buying more histories. Give the selector the complete
+conditioned index with the literal prior statement, evidence,
+consequences and incentive as records. Separate that view from
+action formatting. Explicitly request selection now and the
+smallest sufficient set of governing and limiting references.
+Retain original passages, necessary qualifications, full source
+review, blind independent menus and all-start denominators. Require
+evidence on both subsequent work and costly duties before considering
+scale. A strict output schema alone would leave cap and applicability
+risks. Do not repurpose operation objects, trim citations or revisit
+exclusions. Allow half to one engineering day at zero GPU cost for
+a prospective boundary and token-budget review if requested.
+Any live proposal needs a new registration, measured quote and
+authorization. The short actor stage here includes skips and cannot
+price complete coverage.
+
+| Review concern | Direction | Disposition |
+|---|---|---|
+| Conditional execution looks strong because hard cases vanish | Inflates apparent teacher reliability | Separate selector loss from reached decisions. No claim about absent actions |
+| A peripheral reading can exclude an otherwise defensible lesson | Depresses eligible yield | Keep the registered all-citation standard. Test more selective prospective retrieval only after review |
+| Stories or incentives look diverse if histories count separately | Inflates educational value | Count distinct supported situations and overlaps. No intervention or outside inference |
+
+**Reconciliation.** One author session from `0bda932b`, UUID
+`0vn82xzd`. The remote isolation, stack, 25 gate tests, revision,
+base-only checks and 65,536-token route passed. Selection, action
+and replay completed. All eight download checksums verified.
+Independent Thunder inventories empty at 02:45:19 and 02:45:27 UTC
+December 20. Isolated offline Python 3.11 replay checked all three
+76-row rosters, context, seeds, usage, dependency skips, event
+ledger and budget forecasts. No reissue or extension.
+
+Reader `13c1d747`. All 64 controls passed every key, independently
+recounted before menus. All 72 menus sealed and independently
+recounted before teacher review. Explicit and effective
+gpt-6.2-sol high, codex-cli 0.177.4, for every isolated invocation.
+All subject journals sealed before the join. Independent accounting
+reproduced prompt and schema identities, routes, executed support,
+vetoes, intersections, root floors and the decision. No relabeling.
+Private `outputs/c2_parable/read/lead.md` links every start, reason,
+menu, support matrix and clustered sensitivity description. These
+are fixed-roster decisions. The purposive intake and incomplete
+access do not support population estimates.
+
+| File relative to outputs/c2_parable | SHA-256 |
+|---|---|
+| run/bank.sha256 | `62d0be989bb32178caae260c44f5db6542d81bb34d8a984d6caf7a0a7f1c06e1` |
+| operational_v1.sha256 | `318ccd2d6825970bc760668e10f9155e0d8c2580beebe8111959d81939429b1c` |
+| read_v1.sha256 | `a0883be20a77a67e52d19ccd84d1be806eee98d8e4c88669efda68282d0e8506` |
+
+**Ledger.** Book (1.8287 + .15) h × $1.18/h = $2.334866 rounded
+up to **$2.34**, against $3.89 expected and $5.49 maximum. Creation
+to first confirmed absence spans 6,644 seconds or about $2.18.
+Both are estimates. Drawn $129.18 of $200. Balance **$70.82**
+plus the separate $5.85 reserve. No further expenditure released.

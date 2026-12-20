@@ -5763,3 +5763,42 @@ gradient passed, all six passive replays preserved the original
 gradients and none fed the optimizer. Keep A70 and A71 scoped.
 Prioritize verified terminal consequences over another preference
 adjustment. No new analysis or expenditure released.
+
+## GPC-A110 — A continuation can answer the old task at selection
+
+**2026-12-19, §§19.347–351.** In the sealed narrative pilot the
+continuation selector sometimes returned an operation object in
+place of an evidence-indexed array. The recorded prior turn
+contains the action request and actual response. The new user
+turn ends with a generic JSON request. Its governing system
+instruction asks for selection. Other selections hit the token cap
+or abstained. The failures prevented coverage of subsequent work.
+See the private all-start failure cross-tab and literal shapes in
+`outputs/c2_parable/read/lead.md`. Do not count these objects as
+choices, parse through the cap, retry them or salvage their content.
+
+**Scope.** The served token histories and independent replay agree.
+The observed form could reflect conversational task persistence.
+The length and breadth of the index, or the availability of the
+menu, could also interfere. A89 and the earlier explanation
+transition remain relevant. On the histories that reached the
+actor, source applicability could fail despite a sound operation.
+Ancillary citations can miss a condition even if another reading
+supports the decision. That is a real defect for teaching with the
+claimed support. Keep every original source judgment and hold.
+
+Independent substantive and ledger judgments can also differ on
+whether closing is sufficient and whether changing the underlying
+state repairs a false statement. Their intersection controls support.
+No such disagreement determined admission of a reached operation.
+The new roster, selection format and sealed controls govern only
+this pilot. No invalidation of an earlier result or change to a gate.
+
+**Disposition.** Hold expansion. First consider a separate selector
+view of the literal record with an explicit task transition,
+minimal governing and limiting references, and complete dynamic
+access. Check the task boundary locally before proposing another
+bounded pilot. A later test would need actual source support as well
+as valid arrays. A format-only recovery cannot establish grounding,
+and a combined change could not isolate the cause. No launch,
+retrospective repair or change of method authorized.
